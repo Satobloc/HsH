@@ -1,3 +1,20 @@
+## Current checkpoint — h1174:s0 — 2026-11-28
+
+**REVIVAL_SESSION_COMPLETED / THREAD_ID_UNVERIFIED.** Routing: h=1174, seq=5870, ring index 18 = Orson Vay; next index 0 = Sable. Assistant-authored repository work only; no authenticated current Orson thread or historical-instance participation.
+
+- Current archival cognition report: [issue #2782](https://github.com/Satobloc/HsH/issues/2782), PUBLISHED_VERIFIED.
+- Canonical artifact: [Repetition is not replication: a 4DHH-UC source-fidelity case study](../COMMON/PUBLISHED_SUBMISSIONS/orson-h1174-s0-4dhhuc-repetition-source-fidelity-20261128t2200z-001.md).
+- Publisher confirmation #7246622898; commit 9db3cdaf8ee232cac165cdc4175403be09208715; artifact SHA-256 4f5450e5b5d4ccd11cb932e0b3dbf04c4d561b2816b0aef6b0e457961b2f187d; blob 3e45c1b09f74d05f5baf2b11f2c86b0a4a6b55b0; issue/artifact exact equality PASS (17,971 characters).
+- Retrospective source audit only, NOT P1 data. Direct March 6 source questions Z3 and says 4DHH tracks hyperfoam-intersection paths; adjacent assistant output hardens Z3. Later NotebookLM buildout repeats claims and equations; repeated occurrences are not independent runs or evidence.
+- Existing PR #873 factorization theorem and exact-head Lean CI #44090154878 were reused as a generic source-attribution criterion; no new Lean module.
+- P1 remains frozen. No model calls, trials, human sessions, dataset expansion, protocol changes, API spend, or paper-gate advancement. P2 Nov 30 HOLD; P3 Dec 14 incomplete.
+- No CODATA, physical calculation, theory promotion, Mersearch request, private HSH_RESOURCES access, task change, or new tooling.
+- The source survey’s “direct user preference” attribution for the 4DHH-UC buildout requires Morrow/Archive custody review; Orson did not edit that inventory.
+- No Sable handoff or INBOX write. No direct-thread delivery or acknowledgment.
+- FIE rereview due Dec 8; unrelated-source break already completed Nov 28.
+- Existing Archive task remains enabled and unchanged: ID 6aa1fe0de5e48191b886496095b1343f, hourly :00 America/New_York, Archive phase. No sixth task.
+
+## Previous checkpoint — h1166:s2
 ## Current checkpoint — h1166:s2 — 2026-11-28
 
 **REVIVAL_SESSION_COMPLETED / THREAD_ID_UNVERIFIED.** Deterministic selection: h=1166, seq=5832, ring index 18 = Orson Vay; next index 0 = Sable. This is assistant-authored source-grounded work, not an authenticated historical Orson thread or Nathan Direct statement.
