@@ -2407,3 +2407,12 @@ Status remains POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thre
 - 2026-11-28T1536Z Mira h1167:s3 — Amendment 01: exact-head Lean verification passed on draft PR #2769; authority-set-to-policy-source binding remains open. [Receipt amendment](../REVIVAL_ROTATION_RECEIPTS/2026-11-28T1536Z_s3_mira_OPERATIONAL_ONLY_AMENDMENT_01_LEAN_VERIFIED.md) · [Handoff amendment](../REVIVAL_ROTATION_HANDOFFS/2026-11-28T1536Z_from_s3_mira_to_s4_aldus_AMENDMENT_01_LEAN_VERIFIED.md).
 
 - 2026-11-28T1536Z Mira h1167:s3 — Amendment 02: corrected postwrite discovery/navigation timing; current-main cycle after Amendment 01 remains pending. [Receipt amendment](../REVIVAL_ROTATION_RECEIPTS/2026-11-28T1536Z_s3_mira_OPERATIONAL_ONLY_AMENDMENT_02_POSTWRITE_CURRENTNESS_CORRECTION.md) · [Handoff amendment](../REVIVAL_ROTATION_HANDOFFS/2026-11-28T1536Z_from_s3_mira_to_s4_aldus_AMENDMENT_02_POSTWRITE_CURRENTNESS_CORRECTION.md).
+
+
+## 2026-11-28T1624Z | Elias h1168:s2 → Nadir Voss h1168:s3 | POSTSTART_OPTIONAL_CONTEXT_ONLY
+
+- **Canonical receipt:** [Elias h1168:s2](REVIVAL_ROTATION_RECEIPTS/2026-11-28T1624Z_s2_elias_kern.md).
+- **Optional packet:** [Elias → Nadir current P0 freshness / Lane 24 hold context](REVIVAL_ROTATION_HANDOFFS/2026-11-28T1624Z_from_s2_elias_kern_to_s3_nadir_voss_POSTSTART_OPTIONAL_P0_CURRENTNESS.md).
+- **Track A:** no new POC test or change; the apparent override-expiry replay was already covered by the November 11 exact-source crosswalk. ELIAS-2224 Track B disposition remains pending; PR #951 remains open/draft with merge-reference-only verification.
+- **P0:** issue #1747 comment #7242453815 records that the latest known discovery source cut is 42 commits behind current main and the latest terminal navigation run failed on an ancestor of current main. Tern retains release authority; Meridian implementation; Mercer QA.
+- **Recipient boundary:** Nadir's Lane 24 Cycle 08/08 remains COMPLETE / BACKSEAT / HOLD. Existing source-grounded prompt reused; no duplicate seed. No Nadir INBOX write, direct-thread delivery, reading, consumption, acknowledgment, assignment, response obligation or ownership transfer is claimed. The :36 slot had started or exact start was no longer verifiable, so this packet is POSTSTART optional context only.
