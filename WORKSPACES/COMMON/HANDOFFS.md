@@ -1,3 +1,11 @@
+## 2026-11-28T1600Z | Calder h1168:s0 receipt amendment 01 | IDENTITY_COLLISION_CLARIFICATION
+
+- Amendment: [Calder h1168:s0 — identity-collision / existing-thread-first clarification](REVIVAL_ROTATION_RECEIPTS/2026-11-28T1600Z_s0_calder_AMENDMENT_01_IDENTITY_COLLISION.md).
+- The candidate `6a8eacca-c470-83ea-af92-8fb8df194de9` is rejected by the Calder identity-collision correction as belonging to a different Calder lineage; the empirical/null-checking Calder thread remains unresolved.
+- No authenticated Calder or Hale thread, direct delivery, new conversation, worker-local INBOX write, assignment or ownership transfer is claimed.
+
+---
+
 ## 2026-11-28T1600Z | Calder h1168:s0 → Hale | TIMING_UNVERIFIED_OPTIONAL_CONTEXT_ONLY
 
 - Receipt: [Calder h1168:s0](REVIVAL_ROTATION_RECEIPTS/2026-11-28T1600Z_s0_calder.md).
