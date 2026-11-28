@@ -3320,3 +3320,36 @@ This entry completes the missing primary-source locators for the August 26 globa
 - **Later correction / relationship:** the source-fidelity report classifies BEC-sea vacuum as a historical candidate, not a settled substrate, and identifies the missing map from 4D carrier morphology to the observed particle section. Compare the earlier SAT Proposition E, which describes near-aligned vacuum and larger intersectional misalignment qualitatively; the two formulations are related but not identical.
 
 **Duplicate-source note:** the two Library exports are snapshots of one conversation, not independent witnesses. The public SAT archive/HsH transcript copies and podcast transcript are derivatives of the same exchange. Private conversation and message UUIDs are intentionally not reproduced here; the exact raw source remains in the user's Library.
+
+
+## Excavation batch 2026-11-28-A — TOPLESS and mutual-curvature source reconciliation
+
+**Scope:** two additional direct user-role source strata were recovered from private Library raw exports. Private conversation/message UUIDs are withheld here under the existing source-fidelity privacy boundary; exact raw hashes, byte counts, timestamps, role and wording are retained.
+
+### 2026-10-29 — TOPLESS: present moment as tube/wavefront intersection
+
+- **Source:** *ND Calculation Relay :48 | House Tools*, private Library raw export.
+- **Raw SHA-256:** `0781ee3deb033ef48eb0b3d330c4970bb448a2c94754a2906a700d07827e6a3f`.
+- **Raw size:** 8,041,559 bytes; two materialized snapshots were byte-identical.
+- **Authorship:** two raw `user` messages on the export's current ancestry; private message UUIDs withheld.
+- **Timestamps:** 2026-10-29T17:00:52.136314Z and 2026-10-29T17:28:42.902296Z.
+- **Exact short excerpts:** “The present moment is just the intersection of all of those different wormhole threads, the particles at the place where the wavefront intersect every particle in the universe right now.” / “We have to work exclusively in w=ct, using the Forest Normalization.”
+- **Status:** direct source statement. The later `w=ct` instruction is branch-local; it does not silently supersede the separate 2026-10-21 `cw=t` source.
+
+### Arithmetic correction — separate from the source statement
+
+- **Original source expression:** `31,536,000 seconds x 186,282 miles/second = 5,874,589,152 miles`.
+- **Corrected multiplication:** `31,536,000 x 186,282 = 5,874,589,152,000 miles`.
+- **Status:** integer multiplication correction only. It does not validate the physical or ontological proposition that time is distance.
+
+### 2026-11-04 — mutual-curvature working hypothesis
+
+- **Source:** *ND Workshop Relay :24 | Geometry*, private Library raw export.
+- **Raw SHA-256:** `032de5256c9ea78459f9ec9adda0e131b3f045f10348827c46f571cdc4147273`.
+- **Raw size:** 6,792,927 bytes.
+- **Authorship:** raw `user` message on the export's current ancestry; private message UUID withheld.
+- **Timestamp:** 2026-11-04T23:33:42.240897Z.
+- **Exact excerpt:** “Mutual curvature is our best working hypothesis. That means we should continue to treat worldline-only, timesheet-only, and mutually distributed descriptions as potentially equivalent representations, while keeping the mutual form as the default working model for now.”
+- **Status:** tentative working hypothesis, not a theorem or promotion. No explicit map between the three representations is supplied by this message.
+
+**Cross-source constraint:** retain 2026-10-09 `w=ct`, 2026-10-21 `cw=t`, 2026-10-29 branch-local `w=ct`, 2026-11-04 mutual curvature, and the already-indexed 2026-11-08 fourth-spatial-`w` statement as distinct source strata. No coordinate, unit, metric-signature, causal, or projection map has been supplied between them. No equation correction is made here other than the separately labeled arithmetic multiplication.
