@@ -42,3 +42,44 @@ For each full record require: stable ID; literal expression; parsed LaTeX/SymPy 
 **Immediate reproducibility targets:** EQI-001/002 symbolic variation and under-constraint β test; EQI-003 derivative/normalization; EQI-006 explicit SO(4) matrix multiplication; EQI-009/010 divergence/residual convergence with an independent harness. Start with oldest *and* newest source for each ancestry.
 
 **Source-read honesty:** No new physical tests, numerical reruns, or exhaustive Mersearch run were executed in this intake record. It captures source-supported expressions and differentiates inherited checks from checks performed here.
+
+
+## 2026-11-28 — Geometry / worldtube / timesheet sector compilation (Kestrel h1169:s2)
+
+**Disposition:** `PARTIAL_SOURCE_COMPILATION / COMPILATION_ONLY / NO_PHYSICAL_VALIDATION / NO_HANDOFF`. Kestrel is the deterministic routing label for this activation only; no authenticated Kestrel thread or permanent lane assignment is inferred. The sector JSON and LaTeX/PDF reader are delivered as run attachments; this register remains the existing machine-navigable intake master.
+
+| Intake ID | Source / version | Attribution and date | Exact source identity | First-pass disposition |
+|---|---|---|---|---|
+| EQI-011 | SAT-O1 4D | Unbylined; FileIndex last-write 2025-06-09; archive-copy creation 2025-10-26 | SAT archive path `SATOBLOC/SAT O1 4D.txt`; blob `7577aa1ee5a6c3850ce3b226c75377de6367aedc`; first extant commit `b543eb3fbf16e50500ceadad83dc9a7dc0759e5b` (2025-10-27T00:40:28Z) | 1D hyperhelical `gamma), tangent, action and phase-lock source strings. Worldtube is prose-defined as a 4D volume swept by a vibrating filament; no thickening map is supplied. |
+| EQI-012 | SAT4D Live Draft | Document byline Nathan McKnight; AI assistance acknowledged; June 2025 header | SAT archive path `SATOBLOC/SAT4D_LIVE_DRAFT.txt`; blob `2a79fe25018cce7e99a2c33786d88b0551db6ae7`; first extant commit `b543eb3fbf16e50500ceadad83dc9a7dc0759e5b` | Repeats the curve/action and adds emergent-metric, strain and 1-form `J_mu) equations. Equation-level authorship unresolved; static-block/time-surface-only and vibrating-filament sections remain in tension. |
+| EQI-013 | D4 strain/curvature derivation | Unbylined; first extant 2026-09-04 | `SAT 4D Theory Work/D4.tex`; blob `fd6dac4a29e6c95b9f3e9a935d81a495760259cb` | Strain, metric, connection, curvature variation and gravitational action. Unresolved citation placeholders and metric typing/ensemble definitions remain. |
+| EQI-014 | SAT4D glossary/directives | July 2025 document headers; no individual byline | `SAT4D_4.txt` blob `efc88f4523b2fd616e64898737c2aa45e5f39b9a`; `SAT4D_6.txt` / `SAT.O Official Directives.txt` blob `167136310cdf33ca8f986f33634692314c1a0946` | Defines 4D manifold, 1D filament, 3D wavefront, time-flow normal and theta4 glossary. The Official Directives alias path first appears 2025-10-27; the SAT4D_4/6 paths first appear 2026-09-04. |
+| EQI-015 | Blockwave Clean Action | Assistant-origin source dated 2025-10-19; file first extant 2026-10-08 | HsH path `DEVELOPMENT_FULL_CONVOS/MOSTLY_EARLY_NLM/🧱BLOCKWAVE.txt`; blob `ffdb8aadb6ac93e3c9d5f48aad8153dcedaf997d` | 2-form `J^{mu nu}) action/current. Malformed raw tokens are preserved; no correction or map to the SAT4D 1-form or Page One 3-form is supplied. |
+| EQI-016 | Blockwave Extension | Author and composition date unresolved; file first extant 2026-10-08 | HsH path `DEVELOPMENT_FULL_CONVOS/MOSTLY_EARLY_NLM/BLOCKWAVE EXTENSION .txt`; blob `d870e30ddfe7baf181981f78d8d2c3be5aedb3ce` | Separate `u, theta) core action with Z3 potential; not merged with Clean Action; no source-defined finite-core/timesheet readout map. |
+| EQI-017 | Page One paste | User-role pasted document 2026-02-25; embedded author unknown | Conversation blob `8b6794a2be3e19b6bba32acfbbc4c6636b1b02e3`; message `15338421-a5e7-4538-879a-d25d840d2bdd` | Contains a 3-form current/action and later a 2-form action in the same paste; no conversion map; embedded predictions remain unverified source claims. |
+| EQI-018 | Three-form transition instruction | Nathan Direct, 2025-09-18 | Conversation blob `dd2b6141af86dea54e4ba2e782214128619ce78c`; message `e92efb17-2499-482e-b930-9ad11221bd7c` | Direct methodological instruction to use the 3-form going forward; no equation supplied in that message. |
+| EQI-019 | `w=ct) / `cw=t) direct-source strata | Nathan Direct, 2026-10-09, 2026-10-21 and 2026-10-29 | Existing direct-source ledger entries; 2026-10-29 private raw export SHA-256 `0781ee3deb033ef48eb0b3d330c4970bb448a2c94754a2906a700d07827e6a3f` | Preserve literally and separately. No unit/coordinate conversion or global supersession is supplied. |
+| EQI-020 | Mutual curvature / Crullerverse geometry | Nathan Direct, 2026-11-04 and 2026-11-08 | Existing direct-source ledger; 2026-11-04 private raw SHA-256 `032de5256c9ea78459f9ec9adda0e131b3f045f10348827c46f571cdc4147273`; 2026-11-08 raw SHA-256 `875cded95fc0c693c610f2d4b58e5966fd4f407c4b3384d6927da601bba5413d` | Mutual curvature remains tentative; `w) is described as fourth spatial dimension distinct from proper time; no projection/composition map is supplied. |
+
+### Formalization crosswalk (existing exact-head builds; no new theorem)
+
+| Existing work | Exact head / build | Conditional result | Limit |
+|---|---|---|---|
+| Kestrel PR #2441 | `9d75fa18de5221f601c03bdef57ca70e44d32855`; [run #45252994322](https://github.com/Satobloc/HsH/actions/runs/45252994322); Lean 4.34.0 / Lake 5.0.0; 8,948 targets | Strict proper-time increase prevents return of the combined event state after a spatial return. | Conditional ordered-field result; not evidence for a compact dimension or physical metric. |
+| Ravel PR #1133 | `ddf63d8ebb31779e844d2a12a18a7dbc3b0250bd`; [run #46119465388](https://github.com/Satobloc/HsH/actions/runs/46119465388); 8,962 targets | 1D curve / 3-form dual degree; 2D worldsheet / 2-form dual degree; 4D volume / 0-form dual degree; map composition and fiber-constant readout descent. | Conditional support-degree and typed-map results; no physical support/readout map instantiated. |
+| Kestrel PR #873 | `94b6d96c91806a95505260a3c52220f4af294185`; [run #44090154878](https://github.com/Satobloc/HsH/actions/runs/44090154878); 8,956 targets | A deterministic factorization exists iff the target is constant on source-map fibers. | Does not identify a physical projection or decoder. |
+
+All three are exact-head build successes. The inspected theorem-specific axiom outputs contain only the reported standard dependencies; no global axiom audit is claimed. Lean checks the formalized statements, not the source-to-model translation or physical premises.
+
+### Missing construction and evidence gates
+
+- No source-defined thickening map `gamma^1 -> W^4`.
+- No source-defined `W^4 -> Sigma_t^3` projection/evolution map, intersection map or observable readout.
+- No source-supported current-support map relating `J_mu`, `J^{mu nu}` and `J_{mu nu rho}`.
+- No dimensional/unit/coordinate map resolving literal `w=ct` and `cw=t` source strata.
+- No measured system, raw dataset, calibration, covariance, uncertainty budget or independent holdout. No physical calculation, fit, prediction or CODATA comparison.
+- WWRD climbing-rope mechanics remains a first-blush geometric heuristic, not a physical equivalence.
+- All four Mersearch request lanes remain occupied; the Kestrel finite-core request has no request-scoped result manifest/receipt. No private HSH_RESOURCES payload was accessed.
+- P0 remains active; no P0 tracker, task graph, worker-local pointer or release state was changed by this sector compilation.
+
+**Phase closure:** previous handoff-oriented relay work is closed for this sector. Compilation-only mode applies. No handoff, successor assignment, permanent worker assignment, task creation, task-ID change, schedule change or theory promotion.
