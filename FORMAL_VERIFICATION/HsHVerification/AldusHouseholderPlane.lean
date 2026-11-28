@@ -85,7 +85,9 @@ theorem timeNormalInducedForm_normal_negative
     {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] {u : E}
     (hu : inner ℝ u u = 1) :
     timeNormalInducedForm u u u = -1 := by
-  simp [timeNormalInducedForm, hu]
+  have hnorm : ‖u‖ ^ 2 = 1 := by simpa using hu
+  simp [timeNormalInducedForm, hnorm]
+  norm_num
 
 /-- Directions orthogonal to the unit normal retain the positive background form. -/
 theorem timeNormalInducedForm_spatial_positive
