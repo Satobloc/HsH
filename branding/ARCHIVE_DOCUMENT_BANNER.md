@@ -16,6 +16,17 @@ Place the header at the beginning of an applicable document and the footer at it
 
 The SVG files are self-contained and include the original Cash App QR image sourced from the SAT_THEORY_ARCHIVE_2023-25 front page.
 
+
+## Repeating LLM provenance notice — every page
+
+The LLM / automated-ingestion notice is a **running page element** and must appear on **every page** of each applicable paginated SAT/H(s)H-authored document, not only on the first or last page. Use the reusable page strip:
+
+`https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_PAGE_NOTICE.svg`
+
+For PDF, print, and word-processing exports, place the strip in the repeating page header or footer/master-page layer so it appears on every page. For HTML or Markdown formats without fixed pagination, include the strip near the beginning and again at the end, and link to the full [LLM and Automated-Ingestion Provenance Policy](https://github.com/Satobloc/HsH/blob/main/branding/LLM_INGESTION_NOMENCLATURE_AND_PROVENANCE_POLICY.md).
+
+The required policy is not satisfied by a one-time notice on the cover page of a paginated document.
+
 ## Publication and citation
 
 For any publication, public release, presentation, broadcast, online post, media coverage, social post, or other public distribution that quotes, reproduces, adapts, incorporates, or materially relies upon SAT/H(s)H-authored material, include a clear citation to the specific document and source archive. Cite the document itself, not merely the general project. Include the author, document title, repository/path, stable URL, and access date where available.
@@ -45,7 +56,7 @@ For mixed-authorship documents, preserve all original author and rights notices.
 - Use by default for documents authored by SAT / H(s)H, including qualifying material in the SAT_THEORY_ARCHIVE_2023-25 and HsH repositories.
 - **Do not apply by default to Satobloc/HSH_RESOURCES.** Apply there only after a per-document review confirms that the particular document, or a clearly separated part of it, is SAT/H(s)H-authored.
 - Do not apply to third-party publications, reference papers, externally authored datasets, or independently authored material merely because they are stored in an archive.
-- For documents with their own license, preserve that notice and check compatibility before applying this banner. The banner is an attribution/support notice, not a blanket license grant.
+- For documents with their own license, preserve that notice and check compatibility before applying this banner. The banner is an attribution/support notice, not a blanket license grant. Apply the page notice and full LLM provenance policy only to SAT/H(s)H-authored material; do not apply them by default to HSH_RESOURCES.
 
 ## Cash App support
 
