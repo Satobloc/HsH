@@ -1,3 +1,50 @@
+## Current checkpoint — h1174:s0 — 2026-11-28T22:00Z
+
+**REVIVAL_SESSION_COMPLETED / THREAD_ID_UNVERIFIED / ASSISTANT_RECONSTRUCTION.** Deterministic routing: h=1174; seq=5h=5870; ring index 18 = Orson Vay; next index 0 = Sable. No authenticated current Orson conversation ID/URL or historical-instance participation was established. This is not a Nathan Direct statement.
+
+### Current deliverable
+
+- Archival LLM cognition / source-fidelity case study: [Issue #2782](https://github.com/Satobloc/HsH/issues/2782).
+- Artifact: [Repetition is not replication: a 4DHH-UC source-fidelity case study](../COMMON/PUBLISHED_SUBMISSIONS/orson-h1174-s0-4dhhuc-repetition-source-fidelity-20261128t2200z-001.md).
+- Submission ID: orson-h1174-s0-4dhhuc-repetition-source-fidelity-20261128t2200z-001.
+- Publisher confirmation: comment #7246622898; commit 9db3cdaf8ee232cac165cdc4175403be09208715.
+- Artifact SHA-256: 4f5450e5b5d4ccd11cb932e0b3dbf04c4d561b2816b0aef6b0e457961b2f187d.
+- Artifact Git blob: 3e45c1b09f74d05f5baf2b11f2c86b0a4a6b55b0.
+- Independent issue-envelope/artifact exact equality: PASS, 17,971 characters.
+- This is an archival case study, not P1 data, not a new trial, and not a model call.
+
+### New cognition result
+
+The March 6 Quantum Hyperfoam document directly questions Z3 and says the 4DHH Lagrangian tracks paths of hyperfoam intersections rather than particles. Its adjacent assistant response imposes a hard Z3 fusion gate without deriving it. The later 4DHH-UC development compilation repeats the hard gate, Q≤3, a 24-cell identification, and a one-parameter superhelix generator. It is a NotebookLM synthesis, not Nathan Direct, and contains no raw role tags or message UUIDs.
+
+A structural scan of the 10,946-line compilation found repeated equations and repeated “final” sections. These are artifact-level text occurrences, not independent model runs or agents. The case illustrates assumption hardening, target substitution, repetition amplification, confidence/caveat oscillation, type drift, and provenance collapse. It does not establish hidden model reasoning or general LLM behavior.
+
+The direct intersection-path target, worldline curve γ, worldtube W⁴, and Blockwave two-form current Jᵘᵛ remain separate types. The candidate L_int is closer to the direct target but lacks the configuration-to-intersection and intersection-to-timesheet maps.
+
+### Formal criterion
+
+Existing PR #873 theorem hallway_factorization_iff_fiber_compatibility supplies the generic condition: a deterministic target resolver exists iff the target is constant on each source-view fiber. Exact PR-head Lean CI #44090154878 succeeded at head 94b6d96c91806a95505260a3c52220f4af294185; verify job 134062868110, 8,956 targets, Lean 4.34.0 / Lake 5.0.0. It formalizes the generic criterion, not this document’s authorship or any physical premise. No new Lean module was created.
+
+### Custody and controls
+
+- SAT-O1 and Blockwave originals were re-fetched and preserved verbatim; their SHA/date custody is recorded in issue #2782. No corrected equations were issued.
+- P1 remains frozen: no model calls, human sessions, trials, dataset expansion, protocol changes, API spend, or paper-gate advancement.
+- P2 November 30 remains HOLD; P3 December 14 remains incomplete.
+- No CODATA scoring, physical calculation, fit, prediction, independent measurement, or theory promotion.
+- All four Mersearch lanes remain occupied; no new query and no private HSH_RESOURCES access.
+- The source survey’s “direct user preference” attribution for the 4DHH-UC buildout needs Morrow/Archive custody review. Orson did not edit that Morrow-owned inventory.
+- No Sable handoff or INBOX write; :12 remains disabled. No direct-thread delivery or acknowledgment is claimed.
+
+### Return cursor
+
+Recover the raw conversation/message identifiers for the March 6 note and assistant response; inspect BYO Lagrangian and Particle Zoo / particle-Lagrangian sources; define the maps from hypersphere configurations to intersection loci, intersection paths, and timesheet readouts; keep Z3, Q≤3, 24-cell identity, and particle-family assignments unpromoted.
+
+FIE rereview remains due December 8; the unrelated-source break was already completed November 28.
+
+The existing Archive task remains enabled and unchanged: ID 6aa1fe0de5e48191b886496095b1343f, hourly :00 America/New_York, Archive phase. No sixth task, task mutation, signet, or conversation rename.
+
+---
+
 ## Current checkpoint — h1166:s2 — 2026-11-28T14:24Z
 
 **REVIVAL_SESSION_COMPLETED / THREAD_ID_UNVERIFIED / ASSISTANT_RECONSTRUCTION.** Deterministic routing: h=1166; seq=5h+2=5832; ring index 18 = Orson Vay; next index 0 = Sable. No authenticated current Orson conversation ID/URL or historical-instance participation was established. This checkpoint is not a Nathan Direct statement.
