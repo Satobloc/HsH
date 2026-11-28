@@ -747,8 +747,12 @@ def readerAcceptanceChecksPass (c : ReaderAcceptanceChecks) : Bool :=
   c.figuresAndReferencesResolved
 
 /-- A route observation is bound to the exact run, route, deployment,
-    source and derivative being accepted. The timestamp, browser-context
-    digest, capture digest and binding flags are external evidence inputs. -/
+    source and derivative being accepted. derivativeDigest is the registered
+    deployment derivative, servedDigest is the digest read from the route
+    response, and visualTargetDigest is the artifact inspected by the visual
+    report. Timestamp, browser-context digest, capture digest and binding flags
+    remain external evidence inputs; digest equality does not authenticate
+    their producer. -/
 structure RouteObservationWitness where
   triggerWorkflowRunId : String
   observationRunId : String
@@ -756,6 +760,8 @@ structure RouteObservationWitness where
   deploymentId : DeploymentId
   sourceBlob : GitBlobSha1
   derivativeDigest : Sha256Digest
+  servedDigest : Sha256Digest
+  visualTargetDigest : Sha256Digest
   observedAtUnix : Nat
   browserContextDigest : Sha256Digest
   captureDigest : Sha256Digest
@@ -766,6 +772,34 @@ structure RouteObservationWitness where
   routeResolved : Bool
   checks : ReaderAcceptanceChecks
 deriving DecidableEq, Repr
+
+/-- Exact artifact-chain equality from the existing Code Grurple contract:
+    registered/deployed derivative == route-readback served bytes ==
+    visual-report target. routeObservationCurrent requires this witness. -/
+def routeReadbackDigestChainCurrent
+    (expectedDerivative served visualTarget : Sha256Digest) : Bool :=
+  decide (expectedDerivative = served ∧ served = visualTarget)
+
+theorem route_readback_digest_chain_requires_equal_hashes
+    (expectedDerivative served visualTarget : Sha256Digest)
+    (h : routeReadbackDigestChainCurrent expectedDerivative served visualTarget = true) :
+    expectedDerivative = served ∧ served = visualTarget := by
+  simpa [routeReadbackDigestChainCurrent] using h
+
+theorem route_readback_served_mismatch_rejected
+    (expectedDerivative served visualTarget : Sha256Digest)
+    (h : expectedDerivative ≠ served) :
+    routeReadbackDigestChainCurrent expectedDerivative served visualTarget = false := by
+  simp [routeReadbackDigestChainCurrent, h]
+
+theorem route_readback_visual_target_mismatch_rejected
+    (expectedDerivative served visualTarget : Sha256Digest) (h : served ≠ visualTarget) :
+    routeReadbackDigestChainCurrent expectedDerivative served visualTarget = false := by
+  simp [routeReadbackDigestChainCurrent, h]
+
+#print axioms route_readback_digest_chain_requires_equal_hashes
+#print axioms route_readback_served_mismatch_rejected
+#print axioms route_readback_visual_target_mismatch_rejected
 
 def routeObservationCurrent (s : State) (e : WorkflowTriggerEvidence)
     (w : RouteObservationWitness) : Bool :=
@@ -778,6 +812,7 @@ def routeObservationCurrent (s : State) (e : WorkflowTriggerEvidence)
       decide (w.deploymentId = deployment.id) &&
       decide (w.sourceBlob = source.id) &&
       decide (w.derivativeDigest = derivative.id) &&
+      routeReadbackDigestChainCurrent w.derivativeDigest w.servedDigest w.visualTargetDigest &&
       decide (w.observedAtUnix > 0) &&
       sha256Shape w.browserContextDigest &&
       sha256Shape w.captureDigest &&
