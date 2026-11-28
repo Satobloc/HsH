@@ -1488,3 +1488,77 @@ Continue, if another lateral-reading pass is due, at Chapter VI, “Flowers.” 
   - Chapter V: lines 104–141.
 - **Correction to Section AT.A:** Chapter IV was fully read, not partially read. The earlier “partial displayed text” wording reflected only the first retrieval segment and is superseded by this exact page-revision/read-extent correction. All three named chapters were read in full; the rest of the book was not.
 - The next unread chapter remains Chapter VI, “Flowers.” No additional formal mathematical structure was extracted.
+
+## Section AU — 2026-11-28 | Loom h1170:s3 | Kerr–ER–Pauli source-to-testability crosswalk
+
+**Run key:** `REVROT3-19-20261011:1170:s3`  
+**Scope:** source chronology, direct/assistant distinction, and the minimum map/observable obligations for the current tentative Kerr–ER–Pauli worldtube direction. This is a source and architecture crosswalk, not a theory promotion.
+
+### A. Primary-source anchors and chronology
+
+The Ravel Syncmathcek raw export is the source for the following user-role messages: conversation `6a9d1a23-4fac-83ea-b76f-6805ece3ee9f`, Git blob `17cfe3feb830f70009557d063482b35adba0834b`. The same blob was retrieved and parsed; the direct-message IDs are already indexed in the Nathan Verified Words Compendium. No duplicate compendium entries are added here.
+
+- `8471543a-6ed1-4743-9073-74735f019da4`, 2026-09-07T07:39:00.690Z: direct proposal of a four-dimensional worldtube extension with a Kerr cross-section, initially idealized, with later shell distortion to be assessed as a possible force-carrier.
+- `3d0ad680-51db-4c79-ad4a-9bbacada24ef`, 2026-09-07T07:46:38.573Z: direct dimensional correction. Standard Kerr is already a 4D spacetime solution; the proposed construction instead selects a spatial Kerr section and extends it along the filament. The ER mouth is proposed to open toward the current surface of simultaneity, with the inside-out/closing orientation explicitly left open.
+- `b9805319-9d77-4b43-874a-5af50c0b6ef7`, 2026-09-07T08:06:58.114Z: direct clarification that filament and timesheet distortions are mutual accommodation of two primitives as they exert force; force is called the true primitive.
+- `c0d7fc1c-dc72-4cc7-b2a0-1e2cb686be4e`, 2026-09-07T08:28:03.333Z: direct, explicitly tentative proposal. The Kerr core is associated with an “ultimate” exclusion that may apply even to standard bosons at a much smaller scale than coil semi-permeability; the latter is only tentatively compared with “classic Pauli.” Shell/closed-string and shell-deformation/string-vibration correspondences are marked as approximate analogies.
+- `496a15ea-0263-459d-b815-908f52155b90`, 2026-09-07T10:06:12.842Z: direct representational-method instruction. Keep the reduced 3D diagram, full 4D bulk, and actual 4D view with its 3D slice distinct. The “4D slinky”/ring-like cross-section is not described as a full unbroken ring; the induction-current connection within timesheet thickness remains tentative.
+
+**Assistant reconstruction kept separate:** assistant message `8de36fe2-ae17-434e-8272-2bd893d268b1` proposes a single connected Kerr-core → ER-neck → mouth/timesheet geometry and calls the timesheet the expanded end of the filament. That is not Nathan Direct. The subsequent direct message `b9805319` preserves two mutually accommodating primitives and force as primitive; it does not authorize silently replacing the two-primitive description with the assistant's single-object collapse.
+
+**Current direct model status:** BEDROCK entry `ND-2026-11-24-01` now records the Kerr–ER–Pauli exclusion construction of a particle as a twisted vacuum worldtube as the current foundational H(s)H direction, explicitly tentative. This later status is not an empirical result and does not retroactively turn the earlier approximate analogies into derived equivalences.
+
+**Cross-references, not repeated source reads:** Section AP already records the private Library-held July 18 worldtube/BEC-sea source; it is not republished here. Section AR records the October 9 Meridian Free Build scale/inertia sources, including the approximately 0.7 fm first-order coil-radius statement. That coil scale is not filament thickness and is not the smaller inner-exclusion scale. Section AS records the November 8 direct 4D-tube/1D-core/3D-boundary source and the optional analyst normal-plane proposal. The optional `η) subbundle remains an analyst construction, not a source-authorized identity or a consequence of ND-2026-11-24.
+
+### B. New source distinction: three exclusion concepts, not one
+
+The direct September 7 proposal separates at least three notions:
+
+1. **Inner/core exclusion** `Q_inner`: a tentative “ultimate Pauli” or hard-core condition that may apply even to ordinary bosons, at a scale smaller than the coil semi-permeability.
+2. **Outer-coil semi-permeability** `Q_coil`: a separate, larger-scale resistance/penetrability proposal, only tentatively compared with classic Pauli.
+3. **Exchange parity** `ρ_exchange`: the standard quantum-statistical transformation of the complete multi-particle state under exchange. Standard bosonic states are exchange-even; standard fermionic states are exchange-odd.
+
+These are not interchangeable. A spatial hard-core/non-overlap rule does not by itself define exchange parity. Ravel h1044:s3, issue #2426, formalizes this distinction: a fixed-basis diagonal-zero hard-core condition admits both nonzero exchange-even and exchange-odd witnesses; a stronger all-superposition quadratic-zero condition forces skew-symmetry only in its finite 2×2 algebraic model. That is not a full Hilbert-space model or a spin-statistics derivation.
+
+### C. Minimum typed map contract
+
+The current source set supports candidate obligations, not a single completed construction:
+
+- `KerrSection³ × I_filament → W⁴`: specify the spatial section, extension parameter, embedding/sweep, rank, metric/signature and orientation. Do not use the full 4D Kerr spacetime as a cross-section.
+- `ERMouth² → Σ³` or an explicit boundary/intersection construction: specify the mouth, current-surface map, orientation and whether the global process is opening or inside-out closing. The source leaves that orientation unresolved.
+- `W⁴ → observed 3D slice/readout`: specify the projection, its fibers/kernel, the observation operator and calibration. The reduced 3D diagram is not automatically the actual 3D slice or the timesheet.
+- `KerrCore → Q_inner`: define the inner exclusion as an operator or admissibility predicate on a stated multi-particle bosonic state/configuration space.
+- `Shell → Q_coil`: define the outer semi-permeability separately, with its own scale and constitutive/interaction rule.
+- `Q_inner, Q_coil → observable`: specify how the two constraints alter a measured quantity and how they differ from standard interactions.
+
+A twist also needs a specified frame/connection/transport invariant; “twisted” alone does not supply a holonomy. No product structure, metric, connection, Pauli operator, or detector map is invented here.
+
+### D. Testability gate for the potentially distinctive bosonic claim
+
+The clearest candidate distinction from standard predictions is an additional short-distance exclusion for bosons, not ordinary fermionic Pauli antisymmetry.
+
+| Element | Required specification | Current status |
+|---|---|---|
+| Hypothesis | `Q_inner) suppresses bosonic configurations below a distinct core scale | Direct tentative proposal; no operator |
+| Separate outer scale | `Q_coil) and `ℓ_coil), distinct from `ℓ_core) | Qualitative distinction only; no numerical ratio |
+| Shared parameters | Species/mass, density, temperature, trap or geometry, interaction Hamiltonian, external fields | No system selected |
+| Calibration | Fit/validate standard Bose model and known interactions on a calibration set; freeze parameters | Not performed |
+| Candidate holdout observable | Short-range pair correlation `g²(r)`, contact probability, or mode-occupancy distribution | Candidate only; no source-selected observable |
+| Standard comparator | Symmetric Bose state plus the independently specified interaction model; do not use an ideal noninteracting baseline if interactions are present | Not instantiated |
+| Falsification | No residual short-range suppression beyond standard-model and measurement uncertainty on an independent holdout would fail to support the added universal core constraint in that regime | No numeric threshold; no data/covariance |
+
+The approximately 0.7 fm first-order coil-radius source must not be assigned to `ℓ_core` or to filament thickness. The direct source only says the proposed inner exclusion is smaller than coil semi-permeability; it supplies no numerical inner scale.
+
+### E. Formalization and verification boundary
+
+Existing proofs were reused rather than duplicated:
+
+- Ravel PR #1133, current head `ddf63d8ebb31779e844d2a12a18a7dbc3b0250bd`; exact-head Actions run #46119465388 completed successfully. Its existing hard-core/exchange module and later carrier/slice rank work remain conditional mathematics.
+- Ravel h1044:s3 run #45186541338 records the earlier executable finite witness `#eval (1, 1)` and the 2×2 polarization result. That run is a separate build record; it is not substituted for the later exact-head run.
+- Aldus PR #2727, current head `3b9fe0e4170d8304232ff113ecdf250e2a20da93`; exact-head Actions run #46089408891 succeeded. It formalizes a conditional 1D-core/timesheet incidence result, not a Kerr thickening, Pauli operator or physical readout.
+
+No new Lean theorem is claimed. The source-to-state map and `Q_inner) are not defined; formalizing them now would require inventing the very premises under review. Lean verifies only the formalized algebra and rank statements, not source attribution, physical premises, a Hilbert-space model, detector response or empirical truth.
+
+**Disposition:** SOURCE_CROSSWALK_ADDED / INNER_VS_OUTER_EXCLUSION_DISTINGUISHED / CURRENT_MODEL_REMAINS_TENTATIVE / NO_PHYSICAL_DATA_OR_PREDICTION / NO_THEORY_PROMOTION.
+
+**Return cursor:** define `Q_inner) and `Q_coil) separately, with units/scales and a state-space map; then select a real bosonic system and independent calibration/holdout data before proposing any numerical threshold. Do not reopen the already completed July 18 source read or repeat the November 28 unrelated-source break.
