@@ -214,3 +214,143 @@ theorem admitted_transfer_can_remain_unsent
 #print axioms delivery_state_does_not_change_clearance
 
 end HsHVerification.PayloadClearanceDecisionClosure
+
+
+/-!
+## Typed policy-snapshot reference binding (operational proposal)
+
+The snapshot carries the exact policy-source blob identifiers alongside a
+declared authority set. The envelope and decision must both reference the same
+snapshot identifier and the same source-blob list.
+
+This closes a structural/reference gap only. The authority set remains an
+external declared value: this module does not derive it from policy-source
+bytes, parse or authenticate those bytes, or establish that the sources
+authorize the declared set. In particular, the live issue #2714 still leaves
+A(P) undefined; the fail-closed value remains \`none\` until an authorized
+policy actually defines it.
+-/
+
+/-- A declared policy snapshot. Its identifier and blob list are metadata;
+    they are not cryptographically authenticated by this formalization. -/
+structure PolicySnapshot where
+  id : String
+  sourceBlobShas : List String
+  authorizedAuthorities : Option (Finset String)
+deriving Repr
+
+/-- The outgoing envelope's reference to the policy snapshot. -/
+structure SnapshotBoundEnvelope where
+  envelope : PayloadEnvelope
+  policySnapshotRef : Option String
+deriving Repr
+
+/-- The immutable decision's reference to the same policy snapshot. -/
+structure SnapshotBoundDecision where
+  decision : ClearanceDecision
+  policySnapshotRef : String
+deriving Repr
+
+/-- Both transfer records must reference the same snapshot, and each must
+    carry exactly the policy-source blob list declared by that snapshot. -/
+def policySnapshotReferencesMatch
+    (e : SnapshotBoundEnvelope) (d : SnapshotBoundDecision)
+    (p : PolicySnapshot) : Prop :=
+  e.policySnapshotRef = some p.id ∧
+  d.policySnapshotRef = p.id ∧
+  e.envelope.policyBlobShas = p.sourceBlobShas ∧
+  d.decision.policyBlobShas = p.sourceBlobShas
+
+/-- Snapshot-bound version of the proposed transfer contract. The authority
+    allowlist is read from the referenced snapshot, but its semantic derivation
+    from source contents remains outside the formal model. -/
+def snapshotBoundTransferAdmissible
+    (e : SnapshotBoundEnvelope) (d : SnapshotBoundDecision)
+    (p : PolicySnapshot) : Prop :=
+  e.envelope.classification = .operationalOnly ∧
+  payloadFieldsComplete e.envelope ∧
+  decisionMatches e.envelope d.decision ∧
+  policySnapshotReferencesMatch e d p ∧
+  d.decision.status = .approved ∧
+  authorityAllowed p.authorizedAuthorities d.decision.authority
+
+/-- An admitted transfer binds both envelope and decision to the exact
+    snapshot identifier and its declared policy-source list. -/
+theorem snapshot_binding_is_exact
+    (e : SnapshotBoundEnvelope) (d : SnapshotBoundDecision)
+    (p : PolicySnapshot)
+    (h : snapshotBoundTransferAdmissible e d p) :
+    e.policySnapshotRef = some p.id ∧
+    d.policySnapshotRef = p.id ∧
+    e.envelope.policyBlobShas = p.sourceBlobShas ∧
+    d.decision.policyBlobShas = p.sourceBlobShas := by
+  rcases h with ⟨_, _, _, hSnapshot, _, _⟩
+  exact hSnapshot
+
+/-- The envelope and decision cannot carry different policy-source lists
+    when both are bound to the same admitted snapshot. -/
+theorem snapshot_bound_policy_sources_are_identical
+    (e : SnapshotBoundEnvelope) (d : SnapshotBoundDecision)
+    (p : PolicySnapshot)
+    (h : snapshotBoundTransferAdmissible e d p) :
+    e.envelope.policyBlobShas = d.decision.policyBlobShas := by
+  rcases h with ⟨_, _, _, hSnapshot, _, _⟩
+  rcases hSnapshot with ⟨_, _, hEnvelope, hDecision⟩
+  exact hEnvelope.trans hDecision.symm
+
+/-- An undefined authority set in the snapshot remains fail-closed. -/
+theorem undefined_snapshot_authority_rejects
+    (e : SnapshotBoundEnvelope) (d : SnapshotBoundDecision)
+    (p : PolicySnapshot) :
+    ¬ snapshotBoundTransferAdmissible e d
+      { p with authorizedAuthorities := none } := by
+  intro h
+  rcases h with ⟨_, _, _, _, _, hAuthority⟩
+  exact hAuthority
+
+/-- A defined but empty authority set in the snapshot authorizes nobody. -/
+theorem empty_snapshot_authority_rejects
+    (e : SnapshotBoundEnvelope) (d : SnapshotBoundDecision)
+    (p : PolicySnapshot) :
+    ¬ snapshotBoundTransferAdmissible e d
+      { p with authorizedAuthorities := some (∅ : Finset String) } := by
+  intro h
+  rcases h with ⟨_, _, _, _, _, hAuthority⟩
+  simp [authorityAllowed] at hAuthority
+
+/-- A snapshot reference is not sufficient when the underlying decision
+    has not been approved. -/
+theorem nonapproved_snapshot_decision_rejects
+    (e : SnapshotBoundEnvelope) (d : SnapshotBoundDecision)
+    (p : PolicySnapshot)
+    (hStatus : d.decision.status ≠ .approved) :
+    ¬ snapshotBoundTransferAdmissible e d p := by
+  intro h
+  rcases h with ⟨_, _, _, _, hApproved, _⟩
+  exact hStatus hApproved
+
+/-- Delivery remains separate from snapshot-bound clearance. -/
+structure SnapshotBoundRoutedPayload where
+  envelope : SnapshotBoundEnvelope
+  decision : SnapshotBoundDecision
+  snapshot : PolicySnapshot
+  delivery : DeliveryState
+deriving Repr
+
+def snapshotBoundRoutedPayloadAdmissible
+    (r : SnapshotBoundRoutedPayload) : Prop :=
+  snapshotBoundTransferAdmissible r.envelope r.decision r.snapshot
+
+theorem delivery_state_does_not_change_snapshot_clearance
+    (r : SnapshotBoundRoutedPayload) (state : DeliveryState) :
+    snapshotBoundRoutedPayloadAdmissible
+      { r with delivery := state } =
+    snapshotBoundRoutedPayloadAdmissible r := by
+  rfl
+
+#print axioms snapshot_binding_is_exact
+#print axioms snapshot_bound_policy_sources_are_identical
+#print axioms undefined_snapshot_authority_rejects
+#print axioms empty_snapshot_authority_rejects
+#print axioms nonapproved_snapshot_decision_rejects
+#print axioms delivery_state_does_not_change_snapshot_clearance
