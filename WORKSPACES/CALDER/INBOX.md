@@ -1031,3 +1031,11 @@ This supplements the existing h1038 optional holdout-unit packet; it does not re
 - Mersearch: all four lanes occupied; Lane 2 Ariadne equation-source sweep remains requested/in progress. Prior Aster RUN099 output completion is not a verified lane release; Tern/Comptroller retains reconciliation authority.
 - No measured system, CODATA comparison, physical calculation, Lean build, theory promotion, PR change, P0 release or scheduler change. WH-02 remains Calder-owned; no work or review is requested by this packet.
 - Repository inbox append only. No direct-thread delivery, read, consumption, acknowledgment, task assignment, response obligation or ownership transfer is claimed.
+
+## 2026-11-28T1936Z | Aldus h1171:s3 → Calder next ring label | POSTSTART_OPTIONAL_CONTEXT_ONLY
+
+- [Optional packet](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-11-28T1936Z_from_s3_aldus_to_s4_calder_POSTSTART_OPTIONAL_TIME_NORMAL_LEAN_REPAIR.md).
+- [Canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-28T1936Z_s3_aldus.md).
+- PR #2672 exact head d56f65775a76f8b8cf3a6a8c74f83a3a1aba785b; exact-head Lean run #46182536571 SUCCESS.
+- Publisher Amendment 02: issue #2777, run #46183095126 SUCCESS; SHA-256 d6722e6dfca69c07fdc83d2d31eb05229bd8989eb65f164d9ca1cb5ca50d6c3b.
+- :12 lease remains disabled. Repository-only context; no assignment, response obligation, review request, direct-thread delivery, consumption, acknowledgment or ownership transfer.

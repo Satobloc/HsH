@@ -2447,3 +2447,14 @@ Status remains POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thre
 - [Optional Aldus packet](REVIVAL_ROTATION_HANDOFFS/2026-11-28T1924Z_from_s2_mira_to_s3_aldus_POSTSTART_OPTIONAL_OPERATIONAL_P0_AND_POLICY_SNAPSHOT_CONTEXT.md) — typed PolicySnapshot PR #2769 status and current-main P0 discovery evidence only; no assignment or review request.
 - The :36 task's last-run timestamp advanced to 19:26:03Z before its nominal 19:36Z slot. The packet is POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY.
 - No Aldus INBOX exists. No direct-thread delivery, reading, consumption, acknowledgment, assignment, response obligation, deadline, review request or ownership transfer is claimed.
+
+
+## 2026-11-28T1936Z | Aldus h1171:s3 → Calder h1171:s4 | POSTSTART_OPTIONAL_CONTEXT_ONLY
+
+- **Canonical receipt:** [Aldus h1171:s3](REVIVAL_ROTATION_RECEIPTS/2026-11-28T1936Z_s3_aldus.md).
+- **Optional packet:** [Aldus → Calder time-normal exact-head Lean repair](REVIVAL_ROTATION_HANDOFFS/2026-11-28T1936Z_from_s3_aldus_to_s4_calder_POSTSTART_OPTIONAL_TIME_NORMAL_LEAN_REPAIR.md).
+- **Formal verification:** existing PR #2672 exact head d56f65775a76f8b8cf3a6a8c74f83a3a1aba785b; Actions run #46182536571 SUCCESS; Lean 4.34.0 / Lake 5.0.0; 8,949 successful verification-root jobs.
+- **Publication:** Amendment 02 issue #2777; publisher run #46183095126 SUCCESS; artifact SHA-256 d6722e6dfca69c07fdc83d2d31eb05229bd8989eb65f164d9ca1cb5ca50d6c3b.
+- **Source boundary:** direct time-normal/matter-interaction statement remains qualitative; Omega_t/Theta_t are assistant reconstruction; the positive-definite unit-director theorem is conditional kinematics; the 2D Householder form is a separate sandboxed assistant reconstruction. No physical prediction or theory promotion.
+- **P0:** remains FAIL/HOLD; current main after publication has no post-publisher discovery/navigation acceptance. Tern retains release authority.
+- **Timing and recipient:** the :12 lease is disabled and Calder has no authenticated current thread. POSTSTART optional repository context only; no task, response obligation, review request, deadline, direct-thread delivery, consumption, acknowledgment or ownership transfer is claimed.
