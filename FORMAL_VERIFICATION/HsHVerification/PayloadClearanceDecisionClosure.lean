@@ -216,6 +216,8 @@ theorem admitted_transfer_can_remain_unsent
 end HsHVerification.PayloadClearanceDecisionClosure
 
 
+namespace HsHVerification.PayloadClearanceDecisionClosure
+
 /-!
 ## Typed policy-snapshot reference binding (operational proposal)
 
@@ -354,3 +356,6 @@ theorem delivery_state_does_not_change_snapshot_clearance
 #print axioms empty_snapshot_authority_rejects
 #print axioms nonapproved_snapshot_decision_rejects
 #print axioms delivery_state_does_not_change_snapshot_clearance
+
+
+end HsHVerification.PayloadClearanceDecisionClosure
