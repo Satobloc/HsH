@@ -11,6 +11,7 @@ import HsHVerification.ArchiveEQ0010
 import HsHVerification.ArchiveEQ0011
 import HsHVerification.CognitionSourceOverlap
 import HsHVerification.EnheduannaBranchScopedMapComposition
+import HsHVerification.EnheduannaBranchScopedObservationFactorization
 import HsHVerification.SwitchboardStickyGate
 import HsHVerification.GeometryProvenanceSeparation
 import HsHVerification.MiraSchemaTypeGate
