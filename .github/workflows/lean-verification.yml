@@ -26,7 +26,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
           persist-credentials: false
+      - name: Assert exact source commit
+        shell: bash
+        env:
+          EXPECTED_SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          set -euo pipefail
+          actual="$(git rev-parse HEAD)"
+          printf 'Expected source commit: %s\n' "$EXPECTED_SOURCE_SHA"
+          printf 'Actual checked-out commit: %s\n' "$actual"
+          test "$actual" = "$EXPECTED_SOURCE_SHA"
       - name: Generate Lake dependency manifest
         working-directory: FORMAL_VERIFICATION
         shell: bash
@@ -47,9 +59,13 @@ jobs:
         if: always()
         working-directory: FORMAL_VERIFICATION
         shell: bash
+        env:
+          EXPECTED_SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
           set -euo pipefail
-          echo "Source commit: $GITHUB_SHA"
+          echo "Expected source commit: $EXPECTED_SOURCE_SHA"
+          echo "Actual source commit: $(git rev-parse HEAD)"
+          echo "Workflow event commit: $GITHUB_SHA"
           cat lean-toolchain
           if command -v lean >/dev/null; then lean --version; fi
           if command -v lake >/dev/null; then lake --version; fi
