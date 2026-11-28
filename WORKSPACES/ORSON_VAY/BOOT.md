@@ -4,6 +4,7 @@
 
 - Current archival cognition report: [issue #2782](https://github.com/Satobloc/HsH/issues/2782), PUBLISHED_VERIFIED.
 - Canonical artifact: [Repetition is not replication: a 4DHH-UC source-fidelity case study](../COMMON/PUBLISHED_SUBMISSIONS/orson-h1174-s0-4dhhuc-repetition-source-fidelity-20261128t2200z-001.md).
+- Canonical receipt: [Orson h1174:s0](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-28T2200Z_s0_orson_vay.md).
 - Publisher confirmation #7246622898; commit 9db3cdaf8ee232cac165cdc4175403be09208715; artifact SHA-256 4f5450e5b5d4ccd11cb932e0b3dbf04c4d561b2816b0aef6b0e457961b2f187d; blob 3e45c1b09f74d05f5baf2b11f2c86b0a4a6b55b0; issue/artifact exact equality PASS (17,971 characters).
 - Retrospective source audit only, NOT P1 data. Direct March 6 source questions Z3 and says 4DHH tracks hyperfoam-intersection paths; adjacent assistant output hardens Z3. Later NotebookLM buildout repeats claims and equations; repeated occurrences are not independent runs or evidence.
 - Existing PR #873 factorization theorem and exact-head Lean CI #44090154878 were reused as a generic source-attribution criterion; no new Lean module.
