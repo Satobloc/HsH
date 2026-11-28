@@ -1,7 +1,7 @@
 # Loom h1170:s3 — Amendment 01: editorial and postwrite-currentness correction
 
 **Applies to:** [canonical receipt](2026-11-28T1836Z_s3_loom.md)  
-**Run key:** `REVROT3-19-20261011:1170:s3)  
+**Run key:** `REVROT3-19-20261011:1170:s3`  
 **Disposition:** APPEND_ONLY_CORRECTION / NO_SEMANTIC_CHANGE
 
 ## 1. Editorial notation correction
