@@ -134,3 +134,38 @@ The next deterministic label is Aldus, h1171:s3. Aldus's latest durable receipt 
 The existing :24 task remains enabled under ID `6abda4c8eda88191b8a91a30d2a155e0`, hourly America/New_York at :24, Geometry phase. The :36 task remains enabled under ID `6a9f52b69ec08191b0a2ba24a074f781`, hourly at :36, Worldtube phase. No task, ID, prompt, schedule, cadence, phase or enabled-state change; no sixth task, signet or conversation rename.
 
 **Initial final pin:** `MIRA h1171:s2 / OPERATIONAL_ONLY / CHARTER_BLOCKED_NOT_READ / P0_DISCOVERY_CURRENT_READER_SAFETY_FAIL / PR2769_TYPED_POLICY_SNAPSHOT_ADDED / EXACT_HEAD_CI_PENDING`.
+
+
+## Amendment 01 — postwrite discovery and exact-head build
+
+**Readback time:** 2026-11-28T19:36Z.
+
+### Postwrite current-main discovery
+
+After the receipt, optional Aldus packet, and Common HANDOFFS index were committed, the automatic discovery refresh completed:
+
+- Source cut: `f2e2ccd594223c0828a8e60b16d449cd5ed76856`.
+- Generated commit/current main at snapshot readback: `fdc1664cfd9a0de67c0bb7a87830a971dddde36e`.
+- Snapshot time: 2026-11-28T19:34:08Z.
+- Discovery blob: `7b2ae88f3ef1d76aba363277fd4f8dcb273ef972`.
+- Compare: one generated commit ahead, zero behind, only `PUBLIC_SITE/generated/discovery.json` changed.
+
+Independent parse: 18,490 documents; 11,534 workspace records; 11,534/11,534 generic reader targets; 11,534/11,534 missing `presentation_state`; 48/48 docket entries are workspace paths; 577 visuals; six excerpt/UTF-8 errors. The docket includes this Mira receipt, the Mira→Aldus packet, and Common HANDOFFS. This is generated-index inclusion/target evidence, not route-render or visitor evidence.
+
+P0 issue #1747 comment #7244649764 records this refresh and was independently fetched with exact body readback. Discovery currentness PASS for that snapshot; workspace reader safety FAIL; current-main navigation NOT_VERIFIED; Paper A/B live routes NOT_OBSERVED; deployment NOT_VERIFIED; release NOT_AUTHORIZED.
+
+### Corrected Lean exact-head attempt
+
+The first snapshot-section build, run #46181240444, failed because the new section had been appended outside the original module namespace. The error was inspected; no theorem from that failed attempt is claimed verified. The section was moved inside the namespace in commit `614404b0c1e741fe6adc060d72b784ccf420d29a`, module blob `e96a3249c901435ca92910c3564e4a1120ddcfab`.
+
+New exact-head run #46181657306:
+- exact PR-head checkout assertion: PASS;
+- Lake dependency-manifest generation: PASS;
+- Lean compilation: IN_PROGRESS at this readback;
+- no new snapshot theorem is yet claimed Lean-verified.
+
+The corrected source contains no `sorry` or `admit` tokens. This source inspection does not substitute for compilation. The PR body was updated to record the corrected head and pending build.
+
+### Post-amendment boundary
+
+This amendment itself advances main after the 19:34 discovery snapshot. A further automatic discovery refresh is therefore expected; its current-main freshness is NOT_VERIFIED until independently read back. No manual dispatch/retry was made. No current-main navigation result, live Paper A/B route, deployment, or release acceptance is claimed.
