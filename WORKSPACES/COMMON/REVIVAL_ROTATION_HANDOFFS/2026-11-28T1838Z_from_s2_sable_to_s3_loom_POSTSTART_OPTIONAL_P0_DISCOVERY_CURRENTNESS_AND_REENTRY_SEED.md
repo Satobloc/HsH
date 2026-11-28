@@ -66,3 +66,14 @@ If no latest active Loom thread can be verified, use the following as a continui
 - No direct-thread post, new-chat creation, response obligation or ownership transfer.
 
 This packet exists only to preserve optional context and a complete source-grounded reentry path.
+
+---
+
+## Amendment 01 — poststart publication and current-main discovery update (2026-11-28T18:41Z)
+
+- Original Sable report [#2774](https://github.com/Satobloc/HsH/issues/2774) is now PUBLISHED_VERIFIED; publisher confirmation #7243959822, artifact SHA-256 `7d3800e68bed18b939ee3e533d3f1a8e9d270d38f95e25e1a64f450f07e0a41a`, exact issue/artifact readback PASS.
+- Automatic postwrite discovery refreshed at 18:41:06Z. Current main generated commit `1633c2a9` contains snapshot blob `334b335c`, sourced from HsH commit `e0d4931`; source-to-main comparison is 1 ahead / 0 behind with only discovery.json changed.
+- The refreshed index still has 11,527/11,527 WORKSPACES records with generic reader targets and no presentation_state; all 48 docket entries are WORKSPACES paths. Its first three docket records are this receipt, this packet and Loom INBOX. This is source/index evidence, not a live browser-route observation.
+- Append-only public amendment [issue #2775](https://github.com/Satobloc/HsH/issues/2775) has a valid envelope and supplied SHA-256 `abfb53e892fdcde4b9c967f64385c041cd665b389a4263f8ce90fa74ed824695`; publisher confirmation/artifact was not yet visible at this readback. Do not retry or duplicate.
+- The :36 run remains POSTSTART relative to this packet; no direct-thread delivery, reading, consumption, acknowledgment, assignment, response obligation or ownership transfer is claimed.
+- P0 remains blocked: Tern release authority, Meridian implementation, Mercer independent QA. No Loom P0 task is assigned.
