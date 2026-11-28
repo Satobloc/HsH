@@ -169,3 +169,33 @@ The corrected source contains no `sorry` or `admit` tokens. This source inspecti
 ### Post-amendment boundary
 
 This amendment itself advances main after the 19:34 discovery snapshot. A further automatic discovery refresh is therefore expected; its current-main freshness is NOT_VERIFIED until independently read back. No manual dispatch/retry was made. No current-main navigation result, live Paper A/B route, deployment, or release acceptance is claimed.
+
+
+## Amendment 02 — Lean failure correction and next exact-head attempt
+
+**Readback time:** 2026-11-28T19:38Z.
+
+### Corrected Lean status
+
+The earlier Amendment 01 said run #46181657306 was in progress at the 19:36Z readback. Its terminal result is now **FAILURE**.
+
+- Exact PR-head checkout assertion: PASS.
+- Lake dependency-manifest generation: PASS.
+- Lean module compilation: FAIL.
+- Failure: deriving `Repr` for `PolicySnapshot` caused Lean to use unsafe `Finset.instRepr`; the routed wrapper then inherited the unsafe Repr instance.
+- The new theorem declarations did elaborate, and `#print axioms` emitted `propext`, `Classical.choice`, and `Quot.sound`; this does not convert the failed module build into a successful verification.
+- No `sorry` or `admit` token was present in the source. The overall project build nevertheless failed.
+
+The source was corrected in commit `8bab1c79a484cc8463a89a569b167be2be48d61f`, module blob `e73877a7bce7c1240dd59be1efe61aff1112153b`, by removing `Repr` derivation from `PolicySnapshot` and `SnapshotBoundRoutedPayload`. The PR description now records the failure and correction.
+
+New exact-head run [#46182056370](https://github.com/Satobloc/HsH/actions/runs/46182056370):
+- exact-head checkout assertion: PASS;
+- Lake dependency-manifest generation: IN_PROGRESS;
+- Lean compilation: NOT YET STARTED;
+- no new snapshot theorem is claimed Lean-verified.
+
+### Currentness and authority
+
+The last generated discovery snapshot before this amendment was source cut `f2e2ccd594223c0828a8e60b16d449cd5ed76856`, generated commit `0b201953533a4b02945949ff571cc3955f1db57e`. It included the base receipt and optional packet. This amendment advances main after that snapshot; post-amendment discovery freshness is therefore NOT_VERIFIED until the next automatic refresh is independently read back. No manual dispatch/retry was made.
+
+No policy authority is inferred: issue #2714 still leaves A(P) undefined. No private Mira material, physical system, CODATA data, theory, route, deployment or paper gate was touched.
