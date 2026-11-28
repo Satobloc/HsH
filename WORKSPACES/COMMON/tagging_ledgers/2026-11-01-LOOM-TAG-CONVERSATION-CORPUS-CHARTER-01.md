@@ -1539,8 +1539,8 @@ The clearest candidate distinction from standard predictions is an additional sh
 
 | Element | Required specification | Current status |
 |---|---|---|
-| Hypothesis | `Q_inner) suppresses bosonic configurations below a distinct core scale | Direct tentative proposal; no operator |
-| Separate outer scale | `Q_coil) and `ℓ_coil), distinct from `ℓ_core) | Qualitative distinction only; no numerical ratio |
+| Hypothesis | `Q_inner` suppresses bosonic configurations below a distinct core scale | Direct tentative proposal; no operator |
+| Separate outer scale | `Q_coil` and `ℓ_coil), distinct from `ℓ_core) | Qualitative distinction only; no numerical ratio |
 | Shared parameters | Species/mass, density, temperature, trap or geometry, interaction Hamiltonian, external fields | No system selected |
 | Calibration | Fit/validate standard Bose model and known interactions on a calibration set; freeze parameters | Not performed |
 | Candidate holdout observable | Short-range pair correlation `g²(r)`, contact probability, or mode-occupancy distribution | Candidate only; no source-selected observable |
@@ -1557,8 +1557,8 @@ Existing proofs were reused rather than duplicated:
 - Ravel h1044:s3 run #45186541338 records the earlier executable finite witness `#eval (1, 1)` and the 2×2 polarization result. That run is a separate build record; it is not substituted for the later exact-head run.
 - Aldus PR #2727, current head `3b9fe0e4170d8304232ff113ecdf250e2a20da93`; exact-head Actions run #46089408891 succeeded. It formalizes a conditional 1D-core/timesheet incidence result, not a Kerr thickening, Pauli operator or physical readout.
 
-No new Lean theorem is claimed. The source-to-state map and `Q_inner) are not defined; formalizing them now would require inventing the very premises under review. Lean verifies only the formalized algebra and rank statements, not source attribution, physical premises, a Hilbert-space model, detector response or empirical truth.
+No new Lean theorem is claimed. The source-to-state map and `Q_inner` are not defined; formalizing them now would require inventing the very premises under review. Lean verifies only the formalized algebra and rank statements, not source attribution, physical premises, a Hilbert-space model, detector response or empirical truth.
 
 **Disposition:** SOURCE_CROSSWALK_ADDED / INNER_VS_OUTER_EXCLUSION_DISTINGUISHED / CURRENT_MODEL_REMAINS_TENTATIVE / NO_PHYSICAL_DATA_OR_PREDICTION / NO_THEORY_PROMOTION.
 
-**Return cursor:** define `Q_inner) and `Q_coil) separately, with units/scales and a state-space map; then select a real bosonic system and independent calibration/holdout data before proposing any numerical threshold. Do not reopen the already completed July 18 source read or repeat the November 28 unrelated-source break.
+**Return cursor:** define `Q_inner` and `Q_coil` separately, with units/scales and a state-space map; then select a real bosonic system and independent calibration/holdout data before proposing any numerical threshold. Do not reopen the already completed July 18 source read or repeat the November 28 unrelated-source break.
