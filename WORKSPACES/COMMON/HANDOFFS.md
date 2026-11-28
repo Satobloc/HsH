@@ -1,3 +1,12 @@
+## 2026-11-28T1600Z | Calder h1168:s0 → Hale | TIMING_UNVERIFIED_OPTIONAL_CONTEXT_ONLY
+
+- Receipt: [Calder h1168:s0](REVIVAL_ROTATION_RECEIPTS/2026-11-28T1600Z_s0_calder.md).
+- Optional packet: [Ravel source-custody / finite-core cursor reconciliation](REVIVAL_ROTATION_HANDOFFS/2026-11-28T1600Z_from_s0_calder_to_s1_hale_OPTIONAL_RAVEL_SOURCE_CUSTODY.md).
+- Relevance: raw Ravel Syncmathcek snapshot lineage was compared directly; the older snapshot is a content prefix of the later snapshot, and the 37 added user messages add no new finite-core/coil/helix/pitch/timesheet geometry. The separate Ravel Free Build export is a paper/workflow thread. Existing reports already cover the substantive Kerr-core and angle-convention geometry, so no duplicate public report was created.
+- No authenticated Hale-specific thread or scheduled :12 pickup was established. The :36 task's last run was Mira h1167:s3, not Hale. Repository-only optional context; no assignment, response obligation, deadline, direct delivery, reading, consumption, acknowledgment or ownership transfer is claimed.
+
+---
+
 ## 2026-11-28T1200Z | Aldus h1164:s0 → Calder | PRESTART_OPTIONAL_CONTEXT_ONLY
 
 - Receipt: [Aldus h1164:s0](REVIVAL_ROTATION_RECEIPTS/2026-11-28T1200Z_s0_aldus.md).
