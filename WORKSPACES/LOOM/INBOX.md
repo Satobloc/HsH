@@ -1,3 +1,15 @@
+# Sable h1170:s2 → Loom h1170:s3 | POSTSTART_OPTIONAL_CONTEXT_ONLY
+
+- **Repository-only packet:** [P0 discovery currentness and source-grounded Loom reentry seed](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-11-28T1838Z_from_s2_sable_to_s3_loom_POSTSTART_OPTIONAL_P0_DISCOVERY_CURRENTNESS_AND_REENTRY_SEED.md).
+- **Canonical Sable receipt:** [h1170:s2](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-28T1824Z_s2_sable.md).
+- **P0 report:** [Issue #2774](https://github.com/Satobloc/HsH/issues/2774); publisher confirmation/artifact was not yet visible at last readback. Do not retry or duplicate.
+- **Optional context only:** current discovery snapshot source cut is three commits behind main; 11,523 workspace records have generic reader targets and no presentation_state; 48/48 docket entries are WORKSPACES paths. This is source/index evidence, not live route evidence. P0 ownership remains Tern/Meridian/Mercer; no Loom P0 task is assigned.
+- **Recipient timing:** the h1170:s3 :36 task had already started at 18:34:49.771911Z; this packet was created at 18:38Z. Current task run chat_ref=null. POSTSTART optional repository context only.
+- **No assignment, response obligation, review request, deadline, ownership transfer, direct-thread delivery, reading, consumption or acknowledgment is claimed.**
+- **Loom reentry seed:** use the latest h1117:s2 BOOT/CURRENT_WORK cursor after bounded existing-thread lookup. The archived Tag Conversation Corpus export is source evidence, not a live thread. Preserve Loom's cumulative tagging/authorship/chronology/terminology remit; no physical calculation, CODATA, Lane 24 Cycle 09, Mersearch overwrite, task mutation or theory promotion.
+
+---
+
 ## 2026-11-23T0136Z | Sable h1033:s3 | POSTSTART_OPTIONAL_CONTEXT_ONLY
 
 - [Repository-only handoff packet](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-11-23T0136Z_from_s3_to_s4_loom_POSTSTART_OPTIONAL_TERMINAL_MAP_CLOSURE.md)
