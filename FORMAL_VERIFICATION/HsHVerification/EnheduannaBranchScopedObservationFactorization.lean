@@ -143,8 +143,52 @@ theorem no_downstream_readout_of_fiber_mismatch
     ((branchReadout_factors_iff_fiberwise map observe readout).mp
       factorization x y same_observation)
 
+/-- The observation obtained by applying two explicitly typed branch maps
+in sequence, with a compatibility witness at their shared intermediate branch. -/
+def observedAfterTwo
+    {Middle : Branch}
+    (first : BranchMap Carrier Source Middle)
+    (second : BranchMap Carrier Middle Target)
+    (compatible : ∀ x, first.admissible x → second.admissible (first.apply x))
+    (observe : AdmissibleTarget (compose first second compatible) → Observation) :
+    AdmissibleSource first → Observation :=
+  fun x =>
+    observe ⟨second.apply (first.apply x.1),
+      second.preserves (first.apply x.1) (compatible x.1 x.2)⟩
+
+/-- Observing after the composed branch map is definitionally the same as
+staging the two maps and then observing. The intermediate admissibility
+witness is not dropped. -/
+theorem observedAfter_compose_eq_twoStep
+    {Middle : Branch}
+    (first : BranchMap Carrier Source Middle)
+    (second : BranchMap Carrier Middle Target)
+    (compatible : ∀ x, first.admissible x → second.admissible (first.apply x))
+    (observe : AdmissibleTarget (compose first second compatible) → Observation) :
+    observedAfter (compose first second compatible) observe =
+      observedAfterTwo first second compatible observe := by
+  rfl
+
+/-- The identifiability condition for a two-step route is evaluated on the
+actual composed observation, not on either intermediate representation in
+isolation. -/
+theorem twoStepReadout_factors_iff_fiberwise
+    {Middle : Branch}
+    (first : BranchMap Carrier Source Middle)
+    (second : BranchMap Carrier Middle Target)
+    (compatible : ∀ x, first.admissible x → second.admissible (first.apply x))
+    (observe : AdmissibleTarget (compose first second compatible) → Observation)
+    (readout : AdmissibleSource first → Readout) :
+    (∃ downstream : Set.range (observedAfterTwo first second compatible observe) → Readout,
+      ∀ x, downstream (imagePoint (observedAfterTwo first second compatible observe) x) = readout x) ↔
+    (∀ x y, observedAfterTwo first second compatible observe x =
+      observedAfterTwo first second compatible observe y → readout x = readout y) := by
+  exact factorization_iff_fiberwise (observedAfterTwo first second compatible observe) readout
+
 #print axioms factorization_iff_fiberwise
 #print axioms branchReadout_factors_iff_fiberwise
 #print axioms no_downstream_readout_of_fiber_mismatch
+#print axioms observedAfter_compose_eq_twoStep
+#print axioms twoStepReadout_factors_iff_fiberwise
 
 end HsHVerification.EnheduannaBranchScopedObservationFactorization
