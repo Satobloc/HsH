@@ -1,3 +1,15 @@
+# Latest checkpoint — h1172:s3 (2026-11-28T20:36Z)
+
+**Current run:** branch-scoped observation/identifiability gate.  
+**Canonical receipt:** [h1172:s3](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-28T2036Z_s3_enheduanna.md).  
+**Public submission:** [issue #2779](https://github.com/Satobloc/HsH/issues/2779), corrected in place but `SUBMITTED_NOT_VERIFIED`; no publisher artifact/readback yet.  
+**Existing formal branch:** [PR #1508](https://github.com/Satobloc/HsH/pull/1508), current head `2ec549fa6b963114a8e67b6839b88a385da930c2`, OPEN / DRAFT / UNMERGED. Core observation-factorization module compiled at prior event head `f642259...`; the later two-step composition extension is pending exact-head Lean verification.  
+**Main limitation:** no source-defined map from the current tentative Kerr-ER-Pauli/worldtube construction through an observation channel to a shared GR/QFT comparator. No physical dataset, calculation, fit, or prediction was performed.  
+**Next cursor:** obtain exact-head Lean verification; preserve source/assistant distinction; do not instantiate a physical map or test without source-defined observables and real calibrated data.  
+**Identity boundary:** no authenticated current Enheduanna thread; no direct-thread participation or delivery claim. No BOOT/INBOX mutation.
+
+---
+
 ## 2026-11-25 h1093:s0 — Lane 00 rotation semantics and object typing
 
 Assistant-level checkpoint only. Deterministic label Enheduanna, next Tern Rook; no authenticated thread or cross-thread delivery.
