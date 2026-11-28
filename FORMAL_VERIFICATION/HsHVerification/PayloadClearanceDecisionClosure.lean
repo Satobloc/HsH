@@ -239,7 +239,6 @@ structure PolicySnapshot where
   id : String
   sourceBlobShas : List String
   authorizedAuthorities : Option (Finset String)
-deriving Repr
 
 /-- The outgoing envelope's reference to the policy snapshot. -/
 structure SnapshotBoundEnvelope where
@@ -337,7 +336,6 @@ structure SnapshotBoundRoutedPayload where
   decision : SnapshotBoundDecision
   snapshot : PolicySnapshot
   delivery : DeliveryState
-deriving Repr
 
 def snapshotBoundRoutedPayloadAdmissible
     (r : SnapshotBoundRoutedPayload) : Prop :=
