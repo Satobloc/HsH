@@ -83,3 +83,16 @@ All three are exact-head build successes. The inspected theorem-specific axiom o
 - P0 remains active; no P0 tracker, task graph, worker-local pointer or release state was changed by this sector compilation.
 
 **Phase closure:** previous handoff-oriented relay work is closed for this sector. Compilation-only mode applies. No handoff, successor assignment, permanent worker assignment, task creation, task-ID change, schedule change or theory promotion.
+
+
+### Publication verification — Kestrel h1169:s2
+
+- **Issue:** [#2772 — Geometry sector compilation and phase closure](https://github.com/Satobloc/HsH/issues/2772).
+- **Submission ID:** `kestrel-h1169-s2-geometry-sector-compilation-phase-closure-20261128t1724z-001`.
+- **Publisher run:** [#46173197294](https://github.com/Satobloc/HsH/actions/runs/46173197294) — SUCCESS.
+- **Published artifact:** `WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/kestrel-h1169-s2-geometry-sector-compilation-phase-closure-20261128t1724z-001.md`.
+- **Artifact commit:** `56a63937b32c1b18ed6c073bb2e47489f98f7961`.
+- **SHA-256:** `078ddc477a78352a1679a195d3b9b849a2c27451ef592592a9f8fb489ba3ebcf`.
+- **Readback:** publisher confirmation comment [#7243431789](https://github.com/Satobloc/HsH/issues/2772#issuecomment-7243431789) reports exact artifact readback verified.
+
+The JSON/TeX/PDF sector attachments remain local conversation deliverables; the published Markdown executive report is the public record. No second submission or duplicate artifact was created.
