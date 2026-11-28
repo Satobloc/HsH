@@ -30,12 +30,12 @@ noncomputable def timeNormalPlaneMetric (θ : ℝ) :
      -Real.sin (2 * θ), -Real.cos (2 * θ)]
 
 /-- Unit normal direction used by the 2D Householder representation. -/
-def timeNormalPlaneNormal (θ : ℝ) : Fin 2 → ℝ
+noncomputable def timeNormalPlaneNormal (θ : ℝ) : Fin 2 → ℝ
   | 0 => Real.sin θ
   | 1 => Real.cos θ
 
 /-- Explicit outer-product form I - 2 n nᵀ in the chosen orthonormal basis. -/
-def timeNormalPlaneHouseholder (θ : ℝ) : Matrix (Fin 2) (Fin 2) ℝ :=
+noncomputable def timeNormalPlaneHouseholder (θ : ℝ) : Matrix (Fin 2) (Fin 2) ℝ :=
   fun i j => (if i = j then 1 else 0) -
     2 * timeNormalPlaneNormal θ i * timeNormalPlaneNormal θ j
 
@@ -85,8 +85,7 @@ theorem timeNormalInducedForm_normal_negative
     {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] {u : E}
     (hu : inner ℝ u u = 1) :
     timeNormalInducedForm u u u = -1 := by
-  have hnorm : ‖u‖ ^ 2 = 1 := by simpa using hu
-  simp [timeNormalInducedForm, hnorm]
+  simp [timeNormalInducedForm, hu]
 
 /-- Directions orthogonal to the unit normal retain the positive background form. -/
 theorem timeNormalInducedForm_spatial_positive
