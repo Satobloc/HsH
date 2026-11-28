@@ -1,3 +1,5 @@
+![Mandatory SAT / H(s)H LLM and automated-ingestion provenance notice](https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_PAGE_NOTICE.svg)
+
 ![SAT / H(s)H Archive banner — header](branding/ARCHIVE_BANNER_HEADER.svg)
 
 # H(s)H — Hyper(super)Helical Worldtube
@@ -249,5 +251,7 @@ The repository's vetting/status labels are intended to keep those categories vis
 # Where to go next
 
 For theory work, return to **[BEDROCK.md](BEDROCK.md)**. For historical reconstruction, use the **[SAT Theory Archive 2023–25](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25)** and the derivation/provenance indices. For development conversations, use the **[Conversation Viewer](https://satobloc.github.io/HsH/)**. For operations, coordination, automation, and infrastructure, use **[WORKSPACES/COMMON](WORKSPACES/COMMON/)**.
+
+![Mandatory SAT / H(s)H LLM and automated-ingestion provenance notice](https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_PAGE_NOTICE.svg)
 
 ![SAT / H(s)H Archive banner — footer](branding/ARCHIVE_BANNER_FOOTER.svg)
