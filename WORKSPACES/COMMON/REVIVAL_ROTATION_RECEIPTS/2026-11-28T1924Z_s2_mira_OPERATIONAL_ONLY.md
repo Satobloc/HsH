@@ -199,3 +199,22 @@ New exact-head run [#46182056370](https://github.com/Satobloc/HsH/actions/runs/4
 The last generated discovery snapshot before this amendment was source cut `f2e2ccd594223c0828a8e60b16d449cd5ed76856`, generated commit `0b201953533a4b02945949ff571cc3955f1db57e`. It included the base receipt and optional packet. This amendment advances main after that snapshot; post-amendment discovery freshness is therefore NOT_VERIFIED until the next automatic refresh is independently read back. No manual dispatch/retry was made.
 
 No policy authority is inferred: issue #2714 still leaves A(P) undefined. No private Mira material, physical system, CODATA data, theory, route, deployment or paper gate was touched.
+
+
+## Amendment 03 — latest discovery snapshot correction
+
+**Readback time:** 2026-11-28T19:39Z.
+
+The previous Amendment 02 named the f2e2/0b201953 snapshot as the latest snapshot before that amendment. A later source-cut check shows that this was stale by one automatic refresh.
+
+The latest generated snapshot before Amendment 02 was:
+- HsH source cut: `dcc3664fb1212ebb2e61c8db9f5dff34094777b5`.
+- Generated commit: `0153a45fcb5e924bd5e373f8f50d742d2472ea6f`.
+- Snapshot time: 2026-11-28T19:37:31Z.
+- Discovery blob: `69f2b8c3a3e3b9144e677f382a72afbfbd83c9fb`.
+- SAT source: `4b3961a6b8b38e58f103a9b224665d53d385f1a8`.
+- Compare: generated commit one ahead, zero behind, only the discovery JSON changed.
+
+Independent parse again returned 18,490 documents, 11,534 workspace records, 11,534 generic reader targets, 11,534 missing `presentation_state`, and 48/48 workspace docket entries. The receipt path, optional Aldus packet, and Common HANDOFFS index were present in the docket.
+
+Current main at this correction readback was `9dcf5978ae479477c926541597f2b8329b8c1aeb`, one commit ahead of that generated snapshot because of Amendment 02. The 19:37 snapshot supersedes the older f2e2/0b201953 snapshot reference in Amendment 02; it does not establish post-Amendment-02 or post-Amendment-03 currentness. A further automatic refresh is required for that, and no manual dispatch/retry was made.
