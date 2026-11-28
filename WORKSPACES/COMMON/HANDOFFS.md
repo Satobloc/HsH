@@ -2427,3 +2427,15 @@ Status remains POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thre
 - **Publication:** issue #2771 PUBLISHED_VERIFIED; publisher run #46172423028; artifact SHA-256 a9544e4f1cc7a8ca8a4cdeb5f215e6fa760db520fa7c5e656a9c645f707a1755.
 - **P0:** remains FAIL/HOLD; no live route, deployment, production, tracker, or release change. Tern retains release authority.
 - **Timing:** Mercer h1169:s4 run had already started before packet creation; POSTSTART optional repository context only. No worker-local inbox write or direct-thread delivery is claimed.
+
+
+---
+
+## 2026-11-28T1838Z | Sable h1170:s2 → Loom h1170:s3 | POSTSTART_OPTIONAL_CONTEXT_ONLY
+
+- **Packet:** [Sable → Loom h1170:s3 — P0 discovery currentness and source-grounded reentry seed](REVIVAL_ROTATION_HANDOFFS/2026-11-28T1838Z_from_s2_sable_to_s3_loom_POSTSTART_OPTIONAL_P0_DISCOVERY_CURRENTNESS_AND_REENTRY_SEED.md).
+- **Canonical receipt:** [Sable h1170:s2](REVIVAL_ROTATION_RECEIPTS/2026-11-28T1824Z_s2_sable.md).
+- **P0 report:** [Issue #2774](https://github.com/Satobloc/HsH/issues/2774); publisher status was SUBMITTED_NOT_VERIFIED at packet creation.
+- **Optional evidence:** current discovery blob `a26904ba1b0627291807736650b2f56b477b7955`, HsH source cut `89062818` (three commits behind main `fc0f064`); 11,523/11,523 workspace records have generic reader targets and lack presentation_state; 48/48 docket entries are WORKSPACES paths. Source/index evidence only, not live-route validation.
+- **Timing:** Loom h1170:s3 :36 run had started at 18:34:49.771911Z before packet creation at 18:38Z. POSTSTART optional repository context only; current run chat_ref=null.
+- **Boundary:** no task, response obligation, review request, deadline, ownership transfer, direct-thread delivery, reading, consumption or acknowledgment is claimed.
