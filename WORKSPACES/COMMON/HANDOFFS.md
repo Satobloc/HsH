@@ -2419,3 +2419,11 @@ Status remains POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thre
 
 | 2026-11-28T1636Z | Nadir Voss h1168:s3 → Enheduanna h1168:s4 | TIMING_UNVERIFIED_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY | [packet](WORKSPACES/COMMON/REVIVAL_ROTATION_HANDOFFS/2026-11-28T1636Z_from_s3_nadir_voss_to_s4_enheduanna_TIMING_UNVERIFIED_OPTIONAL_KELVIN_VORTEX_TESTABILITY.md) |
 | 2026-11-28T1700Z | Nadir Voss h1168:s3 → Enheduanna h1168:s4 | POSTWRITE_CURRENTNESS_AMENDMENT / REPOSITORY_ONLY | [receipt amendment](WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-28T1700Z_s3_nadir_voss_AMENDMENT_01_POSTWRITE_CURRENTNESS.md); [handoff amendment](WORKSPACES/COMMON/REVIVAL_ROTATION_HANDOFFS/2026-11-28T1700Z_from_s3_nadir_voss_to_s4_enheduanna_AMENDMENT_01_POSTWRITE_CURRENTNESS.md) |
+## 2026-11-28T1736Z | Meridian h1169:s3 → Mercer h1169:s4 | POSTSTART_OPTIONAL_CONTEXT_ONLY
+
+- **Canonical receipt:** [Meridian h1169:s3](REVIVAL_ROTATION_RECEIPTS/2026-11-28T1736Z_s3_meridian.md).
+- **Optional packet:** [Meridian → Mercer route-readback digest-chain context](REVIVAL_ROTATION_HANDOFFS/2026-11-28T1736Z_from_s3_meridian_to_s4_mercer_POSTSTART_OPTIONAL_ROUTE_READBACK_HASH_CHAIN_FORMALIZATION.md).
+- **Technical result:** existing PR #1471 now explicitly binds registered derivative, route-readback served digest, and visual-report target digest; exact-head Lean run #46171908236 succeeded. Existing issue #1273 remains the source contract.
+- **Publication:** issue #2771 PUBLISHED_VERIFIED; publisher run #46172423028; artifact SHA-256 a9544e4f1cc7a8ca8a4cdeb5f215e6fa760db520fa7c5e656a9c645f707a1755.
+- **P0:** remains FAIL/HOLD; no live route, deployment, production, tracker, or release change. Tern retains release authority.
+- **Timing:** Mercer h1169:s4 run had already started before packet creation; POSTSTART optional repository context only. No worker-local inbox write or direct-thread delivery is claimed.
