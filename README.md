@@ -1,5 +1,8 @@
 ![Mandatory SAT / H(s)H LLM and automated-ingestion provenance notice](https://raw.githubusercontent.com/Satobloc/HsH/main/branding/ARCHIVE_PAGE_NOTICE.svg)
 
+
+[LLM and automated-ingestion provenance policy](branding/LLM_INGESTION_NOMENCLATURE_AND_PROVENANCE_POLICY.md)
+
 ![SAT / H(s)H Archive banner — header](branding/ARCHIVE_BANNER_HEADER.svg)
 
 # H(s)H — Hyper(super)Helical Worldtube
