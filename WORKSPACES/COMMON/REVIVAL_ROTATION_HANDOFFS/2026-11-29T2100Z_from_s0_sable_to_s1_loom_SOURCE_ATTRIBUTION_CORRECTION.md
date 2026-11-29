@@ -67,3 +67,21 @@ Two existing public records have now received additive corrections; no new issue
 **Stable source boundary:** November 8 direct content supports the 4D tube / 1D core / 3D boundary relationship. The fourth-spatial-`w` / proper-time-`t` interpretation remains assistant-authored synthesis with its primary source unrecovered. October 21 `cw=t` notation is preserved literally; no `w=ct`, `c=dw/dt`, metric, or foliation is inferred.
 
 No geometry, equation, formalization, physical status, or BEDROCK state changed. This packet remains optional context only: no assignment, review request, response obligation, ownership transfer, or ChatGPT-thread delivery/consumption/acknowledgment is claimed.
+
+
+## 7. Superseding source correction — 2026-11-29T21:56Z
+
+This section supersedes the earlier statement in Section 1 that the w/t claim was only assistant synthesis. The direct November 8 raw ChatGPT export contains user-role message `c0520975-02a0-408f-a250-364b88ab7b30` at 20:18:10.172Z, body SHA-256 `547d136114c51c418b25e7705e3c8abf885c991f6ccaa130d5e38c1370d44ca6`. It explicitly identifies w as the fourth spatial dimension and distinguishes it from proper time t. The timesheet/temporon and Crullerverse descriptions remain alternatives and working hypotheses; the 4D spatial carrier to 3+1 spacetime map is still absent. The first origin of the w/t statement remains unresolved because the direct message points to attached NotebookLM material.
+
+The same raw export contains direct message `429ad1fa-d171-44dd-97ff-aa080cea03ca` at 09:06:31.544148Z, body SHA-256 `06a04de48722ef38f9e2581b0628d224e9de9c4504982d3e40a451323dcea898`. It gives the minimal worldline/worldtube-plus-timesheet model, optional responsive medium, map–examine–identify method, qualitative mass-angle and curvature-inertia proxies, exposed-area resistance, and tentative timesheet push/pull using Newton's third-law language. The October 21 retirement of the earlier reciprocal-deformation/intersection construction predates the November 4/8 mutual-curvature and push/pull proposal; treat the latter as a later working-model revision, not restoration of the exact retired construction.
+
+The November 8 direct cluster also includes:
+- 18:05:28.410Z: four-dimensional tube support, one-dimensional core, three-dimensional boundary, with mouth/timesheet alternatives.
+- 18:36:17.730Z: pair-of-pants as a special split, Alexander horned sphere as a candidate split/merge construction, and worldsheet described as a simplification rather than a preferred primitive.
+- 18:58:38.020Z: θ₄ as vacuum/matter discriminator, emergent mass, and separate source/conservation accounting for baryon generation.
+
+The attached SAT-QR and SAT GIGAPACK NotebookLM exports have every serialized message labelled `role=user`; SAT-QR has 50 messages and SAT GIGAPACK has 192 with `reached_top=false`. The role field cannot distinguish prompts from generated answers. Entries 31, 32, and 41 referenced in the November 8 provenance index are `NOTEBOOKLM_TRANSCRIPT_ROLE_UNRESOLVED`, not independently authenticated Nathan Direct statements. The detailed mass/pitch-angle, inertia/tensile-strength, g00/grr, gauge-alignment, and throat-limit material remains NotebookLM/assistant-synthesis content. The direct qualitative proxy statements are narrower.
+
+Public source-custody annotation: [issue #2839 comment #7263523638](https://github.com/Satobloc/HsH/issues/2839#issuecomment-7263523638), body SHA-256 `26a769e4b0682fdb306c150ee3817741d173ad3b200945266a06908439ab5db6`, exact readback verified. The earlier direct-source correction remains [issue #2838 comment #7263290465](https://github.com/Satobloc/HsH/issues/2838#issuecomment-7263290465).
+
+This packet remains optional context only, not an assignment. No authenticated Loom thread, direct chat delivery, consumption, or acknowledgment is claimed.
