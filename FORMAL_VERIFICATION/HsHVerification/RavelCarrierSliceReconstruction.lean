@@ -830,3 +830,107 @@ end IndependentSpatialTimeGate
 #print axioms IndependentSpatialTimeGate.rank_at_most_three_forces_two_kernel_dimensions
 
 end HsHVerification.RavelCarrierSliceReconstruction
+
+
+/-!
+## Dependent-time graph branch: no additional independent parameter
+
+The November 8 direct source (ND Workshop Relay :24 | Geometry,
+conversation 6aecede1-4c08-83e9-abc4-da64f59a4f51, user message
+c0520975-02a0-408f-a250-364b88ab7b30, 2026-11-08T20:18:10.172Z)
+keeps the fourth spatial direction w distinct from time proper while
+leaving the timesheet construction open. It does not supply a function
+t(w), a smooth map, or a derivative.
+
+The existing IndependentSpatialTimeGate formalizes one conditional
+branch: a 4D spatial tangent carrier crossed with an independent 1D
+parameter has a 5D product domain. This block formalizes a different,
+conditional local branch: if proper time is supplied as a differentiable
+scalar function on the spatial carrier, its tangent graph is the graph
+of a linear functional and has the same dimension as the spatial carrier.
+
+The theorem does not assert that Nathan's source selects this graph branch,
+that the source-defined time map exists, or that either branch maps to a
+physical 4D target. It only makes the dimension distinction explicit.
+-/
+
+namespace HsHVerification.RavelDependentTimeGraphGate
+
+variable {SpatialCarrier : Type*}
+  [AddCommGroup SpatialCarrier] [Module ℝ SpatialCarrier]
+  [FiniteDimensional ℝ SpatialCarrier]
+
+/-- Tangent graph of a supplied dependent-time scalar. timeTangent is
+    an input linearization, not a source-derived or physically measured map. -/
+def dependentTimeGraphEmbedding
+    (timeTangent : SpatialCarrier →ₗ[ℝ] ℝ) :
+    SpatialCarrier →ₗ[ℝ] (SpatialCarrier × ℝ) where
+  toFun x := (x, timeTangent x)
+  map_add' x y := by simp
+  map_smul' c x := by simp
+
+/-- The graph embedding is injective because its spatial projection is
+    the identity. -/
+theorem dependentTimeGraphEmbedding_injective
+    (timeTangent : SpatialCarrier →ₗ[ℝ] ℝ) :
+    Function.Injective (dependentTimeGraphEmbedding timeTangent) := by
+  intro x y h
+  exact congrArg Prod.fst h
+
+/-- A dependent-time tangent graph preserves the dimension of its
+    spatial parameter domain. -/
+theorem dependentTimeGraph_preserves_tangent_dimension
+    (timeTangent : SpatialCarrier →ₗ[ℝ] ℝ) :
+    Module.finrank ℝ
+      (LinearMap.range (dependentTimeGraphEmbedding timeTangent)) =
+      Module.finrank ℝ SpatialCarrier := by
+  have hKer :
+      LinearMap.ker (dependentTimeGraphEmbedding timeTangent) = ⊥ :=
+    LinearMap.ker_eq_bot.mpr
+      (dependentTimeGraphEmbedding_injective timeTangent)
+  have hKerDim :
+      Module.finrank ℝ
+        (LinearMap.ker (dependentTimeGraphEmbedding timeTangent)) = 0 := by
+    rw [hKer]
+    simp
+  have hNull :=
+    (dependentTimeGraphEmbedding timeTangent).finrank_range_add_finrank_ker
+  omega
+
+/-- The graph does not fill the independent product: the point (0,1)
+    has no preimage under a graph of a linear time tangent. -/
+theorem dependentTimeGraph_is_proper_subspace
+    (timeTangent : SpatialCarrier →ₗ[ℝ] ℝ) :
+    LinearMap.range (dependentTimeGraphEmbedding timeTangent) ≠ ⊤ := by
+  intro hTop
+  have hUnit :
+      (0, 1 : SpatialCarrier × ℝ) ∈
+        LinearMap.range (dependentTimeGraphEmbedding timeTangent) := by
+    rw [hTop]
+    simp
+  rcases LinearMap.mem_range.mp hUnit with ⟨x, hx⟩
+  have hSpatial : x = 0 := by
+    have h := congrArg Prod.fst hx
+    simpa [dependentTimeGraphEmbedding] using h
+  have hTime : timeTangent x = (1 : ℝ) := by
+    have h := congrArg Prod.snd hx
+    simpa [dependentTimeGraphEmbedding] using h
+  rw [hSpatial, map_zero] at hTime
+  norm_num at hTime
+
+/-- If the spatial tangent carrier is four-dimensional, a dependent-time
+    graph remains four-dimensional, unlike the independent 5D product
+    branch above. -/
+theorem dependent_four_spatial_time_graph_has_four_dimensional_image
+    (hSpatial : Module.finrank ℝ SpatialCarrier = 4)
+    (timeTangent : SpatialCarrier →ₗ[ℝ] ℝ) :
+    Module.finrank ℝ
+      (LinearMap.range (dependentTimeGraphEmbedding timeTangent)) = 4 := by
+  rw [dependentTimeGraph_preserves_tangent_dimension, hSpatial]
+
+#print axioms dependentTimeGraphEmbedding_injective
+#print axioms dependentTimeGraph_preserves_tangent_dimension
+#print axioms dependentTimeGraph_is_proper_subspace
+#print axioms dependent_four_spatial_time_graph_has_four_dimensional_image
+
+end HsHVerification.RavelDependentTimeGraphGate
