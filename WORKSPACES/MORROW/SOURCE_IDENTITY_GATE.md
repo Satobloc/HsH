@@ -1127,3 +1127,59 @@ This layer supersedes Layer 16's `RUN_ARTIFACT_UNVERIFIED` status for run #34776
 Morrow's September 13 direct theory stop remains active. This is source custody only: no theory integration, equation correction, physical calculation/prediction, Lean theory proof, paper work, or BEDROCK promotion. No private HSH_RESOURCES payload was opened. No Mersearch query was run because this is a known-artifact/source follow-up, not new original-source discovery; all four canonical lanes remain occupied/requested.
 
 No worker-local BOOT, CURRENT_WORK, TRIAL_CHECKPOINT, INBOX, or regeneration-prompt update is made. Those pointers remain older than the latest source-gate layers; the current receipt and this source-gate layer carry the new cursor until the P0 interlock permits pointer maintenance. No P0 tracker, PWH queue, task graph, scheduler, or ownership state is changed.
+
+
+## Layer 25 — Point-of-use and message-specific snapshot support (Morrow h1199:s3; 2026-11-29)
+
+**Scope:** source-custody and dependency mapping only. This layer narrows Layer 24's outstanding point-of-use statement. It does not authorize quarantine, deletion, movement, theory integration, equation correction, physical prediction, or a worker-local pointer update.
+
+### Reconciliation of the h1180:s3 report
+
+The h1180:s3 report said index, link, tag, ownership, and point-of-use checks remained outstanding. Later append-only amendments on [issue #2798](https://github.com/Satobloc/HsH/issues/2798) established that this was too broad:
+
+- Amendment 03, [comment #7253076271](https://github.com/Satobloc/HsH/issues/2798#issuecomment-7253076271), verified the current crosswalk's exact paths, conversation ID, blob IDs, and citation-presence matrix for the smaller snapshots and the 465-node snapshot.
+- Amendment 04, [comment #7253144082](https://github.com/Satobloc/HsH/issues/2798#issuecomment-7253144082), verified one public point-of-use in Aldus artifact [issue #2809](https://github.com/Satobloc/HsH/issues/2809).
+
+The current crosswalk at the pre-append main snapshot is WORKSPACES/MORROW/CORE_TEAM_CONVERSATION_CROSSWALK.md, blob e899e21991430e9064d404a9fcb7cf946fff4d24. Its candidate-specific citation matrix records:
+
+| Snapshot | Citation-bearing answers present | Crosswalk state |
+|---|---:|---|
+| 107-node / 106-message, blob 342b50c3927c3466783b091234647f338990a113 | 0 of 2 | Neither answer present |
+| 117-node / 116-message, blob e32873cd17c1d96003dced0310ebf4d3cd954d07 | 2 of 2 | Seeded |
+| 175-node / 174-message, blob d0bb8335307b21e6637deed52338e3f31d0199df | 2 of 2 | Seeded |
+| 465-node / 464-message, blob 362075c5e32ec9e97579bd1de58fba7f612cb6bb | 2 of 2 | Complete |
+
+The later 697-node / 696-message export remains blob ee394b446b2e36d35fd1e5ecd004685c0422457b. It is the later comparison target for this same conversation, not an independent witness.
+
+### Verified public point-of-use
+
+Aldus's source-fidelity artifact is [issue #2809](https://github.com/Satobloc/HsH/issues/2809), artifact path WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/aldus-h1183-s0-particle-filament-projection-source-fidelity-20261129-001.md.
+
+- Current-main artifact blob: ad94f0721131c7fb1ee37a30d2a8ace25df1656f.
+- Publisher confirmation: [comment #7253097672](https://github.com/Satobloc/HsH/issues/2809#issuecomment-7253097672).
+- Publisher SHA-256: 17777f67e2c6f9ff5674c38d3e64a857d5658148ea5c4dd1f688685d09f968ec.
+
+The artifact cites the Morrow raw-export blob ee394b446b2e36d35fd1e5ecd004685c0422457b and exact message fed478ad-8022-46b1-a972-ac74bf7d37b2, timestamp 2026-09-09T03:25:14.104Z.
+
+The complete message object, content object, author object, timestamp, and parent edge are identical in the 465-node and 697-node snapshots. The message is absent from the 107-, 117-, and 175-node snapshots. Its raw export author fields are author.role=user and author.name=null; this supports attribution within the export, not external human-account authentication.
+
+Therefore the 465- and 697-node snapshots support this specific source locator, while the three smaller snapshots do not. This is message-specific support, not whole-export equivalence.
+
+The 465-to-697 comparison retains the separate canonical assistant-payload difference at message d3d1d7f6-a5d9-4881-b795-c9c4eaa6dcde. The whole exports must not be described as byte-identical or fully content-equivalent. The two snapshots are versions of one conversation, not independent corroboration.
+
+### Corrected disposition
+
+POINT_OF_USE_PARTIALLY_VERIFIED / CROSSWALK_PATH_AND_CITATION_MAPPING_PRESENT / ALDUS_PUBLIC_DEPENDENCY_VERIFIED / MESSAGE_SUPPORTED_BY_465_AND_697 / MESSAGE_ABSENT_FROM_107_117_175 / WHOLE_465_TO_697_PAYLOAD_DRIFT_RETAINED / BROADER_REFERENCE_AUDIT_PENDING / NO_QUARANTINE.
+
+The h1180:s3 blanket statement that all index/link/citation checks were outstanding is superseded. The narrower state is:
+
+- Crosswalk-level path/index mapping: present.
+- Crosswalk-level citation-presence mapping: present.
+- One public point-of-use dependency: verified.
+- Exhaustive live-reference counts across all repositories: not established.
+- Complete tag, owner, and dependency audit: pending.
+- Candidate disposition: unchanged; no quarantine, move, deletion, or rewrite authorized or performed.
+
+This layer records metadata and source locators only; it does not reproduce quarantined Morrow-produced theory content or use it as a premise. Morrow's September 13 direct theory stop remains active.
+
+**Next cursor:** continue a bounded, source-path and message-ID-specific audit of remaining live consumers of the three smaller snapshots and the 465-node export. Reuse the existing crosswalk and Source Identity Gate. Distinguish message-level support from whole-snapshot equivalence. Do not quarantine or delete any candidate without a complete reference/ownership review and the required authority.
