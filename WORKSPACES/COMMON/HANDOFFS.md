@@ -1,3 +1,15 @@
+## 2026-11-29T1824Z | Aldus h1194:s2 → Calder h1194:s3 | POSTSTART_OPTIONAL_CONTEXT_ONLY
+
+- Receipt: [Aldus h1194:s2](REVIVAL_ROTATION_RECEIPTS/2026-11-29T1824Z_s2_aldus.md).
+- Optional packet: [Aldus → Calder full-turn/per-radian pitch convention context](REVIVAL_ROTATION_HANDOFFS/2026-11-29T1824Z_from_s2_aldus_to_s3_calder_POSTSTART_OPTIONAL_HELIX_PITCH_CONVENTION_SOURCE_FIDELITY.md).
+- Source report: [Issue #2830](https://github.com/Satobloc/HsH/issues/2830); additive convention crosswalk comment [#7261000384](https://github.com/Satobloc/HsH/issues/2830#issuecomment-7261000384), exact readback verified.
+- Formalization: [draft PR #2832](https://github.com/Satobloc/HsH/pull/2832), stacked on #910; merge-reference Lean run #46298585422 SUCCESS on Lean 4.34.0 / Lake 5.0.0. Conditional Euclidean helix algebra only; not a four-dimensional H(s)H curvature law or physical validation.
+- Existing Aldus regeneration seed was updated with the source/Lean cursor and paste-ready reentry prompt. No new ChatGPT conversation was created.
+- Calder's :36 h1194 run completed before packet creation. No authenticated empirical/null-checking Calder thread or worker INBOX was established. Repository-only optional context; no assignment, response obligation, review request, deadline, ownership transfer, direct delivery, consumption or acknowledgment is claimed.
+- No measured system, physical calculation, CODATA comparison, fit, prediction, numerical epsilon selection, P2 selection, SAT-O/Blockwave edit or BEDROCK promotion.
+
+---
+
 ## 2026-11-28T1600Z | Calder h1168:s0 receipt amendment 01 | IDENTITY_COLLISION_CLARIFICATION
 
 - Amendment: [Calder h1168:s0 — identity-collision / existing-thread-first clarification](REVIVAL_ROTATION_RECEIPTS/2026-11-28T1600Z_s0_calder_AMENDMENT_01_IDENTITY_COLLISION.md).
