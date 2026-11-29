@@ -869,6 +869,38 @@ def dependentTimeGraphEmbedding
   map_add' x y := by simp
   map_smul' c x := by simp
 
+/-- Projection onto the spatial coordinate of the ambient product. -/
+def spatialCoordinateProjection :
+    (SpatialCarrier × ℝ) →ₗ[ℝ] SpatialCarrier where
+  toFun p := p.1
+  map_add' p q := rfl
+  map_smul' c p := rfl
+
+/-- Projection onto the scalar coordinate of the ambient product. This is
+    only a coordinate projection; it is not by itself a physical-time map. -/
+def timeCoordinateProjection :
+    (SpatialCarrier × ℝ) →ₗ[ℝ] ℝ where
+  toFun p := p.2
+  map_add' p q := rfl
+  map_smul' c p := rfl
+
+/-- The spatial projection composed with the graph embedding is identity. -/
+theorem spatialProjection_comp_dependentTimeGraphEmbedding_eq_id
+    (timeTangent : SpatialCarrier →ₗ[ℝ] ℝ) :
+    (spatialCoordinateProjection).comp (dependentTimeGraphEmbedding timeTangent) =
+      LinearMap.id := by
+  ext x
+  rfl
+
+/-- The scalar-coordinate projection composed with the graph embedding
+    recovers the supplied dependent-time tangent. -/
+theorem timeProjection_comp_dependentTimeGraphEmbedding_eq_timeTangent
+    (timeTangent : SpatialCarrier →ₗ[ℝ] ℝ) :
+    (timeCoordinateProjection).comp (dependentTimeGraphEmbedding timeTangent) =
+      timeTangent := by
+  ext x
+  rfl
+
 /-- The graph embedding is injective because its spatial projection is
     the identity. -/
 theorem dependentTimeGraphEmbedding_injective
@@ -904,7 +936,7 @@ theorem dependentTimeGraph_is_proper_subspace
     LinearMap.range (dependentTimeGraphEmbedding timeTangent) ≠ ⊤ := by
   intro hTop
   have hUnit :
-      (0, 1 : SpatialCarrier × ℝ) ∈
+      ((0 : SpatialCarrier), (1 : ℝ)) ∈
         LinearMap.range (dependentTimeGraphEmbedding timeTangent) := by
     rw [hTop]
     simp
@@ -928,6 +960,8 @@ theorem dependent_four_spatial_time_graph_has_four_dimensional_image
       (LinearMap.range (dependentTimeGraphEmbedding timeTangent)) = 4 := by
   rw [dependentTimeGraph_preserves_tangent_dimension, hSpatial]
 
+#print axioms spatialProjection_comp_dependentTimeGraphEmbedding_eq_id
+#print axioms timeProjection_comp_dependentTimeGraphEmbedding_eq_timeTangent
 #print axioms dependentTimeGraphEmbedding_injective
 #print axioms dependentTimeGraph_preserves_tangent_dimension
 #print axioms dependentTimeGraph_is_proper_subspace
