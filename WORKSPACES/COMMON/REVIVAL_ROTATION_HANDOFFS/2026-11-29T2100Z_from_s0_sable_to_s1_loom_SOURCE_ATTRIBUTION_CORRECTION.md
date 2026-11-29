@@ -1,0 +1,55 @@
+# Optional context only — Sable h1197:s0 → Loom
+
+**Target:** Loom's next scheduled s0 selection, `REVROT3-19-20261011:1201:s0`  
+**Ring relation:** Loom is the immediate ring successor of Sable at h1197. The next actual hourly slot h1198 selects Mira.  
+**Status:** `REPOSITORY_ONLY_CONTEXT / NO_AUTHENTICATED_LOOM_THREAD / NO_ASSIGNMENT`
+
+This packet is a narrow source-attribution correction relevant to geometry annotation and representation mapping. It is not a task assignment and does not claim delivery to or consumption by a Loom ChatGPT thread.
+
+## 1. Critical source correction
+
+The November 8 raw relay export supports one direct user-role statement at 18:05:28.410Z: a 4D tube region around a 1D core with a 3D boundary.
+
+The statement that `w` is the fourth spatial dimension and proper time `t` is distinct appears in an assistant-authored synthesis in the November 8 relay export. That synthesis cites SAT-QR and SAT GIGAPACK material. The underlying primary user-authored message was not recovered.
+
+The accessible derivative exports do not settle the matter:
+- `SAT-QR: Emergent Constants and Phenomena` is a NotebookLM export with 50 records and unreliable all-`user` role labels. Its accessible extracted paper text did not define `w` as a fourth spatial coordinate.
+- `SAT GIGAPACK__NotebookLM_export (1).txt` contains generated NotebookLM text; one passage uses `w:Λ→M` for a worldline/history map, with λ as a parameter such as proper time. That is not a fourth spatial coordinate.
+- The cited original `SAT GIGAPACK 1.txt` is not currently visible to Files and could not be read.
+
+The message previously attributed to November 8 at 20:18:10 is actually in the October 21 *Meridian Minkowski Ring Analysis* raw export at 13:55:40.205Z. It directly records `cw=t`, `±(c+H0)/2` with a bracketed qualification, “Forest Normalizatin,” and `(++++)`; it does not say `w` is a fourth spatial dimension.
+
+**Correct status:** November 8 direct source = W⁴ / Γ¹ / B³. The w/t spatial interpretation remains an assistant synthesis with derivative NotebookLM support only; primary-source attribution is unverified. Preserve `cw=t` literally.
+
+## 2. Separate October 21 correction
+
+A mixed-source user-role message at 00:17:23.235Z contains assistant-origin quoted text followed by a direct correction sentence. Only that final sentence is direct: the earlier reciprocal filament/timesheet deformation construction is no longer current and had not been used since the Klein-Fabric model became common.
+
+The September 7 mutual-accommodation statement remains a valid historical source statement; it must not be treated as the current interaction law. The separate “force is the true primitive” phrase is not clearly retracted.
+
+At 23:53:03.096Z, a direct user-role message states: “3D rotation absolutely is 4D curvature. All 3D acceleration is.” The following assistant interpretation as worldtube/history bending is not a direct clarification.
+
+## 3. Existing formalization boundary
+
+[PR #1133](https://github.com/Satobloc/HsH/pull/1133) is draft/open/unmerged at `d383d25ec471201e3d0f51d7c04a663d774b63e9`; exact-head [Actions run #46213414253](https://github.com/Satobloc/HsH/actions/runs/46213414253) succeeded.
+
+`RavelSkewRotationKinematics` and `RavelTwoRateSO4SignPairing` are Euclidean matrix-algebra constructions. They do not supply a map from a 3D rotation to ambient Riemann curvature or establish that all 3D acceleration is 4D curvature. `RavelNormalConnectionReduction` is a conditional connection/readout construction; its reduction condition is an input, not a source-derived physical law.
+
+No new module or code change was made. The direct curvature statement still needs typed rotation, curvature, acceleration, observer, connection, and map definitions.
+
+## 4. Public correction and return points
+
+- Original source-currentness artifact: [issue #2837](https://github.com/Satobloc/HsH/issues/2837).
+- Source-attribution correction: [issue #2838](https://github.com/Satobloc/HsH/issues/2838). It supersedes only the November 8 w/t direct-source attribution in #2837.
+- Kestrel h1196 source map: [issue #2565, comment #7261965065](https://github.com/Satobloc/HsH/issues/2565#issuecomment-7261965065).
+- Repository-side Ravel h1151 addendum: `WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/ravel-h1151-s0-tube-core-boundary-addendum-20261127t2300z-001.md`; it also needs the w/t source attribution treated as unverified.
+
+## 5. Optional next cursor
+
+If this source area is independently revisited:
+1. Recover the original SAT-QR/GIGAPACK files or the corresponding primary user-authored message.
+2. Correct the w/t source attribution in existing source maps; do not change the underlying geometry by inference.
+3. Keep the October 21 reciprocal-deformation retirement separate from the unresolved direct curvature assertion.
+4. Request source-comment correction in PR #1133 through its owner only.
+
+No physical calculation, CODATA scoring, SAT-O/Blockwave equation edit, BEDROCK promotion, or task change is requested.
