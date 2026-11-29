@@ -145,6 +145,132 @@ theorem movingSlice_phase_rate
   field_simp [hpitch, htimes]
   ring
 
+
+/-!
+## Historical Universal Indicatrix configuration (2026-06-03)
+
+The user-supplied attachment 2026/SAT CORE — UI CONFIG.txt (SAT archive
+blob 6817caf68943593f31d72d51798e0ba4589624a4) gives the reconstruction
+y(λ) = r(λ) R(λ) x₀, with R(λ) in SO(4), and the sphere equation
+X'' + (X'' · X) X / R² = 0.
+
+The attachment was supplied in conversation
+6a1df069-4e14-4fdf-b580-dc219a2a7c0e (user message
+f24acba6-3eac-4a08-bd61-49d174e59b6f). Its embedded authorship is
+unresolved: this section tests historical assistant mathematics, not a
+Nathan Direct equation or a physical premise.
+-/
+
+/-- The historical UI radial/rotation map y = r Q x₀. -/
+def uiRadialRotation (r : ℝ)
+    (Q : EuclideanSpace ℝ (Fin 4) ≃ₗᵢ[ℝ] EuclideanSpace ℝ (Fin 4))
+    (x₀ : EuclideanSpace ℝ (Fin 4)) : EuclideanSpace ℝ (Fin 4) :=
+  r • Q x₀
+
+/-- An orthogonal factor changes direction but preserves norm; only the
+scale factor changes radial distance. This does not prove universality
+or an equation-to-equation transform. -/
+theorem uiRadialRotation_norm
+    (r : ℝ)
+    (Q : EuclideanSpace ℝ (Fin 4) ≃ₗᵢ[ℝ] EuclideanSpace ℝ (Fin 4))
+    (x₀ : EuclideanSpace ℝ (Fin 4)) :
+    ‖uiRadialRotation r Q x₀‖ = |r| * ‖x₀‖ := by
+  simp [uiRadialRotation]
+
+/-- Historical UI geodesic equation as written:
+a + ((a · x) / R²) x = 0. -/
+def historicalUIGeodesicEquation
+    (x a : Fin 4 → ℝ) (R : ℝ) : Prop :=
+  ∀ i : Fin 4, a i + (dot4 a x / R ^ 2) * x i = 0
+
+/-- Correct Euclidean-sphere geodesic equation:
+a + (|v|² / R²) x = 0, with v = X' and a = X''. -/
+def euclideanSphereGeodesicEquation
+    (x v a : Fin 4 → ℝ) (R : ℝ) : Prop :=
+  ∀ i : Fin 4, a i + (dot4 v v / R ^ 2) * x i = 0
+
+/-- Under x · x = R² and the twice-differentiated sphere constraint
+x · a = -v · v, the historical UI sign forces zero speed. Thus it
+cannot describe a nonzero-speed curve on a round Euclidean sphere. -/
+theorem historicalUIGeodesicEquation_forces_zero_speed
+    (x v a : Fin 4 → ℝ) (R : ℝ)
+    (hR : R ≠ 0)
+    (hSphere : dot4 x x = R ^ 2)
+    (hSecond : dot4 x a = - dot4 v v)
+    (hUI : historicalUIGeodesicEquation x a R) :
+    dot4 v v = 0 := by
+  let c : ℝ := dot4 a x / R ^ 2
+  have hUI' : ∀ i : Fin 4, a i + c * x i = 0 := by
+    intro i
+    simpa [c] using hUI i
+  have hsum : dot4 x a + c * dot4 x x = 0 := by
+    unfold dot4
+    calc
+      (∑ i : Fin 4, x i * a i) + c * (∑ i : Fin 4, x i * x i)
+          = ∑ i : Fin 4, (x i * a i + c * (x i * x i)) := by
+              rw [← Finset.mul_sum, ← Finset.sum_add_distrib]
+      _ = ∑ i : Fin 4, x i * (a i + c * x i) := by
+              apply Finset.sum_congr rfl
+              intro i hi
+              ring
+      _ = 0 := by simp [hUI']
+  have hR2 : R ^ 2 ≠ 0 := pow_ne_zero 2 hR
+  have hc : c * R ^ 2 = dot4 a x := by
+    dsimp [c]
+    field_simp [hR2]
+    ring
+  have hsum2 : dot4 x a + dot4 a x = 0 := by
+    calc
+      dot4 x a + dot4 a x = dot4 x a + c * R ^ 2 := by rw [hc]
+      _ = 0 := by simpa [hSphere] using hsum
+  have hsym : dot4 x a = dot4 a x := by
+    unfold dot4
+    apply Finset.sum_congr rfl
+    intro i hi
+    ring
+  have hzero : dot4 x a = 0 := by
+    rw [← hsym] at hsum2
+    linarith
+  rw [hSecond] at hzero
+  linarith
+
+/-- The corrected Euclidean-sphere equation implies the required
+second-derivative constraint. -/
+theorem euclideanSphereGeodesicEquation_satisfies_sphere_constraint
+    (x v a : Fin 4 → ℝ) (R : ℝ)
+    (hR : R ≠ 0)
+    (hSphere : dot4 x x = R ^ 2)
+    (hGeo : euclideanSphereGeodesicEquation x v a R) :
+    dot4 x a = - dot4 v v := by
+  let c : ℝ := dot4 v v / R ^ 2
+  have hGeo' : ∀ i : Fin 4, a i + c * x i = 0 := by
+    intro i
+    simpa [c] using hGeo i
+  have hsum : dot4 x a + c * dot4 x x = 0 := by
+    unfold dot4
+    calc
+      (∑ i : Fin 4, x i * a i) + c * (∑ i : Fin 4, x i * x i)
+          = ∑ i : Fin 4, (x i * a i + c * (x i * x i)) := by
+              rw [← Finset.mul_sum, ← Finset.sum_add_distrib]
+      _ = ∑ i : Fin 4, x i * (a i + c * x i) := by
+              apply Finset.sum_congr rfl
+              intro i hi
+              ring
+      _ = 0 := by simp [hGeo']
+  have hR2 : R ^ 2 ≠ 0 := pow_ne_zero 2 hR
+  have hc : c * R ^ 2 = dot4 v v := by
+    dsimp [c]
+    field_simp [hR2]
+    ring
+  rw [hSphere] at hsum
+  rw [hc] at hsum
+  linarith
+
+#print axioms uiRadialRotation_norm
+#print axioms historicalUIGeodesicEquation_forces_zero_speed
+#print axioms euclideanSphereGeodesicEquation_satisfies_sphere_constraint
+
+
 #print axioms transverse_line_intersection_exists
 #print axioms transverse_line_intersection_unique
 #print axioms tangent_line_has_constant_slice_coordinate
