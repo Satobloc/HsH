@@ -32,13 +32,13 @@ Public source snapshots used:
 
 ### 2.2 Header-attributed historical O1 draft
 
-- SATOBLOC/SAT4D_LIVE_DRAFT.txt, blob 2a79fe25018cce7e99a2c33786d88b0551db6ae7, header attribution Nathan McKnight / June 2025. The document labels itself a development draft/bible and says the theory is to be redeveloped. Treat as a header-attributed historical draft, not the current BEDROCK.
-- SATOBLOC/SAT O1 4D.txt, blob 7577aa1ee5a6c3850ce3b226c75377de6367aedc, no independent byline/date in the file. It is a separate SAT-O 2.0 O1 text variant.
+- SATOBLOC/SAT4D_LIVE_DRAFT.txt, blob 2a79fe25018cce7e99a2c33786d88b0551db6ae7, header attribution Nathan McKnight / June 2025; first extant Git import b543eb3fbf16e50500ceadad83dc9a7dc0759e5b at 2025-10-27T00:40:28Z. The document labels itself a development draft/bible and says the theory is to be redeveloped. Treat as a header-attributed historical draft, not the current BEDROCK.
+- SATOBLOC/SAT O1 4D.txt, blob 7577aa1ee5a6c3850ce3b226c75377de6367aedc, no independent byline/date in the file; first extant Git import is the same 2025-10-27T00:40:28Z commit b543eb3fbf16e50500ceadad83dc9a7dc0759e5b. It is a separate SAT-O 2.0 O1 text variant.
 - These O1 text files describe a 1D curve/filament and a swept 4D worldtube, with a mass/tension formulation. They are not identical to the O1 TeX or O1 PDF variants below.
 
 ### 2.3 EARLY LOGGED TeX snapshots
 
-All four files below carry the byline **SATO.4D Coherence Project** and internal \date{June 2025}. Their filenames carry 2025-10-24 time prefixes. First extant Git imports are later: O1/O2/O5 at 2026-09-07T19:08:04Z (commit c14e64db...); O6 at 2026-09-07T19:06:57Z (commit 5b1a8385...). The filename timestamp, internal document date and Git import date are different metadata fields.
+All four files below carry the byline **SATO.4D Coherence Project** and internal \date{June 2025}. Their filenames carry 2025-10-24 time prefixes. First extant Git imports are later: O1/O2/O5 at 2026-09-07T19:08:04Z (commit c14e64db91faa48dcdb9f2258ccba190703ff753); O6 at 2026-09-07T19:06:57Z (commit 5b1a8385f450d1bb560f742785680039ac231afc). The filename timestamp, internal document date and Git import date are different metadata fields.
 
 | Module | Exact archive path | Git blob |
 |---|---|---|
@@ -84,7 +84,7 @@ S_{\rm unified} = \int d^4x\,\sqrt{-g}\,\mathcal{L}_{\rm unified}
 
 ## 3. SAT-O core PDFs: separate variant family
 
-The SAT O Core Modules folder contains O1/O2/O5/O6 PDFs. Git blobs and PDF SHA-256 values are recorded separately below. The extraction pass was generated 2026-09-10 with PyMuPDF and no OCR. Extracted text blobs are derivative locators, **not verbatim page-image verification**. The PDF bytes/page images were not visually inspected in this run.
+The SAT O Core Modules folder contains O1/O2/O5/O6 PDFs, first imported together in commit c2d7dfe845cb0255385c8c690bbc9d36bae46f31 at 2025-10-27T01:13:03Z. Git blobs and PDF SHA-256 values are recorded separately below. The extraction pass was generated 2026-09-10 with PyMuPDF and no OCR. Extracted text blobs are derivative locators, **not verbatim page-image verification**. The PDF bytes/page images were not visually inspected in this run.
 
 | PDF | Git blob | PDF SHA-256 | Extracted-text blob | Pages |
 |---|---|---|---|---:|
@@ -105,7 +105,7 @@ No PDF equation is promoted to verbatim status until its page image is inspected
 
 ### 4.1 Unbylined historical source documents
 
-Both documents lack an internal author/date field. Their first extant HsH Git import is commit 6e4415f..., 2026-10-08T02:42:49Z. That is an import date, not an original creation date.
+Both documents lack an internal author/date field. Their first extant HsH Git import is commit 6e4415f62616b19ae5cb677984c85d1985834d9d, 2026-10-08T02:42:49Z. That is an import date, not an original creation date.
 
 **BLOCKWAVE EXTENSION .txt**, blob d870e30ddfe7baf181981f78d8d2c3be5aedb3ce, contains a core action of the form:
 
@@ -117,15 +117,19 @@ f(θ) = sin²θ
 S_core = ∫ d⁴x √(-g) L_core
 ~~~
 
-Its later optional Z₃/topological-port material uses a BF-type sector and a coupling written as S_{θτ} = ζ ∫ A ∪ dθ. It does not, in the inspected source excerpt, define the same F_{μν}J^{μν} term as the later clean-action synthesis.
+Its later optional Z₃/topological-port material defines A ∈ C¹(M,ℤ₃), B ∈ C⁰(M,ℤ₃), S_BF = (3/2π) ∫ B ∪ δA, and S_{θτ} = ζ ∫ A ∪ dθ, with δA = 0 as the flatness/fusion condition. Here A is a discrete cochain, not the continuous one-form A_μ(θ) = α_*∂_μθ in the later user-reaffirmed specification. The source Extension does not, in the inspected sections, define the same F_{μν}J^{μν} term as the later clean-action synthesis.
 
 **SAT—Blockwave Ideal Model.txt**, blob dd0631bc0b25c951dc5e1d6738280e08487b46b2, is a distinct minimal-action variant:
 
-~~~text
-L_min = (M_P²/2)R + λ(u^μu_μ+1)
-        + (ρ/2)(∇_μu_ν)(∇^μu^ν)
-        + (f²/2)∂_μθ∂^μθ - μ⁴(1-cos θ) + ...
-S_min = ∫ d⁴x √(-g) L_min
+~~~tex
+\mathcal{L}_{\min} =
+\frac{M_P^2}{2}R + \lambda(u^\mu u_\mu+1)
++ \frac{\rho}{2}(\nabla_\mu u_\nu)(\nabla^\mu u^\nu)
++ \frac{f^2}{2}\partial_\mu\theta\,\partial^\mu\theta
+- \mu^4(1-\cos\theta)
++ \frac{\alpha_1}{M_*^2}[(\nabla u)^2][(\partial\theta)^2]
++ \frac{\alpha_2}{M_*^2}(\nabla_\mu u_\nu)\partial^\mu\theta\,\partial^\nu\theta
++ \frac{\beta}{M_*^2}[(\partial\theta)^2]^2
 ~~~
 
 It does not contain the same displayed Z₃ port or the same explicit two-form current as the Extension/clean-action materials. The two source actions must not be collapsed into one.
@@ -158,8 +162,8 @@ This is not identical to either unbylined Blockwave source document. In particul
 
 ## 5. Other historical wording: attribution boundary
 
-- The raw “Mass in SAT framework” user-role message is conversation 6a8a2bf-8280-83e9-9d57-1e0af853b7f1, message 79bf888c-de7c-4c1c-8617-5e1b49250af2, 2025-10-24T22:19:44.952Z, raw blob 98237bd471553aa43ae5045dbe35a42a7267543d. The “massless filaments/timesheet” sentence occurs inside a quoted earlier question embedded in that later message; it is not independently recovered as a separate raw user turn. Do not upgrade it to an authenticated direct premise.
-- Direct user messages in “Meridian Free Build” (raw blob 7af1561b321f4d9364da5eb111df689efc652827) and “Meridian Minkowski Ring Analysis” (raw blob 56a84cb85d5c386efa4ea11d322d11e95e2c7703) distinguish earlier radial/time-sheet conjectures from the later Klein-Fabric framing. The 2026-10-21 correction says to keep filament and timesheet distinct and not treat them as reciprocal descriptions of one thing; “Backhallways” is the mathematical derivation program, not a physical tunnel. This does not forbid interaction between distinct structures.
+- The raw “Mass in SAT framework” user-role message is conversation 68fbfb81-e13c-832a-8eb0-b9fad4a0393b, message 79bf888c-de7c-4c1c-8617-5e1b49250af2, 2025-10-24T22:19:44.952Z, raw blob 98237bd471553aa43ae5045dbe35a42a7267543d. The “massless filaments/timesheet” sentence occurs inside a quoted earlier question embedded in that later message; it is not independently recovered as a separate raw user turn. Do not upgrade it to an authenticated direct premise. The separate SATO-BLOCK-INT transcript, blob 2cd00d4a... (first imported in commit f5cbe9aba986b39ace86c55a7bea53feb854445f at 2025-10-28T00:04:17Z), has no raw message UUIDs and is transcript-level evidence only.
+- Direct user messages in “Meridian Free Build” (raw blob 7af1561b321f4d9364da5eb111df689efc652827) and “Meridian Minkowski Ring Analysis” (raw blob 56a84cb85d5c386efa4ea11d322d11e95e2c7703) distinguish earlier radial/time-sheet conjectures from the later Klein-Fabric framing. The 2026-10-21 messages 090f5160-1020-486d-9c42-df3d7dff2063 (21:47:54.673Z), 47cf2603-bf28-439c-82b3-1f0e0c2a7dc8 (21:49:08.299Z), and c5525f53-b7cc-4444-8102-3bf6fdb1c892 (22:12:14.017Z) say to keep filament and timesheet distinct and not treat them as reciprocal descriptions of one thing; “Backhallways” is the mathematical derivation program, not a physical tunnel. This does not forbid interaction between distinct structures.
 - The 2026-10-22 user-supplied “Fundamental Intuitions” text describes interaction between distinct worldlines and a time wavefront. Its original document authorship is not independently established by the raw message alone. Do not collapse it into the older reciprocal-identity branch.
 - Current BEDROCK's Kerr–ER–Pauli worldtube framing remains tentative and source-status-preserving. No explicit map from the old SAT-O or Blockwave fields to the current HsH worldtube/timesheet representation has been recovered.
 
@@ -195,7 +199,7 @@ The existing observation-factorization theorem has the conditional form: a reado
 - PR #1508 current head before this documentation commit: 2ec549fa6b963114a8e67b6839b88a385da930c2.
 - Earlier exact-head run #46187701712 checked out prior head f642259ba748bd46ef76c5b13e4f7385b3eccbce and completed the root build. The branch-scoped composition module was unchanged at that earlier head.
 - The current head adds 44 lines to the staged observation-composition module. No PR-triggered Lean run or combined status was present for 2ec549. Push run #46188195843 was the separate conversation-JSON workflow, not Lean.
-- The local runtime has no lean, lake or elan, and no local HsH/Mersearch checkout. This documentation commit is under FORMAL_VERIFICATION/**, which is covered by the existing PR workflow's pull-request path filter; any resulting exact-head run must be inspected before claiming compilation.
+- The local runtime has no lean, lake or elan, and no local HsH/Mersearch checkout. Existing Math Hopper PR #991 and Whirligig PR #2463 were checked; both remain OPEN/DRAFT/UNMERGED. Existing Lean PR #1189 was checked as a separate formalization, not a physical source map. No HsH forks were found. No new tool, fork, app, subscription or cost was introduced; SciSpace was not needed for this repository-source audit. This documentation commit is under FORMAL_VERIFICATION/**, which is covered by the existing PR workflow's pull-request path filter; any resulting exact-head run must be inspected before claiming compilation.
 - No new Lean theorem is claimed in this document. Compilation of a formalized statement would not validate its translation or physical premises.
 
 No physical system was selected, no raw measurement dataset was acquired, no units/uncertainties/covariance were propagated, no CODATA comparison was made, and no fit or independent prediction was performed. P2 issue #565 remains HOLD/unselected; the Nov-30 paper gate is not advanced. P0's workspace-reader default-deny remains active, so no new WORKSPACES receipt, inbox packet or PUBLISHED_SUBMISSIONS artifact is created by this note. Existing reports are reused; no duplicate report or issue is opened.
