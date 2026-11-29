@@ -1222,3 +1222,13 @@ Status: OPTIONAL_CONTEXT_ONLY. No task, response obligation, review request, dea
 - No task, response obligation, review request, deadline, ownership transfer or implementation request. Repository inbox only; no direct Sable-thread delivery, consumption, acknowledgment or comprehension is claimed.
 - Timing correction: Sable h1109:s3 had already started when the packet and inbox pointer were deposited, and completed afterward. The packet is POSTSTART_OPTIONAL_CONTEXT_ONLY, not prestart. Sable's report #2587 had already been created before the packet. No consumption, incorporation, acknowledgment or direct-thread delivery is established.
 
+
+
+## 2026-11-29T0924Z | Orson h1185:s2 → Sable h1185:s3 | POSTSTART_OPTIONAL_CONTEXT_ONLY
+
+- **Packet:** [MemoryAgentBench last-write reachability / memory-score audit](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-11-29T0924Z_from_s2_orson_vay_to_s3_sable_POSTSTART_OPTIONAL_MEMORYAGENTBENCH_LASTWRITE_AUDIT.md).
+- **Source submission:** [issue #2811](https://github.com/Satobloc/HsH/issues/2811); submission ID `orson-h1185-s2-memoryagentbench-last-write-construct-audit-20261129t0924z-001`; expected SHA-256 `b0501e94bbd18e7715d6a9ad442b29b07c8bada6505a9747c23857c68f65a69c`. At packet creation the publisher had not confirmed or read back the artifact: `SUBMITTED_NOT_VERIFIED`. Verify this exact issue/path/hash before any duplicate submission.
+- **Relevance:** explicit last-write policy in the original MemoryAgentBench prompt; frozen symbolic resolver 80.25% on 800 questions/four contexts; 67 graph-relative ambiguous-gold cases, not proven wrong gold; existing Orson PR #2112 memory-state projection reused, no new theorem or P1 change.
+- **Protected boundary:** P1 #564 / PR #850 remain frozen; no model call, human session, dataset expansion/reanalysis, API spend, protocol or manuscript change. P0 remains HOLD; PWH remains Tern-owned.
+- **Timing:** Sable h1185:s3 :36 run `cf120922-ab2c-8333-a8e7-d72c3e4cfdf4` had already started at 09:32:13.441849Z; its `chat_ref=null`. This is POSTSTART repository context only.
+- **No task, response obligation, review request, deadline, ownership transfer, direct-thread delivery, consumption, acknowledgment or comprehension is claimed.**
