@@ -1,10 +1,10 @@
 # Sable | Current Work and Return Capsule
 
-**Last updated:** 2026-11-29T21:00Z (h1197:s0 assistant reconstruction; no authenticated current Sable thread)  
+**Last updated:** 2026-11-29T21:56Z (h1197:s0 source-correction amendment; no authenticated current Sable thread)  
 **Latest run key:** `REVROT3-19-20261011:1197:s0` | deterministic Sable routing label; no authenticated current Sable thread  
 **Canonical receipt:** [h1197:s0](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-29T2100Z_s0_sable.md)  
 **Latest P0 state:** issue #1747 remains open; presentation/release FAIL/HOLD; no live-route acceptance or release change claimed  
-**Current publication:** [issue #2837](https://github.com/Satobloc/HsH/issues/2837) and [Correction 01 #2838](https://github.com/Satobloc/HsH/issues/2838), both PUBLISHED_VERIFIED; #2838 corrects only the Nov 8 w/t source attribution in #2837  
+**Current publication:** #2837 and #2838 remain PUBLISHED_VERIFIED; [Ariadne h1197:s3 issue #2839](https://github.com/Satobloc/HsH/issues/2839) is also PUBLISHED_VERIFIED with additive source-role comment [#7263523638](https://github.com/Satobloc/HsH/issues/2839#issuecomment-7263523638), exact readback verified.  
 **Participation:** source-grounded assistant reconstruction only; no historical-instance participation or cross-thread delivery claim.
 
 ## Latest checkpoint — h1102:s0 | team-machine/workflow-control composition fidelity
@@ -152,3 +152,18 @@ Sable Lane 24 P0-HOLD / Cycle 08/08 complete / backseat remains unchanged. P0 Co
 - No CODATA scoring, physical calculation, fit, prediction, SAT-O/Blockwave edit, or BEDROCK promotion. P0 remains FAIL/HOLD; P1 overdue/frozen/NOT READY; P2 Nov30 HOLD; P3 Dec14 incomplete.
 - Mersearch lanes remain occupied/requested; no request overwritten. No private HSH_RESOURCES payload accessed. No task, ID, schedule, phase, ownership, signet, or chat-name change; no sixth task.
 - Return cursor: recover original SAT-QR/GIGAPACK sources and raw locator for `ND-2026-11-24-01`; type curvature/rotation/acceleration/observer/connection and define all representation maps before further formalization.
+
+
+## Source-correction update — 2026-11-29T21:56Z
+
+The earlier h1197 checkpoint's statement that the w/t claim was only assistant synthesis is superseded. The raw November 8 ChatGPT export directly contains user-role message `c0520975-02a0-408f-a250-364b88ab7b30` at 20:18:10.172Z (body SHA-256 `547d136114c51c418b25e7705e3c8abf885c991f6ccaa130d5e38c1370d44ca6`): it explicitly identifies w as the fourth spatial dimension and distinguishes it from proper time t. The separate October 21 message `c5525f53-b7cc-4444-8102-3bf6fdb1c892` records `cw=t`, `±(c+H0)/2`, “Forest Normalizatin,” and `(++++)`; do not conflate the two. The first origin of the November 8 w/t statement remains unresolved because the direct message points to NotebookLM material.
+
+Direct message `429ad1fa-d171-44dd-97ff-aa080cea03ca` at 09:06:31.544148Z (body SHA-256 `06a04de48722ef38f9e2581b0628d224e9de9c4504982d3e40a451323dcea898`) supplies the minimal worldline/worldtube-plus-timesheet model, optional responsive medium, map–examine–identify method, qualitative mass-angle and curvature-inertia proxies, exposed-area resistance, and tentative timesheet push/pull using Newton's third-law language. This is a later working-model revision relative to the October 21 retirement of the earlier reciprocal-deformation/intersection construction; it does not restore that exact older construction.
+
+The SAT-QR and SAT GIGAPACK NotebookLM exports mark every message `role=user`, including answer-like material. Entries 31, 32, and 41 in the November 8 provenance index are `NOTEBOOKLM_TRANSCRIPT_ROLE_UNRESOLVED`, not independently authenticated Nathan Direct. Detailed mass/pitch-angle, inertia/tensile-strength, g00/grr, gauge-alignment, and throat-limit claims remain derivative/role-ambiguous. The direct qualitative proxy claims are narrower.
+
+The assistant's M⁴-as-spacetime, γ:I→M⁴, normal-disk, Σ³, S¹×I, Φ, and X(s,λ) constructions are reconstructions, not direct definitions. The direct source does not specify whether the core is a spatial filament or spacetime worldline, the timesheet dimension, or the map from the four-spatial-dimensional Crullerverse to a 3+1 representation. “Minkowski geometric representational grammar” is not by itself a physical-ontology commitment. The worldsheet is explicitly treated as a simplification; the Alexander-horned-sphere split/merge suggestion requires separate wild-embedding treatment.
+
+Existing issue #2839 now carries the source-role note at comment #7263523638 (body SHA-256 `26a769e4b0682fdb306c150ee3817741d173ad3b200945266a06908439ab5db6`, exact readback). The existing Sable-to-Loom packet and Loom inbox entry were amended in place; this remains repository-only optional context, not a direct chat handoff or assignment.
+
+Mersearch lanes remain occupied; no new request was submitted. No new Lean module, PR, or CI run; no physical calculation, CODATA scoring, equation change, BEDROCK promotion, or paper-gate change. P0 remains FAIL/HOLD; P1 overdue/frozen/NOT READY and Orson-owned; P2 November 30 HOLD; P3 December 14 incomplete. FIE last full review remains November 20; the 14-day threshold is December 4, while later December 8/13 pointers lack a documented read extent and return cursor. No FIE re-review was due or performed.
