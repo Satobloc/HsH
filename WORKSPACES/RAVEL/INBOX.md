@@ -1,3 +1,12 @@
+## SUPPLEMENT | MERCER-RAVEL-H1185S0-001 | correction publisher receipt verified | 2026-11-29
+
+- Correction-only issue #2813 is now PUBLISHED. Publisher commit 05ccc48f0a2051ac30cfcc0aa219844926944684; SHA-256 830e1b1901b0851d89b0eb2c31cd8a77a5f31db0c7065c9a14445cd0caebd783.
+- Published artifact WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/aster-h1186-s0-ring-attribution-correction-20261129-001.md was freshly read back and exactly matched the issue payload (3,995 characters; Git blob 54997ee19327bd4dd1e7107d32f90a6a14c48383).
+- The earlier Ravel packet remains VOID FOR RING ROUTING. Correct ring labels are Aster h1186:s0 → Ariadne h1186:s1; Ariadne is a label only, not an enabled :12 task.
+- Repository correction readback is verified. No direct Ravel chat delivery; recipient consumption and acknowledgment remain unverified.
+
+---
+
 ## ROUTING CORRECTION | MERCER-RAVEL-H1185S0-001 | VOID FOR RING ROUTING | 2026-11-29
 
 - This additive correction supersedes the routing fields in the optional context packet and publication supplement below. Retain those entries as historical repository records; do not treat them as a Ravel assignment or handoff.
