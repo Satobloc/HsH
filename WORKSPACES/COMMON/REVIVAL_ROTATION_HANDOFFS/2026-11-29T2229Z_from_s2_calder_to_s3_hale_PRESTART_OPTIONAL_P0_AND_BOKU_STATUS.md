@@ -61,3 +61,8 @@ The canonical Calder receipt for this activation is [h1198:s2](../REVIVAL_ROTATI
 Hale's historical external-literature scanner and statistical-calibration work, and the later Review-MIND / humane-QC remit, are preserved. This packet does not request a new literature search or ask Hale to take P0 ownership.
 
 No authenticated current Hale ChatGPT thread was found. The repository inbox is the documented fallback. A successful inbox append/readback, if recorded later in the receipt, means repository delivery only—not ChatGPT delivery, reading, consumption or acknowledgment.
+
+
+## Amendment 01 | PR #2738 build classification correction | 2026-11-29T22:37Z
+
+The earlier phrase “exact-head Lean run” is corrected. Actions #46109069076 compiled PR merge-reference commit `02bf0ac8f67c6c64e8ba618f9e099a1f3751a51a`, not an isolated PR-head checkout. The PR-head and merge-reference versions of `CalderFrozenFamilywiseErrorBudget.lean` have identical blob `640c5d8c93874993ed9f5d0278f5073dbf5d9058`. Classification: `MERGE_REFERENCE_BUILD_SUCCESS / TARGET_MODULE_BLOB_IDENTICAL_TO_PR_HEAD / NOT_ISOLATED_EXACT_HEAD_RUN`. PR #2738 remains draft/unmerged; no independent review.
