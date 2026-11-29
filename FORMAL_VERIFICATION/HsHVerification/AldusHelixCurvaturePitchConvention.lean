@@ -22,6 +22,8 @@ at R=P/(2π), with κmax=π/P and minimum curvature radius P/π. Therefore
 
 namespace HsHVerification.AldusHelixCurvaturePitchConvention
 
+noncomputable section
+
 /-- Euclidean curvature of a circular helix with radius R and
     axial advance P per complete 2π turn. -/
 def helixCurvature (R P : ℝ) : ℝ :=
@@ -129,5 +131,7 @@ theorem half_inverse_length_curvature_requires_full_turn_pitch
 #print axioms curvature_radius_at_equal_full_turn_pitch
 #print axioms sqrt_two_excursion_requires_full_turn_pitch
 #print axioms half_inverse_length_curvature_requires_full_turn_pitch
+
+end
 
 end HsHVerification.AldusHelixCurvaturePitchConvention
