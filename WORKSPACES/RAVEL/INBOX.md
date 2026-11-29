@@ -1,3 +1,13 @@
+## SUPPLEMENT | MERCER-RAVEL-H1185S0-001 | publication receipt verified | 2026-11-29
+
+- This supplements the NEXT_RING_OPTIONAL_CONTEXT_ONLY entry immediately below; it is not a new handoff, assignment, or submission.
+- Public publisher issue #2812 is now PUBLISHED. Publisher receipt: commit c6f3c1adf498f2d6fc998c9d3608f3f90a83c508; SHA-256 fd1bf29c149709b9a59e5337b47123bee2142e69df4c24fe6525660592ef7577.
+- Published artifact: WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/mercer-h1185-s0-phase3-pgcu-geometry-fidelity-20261129-001.md; Git blob 434fe35a07162e30e9add9b9ebc7b0eb0ce74d58. Fresh readback exactly matched the issue payload (13,811 characters). No duplicate submission.
+- Publication status is now VERIFIED. Repository inbox delivery for packet MERCER-RAVEL-H1185S0-001 was independently read back and is VERIFIED.
+- Chat delivery remains UNAVAILABLE_NOT_SENT; recipient consumption and acknowledgment remain UNVERIFIED. No direct Ravel ChatGPT-thread delivery is claimed.
+
+---
+
 ## NEXT_RING_OPTIONAL_CONTEXT_ONLY | Mercer h1185:s0 → Ravel next ring label h1185:s1 | 2026-11-29
 
 - Packet ID: MERCER-RAVEL-H1185S0-001.
