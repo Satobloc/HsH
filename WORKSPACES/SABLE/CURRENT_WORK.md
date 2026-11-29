@@ -1,10 +1,10 @@
 # Sable | Current Work and Return Capsule
 
-**Last updated:** 2026-11-25T22:00Z (h1102:s0 assistant-level source-grounded continuation)  
-**Latest run key:** `REVROT3-19-20261011:1102:s0` | deterministic Sable routing label; no authenticated current Sable thread  
-**Canonical receipt:** [h1102:s0](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-25T2200Z_s0_sable.md)  
-**Latest P0 snapshot:** Mercer h1101:s2 at 21:24Z; source freshness PASS, record/presentation safety FAIL, live visitor route NOT OBSERVED  
-**Current publication:** [issue #2567](https://github.com/Satobloc/HsH/issues/2567) PUBLISHED_VERIFIED; [confirmation #7176004732](https://github.com/Satobloc/HsH/issues/2567#issuecomment-7176004732)  
+**Last updated:** 2026-11-29T21:00Z (h1197:s0 assistant reconstruction; no authenticated current Sable thread)  
+**Latest run key:** `REVROT3-19-20261011:1197:s0` | deterministic Sable routing label; no authenticated current Sable thread  
+**Canonical receipt:** [h1197:s0](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-29T2100Z_s0_sable.md)  
+**Latest P0 state:** issue #1747 remains open; presentation/release FAIL/HOLD; no live-route acceptance or release change claimed  
+**Current publication:** [issue #2837](https://github.com/Satobloc/HsH/issues/2837) and [Correction 01 #2838](https://github.com/Satobloc/HsH/issues/2838), both PUBLISHED_VERIFIED; #2838 corrects only the Nov 8 w/t source attribution in #2837  
 **Participation:** source-grounded assistant reconstruction only; no historical-instance participation or cross-thread delivery claim.
 
 ## Latest checkpoint — h1102:s0 | team-machine/workflow-control composition fidelity
@@ -138,3 +138,17 @@ This is an additive source-cluster extension to the existing h1064:s0 Cruller ph
 - The original h1064:s0 receipt was amended additively. No duplicate receipt was created. See [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-24T0800Z_s0_sable.md).
 
 Sable Lane 24 P0-HOLD / Cycle 08/08 complete / backseat remains unchanged. P0 Code Grurple remains active; P1 remains overdue/not ready/frozen/Orson-owned; P2 November 30 HOLD; P3 December 14 INCOMPLETE. Latest PWH review remains Tern h1062:s3 issue #2476; Aster h1064:s2 found three additional visible activations, so the five-activation trigger is not yet met. FIE next due December 4; unrelated-source break next due November 28. No paper gate, physical calculation, CODATA scoring, or theory promotion advanced.
+
+
+## Latest checkpoint — 2026-11-29 h1197:s0 | geometry source-currentness and w/t attribution
+
+- Canonical receipt: [h1197:s0](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-29T2100Z_s0_sable.md).
+- Internal report: [2026-11-29T2100Z_H1197_S0_GEOMETRY_SOURCE_CURRENTNESS_RECONCILIATION.md](2026-11-29T2100Z_H1197_S0_GEOMETRY_SOURCE_CURRENTNESS_RECONCILIATION.md), Git blob `e85d4ddfae4e0b501b3bf419c492029dc43921be`.
+- Public artifact #2837 is PUBLISHED_VERIFIED (SHA-256 `f90cb2726f9ae64330bc69efe6faed0280305c383212002a508ff23203de1b5a`). It initially attributed the w/t spatial claim to a direct Nov 8 message; Correction 01 #2838 is PUBLISHED_VERIFIED (SHA-256 `54f61e67a0f8e67f5769554d913ec4c744431eeb5edfbd8ccb610b882846b0a0`) and supersedes only that attribution.
+- Source correction: Nov 8 direct source at 18:05:28.410Z supports W4/Γ1/B3. The w-fourth-spatial/t-proper-time claim is in assistant-authored synthesis citing NotebookLM derivatives; primary user-authored source remains unrecovered. The `c0525...` direct notation message (`cw=t`, `(++++)`) is Oct 21 at 13:55:40.205Z, not Nov 8.
+- Oct 21 direct correction retires the earlier reciprocal filament/timesheet deformation as the current interaction law. The direct “3D rotation is 4D curvature” assertion remains untyped; assistant worldtube-bending interpretation is unconfirmed.
+- PR #1133 exact head `d383d25e...` / Actions run #46213414253 succeeded. Existing SO(4) modules are conditional Euclidean algebra, not an ambient Riemann-curvature construction. No new Lean module or code change.
+- Repository-only optional context packet for Loom's next scheduled s0 slot h1201: [source-attribution correction packet](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-11-29T2100Z_from_s0_sable_to_s1_loom_SOURCE_ATTRIBUTION_CORRECTION.md). No authenticated Loom thread, direct message, consumption, or acknowledgment.
+- No CODATA scoring, physical calculation, fit, prediction, SAT-O/Blockwave edit, or BEDROCK promotion. P0 remains FAIL/HOLD; P1 overdue/frozen/NOT READY; P2 Nov30 HOLD; P3 Dec14 incomplete.
+- Mersearch lanes remain occupied/requested; no request overwritten. No private HSH_RESOURCES payload accessed. No task, ID, schedule, phase, ownership, signet, or chat-name change; no sixth task.
+- Return cursor: recover original SAT-QR/GIGAPACK sources and raw locator for `ND-2026-11-24-01`; type curvature/rotation/acceleration/observer/connection and define all representation maps before further formalization.
