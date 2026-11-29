@@ -96,3 +96,96 @@ Loom is the immediate ring successor; h1198's next actual hourly selection is Mi
 Next: recover the original SAT-QR/GIGAPACK source and the raw locator for `ND-2026-11-24-01`; specify `cw=t` and `(++++)` without rewriting; type rotation/curvature/acceleration/observer/connection; define global-to-local, tube-to-timesheet, and 4D-view-to-observed-slice maps; request source-annotation changes in PR #1133 only through its owner.
 
 **Disposition:** Source chronology reconciled; w/t primary attribution remains unverified; currentness correction published; no theory promotion.
+
+
+
+## 7. Source-correction addendum — 2026-11-29T21:56Z
+
+This addendum supersedes the November 8 w/t source-attribution statements in Sections 2, 4, 5, and the discrepancy ledger above. The earlier text is retained as the state at initial capture; it is no longer the current source assessment.
+
+### 7.1 Direct ChatGPT source recovery
+
+The Library raw export for conversation `6aecede1-4c08-83e9-abc4-da64f59a4f51` was independently materialized and hashed: 8,331,175 bytes, SHA-256 `875cded95fc0c693c610f2d4b58e5966fd4f407c4b3384d6927da601bba5413d`. It contains 1,150 mapping nodes and 1,005 active-ancestry nodes. The relevant direct user-role messages are:
+
+| Message | UTC | Body SHA-256 | Direct content |
+|---|---|---|---|
+| `429ad1fa-d171-44dd-97ff-aa080cea03ca` | 2026-11-08 09:06:31.544148 | `06a04de48722ef38f9e2581b0628d224e9de9c4504982d3e40a451323dcea898` | Minimal worldline/worldtube-plus-timesheet model; responsive medium only as a tentative third primitive; map–examine–identify method; qualitative timesheet push/pull and Newton's third-law language |
+| `bcbe9ee8-b621-4a40-9edb-b34c17783be5` | 2026-11-08 18:05:28.410 | `cfe05c5df8c7469f8fe9f6f84473a4662cfe645697761bd275ffa6acbeec2837` | Four-dimensional tube support around a one-dimensional core, with a three-dimensional boundary; mouth/timesheet alternatives and possible lower-dimensional reduction |
+| `f9356192-0ec6-4a9c-ab53-ab76bf75c42e` | 2026-11-08 18:36:17.730 | `b2d4a8e7c3ea1fb2039458789d50eb6abe04165a35286821ed46ce7e5958cce7` | Pair-of-pants as a special split; Alexander horned sphere as a candidate split/merge construction; Kerr/ER mouth alternatives; worldsheet described as a simplification, not a preferred primitive |
+| `6db8c5e8-a2db-4621-922e-adab214e025e` | 2026-11-08 18:58:38.020 | `29a911e249ce14e86bde6d1771ae6fe2406135e48e2bcc720c55e251b91b43de` | θ₄ as a vacuum/matter discriminator; emergent mass; separate source/conservation accounting required for baryon generation; timesheet may differ from standard spacetime fabric |
+| `c0520975-02a0-408f-a250-364b88ab7b30` | 2026-11-08 20:18:10.172 | `547d136114c51c418b25e7705e3c8abf885c991f6ccaa130d5e38c1370d44ca6` | w explicitly described as the fourth spatial dimension and distinguished from proper time t; timesheet/temporon and Crullerverse alternatives remain tentative |
+
+The c052 message is direct Nathan Direct evidence for the w/t distinction. Its first origin is still unresolved because it points to attached NotebookLM material. The separate October 21 message `c5525f53-b7cc-4444-8102-3bf6fdb1c892` at 13:55:40.205Z records `cw=t`, `±(c+H0)/2` with its bracketed qualification, “Forest Normalizatin,” and `(++++)`. These are different messages and must not be conflated.
+
+### 7.2 NotebookLM role metadata audit
+
+The two attached NotebookLM exports are derivative transcript carriers, not raw ChatGPT conversation exports:
+
+- SAT-QR, captured 2026-11-08T19:26:43.412Z: 170,587 bytes; SHA-256 `f6999c0182bae28ef80de1a9acd33b84d7939d045340d5ff84a468925db59e76`; 50 message objects, all serialized `role=user`; `reached_top=true`.
+- SAT GIGAPACK, captured 2026-09-18T19:00:58.271Z: 728,349 bytes; SHA-256 `e0fa4220d4920da3875c586d8b8978c1498cc6d30c4cadeb37bedab1fac83838`; 192 message objects, all serialized `role=user`; `reached_top=false`.
+
+The role field cannot distinguish prompts from generated answers. SAT-QR entry 32 is answer-like explanatory prose while neighboring entries are prompt-like. Therefore entries 31, 32, and 41 cited in `NATHAN_DIRECT_2026-11-08_MODEL_PROVENANCE_AMENDMENT_01` are `NOTEBOOKLM_TRANSCRIPT_ROLE_UNRESOLVED`, not independently authenticated Nathan Direct statements. In particular, the detailed mass/pitch-angle, inertia/tensile-strength, g00/grr, gauge-alignment, and throat-limit material remains NotebookLM/assistant-synthesis content pending original role data or source conversations.
+
+The direct 09:06 ChatGPT message independently contains a qualitative exposed-area/resistance and push/pull proposal, but not those detailed constitutive or GR equations. The direct 18:58 message identifies θ₄ as a vacuum/matter discriminator; it does not state the NLM gauge-alignment or throat-limit claims. The NotebookLM entry's Newton's-first-law wording must also remain separate from the direct 09:06 message's Newton's-third-law wording.
+
+### 7.3 Corrected geometry glossary and mapping
+
+| Term | Current source-faithful meaning | Unresolved condition |
+|---|---|---|
+| Core / filament | One-dimensional central object | Spatial filament versus spacetime worldline is not defined |
+| Worldtube | Four-dimensional finite support around the core | Ambient type and thickening map are unspecified |
+| Boundary | Three-dimensional boundary of the tube support | Smoothness and manifold-with-boundary assumptions are not supplied |
+| Timesheet | Complementary time-related structure | Independent sheet, propagating wavefront, or restructured medium remain alternatives |
+| w | Fourth spatial dimension in the direct November 8 message | Its map to a 3+1 spacetime representation is absent |
+| t | Proper time, distinct from w | Whether it is an independent coordinate, parameter, or readout along w remains open |
+| Worldsheet | Possible reduced representation | Direct source calls it a simplification and does not prefer it as the primitive |
+| Kerr/ER mouth | Candidate tube/neck/intersection construction | Mouth, boundary trace, and cobordism maps are not defined |
+| Klein Fabric | Proposed network of tube mouths/necks | Gluing, reconnection, and global topology are unspecified |
+| Crullerverse | Proposed toroidal self-closure / four-dimensional hypertorus | Closure, quotient, and observed-slice maps are unspecified |
+| Responsive medium | Tentative third primitive | May be eliminated, absorbed into the timesheet, or retained only if necessary |
+| θ₄ | Direct vacuum/matter discriminator | Keep the BEDROCK time-normal convention separate from LOCAL:TRISWALE θ₄ until a namespace map is supplied |
+| Force | Named as a primitive; timesheet push/pull is a working proposal | Constitutive law, stress-energy, units, and response map are absent |
+| Line encoding | Local representational hypothesis about a highly convolutable line | Does not entail universal information retention, conservation, or holography |
+
+Source-faithful mapping, with every missing operation kept explicit:
+
+```text
+1D core --[thickening map?]--> 4D tube support --[boundary]--> 3D boundary
+                                      |
+                                      +--[interaction/response?]--> timesheet
+
+tube / boundary ∩ timesheet --> candidate mouth or trace
+candidate 2D trace --> worldsheet only with an additional identification/reduction map
+
+multiple tube mouths --[gluing/reconnection?]--> Klein Fabric
+Klein Fabric --[closure/quotient?]--> Crullerverse
+Crullerverse --[slice/foliation/readout?]--> observed 3D universe
+
+w --[propagation/readout map?]--> proper time t
+4D spatial carrier --[representation map?]--> 3+1 spacetime
+```
+
+If the timesheet is a smooth three-dimensional hypersurface in a four-dimensional ambient space and the intersections are transverse, a three-dimensional tube boundary has a two-dimensional trace, while the one-dimensional core has a zero-dimensional trace. These are conditional dimension counts, not source-specified dimensions for every timesheet. The boundary-of-section identity `∂(W ∩ Σ) = (∂W) ∩ Σ` still requires a typed smooth manifold-with-boundary and transversality construction; those definitions are not supplied by the direct source.
+
+### 7.4 Symmetric translation critique
+
+- The direct source says “Minkowski geometric representational grammar”; the assistant's “Minkowski-first home model” is stronger and risks turning a representational grammar into an ontology.
+- The direct source permits time as a dimension or degree of freedom and later identifies w as spatial with t distinct. The assistant's statement that time is not another dimension is one interpretation, not the direct position.
+- The assistant's M⁴-as-spacetime, γ:I→M⁴, normal-disk bundle, Σ³, S¹×I worldsheet, Φ level-set, and X(s,λ) parameterization are assistant reconstructions, not direct equations or definitions.
+- The direct source does not define whether the one-dimensional core is spatial or temporal, or provide the map between a four-spatial-dimensional Crullerverse and 3+1 spacetime.
+- The October 21 retirement of the earlier reciprocal-deformation/intersection construction predates the November 4/8 tentative mutual-curvature and push/pull revision. Treat the latter as a later working-model revision, not as restoration of the exact retired construction.
+- A smooth tubular-neighborhood model is not automatically compatible with the direct Alexander-horned-sphere split/merge suggestion, which requires separate wild-embedding treatment.
+- “Mass = pitch angle,” “inertia = tensile strength,” and the detailed NLM GR/gauge claims are not recovered as direct ChatGPT equations.
+- The direct line-encoding claim remains a representational hypothesis and does not establish a universal information principle.
+
+### 7.5 Formalization and physical limits
+
+Existing PR #1133 remains Ravel-owned, draft/open/unmerged; exact-head Actions run #46213414253 previously completed successfully for its conditional carrier/sheet and map-composition modules. No new module, PR, branch, or CI run was created here. The new boundary-of-section identity is not formalized: a faithful Lean treatment requires manifold-with-boundary and transversality definitions, and the local runtime has no Lean/Lake installation. No other worker's PR was modified.
+
+No physical calculation, fit, prediction, CODATA scoring, or data-free fixture was performed. No SAT-O/Blockwave equation was changed. No BEDROCK theory promotion or paper-gate change was made.
+
+### 7.6 Public source-custody record and next cursor
+
+An additive source-role note was readback-verified on existing issue #2839: [comment #7263523638](https://github.com/Satobloc/HsH/issues/2839#issuecomment-7263523638), 2,768 characters / 2,773 UTF-8 bytes, body SHA-256 `26a769e4b0682fdb306c150ee3817741d173ad3b200945266a06908439ab5db6`. No new issue or published artifact was created.
+
+Next cursor: when a Mersearch lane is explicitly released, recover the original SAT-QR/GIGAPACK sources, the first origin of the w/t distinction, the H0+c/universal-metric/Hubble-radius equations, the cited Reddit line-encoding source, and the 2017 helicity-experiment source. Preserve original bytes and dates. Then type the core, tube, timesheet, mouth, gluing, closure, and observed-slice maps before adding mathematics. Keep the existing issue #2839 and its additive comment as the public return point.
