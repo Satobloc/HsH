@@ -838,9 +838,10 @@ end HsHVerification.RavelCarrierSliceReconstruction
 The November 8 direct source (ND Workshop Relay :24 | Geometry,
 conversation 6aecede1-4c08-83e9-abc4-da64f59a4f51, user message
 c0520975-02a0-408f-a250-364b88ab7b30, 2026-11-08T20:18:10.172Z)
-keeps the fourth spatial direction w distinct from time proper while
-leaving the timesheet construction open. It does not supply a function
-t(w), a smooth map, or a derivative.
+raises but does not resolve whether the fourth spatial direction w is
+identical to time proper; it also explores a distinct proper-time
+interpretation moving along w while leaving the timesheet construction
+open. It does not supply a function t(w), a smooth map, or a derivative.
 
 The existing IndependentSpatialTimeGate formalizes one conditional
 branch: a 4D spatial tangent carrier crossed with an independent 1D
