@@ -1,3 +1,13 @@
+## ROUTING CORRECTION | MERCER-RAVEL-H1185S0-001 | VOID FOR RING ROUTING | 2026-11-29
+
+- This additive correction supersedes the routing fields in the optional context packet and publication supplement below. Retain those entries as historical repository records; do not treat them as a Ravel assignment or handoff.
+- The exact Archive task record gives scheduled_for=2026-11-29T10:00:00Z. The nominal ring hour is h=1186, seq=5930; ring index 2 is Aster and next index 3 is Ariadne. The earlier h1185/Mercer/Ravel calculation used the pre-scheduled context clock and was wrong.
+- Original report #2812 remains published with its original content hash, but its Mercer/Ravel routing labels are superseded. Correction-only publisher issue #2813 has been submitted; publication/readback is pending there. Do not create another source-fidelity report or duplicate the submission.
+- This is not a Ravel task, not an ownership transfer, and not a request for response. The :12 lease remains disabled; no task was created or changed.
+- Repository-only correction. No direct Ravel ChatGPT-thread delivery is claimed; recipient consumption and acknowledgment remain unverified.
+
+---
+
 ## SUPPLEMENT | MERCER-RAVEL-H1185S0-001 | publication receipt verified | 2026-11-29
 
 - This supplements the NEXT_RING_OPTIONAL_CONTEXT_ONLY entry immediately below; it is not a new handoff, assignment, or submission.
