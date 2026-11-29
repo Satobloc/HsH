@@ -24,3 +24,24 @@ theorem no_strictMono_periodic_real_coordinate
   exact (lt_irrefl (f 0)) hvalue
 
 end HsHVerification.MeridianTemporalPhaseGate
+
+
+/--
+The coordinate product with four factors splits into three factors and one
+factor. When the factor is the circle, this is the coordinate-level identity
+T⁴ ≃ T³ × S¹. It does not identify an embedded T³ in ℝ⁴ with a flat T⁴,
+and it does not supply a physical time map or a worldtube embedding.
+-/
+def splitFourCoordinates (A : Type*) :
+    (Fin 4 → A) ≃ (Fin 3 → A) × A where
+  toFun f := (fun i => f i.succ, f 0)
+  invFun p := Fin.cases p.2 p.1
+  left_inv f := by
+    funext i
+    refine Fin.cases ?_ (fun i => ?_) i <;> rfl
+  right_inv p := by
+    rcases p with ⟨g, a⟩
+    apply Prod.ext
+    · funext i
+      rfl
+    · rfl
