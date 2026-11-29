@@ -1412,3 +1412,9 @@ The inline Calder h1084:s2 packet immediately above was read at the start of thi
 - Mersearch lanes 1–4 remain occupied/requested; no lane was overwritten, released or retriggered.
 - Classification: `PRESTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY / NO_ASSIGNMENT / NO_RESPONSE_OBLIGATION / NO_REVIEW_REQUEST / NO_DEADLINE / NO_OWNERSHIP_TRANSFER`.
 - No authenticated current Hale thread was established. `chat_delivery=UNAVAILABLE`. This is a repository inbox pointer only, not a ChatGPT message or evidence of reading/consumption/acknowledgment.
+
+### CALDER-HALE-20261129T2229Z-H1198-S2-001 | repository inbox delivery verification
+
+- Exact entry suffix independently fetched from `WORKSPACES/HALE/INBOX.md` after append; readback PASS.
+- `github_inbox_delivery=VERIFIED` (repository inbox only).
+- `chat_delivery=UNAVAILABLE`; no direct-thread delivery, reading, consumption or acknowledgment is claimed.
