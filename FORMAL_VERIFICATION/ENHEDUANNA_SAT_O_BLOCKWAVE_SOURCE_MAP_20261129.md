@@ -196,6 +196,23 @@ The existing observation-factorization theorem has the conditional form: a reado
 
 ## 8. Lean and empirical status
 
+### Existing formalization reuse
+
+- Existing PR #1189, current head f00322aa8e99ef599166f9fe2bde80f61e36ac21, contains NadirReadoutMetricSignature.lean, blob 4dc15f65eb4e9fbb46c0286b33dbde8de7411333. It formalizes a conditional rank-one sign-flip readout metric and a no-real-congruence-to-Euclidean result. Exact-head run #46071512385 succeeded on that PR head with Lean 4.34.0; the build completed 8,931 jobs.
+- In that run, readoutMetric_eq_rankOneFlip, det_readoutMetric and no_real_congruence_to_euclidean printed no axioms. readoutMetric_inertia depends on propext, Classical.choice and Quot.sound. The module has no sorry/admit tokens.
+- This is a conditional mathematical result about a specified readout matrix. It does not prove that SAT.O2 constructs that matrix, that a physical u field exists, or that an O1/O2/Blockwave map to current HsH has been supplied. Reuse it; do not duplicate its theorem.
+
+### Current PR #1508 head
+
+- This source note is present on PR #1508 at head 3cd9da89e818661baa074630241bda66b9ae3c93; the source-note blob is recorded in the GitHub file record.
+- No workflow run or combined status was returned for this exact head. The branch's lean-verification workflow contains a pull_request path filter for FORMAL_VERIFICATION/**, but no exact-head Lean run was observed after the documentation commits. The PR remains DRAFT; it was not marked ready merely to force a run. No manual-dispatch action is available in the connected GitHub interface.
+- Earlier exact-head run #46187701712 checked out prior head f642259ba748bd46ef76c5b13e4f7385b3eccbce and completed the root build. The branch-scoped composition module was unchanged at that earlier head.
+- The current PR #1508 head includes 44 lines added to the staged observation-composition module after that prior build. Those additions remain unverified. Push run #46188195843 was the separate conversation-JSON workflow, not Lean.
+
+### Tooling preflight
+
+Existing Math Hopper PR #991 and Whirligig PR #2463 were checked; both remain OPEN/DRAFT/UNMERGED. Existing Lean PR #1189 was checked as a separate formalization. No HsH forks were found. No new tool, fork, app, subscription or cost was introduced; SciSpace was not needed for this repository-source audit.
+
 - PR #1508 current head before this documentation commit: 2ec549fa6b963114a8e67b6839b88a385da930c2.
 - Earlier exact-head run #46187701712 checked out prior head f642259ba748bd46ef76c5b13e4f7385b3eccbce and completed the root build. The branch-scoped composition module was unchanged at that earlier head.
 - The current head adds 44 lines to the staged observation-composition module. No PR-triggered Lean run or combined status was present for 2ec549. Push run #46188195843 was the separate conversation-JSON workflow, not Lean.
