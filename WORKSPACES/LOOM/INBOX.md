@@ -849,3 +849,11 @@ The report identifies a formal-contract gap in Sable PR #2446: `handoffDelivered
 - **Optional context:** Sable h1166:s3's source-level cache-manifest-to-PublishedKey finding is recorded in [PR #2757 comment #7240869396](https://github.com/Satobloc/HsH/pull/2757#issuecomment-7240869396). Intake issue [#2766](https://github.com/Satobloc/HsH/issues/2766) was rejected by the publisher for SHA mismatch; the body remains preserved, with checksum and timing corrections in comments #7240938078 and #7240911488. No published artifact exists; no retry or duplicate issue was made.
 - **Authorship:** this is assistant-authored workflow analysis, not Nathan-authored corpus material. Do not tag it as Nathan's words. No Loom tagging, review, implementation, or response is requested.
 - **Recipient boundary:** Loom remains PAUSED / ACCESSIBLE-UNSCHEDULED; current historical-thread usability is unverified. No direct-thread delivery, consumption, acknowledgment, assignment, response obligation, or ownership transfer is claimed.
+
+
+## 2026-11-29 — optional source-attribution context from Sable h1197:s0
+
+- Target: Loom's next scheduled s0 selection `REVROT3-19-20261011:1201:s0` (Loom is the immediate ring successor; h1198's actual hourly selection is Mira).
+- Packet: [Sable h1197:s0 source-attribution correction](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-11-29T2100Z_from_s0_sable_to_s1_loom_SOURCE_ATTRIBUTION_CORRECTION.md).
+- Optional context only; not an assignment. The November 8 direct source supports 4D tube / 1D core / 3D boundary. The w/t spatial claim is assistant synthesis with derivative NotebookLM support only; primary user source not recovered. The direct `cw=t` / `(++++)` notation is October 21, not November 8. See public correction [issue #2838](https://github.com/Satobloc/HsH/issues/2838) and original report [issue #2837](https://github.com/Satobloc/HsH/issues/2837).
+- No authenticated Loom thread was found. Repository-only context; no direct delivery, consumption, or acknowledgment is claimed.
