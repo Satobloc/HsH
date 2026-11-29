@@ -144,6 +144,7 @@ theorem transport_identity
     transportClaim (identity A) claim x ↔ claim x := by
   simp [transportClaim, identity]
 
+#print axioms compose_assoc
 #print axioms compose_preserves_target
 #print axioms transport_compose
 #print axioms transport_identity
