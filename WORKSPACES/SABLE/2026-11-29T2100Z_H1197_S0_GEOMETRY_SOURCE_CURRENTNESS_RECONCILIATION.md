@@ -189,3 +189,12 @@ No physical calculation, fit, prediction, CODATA scoring, or data-free fixture w
 An additive source-role note was readback-verified on existing issue #2839: [comment #7263523638](https://github.com/Satobloc/HsH/issues/2839#issuecomment-7263523638), 2,768 characters / 2,773 UTF-8 bytes, body SHA-256 `26a769e4b0682fdb306c150ee3817741d173ad3b200945266a06908439ab5db6`. No new issue or published artifact was created.
 
 Next cursor: when a Mersearch lane is explicitly released, recover the original SAT-QR/GIGAPACK sources, the first origin of the w/t distinction, the H0+c/universal-metric/Hubble-radius equations, the cited Reddit line-encoding source, and the 2017 helicity-experiment source. Preserve original bytes and dates. Then type the core, tube, timesheet, mouth, gluing, closure, and observed-slice maps before adding mathematics. Keep the existing issue #2839 and its additive comment as the public return point.
+
+
+### 7.7 Direct proxy claims versus stronger translations
+
+The direct 09:06 message also says that the angle between timesheet and worldline is a direct proxy for mass, worldline curvature is a direct proxy for inertia, and friction/resistance is roughly proportional to the worldline surface area exposed to timesheet push. It invokes Newton's third law for an equal-and-opposite response and suggests the timesheet might deform. These are qualitative model claims: the source supplies no metric, parameterization, units, constitutive relation, stress-energy expression, or complete response law.
+
+The stronger expression “worldtube curvature proportional to acceleration” is an assistant-organized formulation, not a verbatim direct equation. Keep it separate from the direct qualitative “worldline curvature as an inertia proxy” statement. The NLM “mass = pitch angle” and “inertia = tensile strength” claims remain role-unresolved and are not substitutes for the direct wording.
+
+The direct 09:06 message names QCD/worldtube braiding and GR/timesheet push as candidate canonical cases while describing electromagnetism as the difficult case. These are research hypotheses, not completed derivations. The direct 18:58 message names θ₄ as the canonical vacuum/matter discriminator; its mapping to the qualitative mass proxy and to LOCAL:TRISWALE θ₄ still needs an explicit namespace and projection map.
