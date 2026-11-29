@@ -73,6 +73,30 @@ theorem compose_preserves_target
       ((compose first second compatible).apply x) := by
   exact (compose first second compatible).preserves x hx
 
+/-- Associating a three-edge branch path does not change its composite map.
+    Both intermediate-domain compatibility witnesses remain explicit.
+    This is a type-level composition law only; it does not assert that any
+    physical branch path exists or that two distinct branches are equivalent. -/
+theorem compose_assoc
+    {Branch : Type u} {Carrier : Branch → Type v}
+    {A B C D : Branch}
+    (first : BranchMap Carrier A B)
+    (second : BranchMap Carrier B C)
+    (third : BranchMap Carrier C D)
+    (compatible12 : ∀ x, first.admissible x → second.admissible (first.apply x))
+    (compatible23 : ∀ y, second.admissible y → third.admissible (second.apply y)) :
+    compose (compose first second compatible12) third
+      (fun x hx => compatible23 (first.apply x) (compatible12 x hx))
+    =
+    compose first (compose second third compatible23) compatible12 := by
+  cases first with
+  | mk f₁ a₁ t₁ p₁ =>
+    cases second with
+    | mk f₂ a₂ t₂ p₂ =>
+      cases third with
+      | mk f₃ a₃ t₃ p₃ =>
+        rfl
+
 /-- Transporting a target-branch claim requires an explicit map witness. -/
 def transportClaim
     {Branch : Type u} {Carrier : Branch → Type v}
