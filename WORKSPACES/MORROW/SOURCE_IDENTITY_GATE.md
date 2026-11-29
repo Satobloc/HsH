@@ -1073,3 +1073,57 @@ The current `SAT_CONVOS_18` tree contains the exact path as blob `ee394b446b2e36
 `CURRENT_MAIN_MEMBERSHIP_VERIFIED / SAME_RAW_BLOB / EXACT_UNDERSCORE_PATH / PATH_READER_EMPTY_BODY / ZWJ_VARIANT_NOT_FOUND / BLOB_BY_SHA_READABLE / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED`.
 
 No source content, raw conversation, Nathan Direct statement, equation, theory status, BEDROCK entry, worker checkpoint, task graph, PWH queue, or scheduler state was changed. No theory integration, equation correction, Lean theory proof, physical calculation, prediction, fit, CODATA comparison, paper work, or BEDROCK promotion occurred.
+
+
+## Layer 24 — Superset scanner artifact readback and current-source rebind (Morrow h1180:s3; 2026-11-29)
+
+**Scope:** source-custody and duplicate-candidate lineage only. This layer supersedes Layer 16's `RUN_ARTIFACT_UNVERIFIED` state for the historical scanner run and refines the preferred-superset relationship for the three Morrow candidates. It does not authorize file quarantine, deletion, theory work, or a current full-corpus scan.
+
+### Historical run and artifact
+
+- Workflow: `.github/workflows/superset-conversation-duplicate-scan.yml`, blob `9bc8211e6281614c843debc499f29ced2f6dc6ec`.
+- Run: [Actions #34776110687](https://github.com/Satobloc/HsH/actions/runs/34776110687), event `push`, head `88b947ac804bb716e91d36c6c1b89cdf061debe0`, created 2026-09-13T18:55:29Z, completed SUCCESS at 18:56:10Z.
+- Job `103774400596`: SUCCESS. Checkout, Python setup, scan, report display, and artifact upload steps all completed successfully.
+- Scanner source at run head: `WORKSPACES/COMMON/scripts/find_superset_conversation_duplicates.py`, blob `343da1678c94d36fc98bd33ede5676211cd53c7c`. The exact workflow and scanner blobs are unchanged at current main. The later test file `tests/test_superset_conversation_duplicates.py` is absent at the run head and present on current main as blob `20afa9df88400c6da8e5847bd1b70cd978aea5c8`; the workflow has no test step. This run therefore verifies execution of the scanner, not execution of the later regression tests.
+- Uploaded artifact: `superset-conversation-duplicate-scan`, artifact ID `10324115535`, 5,713 bytes, GitHub digest `sha256:66c0bed61c3307d4fcc76656fcc247c21a476c55f3853c1d1e3d89cba1b78059`, created 2026-09-13T18:56:08Z, not expired at readback (expiry 2026-12-12T18:55:29Z).
+- Artifact ZIP was downloaded and independently rehashed: 5,713 bytes; SHA-256 exactly `66c0bed61c3307d4fcc76656fcc247c21a476c55f3853c1d1e3d89cba1b78059`.
+- Contents: `superset_duplicate_candidates.json` (32,648 bytes; SHA-256 `e14f94a88d8bf5eab937c1e4956792bcfe9a09255b8a4ea4adc65ddbd4dce48f`) and `superset_duplicate_report.md` (18,966 bytes; SHA-256 `9277d1cd82cb7fd80c0811b83470bb11cf4e67d254d61a6471e6262d87dd31b6`).
+- Parsed report counts: 386 raw files scanned, 386 parsed conversations, 35 strict-prefix candidates, 0 parse errors. No files were moved or deleted. The workflow uploads its generated outputs as an Actions artifact; it does not commit them. Therefore `COMMITTED_OUTPUT_NOT_ESTABLISHED` remains correct.
+
+### Morrow candidate rebind against current main
+
+Pinned current HsH main before this append: commit `0d81020258aaf4e4cf148ff2151180be6f9f2e1a`, root tree `6c3e545cfea6e77cd8c8ba1fe6e046bce11c2e89`, recursive tree `truncated=false`.
+
+All five exact paths below are present in that tree:
+
+| Role | Exact path suffix | Mapping nodes | Message-bearing nodes | Bytes | Git blob |
+|---|---|---:|---:|---:|---|
+| Candidate 1 | `SAT_CONVOS_7/...raw.json` | 107 | 106 | 375,125 | `342b50c3927c3466783b091234647f338990a113` |
+| Candidate 2 | `SAT_CONVOS_7/...raw (1).json` | 117 | 116 | 403,152 | `e32873cd17c1d96003dced0310ebf4d3cd954d07` |
+| Candidate 3 | `SAT_CONVOS_7/...raw (2).json` | 175 | 174 | 677,793 | `d0bb8335307b21e6637deed52338e3f31d0199df` |
+| Scanner's 2026-09-13 preferred superset | `SAT_CONVOS_9/...raw (3).json` | 465 | 464 | 1,752,700 | `362075c5e32ec9e97579bd1de58fba7f612cb6bb` |
+| Later current export | `SAT_CONVOS_18/...🧗_♂️ MORROW ALDUS...raw.json` | 697 | 696 | 3,017,953 | `ee394b446b2e36d35fd1e5ecd004685c0422457b` |
+
+All five identify conversation `6a9ee7ca-d340-83ea-b99d-6a3097429f36`. The current export is the later immutable blob already tracked in Layers 21 and 23; it is not an independent conversation witness.
+
+The scanner's canonical payload rule was independently reproduced: author role/name, entire content object, recipient, channel, and create_time, with object-key order normalized. Results against the 696-message current export:
+
+| Candidate | Smaller message IDs | Missing in current 696-message export | Changed canonical payloads |
+|---|---:|---:|---:|
+| 106-message export | 106 | 0 | 0 |
+| 116-message export | 116 | 0 | 0 |
+| 174-message export | 174 | 0 | 0 |
+
+The 464-message September 9 export has all 464 message IDs in the later 696-message export, but one canonical assistant payload differs: `d3d1d7f6-a5d9-4881-b795-c9c4eaa6dcde`. Thus the unqualified earlier description of the 465-node export as a strict content-preserving prefix of the 697-node export is too strong. Its message-ID set is included, but its full authored/content payload is not identical. This difference does not affect the three smaller candidates: each remains payload-identical to the 697-node export.
+
+**Updated candidate interpretation:** for these three small exports, the later 697-node current export is the verified current comparison target; the scanner's 464-message preferred superset is historical and is not the newest target. The three records remain `SUPERFLUOUS-PREFIX-CANDIDATE`, not authorized quarantine targets. Required point-of-use, index, link, tag, ownership, and provenance checks have not been completed. No move, deletion, quarantine, or source rewrite is authorized or performed.
+
+### Disposition and supersession
+
+`WORKFLOW_DEFINITION_VERIFIED / TRIGGER_CONFIGURED / RUN_OBSERVED / JOB_STEP_OBSERVED / ARTIFACT_UPLOAD_VERIFIED / ARTIFACT_READBACK_VERIFIED / THREE_CANDIDATES_REBOUND_TO_CURRENT_697_EXPORT / ONE_464_TO_697_ASSISTANT_PAYLOAD_DRIFT / COMMITTED_OUTPUT_NOT_ESTABLISHED / POINT_OF_USE_REVIEW_PENDING / NO_QUARANTINE`.
+
+This layer supersedes Layer 16's `RUN_ARTIFACT_UNVERIFIED` status for run #34776110687. It does not supersede `COMMITTED_OUTPUT_NOT_ESTABLISHED`, does not establish a current full-corpus scan, and does not authorize disposition of the three candidates. The older h1135 CURRENT_WORK phrase “strict prefix” is superseded for the 464-to-697 comparison by this one-payload-drift finding; the three smaller candidates remain exact content prefixes of the current 697 export.
+
+Morrow's September 13 direct theory stop remains active. This is source custody only: no theory integration, equation correction, physical calculation/prediction, Lean theory proof, paper work, or BEDROCK promotion. No private HSH_RESOURCES payload was opened. No Mersearch query was run because this is a known-artifact/source follow-up, not new original-source discovery; all four canonical lanes remain occupied/requested.
+
+No worker-local BOOT, CURRENT_WORK, TRIAL_CHECKPOINT, INBOX, or regeneration-prompt update is made. Those pointers remain older than the latest source-gate layers; the current receipt and this source-gate layer carry the new cursor until the P0 interlock permits pointer maintenance. No P0 tracker, PWH queue, task graph, scheduler, or ownership state is changed.
