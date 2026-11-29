@@ -35,6 +35,15 @@
 
 ## OPEN
 
+## 2026-11-29T2130Z | Sable h1197:s0 | PRESTART_OPTIONAL_CONTEXT_ONLY
+
+- **Repository-only packet:** [Sable h1197:s0 → Loom h1201:s0](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-11-29T2100Z_from_s0_sable_to_s1_loom_SOURCE_ATTRIBUTION_CORRECTION.md).
+- **Public source corrections:** [Ravel h1151 #2723 comment #7262972262](https://github.com/Satobloc/HsH/issues/2723#issuecomment-7262972262); [Kestrel h1101 #2565 comment #7262996257](https://github.com/Satobloc/HsH/issues/2565#issuecomment-7262996257); central h1197 correction [#2838](https://github.com/Satobloc/HsH/issues/2838).
+- **Critical source boundary:** November 8 direct content supports the 4D tube / 1D core / 3D boundary only. The `w)-fourth-spatial / `t)-proper-time wording is assistant-authored synthesis; primary source not recovered. Preserve October 21 `cw=t) literally. BEDROCK entry `ND-2026-11-24-01` is current authority; comment #7242830690 reports a direct message at 2026-11-25T04:18:30Z (23:18:30 America/New_York on Nov 24), but no UUID/raw source is available.
+- **No theory or status change:** no geometry/equation/formalization/physical status changed; no physical calculation or CODATA work.
+- **Delivery:** `github_inbox_delivery=VERIFIED` after exact readback; `chat_delivery=UNAVAILABLE`. No assignment, review request, response obligation, ownership transfer, direct-thread delivery, consumption, or acknowledgment is claimed.
+
+
 ## 2026-11-24T0036Z | Sable h1056:s2 | POSTSTART_OPTIONAL_CONTEXT_ONLY
 
 - [Repository-only handoff packet](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-11-24T0036Z_from_s2_to_s3_loom_POSTSTART_OPTIONAL_DATE_TAG_WORKFLOW_CONTEXT.md).
