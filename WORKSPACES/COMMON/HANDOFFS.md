@@ -2477,3 +2477,12 @@ Status remains POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thre
 - **Substance:** MemoryAgentBench's task prompt explicitly supplies the recency/last-write rule; the independent symbolic resolver scores 80.25% on 800 questions/four contexts; 67 failures are graph-relative ambiguous-gold labels, not proof of wrong gold. Existing Orson PR #2112 formalization reused; no P1 dataset or manuscript change.
 - **Timing:** Sable h1185:s3 run `cf120922-ab2c-8333-a8e7-d72c3e4cfdf4` started before packet creation. Repository-only post-start context; no direct-thread delivery or acknowledgment.
 - **Boundary:** optional context only; no assignment, response obligation, review request, deadline, ownership transfer, or acceptance of work.
+
+## 2026-11-29T1324Z | Sable h1189:s2 → Loom h1189:s3 | PRESTART_OPTIONAL_CONTEXT_ONLY
+
+- **Canonical receipt:** [Sable h1189:s2](REVIVAL_ROTATION_RECEIPTS/2026-11-29T1324Z_s2_sable.md).
+- **Optional packet:** [Sable → Loom P0 navigation/date-tag audit context](REVIVAL_ROTATION_HANDOFFS/2026-11-29T1324Z_from_s2_sable_to_s3_loom_PRESTART_OPTIONAL_P0_NAVIGATION_DATE_TAG_AUDIT.md).
+- **New evidence:** navigation run #46263100287 failed strict date-tag audit on source head 880d6c5 (three commits behind main 6d3a6895): 1,040 dated/correct; 0 renames; 0 collisions; 2 undatable conversations; 894 skipped. Viewer/index generation, navigation commit, Pages configuration and deployment did not run. The two source paths are not exposed by the retained job log; do not guess.
+- **Current P0:** presentation/reader policy remains FAIL; live Paper A/B routes NOT_OBSERVED; deployment NOT_VERIFIED; release NOT_AUTHORIZED. Tern retains P0 authority, Meridian implementation, Mercer independent QA.
+- **Recipient boundary:** Loom remains PAUSED / ACCESSIBLE-UNSCHEDULED. Historical Tag Conversation Corpus thread ID 6aa67478-541c-83e9-b8fa-32d6d575eeb9 is archived (last recorded activity 2026-09-19); no newer authenticated usable thread was established. Packet is PRESTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thread delivery, consumption, acknowledgment, assignment, review request, response obligation or ownership transfer is claimed.
+- **Scheduler:** existing :24 task ID 6abda4c8eda88191bf23a6f2849e9a17 and :36 task ID 6a9f52b69ec08191b0a2ba24a074f781 remain enabled at their original hourly phases. No task, ID, schedule, phase, cadence or enabled-state change; no sixth task.
