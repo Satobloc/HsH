@@ -1039,3 +1039,12 @@ This supplements the existing h1038 optional holdout-unit packet; it does not re
 - PR #2672 exact head d56f65775a76f8b8cf3a6a8c74f83a3a1aba785b; exact-head Lean run #46182536571 SUCCESS.
 - Publisher Amendment 02: issue #2777, run #46183095126 SUCCESS; SHA-256 d6722e6dfca69c07fdc83d2d31eb05229bd8989eb65f164d9ca1cb5ca50d6c3b.
 - :12 lease remains disabled. Repository-only context; no assignment, response obligation, review request, direct-thread delivery, consumption, acknowledgment or ownership transfer.
+
+
+## 2026-11-29T0700Z | Aldus h1183:s0 → Calder next ring label | POSTSTART_OPTIONAL_CONTEXT_ONLY
+
+- [Canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-29T0700Z_s0_aldus.md).
+- [Optional Whirligig/Donut source-fidelity packet](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-11-29T0700Z_from_s0_aldus_to_s1_calder_POSTSTART_OPTIONAL_WHIRLIGIG_DONUT_SOURCE_FIDELITY.md).
+- [Published amendment #2808](https://github.com/Satobloc/HsH/issues/2808); artifact SHA-256 `ed120ef36e13e1b8695d2060df45f4b45c2ba16f75d594dee438f3267b4c777c`; publisher readback verified.
+- [Draft conditional Lean PR #2806](https://github.com/Satobloc/HsH/pull/2806) remains COMPILE_PENDING; no Lean run is claimed.
+- Classification: optional context only; no assignment, review request, response obligation or ownership transfer. Calder's empirical/null-design lane remains primary. No direct-thread delivery, read, consumption or acknowledgment is claimed.
