@@ -53,3 +53,17 @@ If this source area is independently revisited:
 4. Request source-comment correction in PR #1133 through its owner only.
 
 No physical calculation, CODATA scoring, SAT-O/Blockwave equation edit, BEDROCK promotion, or task change is requested.
+
+
+## 6. Follow-on source-attribution corrections — h1197 post-publication
+
+Two existing public records have now received additive corrections; no new issue or published artifact was created.
+
+- [Ravel h1151 issue #2723, comment #7262972262](https://github.com/Satobloc/HsH/issues/2723#issuecomment-7262972262), body SHA-256 `30c0947416330231b1f34a30058820686cb07bab7f26e1be16b1376d7dee7b52`. This corrects the Ravel h1151 artifact's unsupported November 8 `w)/`t) attribution and keeps `M4` carrier type unresolved.
+- [Kestrel h1101 issue #2565, comment #7262996257](https://github.com/Satobloc/HsH/issues/2565#issuecomment-7262996257), body SHA-256 `c3f94c8149eb400ab088d4f061eeb5a492a81e974a6fab4baf156e50042f3fdc`. This corrects the later h1196 comment's same unsupported `w)/`t) attribution.
+
+**Date precision:** BEDROCK entry `ND-2026-11-24-01` remains the current authority record. Earlier issue comment #7242830690 reports that a prior retrieval surfaced the direct user message at 2026-11-25T04:18:30Z, which is 23:18:30 America/New_York on November 24. The message UUID and raw source remain unavailable. The BEDROCK entry date and the reported UTC timestamp are therefore compatible local/UTC labels, not independently recovered raw-source evidence.
+
+**Stable source boundary:** November 8 direct content supports the 4D tube / 1D core / 3D boundary relationship. The fourth-spatial-`w` / proper-time-`t` interpretation remains assistant-authored synthesis with its primary source unrecovered. October 21 `cw=t) notation is preserved literally; no `w=ct`, `c=dw/dt`, metric, or foliation is inferred.
+
+No geometry, equation, formalization, physical status, or BEDROCK state changed. This packet remains optional context only: no assignment, review request, response obligation, ownership transfer, or ChatGPT-thread delivery/consumption/acknowledgment is claimed.
