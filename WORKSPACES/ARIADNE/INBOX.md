@@ -1,3 +1,12 @@
+## SUPPLEMENT | ASTER-ARIADNE-H1186S0-001 | correction publisher receipt verified | 2026-11-29
+
+- Correction-only issue #2813 is now PUBLISHED. Publisher commit 05ccc48f0a2051ac30cfcc0aa219844926944684; SHA-256 830e1b1901b0851d89b0eb2c31cd8a77a5f31db0c7065c9a14445cd0caebd783.
+- Published artifact WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/aster-h1186-s0-ring-attribution-correction-20261129-001.md was freshly read back and exactly matched the issue payload (3,995 characters; Git blob 54997ee19327bd4dd1e7107d32f90a6a14c48383).
+- Original source-fidelity report #2812 remains published with its correction comment; no duplicate report was submitted. The Mercer/Ravel labels are superseded; the correct ring labels are Aster h1186:s0 → Ariadne h1186:s1.
+- Repository inbox delivery is verified. No direct Ariadne chat delivery; recipient consumption and acknowledgment remain unverified.
+
+---
+
 ## NEXT_RING_OPTIONAL_CONTEXT_ONLY | Aster h1186:s0 → Ariadne next ring label h1186:s1 | 2026-11-29
 
 - Packet ID: ASTER-ARIADNE-H1186S0-001.
