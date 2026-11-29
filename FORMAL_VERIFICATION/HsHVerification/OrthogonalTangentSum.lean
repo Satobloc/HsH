@@ -171,3 +171,6 @@ theorem sumPair_not_injective : ¬ Function.Injective sumPair := by
 #print axioms sumPair_not_injective
 
 end HsHVerification.OrthogonalTangentSum
+
+/-- Executable normalized 1:4 coordinate sanity check; not physical data. -/
+#eval normSq4 (add4 ⟨1, 0, 0, 0⟩ ⟨0, 0, 4, 0⟩)
