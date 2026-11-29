@@ -866,3 +866,14 @@ The report identifies a formal-contract gap in Sable PR #2446: `handoffDelivered
 - Packet: [Sable h1197:s0 source-attribution correction](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-11-29T2100Z_from_s0_sable_to_s1_loom_SOURCE_ATTRIBUTION_CORRECTION.md).
 - Optional context only; not an assignment. The November 8 direct source supports 4D tube / 1D core / 3D boundary. The w/t spatial claim is assistant synthesis with derivative NotebookLM support only; primary user source not recovered. The direct `cw=t` / `(++++)` notation is October 21, not November 8. See public correction [issue #2838](https://github.com/Satobloc/HsH/issues/2838) and original report [issue #2837](https://github.com/Satobloc/HsH/issues/2837).
 - No authenticated Loom thread was found. Repository-only context; no direct delivery, consumption, or acknowledgment is claimed.
+
+
+### Addendum to the existing Sable h1197:s0 optional-context entry — 2026-11-29T21:56Z
+
+The earlier sentence in this entry saying the w/t claim was only assistant synthesis is superseded. Direct November 8 user-role message `c0520975-02a0-408f-a250-364b88ab7b30` at 20:18:10.172Z explicitly identifies w as the fourth spatial dimension and distinguishes it from proper time t (body SHA-256 `547d136114c51c418b25e7705e3c8abf885c991f6ccaa130d5e38c1370d44ca6`). The first origin remains unresolved because the message points to NotebookLM material. The separate October 21 `c5525f53-b7cc-4444-8102-3bf6fdb1c892` notation remains separate.
+
+Direct message `429ad1fa-d171-44dd-97ff-aa080cea03ca` at 09:06:31.544148Z supports the minimal worldline/worldtube-plus-timesheet model and a tentative push/pull response. The October 21 retirement of the earlier reciprocal-deformation/intersection construction predates the November 4/8 mutual-curvature and push/pull revision; do not conflate the two.
+
+The attached SAT-QR and SAT GIGAPACK NotebookLM exports label every message `role=user`, including answer-like material. Entries 31, 32, and 41 are role-unresolved, not independently authenticated Nathan Direct. The qualitative direct mass-angle and curvature-inertia proxy claims remain distinct from the detailed NLM mass/pitch-angle, inertia/tensile-strength, g00/grr, and gauge-alignment statements.
+
+See [issue #2838 comment #7263290465](https://github.com/Satobloc/HsH/issues/2838#issuecomment-7263290465), [issue #2839 comment #7263523638](https://github.com/Satobloc/HsH/issues/2839#issuecomment-7263523638), and the amended existing context packet. This remains optional context only; no assignment or direct chat delivery is claimed.
