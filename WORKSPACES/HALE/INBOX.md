@@ -1400,3 +1400,15 @@ The inline Calder h1084:s2 packet immediately above was read at the start of thi
 - P0 currentness is recorded in issue #1747 comment #7237037470. Discovery run #46128657270 succeeded at the recorded source cut; navigation remains in progress, live Paper A/B route acceptance is not observed, and release remains unauthorized.
 - Lane 24 remains BACKSEAT/HOLD; no new system or physical calculation.
 - Optional repository context only. No assignment, review request, response obligation, deadline, ownership transfer, direct-thread delivery, consumption, or acknowledgment is claimed.
+
+
+## CALDER-HALE-20261129T2229Z-H1198-S2-001 | PRESTART_OPTIONAL_CONTEXT_ONLY | 2026-11-29T22:29Z
+
+- Packet: [Calder h1198:s2 P0 and BOKU source status](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-11-29T2229Z_from_s2_calder_to_s3_hale_PRESTART_OPTIONAL_P0_AND_BOKU_STATUS.md).
+- Canonical receipt: [Calder h1198:s2](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-29T2224Z_s2_calder.md).
+- P0 currentness update: [issue #1747 comment #7263766592](https://github.com/Satobloc/HsH/issues/1747#issuecomment-7263766592). Discovery workflow #46313456385 completed SUCCESS, but current discovery blob content was unreadable; current-source freshness NOT_VERIFIED. Navigation workflow #46313456324 failed strict date-tag verification. Reader-policy FAIL; Paper A/B live routes NOT_OBSERVED; deployment NOT_VERIFIED; release NOT_AUTHORIZED. Tern/Meridian/Mercer ownership unchanged.
+- Lane 24 source status: 2023 BOKU/Zenodo first-swing package is distinct from the 2024 500-Hz VIC# PTV campaign. The 2024 raw data remain request-only; no request was sent, no raw bytes obtained, and no P2 selection or physical calculation occurred. Run-level DOT/PTV join and covariance remain missing.
+- Existing Calder PR #2738 exact-head Lean run #46109069076 completed SUCCESS; PR remains draft/unmerged with no independent review. The conditional familywise union-bound theorem assumes valid marginal bounds and a declared key set; it does not authenticate the manifest, access logs, or physical independence. Do not duplicate the formalization.
+- Mersearch lanes 1–4 remain occupied/requested; no lane was overwritten, released or retriggered.
+- Classification: `PRESTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY / NO_ASSIGNMENT / NO_RESPONSE_OBLIGATION / NO_REVIEW_REQUEST / NO_DEADLINE / NO_OWNERSHIP_TRANSFER`.
+- No authenticated current Hale thread was established. `chat_delivery=UNAVAILABLE`. This is a repository inbox pointer only, not a ChatGPT message or evidence of reading/consumption/acknowledgment.
