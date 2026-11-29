@@ -202,25 +202,19 @@ The existing observation-factorization theorem has the conditional form: a reado
 - In that run, readoutMetric_eq_rankOneFlip, det_readoutMetric and no_real_congruence_to_euclidean printed no axioms. readoutMetric_inertia depends on propext, Classical.choice and Quot.sound. The module has no sorry/admit tokens.
 - This is a conditional mathematical result about a specified readout matrix. It does not prove that SAT.O2 constructs that matrix, that a physical u field exists, or that an O1/O2/Blockwave map to current HsH has been supplied. Reuse it; do not duplicate its theorem.
 
-### Current PR #1508 head
+### PR #1508 verification snapshot (2026-11-29T00:49Z)
 
-- This source note is present on PR #1508 at head 3cd9da89e818661baa074630241bda66b9ae3c93; the source-note blob is recorded in the GitHub file record.
-- No workflow run or combined status was returned for this exact head. The branch's lean-verification workflow contains a pull_request path filter for FORMAL_VERIFICATION/**, but no exact-head Lean run was observed after the documentation commits. The PR remains DRAFT; it was not marked ready merely to force a run. No manual-dispatch action is available in the connected GitHub interface.
-- Earlier exact-head run #46187701712 checked out prior head f642259ba748bd46ef76c5b13e4f7385b3eccbce and completed the root build. The branch-scoped composition module was unchanged at that earlier head.
-- The current PR #1508 head includes 44 lines added to the staged observation-composition module after that prior build. Those additions remain unverified. Push run #46188195843 was the separate conversation-JSON workflow, not Lean.
+The branch head is a live ref; this document must not be treated as a live branch pointer. At the 00:49Z snapshot, PR #1508 was OPEN / DRAFT / UNMERGED at head `d69cfc96b558fa30542df38c5c4feb18a8be372e`, base `c7dc2c483f50ae03fc7a7c530829170135e18d92`. Query the PR metadata for the current head before relying on any SHA in this note.
 
-### Tooling preflight
+The earlier embedded values `3cd9da89e818661baa074630241bda66b9ae3c93` and `2ec549fa6b963114a8e67b6839b88a385da930c2` are historical branch snapshots, not current-head assertions; they should not be combined as though they describe one live head.
 
-Existing Math Hopper PR #991 and Whirligig PR #2463 were checked; both remain OPEN/DRAFT/UNMERGED. Existing Lean PR #1189 was checked as a separate formalization. No HsH forks were found. No new tool, fork, app, subscription or cost was introduced; SciSpace was not needed for this repository-source audit.
+- Exact-head run [#46187701712](https://github.com/Satobloc/HsH/actions/runs/46187701712) checked out PR head `f642259ba748bd46ef76c5b13e4f7385b3eccbce` and completed Lean 4.34.0 / Lake 5.0.0 with 8,946 successful jobs. It verified the earlier core factorization module. The reported dependencies include `propext` for the branch transport identity and `Classical.choice` for the fiberwise factorization/no-readout theorems.
+- The `f642` version of `EnheduannaBranchScopedObservationFactorization.lean` is 151 lines and does not contain `observedAfterTwo` or `twoStepReadout_factors_iff_fiberwise`.
+- The `d69` version is 195 lines and adds those two-step composition declarations (44 lines). They remain **UNVERIFIED at the d69 snapshot**.
+- No Lean run is recorded for `d69`. Run [#46208149348](https://github.com/Satobloc/HsH/actions/runs/46208149348) is a push-triggered conversation-JSON-content workflow failure, not Lean verification.
+- The PR branch contains an exact-head checkout/assertion workflow, but source presence is not execution evidence. Do not claim the two-step extension compiled until a successful run checks out the then-current PR head and prints the theorem-specific axiom output.
 
-- PR #1508 current head before this documentation commit: 2ec549fa6b963114a8e67b6839b88a385da930c2.
-- Earlier exact-head run #46187701712 checked out prior head f642259ba748bd46ef76c5b13e4f7385b3eccbce and completed the root build. The branch-scoped composition module was unchanged at that earlier head.
-- The current head adds 44 lines to the staged observation-composition module. No PR-triggered Lean run or combined status was present for 2ec549. Push run #46188195843 was the separate conversation-JSON workflow, not Lean.
-- The local runtime has no lean, lake or elan, and no local HsH/Mersearch checkout. Existing Math Hopper PR #991 and Whirligig PR #2463 were checked; both remain OPEN/DRAFT/UNMERGED. Existing Lean PR #1189 was checked as a separate formalization, not a physical source map. No HsH forks were found. No new tool, fork, app, subscription or cost was introduced; SciSpace was not needed for this repository-source audit. This documentation commit is under FORMAL_VERIFICATION/**, which is covered by the existing PR workflow's pull-request path filter; any resulting exact-head run must be inspected before claiming compilation.
-- No new Lean theorem is claimed in this document. Compilation of a formalized statement would not validate its translation or physical premises.
-
-No physical system was selected, no raw measurement dataset was acquired, no units/uncertainties/covariance were propagated, no CODATA comparison was made, and no fit or independent prediction was performed. P2 issue #565 remains HOLD/unselected; the Nov-30 paper gate is not advanced. P0's workspace-reader default-deny remains active, so no new WORKSPACES receipt, inbox packet or PUBLISHED_SUBMISSIONS artifact is created by this note. Existing reports are reused; no duplicate report or issue is opened.
-
+Status at this snapshot: `CORE_FACTORISATION_VERIFIED_AT_f642 / TWO_STEP_EXTENSION_UNVERIFIED_AT_d69`.
 ## 9. Next admissible work
 
 1. Recover the original clean SAT-O core files and inspect the O1/O2/O5/O6 PDF page images; reconcile each PDF with its TeX/text variants without silently choosing one.
@@ -228,3 +222,19 @@ No physical system was selected, no raw measurement dataset was acquired, no uni
 3. Keep each source branch separate until explicit projection/composition maps and conditions are supplied.
 4. Run and inspect exact-head Lean CI for PR #1508. Record missing proofs, sorry/axiom output and build limits; do not call an earlier head current.
 5. Only after the P2 system/data gates pass, instantiate the source maps against an actual measured system and its provenance, units, uncertainty/covariance and holdout. Until then, no physical calculation or prediction.
+
+
+## 10. Existing Blockwave local-phase formalization reuse
+
+The local exact-phase identity is already present in two existing Lean PRs. Do not create a third duplicate module.
+
+- [Loom PR #759](https://github.com/Satobloc/HsH/pull/759), `LoomSAT4DCurrentTypeGate.lean`, theorem `constant_smul_exact_phase_has_zero_field_strength`.
+- [Kestrel PR #1556](https://github.com/Satobloc/HsH/pull/1556), `BlockwaveCompactPhaseCurvature.lean`, theorem `local_curvature_zero`.
+
+Both formalize the local differential-form consequence `extDeriv (alpha • extDeriv theta) = 0` for a sufficiently smooth local 0-form and constant scalar coupling. The actual successful Actions builds were [#41193158202](https://github.com/Satobloc/HsH/actions/runs/41193158202) (8,951 jobs) and [#42765114182](https://github.com/Satobloc/HsH/actions/runs/42765114182) (8,945 jobs). Their checked-out/source commits were merge refs `21f7edf61e8e1c3adc8ebb5455414849e67fab1b` and `dd22eefc669e8d66f11015caadd4a9427d5c4f63`, respectively, not isolated PR-head checkouts. Each target theorem reports `[propext, Classical.choice, Quot.sound]`.
+
+Kestrel's module identifies the Blockwave source as assistant-authored definitions in the 2025-10-19 response, raw conversation blob `1f074cc67057ae9df1e92bab45e8ba34c96b0d77`, attachment `BLOCKWAVE.txt`, blob `ffdb8aadb6ac93e3c9d5f48aad8153dcedaf997d`. It explicitly states that identifying the source's torsion-free covariant antisymmetrization `∇_[μ A_ν]` with local exterior derivative is a separate translation premise, not proved by the module.
+
+These proofs do not establish a physical Blockwave model, circle-valued global phase, winding, holonomy, defects, non-exact connections, curved-manifold chart transitions, or the source-to-geometry translation. They are conditional local mathematics, not Nathan Direct physical evidence. Reuse them; do not duplicate them.
+
+The current PR #1508 two-step observation theorem is a separate abstract result: a readout factors through a composed observation only when it is constant on the observation's fibers. It does not instantiate a physical worldtube/timesheet/readout map.
