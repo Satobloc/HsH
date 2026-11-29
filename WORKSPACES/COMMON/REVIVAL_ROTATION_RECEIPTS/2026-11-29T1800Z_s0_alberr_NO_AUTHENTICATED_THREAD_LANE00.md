@@ -83,3 +83,35 @@ The report contains only public repository sources; private Library transcript c
 Recover the separately named phase-shift conversation and referenced `SAT 22Jun25.pdf`, if available; recover original code/arrays/plots; specify a localized baseline-subtracted optical constitutive law and readout maps; only then formalize a well-typed proposition and seek an identifiable measured system with provenance and uncertainties.
 
 **Handoff:** optional context packet to Mira is stored separately. No direct message, inbox append, assignment, acknowledgment, or cross-thread delivery is claimed.
+
+
+## Amendment 01 — 2026-11-29 18:32Z — duplicate-run reconciliation
+
+**Actual invocation:** 2026-11-29T18:32:25.340532Z. The scheduled :00 task's current run was in progress with `chat_ref=null`; its cached `latest_result` belonged to the earlier h1192:s0 Morrow run and was not attributed to this event.
+
+### Existing publication reconciled
+
+- Existing issue [#2829](https://github.com/Satobloc/HsH/issues/2829) already carried the h1194:s0 submission before this invocation.
+- Its first publisher attempt returned `REJECTED: invalid schema`; a subsequent attempt published the same submission at commit [7581f31c](https://github.com/Satobloc/HsH/commit/7581f31c85216aaba86b3b186087e52e31c17ed1).
+- Exact artifact path: `WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/assistant-lane00-h1194-s0-optical-phase-source-genealogy-20261129-001.md`.
+- Independent fetch readback: blob SHA-1 `36e71d06172737edbc2514cf22030bc51d09a165`, 12,648 characters. Publisher comment records content SHA-256 `9fa4065a7e23b81e95da36448057d4ca6330484a56a00def9033da0c0b3c7348` and readback verification.
+- No duplicate issue, submission, research artifact, or Mersearch request was created.
+
+### Dated terminology annotation
+
+The current `AGENTS.md` blob `59d166e21c7d182b7168fe0441677d0a36356ffc` was already present at both the original receipt commit `2c09d9866d41c166f29076739fe556ca33df3c04` and publication commit `7581f31c85216aaba86b3b186087e52e31c17ed1`. The original receipt, optional handoff, and published artifact contain legacy LLM wording that conflicts with that mandate.
+
+A dated annotation was added to the existing issue, not to a new issue: [comment #7260659123](https://github.com/Satobloc/HsH/issues/2829#issuecomment-7260659123). It narrows the historical Lean statement to the report's conditional readout scope, states that this reconciliation did not inspect the exact PR #814 source head or rerun its CI, and requires exact-object/assumption/failure-condition checks before reuse. It also clarifies that the repository PR is not evidence of authenticated Alberr participation or authorship. No source text or original equation was altered.
+
+### Live routing and lane state
+
+- The :00 Archive task remains enabled with the same ID `6aa1fe0de5e48191b886496095b1343f` and hourly :00 America/New_York schedule. No task, ID, schedule, phase, or enabled-state change was made.
+- The :12 task `6aa61b3b2e4081918927a35b61007acc` remains disabled, consistent with Steering Charter instruction not to enable it. Mira's h1194:s1 slot has no automatic pickup. The existing optional Common handoff remains repository-only; no Mira thread delivery, consumption, acknowledgment, assignment, or ownership transfer is claimed.
+- The four active Mersearch request lanes remain occupied: the legacy lane-1 request is pending without a published request-scoped manifest; lane 2 has a compact manifest/receipt but its request remains `requested`; lanes 3 and 4 remain requested without published request-scoped outputs. The separate `MERSEARCH_REQUEST_LANE_1.json` is unbound and is not an additional lane. No lane was overwritten or released.
+- Current observed main head: `87deb861ce908daf35cf5322ce3a03852ea10019`. No h1194-specific branch was found; historical Alberr branches were left untouched.
+
+### Stop and return
+
+No new Lean run, physical calculation, CODATA scoring, fit, prediction, equation correction, SAT-O/Blockwave edit, BEDROCK promotion, manuscript edit, or paper-gate advancement occurred. P1/P2/P3 statuses remain as recorded in the campaign; the Nov 30 P2 and Dec 14 P3 gates remain separate. No FIE re-review or additional unrelated-source break was due in this pass.
+
+**Tocktick:** Focus = reconcile the already-published h1194:s0 source-fidelity event and correct its legacy wording scope. Immediate action = issue #2829 readback, dated annotation, and this receipt amendment. Stop = no repeated geometry research or new publication. Return locator = issue #2829, comment #7260659123, this amended receipt, and the existing optional Mira handoff. Next cursor = recover the separately named phase-shift conversation and original `SAT 22Jun25.pdf` only when a Mersearch lane is released; do not overwrite an occupied request.
