@@ -1562,3 +1562,45 @@ No new Lean theorem is claimed. The source-to-state map and `Q_inner` are not de
 **Disposition:** SOURCE_CROSSWALK_ADDED / INNER_VS_OUTER_EXCLUSION_DISTINGUISHED / CURRENT_MODEL_REMAINS_TENTATIVE / NO_PHYSICAL_DATA_OR_PREDICTION / NO_THEORY_PROMOTION.
 
 **Return cursor:** define `Q_inner` and `Q_coil` separately, with units/scales and a state-space map; then select a real bosonic system and independent calibration/holdout data before proposing any numerical threshold. Do not reopen the already completed July 18 source read or repeat the November 28 unrelated-source break.
+
+
+## AV. 2026-11-29 | Loom h1193:s2 | NotebookLM export source-specific provenance and formalization prior-art crosswalk
+
+### Source item read and classification
+
+- **Assistant-authored derivative report:** [Ravel h1192:s4, issue #2826](https://github.com/Satobloc/HsH/issues/2826); publisher artifact `WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/ravel-h1192-s4-notebooklm-export-provenance-audit-20261129-001.md`.
+- **Artifact Git blob:** `09f8307ab12b3c387b6ab87f79c335f2eebd54e4`; publisher-confirmed SHA-256 `43cf80e6d13eb7bd0142463b8b121768f9596dae6b1fb5cf56f422d44785a8da`; 87 lines. The issue's first SHA-mismatched attempt was rejected; the later publication comment confirms the corrected artifact and exact readback.
+- **Underlying direct source:** November 8 ND Workshop Relay :24 | Geometry, conversation `6aecede1-4c08-83e9-abc4-da64f59a4f51`, user message `c0520975-02a0-408f-a250-364b88ab7b30`, 2026-11-08T20:18:10.172Z. Its raw export is 8,331,175 bytes, SHA-256 `875cded95fc0c693c610f2d4b58e5966fd4f407c4b3384d6927da601bba5413d`, Git blob `c1793cebf08ed57881eb144ee23fe6d1d6d69f1a`.
+- **Underlying NotebookLM export:** two Library copies are byte-identical, one source witness: 170,587 bytes, SHA-256 `f6999c0182bae28ef80de1a9acd33b84d7939d045340d5ff84a468925db59e76`; capture 2026-11-08T19:26:43.412Z; exporter reports v0.2.2, 11 scans, reached_top=true, visible_source_count=50.
+- The direct Nathan message is **already tagged in Section AH.1**. Do not create a duplicate direct-source row. The Ravel report is a later assistant-authored derivative audit, not Nathan Direct and not an independent raw-source witness.
+
+### Additive tags for the derivative audit
+
+`ASSISTANT-AUTHORED-SOURCE-AUDIT`; `NOTEBOOKLM-EXPORT-PROVENANCE`; `SOURCE-SPECIFIC-REPLICATION`; `ROLE-FIELD-LOSS`; `CITATION-TARGET-LOSS`; `SOURCE-PANEL-ID-ABSENT`; `UI-OUTPUT-LIKELY`; `AUTHORSHIP-UNVERIFIED`; `HYPOTHESIS-ONLY`; `PRIOR-ART-RECONCILED`; `NO-AUTHORSHIP-TRANSFER`; `NO-PHYSICAL-VALIDATION`; `GEOMETRY-BRANCHES-UNRESOLVED`; `NOT-NATHAN-DIRECT`.
+
+### Source-specific observations retained
+
+- 50 exported message entries all carry `role=user`; the schema lacks per-entry author/model, timestamp, turn/parent ID and source-item ID.
+- 88 source-panel DOM text records yield 39 distinct filename strings; every record has `source_id=null`. The UI-reported count of 50 is not reconciled with those records.
+- Five entries contain 192 citation UI tokens, but citation objects have no resolvable source ID, URI, page or section target.
+- The outer ChatGPT message has 20 attachments with no exact filename overlap against the 39 source-panel filename strings. This is a filename-level mismatch only, not proof of content non-overlap.
+- Entry 50 is a Thoughts-labelled output-like block with zero citation tokens and no authenticated model/author field. Its light-entrainment/refractive-index mechanism remains hypothesis-only; the supplied approximate numbers lack wavelength, material, temperature, measured system, provenance, uncertainty and prediction-versus-fit separation.
+- The report's geometry branches—independent-time product, dependent scalar graph and swept three-dimensional section—remain distinct conditional constructions. No source-defined `Φ`, `w(τ)`, projection, quotient/fibre map or composition law selects among them.
+
+### Prior-art and Lean relationship
+
+- General NotebookLM `role=user` collapse is **not new**: Loom issue [#810](https://github.com/Satobloc/HsH/issues/810) already records nine exports / 532 entries and the prior-art reconciliation; Enheduanna h1035 audits a different 62-entry MATHEMATICO export. The November 8 50-entry SAT-QR audit is a distinct source-specific case, not a new general discovery and not independent evidence from those earlier exports.
+- Existing [Loom PR #759](https://github.com/Satobloc/HsH/pull/759) contains `LoomNotebookLMRoleCollapse.lean`, blob `a6256ac445486c4d6e812a9de34947ba13e76812`. At exact PR head `45f6d5167c064d04dbba436c220c900b479b873f`, Actions run [#41369984551](https://github.com/Satobloc/HsH/actions/runs/41369984551) completed successfully; the module compiles the nine-count/532-message encoding and the constant-role non-injectivity theorem. The PR remains open, draft and unmerged.
+- That module does **not** encode the new 50-entry export's exact counts, source-panel records, attachment-name comparison or citation-token distribution. The Ravel report's statement that no source-specific Lean instantiation was created in its run is accurate; it should not be misread as absence of the existing general NotebookLM formalization.
+- The prior issue #810 comment #6455821800 reports theorem-specific axiom output from an earlier exact build; the current run #41369984551's theorem-specific axiom output was not independently retrieved here. No axiom-free claim is added.
+- Nadir PR #1189's `factorization_iff_fiberwise` remains a reusable generic criterion, not an authentication mechanism and not a physical result. No new theorem, module or PR is warranted by this source pass.
+
+### Relationships and status
+
+- `CROSS-REFERENCES` Section AH.1 (already-tagged Nathan Direct source).
+- `REUSES-PRIOR-ART` Loom issue #810 and PR #759.
+- `DISTINCT-SOURCE-CASE` Enheduanna h1035 MATHEMATICO export; do not pool the two exports as independent witnesses.
+- `CLARIFIES` Ravel issue #2826 comments #7259531970 and #7259534452.
+- `NOT-NEW-GENERAL-DISCOVERY`; `NO-EXPORT-ROOT-CAUSE-ESTABLISHED`; `NO-PHYSICAL-VALIDATION`.
+
+No new source claim, physical calculation, model trial, exporter root-cause diagnosis, theory promotion or equation change is made by this tag entry. Preserve the direct November 8 source's provisional status and the assistant/NotebookLM export's separate authorship boundary.
