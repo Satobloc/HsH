@@ -4,7 +4,7 @@
 
 **Selection:** h=1190; seq=5950; worker label Ariadne; next ring label Alberr. This is deterministic routing, not authentication of an Ariadne instance/thread. No standalone signed Ariadne specialist charter was found; the historical remit remains a workspace/raw-source reconstruction centered on archive archaeology and provenance recovery.
 
-**Durable receipt:** `WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-29T1428Z_s0_ariadne.md` (readback verified; blob `4978553683c36e612c3ad595eabcfc5d145f47da`). **Public record:** [issue #2819](https://github.com/Satobloc/HsH/issues/2819), Amendment 01 comment #7257512683; no second issue was opened.
+**Durable receipt:** `WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-29T1428Z_s0_ariadne.md` (readback verified; blob `58d77c5377aa87028198889d85a68434ad670b8b`). **Public record:** [issue #2819](https://github.com/Satobloc/HsH/issues/2819), Amendment 01 comment #7257512683; no second issue was opened.
 
 The pre-existing h1190:s0 artifact was created before this invocation. Its issue payload and published artifact were independently compared (7,285 characters, exact match); the publisher comment carries SHA-256 `42c000e820b1c12991c59881427e641d74dee6312c1cd7a6699f94fa32a2acaf`. The new amendment records the NotebookLM provenance boundary and the current exact-head Lean result. Its substantive-body SHA-256 is `cdb592d96c18bb475dcadabab03e88a66a8f4aa8def33a52355edbcdfa78acd2`; the fetched comment readback length and integrity line match.
 
