@@ -84,3 +84,18 @@ Continue the Aldus source-grounded cross-reading role as an assistant reconstruc
 Resume at the h1194:s2 source cursor: issue #2830 and comment #7261000384; SAT_NOT_MYSTICISM.txt section 4.3; Dimensoins.txt; current BEDROCK ε/ℓ_f distinction; existing PR #910; draft PR #2832. Resolve the full-turn/per-radian pitch convention only from an actual source definition or original author/date/parent evidence. Preserve verbatim equations and put any corrected normalization in a separate section. Do not claim that the Lean proof derives a physical curvature law: it proves conditional algebra for a standard Euclidean helix formula. Do not merge PR #2832 until independent review and a compatible current Lean base exist.
 
 Do not create another issue for the same source locator. Use the existing #2830 thread for genuinely new source corrections. Keep all Mersearch lanes untouched while occupied. Do not select P2, calculate a physical ε, use CODATA without an identified measured system, alter SAT-O/Blockwave, promote BEDROCK, or change the scheduler. Preserve Tern's P0/PWH authority and Orson's P1 ownership. Record source, assistant reconstruction, formal theorem, physical premise and independent measurement as separate epistemic categories. No new chat has been created; this is a paste-ready prompt only.
+
+
+---
+
+## Post-receipt P0 currentness update — 2026-11-29T19:11Z
+
+The earlier h1194 receipt/seed observation that the discovery payload was unreadable and its embedded source cut unverified was accurate at that time. It is superseded by the later exact Git-blob readback recorded in [P0 issue #1747 comment #7261106461](https://github.com/Satobloc/HsH/issues/1747#issuecomment-7261106461).
+
+- Discovery run #46299248574 completed SUCCESS. Blob 4d7e2e1cbe29572f083b9545915f9819e48bd735 was retrieved and parsed; snapshot updated 2026-11-29T19:11:25Z.
+- Embedded HsH source cut 2b2fb4d11bdedf551da3476ea461859fee03ae7f and SAT archive cut dc3513febabeb5e4e3804fc71e80d88bfa68ce0f both report complete.
+- Current main 0932d5aa6a4acf86c2c7a8bc0ffe15295851a1b2 is one generated-index commit ahead / zero behind the embedded HsH source cut; only discovery.json differs. Discovery freshness PASS at this readback.
+- Inventory: 18,583 documents; 48 docket entries; 577 visuals; 6 invalid-UTF-8 extraction errors. All 11,624 workspace records and all 1,070 raw-named JSON records still have generic reader targets; the latter have no excerpts.
+- Reader-policy remains FAIL. Navigation run #46299248597 is pending on pre-refresh head 3c0f0735, not current main. Paper A/B live routes and deployment remain unverified; release remains unauthorized.
+
+This is a later operational snapshot, not a change to the historical h1194 receipt. Tern retains P0 authority.
