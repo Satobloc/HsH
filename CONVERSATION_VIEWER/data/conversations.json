@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_state_at_utc": "2026-11-29T18:03:18.163743+00:00",
+  "source_state_at_utc": "2026-11-30T00:30:33.385075+00:00",
   "repository": "Satobloc/HsH",
   "branch": "main",
   "design": "manifest-only by default; derived viewer copies only for partially curated conversations",
@@ -25,7 +25,7 @@
       "status": "loaded",
       "records": 1383,
       "accepted_json_conversations": 945,
-      "source_generated_at_utc": "2026-11-29T18:03:06.776804+00:00"
+      "source_generated_at_utc": "2026-11-30T00:30:23.092017+00:00"
     },
     {
       "path": "indexes/manifests/live-conversation-dates.json",
@@ -33,7 +33,7 @@
       "status": "loaded",
       "records": 27,
       "accepted_json_conversations": 20,
-      "source_generated_at_utc": "2026-11-29T18:03:08.049044+00:00"
+      "source_generated_at_utc": "2026-11-30T00:30:24.192288+00:00"
     },
     {
       "path": "indexes/manifests/root-conversation-dates.json",
@@ -41,7 +41,7 @@
       "status": "loaded",
       "records": 525,
       "accepted_json_conversations": 75,
-      "source_generated_at_utc": "2026-11-29T18:03:18.163743+00:00"
+      "source_generated_at_utc": "2026-11-30T00:30:33.385075+00:00"
     },
     {
       "path": "CONVERSATION_VIEWER/data/discovered_external_conversations.json",
