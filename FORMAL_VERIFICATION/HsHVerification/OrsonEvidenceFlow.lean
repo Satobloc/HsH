@@ -723,7 +723,7 @@ theorem observed_cells_do_not_identify_fixed_protocol_size_effect :
     · subst n
       subst protocol
       simp [surfaceA, surfaceB]
-  · constructor <;> decide
+  · constructor <;> simp [fixedProtocolSizeEffect, surfaceA, surfaceB]
 
 theorem missing_crossed_cell :
     ¬ observedDesign 6 .fiveArchetype := by
