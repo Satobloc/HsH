@@ -95,6 +95,10 @@ theorem range_bound_implies_preference_runtime_unreachable
   have hkRange : kind ∈ reportedSelectorRange := hRange tag kind hkClassifier
   exact (preference_runtime_disjoint_from_reported_range kind hkRange) hkPreference
 
+#eval familySelected reportedSelectorRange preferenceRuntimeKinds
+#eval familySelected reportedSelectorRange taskHandoffKinds
+#eval reportedSelectorRange.length
+
 #print axioms preference_runtime_unreachable
 #print axioms range_bound_implies_preference_runtime_unreachable
 
