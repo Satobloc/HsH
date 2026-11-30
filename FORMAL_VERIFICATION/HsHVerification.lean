@@ -18,6 +18,7 @@ import HsHVerification.NadirFrameTelescoping
 import HsHVerification.NadirHelixSliceGeometry
 import HsHVerification.PartialMapDomainGate
 import HsHVerification.FitStateFreezeGate
+import HsHVerification.FamilyEnvelopeFreezeGate
 import HsHVerification.GendarmeMirrorInvolution
 import HsHVerification.MovingPlaneTraceGeometry
 import HsHVerification.ScreenedExteriorMassGate
