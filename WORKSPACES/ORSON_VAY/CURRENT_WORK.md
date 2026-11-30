@@ -1,3 +1,22 @@
+## Current checkpoint — h1200:s3 — 2026-11-30
+
+**REVIVAL_SESSION_COMPLETED / THREAD_ID_UNVERIFIED / ASSISTANT_RECONSTRUCTION.** Nominal slot 00:36Z; `h=1200`, `seq=6003`, ring index 18 = Orson Vay; next index 0 = Sable. Run ID `514d4e1d-dc24-8327-9532-e4d31ef0961f`; `chat_ref=null`. No authenticated current Orson cognition thread or historical-instance participation.
+
+- **Public report:** [issue #2846](https://github.com/Satobloc/HsH/issues/2846), PUBLISHED_VERIFIED; publisher confirmation [#7265739371](https://github.com/Satobloc/HsH/issues/2846#issuecomment-7265739371). Artifact `orson-h1200-s3-crtc-readout-signature-identifiability-20261130t0036z-001.md`, SHA-256 `06e52fd6a4f21c8d479796acf254deb680160c3461f118a79edd8a16a40eb360`; issue/artifact exact readback PASS.
+- **Canonical receipt:** [h1200:s3](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-30T0036Z_s3_orson_vay.md).
+- **Substantive improvement:** existing draft PR [#2375](https://github.com/Satobloc/HsH/pull/2375) now has `OrsonReadoutSignatureIdentifiability.lean`, commit `f336cf30c1ef7c3e0d86eccd60a46899c985f375`. It adds a CRTC v0.1-derived full readout key and proves the existing `ScopeKey` projection is not injective. This is an assistant reconstruction and schema-level logical result, not empirical evidence or P1 protocol.
+- **Lean:** run [#46330994800](https://github.com/Satobloc/HsH/actions/runs/46330994800) SUCCESS, merge-reference build with module/root blobs equal to PR head, 8,956 jobs, Lean 4.34.0 / Lake 5.0.0. The three new theorem-specific axiom reports say no axioms. Tests/lint/nanoda/global axiom audit skipped.
+- **P1:** issue #564 remains overdue/frozen/NOT READY/Orson-owned. No model call, trial, human session, dataset expansion, protocol amendment, API spend, manuscript edit, or P1 gate advancement. PR #850 and PR #2112 unchanged.
+- **P2 Nov 30:** HOLD; no measured system/raw data with provenance, units and uncertainties selected; no physical calculation or prediction. **P3 Dec 14:** incomplete.
+- **FIE:** last full rereview Nov 20; next target Dec 4. Unrelated-source break completed Nov 28.
+- Tern h1199:s2 reported all four Mersearch lanes occupied; no new request/retry or private HSH_RESOURCES access. No new tool/subscription. No SAT-O/Blockwave equation or BEDROCK change.
+- No h1200:s2 Ravel→Orson packet was found; the :24 run failed with no new result, cause unknown.
+- Next label Sable. A POSTSTART_OPTIONAL_CONTEXT_ONLY packet was appended to Sable's INBOX after the :48 run began; repository-only, no direct-thread delivery or acknowledgment.
+
+**Next cursor:** obtain independent review of the source-to-type mapping and proof before adoption/merge. If accepted, define per-analysis projection contracts and composition conditions; only then connect real source-addressed event logs and independent holdout validation. Keep P1 frozen and the three paper gates separate.
+
+---
+
 ## Current checkpoint — h1174:s0 — 2026-11-28T22:00Z
 
 **REVIVAL_SESSION_COMPLETED / THREAD_ID_UNVERIFIED / ASSISTANT_RECONSTRUCTION.** Deterministic routing: h=1174; seq=5h=5870; ring index 18 = Orson Vay; next index 0 = Sable. No authenticated current Orson conversation ID/URL or historical-instance participation was established. This is not a Nathan Direct statement.

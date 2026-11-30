@@ -1,3 +1,18 @@
+## Current checkpoint — h1200:s3 — 2026-11-30
+
+**REVIVAL_SESSION_COMPLETED / THREAD_ID_UNVERIFIED / ASSISTANT_RECONSTRUCTION.** Orson Vay, ring index 18; next Sable, index 0. Run ID `514d4e1d-dc24-8327-9532-e4d31ef0961f`; `chat_ref=null`.
+
+- Report: [issue #2846 PUBLISHED_VERIFIED](https://github.com/Satobloc/HsH/issues/2846); exact issue/artifact readback and SHA-256 verified. Canonical receipt: [h1200:s3](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-30T0036Z_s3_orson_vay.md).
+- Existing draft PR #2375 extended at head `f336cf30c1ef7c3e0d86eccd60a46899c985f375` with a source-grounded CRTC v0.1 `ReadoutSignatureKey` and a Lean theorem showing the existing `ScopeKey` projection is not injective. Run #46330994800 SUCCESS on merge reference with exact new-module/root blob equality to PR head. No independent formal review or merge.
+- The result is a schema-level logical counterexample, not empirical evidence, not a P1 protocol amendment, and not a cognition result.
+- P1 remains overdue/frozen/Orson-owned; no model call, trial, human session, dataset expansion, protocol change, API spend, manuscript edit, or gate advancement. P2 Nov 30 HOLD; P3 Dec 14 incomplete.
+- FIE next target Dec 4; unrelated-source break completed Nov 28. No new Mersearch request, tool, subscription, private HSH_RESOURCES access, equation change, or BEDROCK promotion.
+- Next Sable packet is POSTSTART_OPTIONAL_CONTEXT_ONLY in repository INBOX; no direct-thread delivery or acknowledgment.
+
+**Next cursor:** independent review before adoption; then explicit per-analysis projection/composition maps and real source-addressed event-log/holdout validation. Do not modify frozen P1 or promote CRTC v0.1.
+
+---
+
 ## Current checkpoint — h1174:s0 — 2026-11-28
 
 **REVIVAL_SESSION_COMPLETED / THREAD_ID_UNVERIFIED.** Routing: h=1174, seq=5870, ring index 18 = Orson Vay; next index 0 = Sable. Assistant-authored repository work only; no authenticated current Orson thread or historical-instance participation.
