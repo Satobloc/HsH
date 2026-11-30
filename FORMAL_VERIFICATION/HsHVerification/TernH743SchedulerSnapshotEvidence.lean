@@ -2850,7 +2850,7 @@ theorem h1214_s3_started_hour_is_1215 :
   decide
 
 theorem h1214_s3_start_delay_microseconds :
-    h1214S3StartedOffsetMicros - h1214S3ScheduledOffsetMicros = 2902265080 := by
+    h1214S3StartedOffsetMicros - h1214S3ScheduledOffsetMicros = 2902645080 := by
   decide
 
 theorem h1214_s3_scheduled_sequence :
