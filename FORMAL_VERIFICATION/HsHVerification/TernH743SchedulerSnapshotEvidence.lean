@@ -2896,3 +2896,142 @@ theorem h1214_s3_scheduled_and_started_selection_differ :
 #print axioms h1214_s3_scheduled_and_started_selection_differ
 
 end HsHVerification.TernH1214NominalSlotEvidence
+
+
+
+/-!
+## h1218:s2 — current :24 run and nominal-slot selection
+
+The existing :24 automation record reports scheduled_for 2026-11-30T18:24:00Z
+and started_at 2026-11-30T18:24:48.945858Z. Absolute offsets are transcribed
+in microseconds from the relay epoch 2026-10-11T00:00:00Z. The nominal hour
+is derived from scheduled_for. The run snapshot keeps task-level metadata
+separate from run-level timestamps and the cached prior result. These theorems
+check only arithmetic and field values in the supplied record.
+-/
+
+namespace HsHVerification.TernH1218S2NominalSlotEvidence
+
+open HsHVerification.TernH743SchedulerSnapshotEvidence
+open HsHVerification.RevivalRingSelection
+open HsHVerification.TernH1214NominalSlotEvidence
+
+def h1218S2ScheduledOffsetMicros : Nat := 4384800000000
+def h1218S2StartedOffsetMicros : Nat := 4384848945858
+
+def run24_h1218 : SchedulerSnapshot :=
+  { phase := 2
+    taskId := "6abda4c8eda88191bf23a6f2849e9a17"
+    enabled := true
+    scheduleMinute := 24
+    runId := "f0611dd0-a29c-8333-a99c-014a5e435354"
+    scheduledUs := us 18 24 0 0
+    startedUs := us 18 24 48 945858
+    completedUs := none
+    status := .inProgress
+    latestResultRunId := some "de83d8cd-d588-8328-ab44-8b37ca633d71"
+    chatRef := none
+    taskLastRunUs := us 18 17 5 420017
+    taskUpdatedUs := us 18 17 27 348586
+    nextRunUs := us 18 24 0 0 }
+
+theorem h1218_s2_scheduled_hour_is_1218 :
+    utcHourIndexFromRelayEpoch h1218S2ScheduledOffsetMicros = 1218 := by
+  decide
+
+theorem h1218_s2_started_hour_is_1218 :
+    utcHourIndexFromRelayEpoch h1218S2StartedOffsetMicros = 1218 := by
+  decide
+
+theorem h1218_s2_start_delay_microseconds :
+    h1218S2StartedOffsetMicros - h1218S2ScheduledOffsetMicros = 48945858 := by
+  decide
+
+theorem h1218_s2_start_within_same_utc_hour :
+    h1218S2StartedOffsetMicros / relayHourMicros =
+      h1218S2ScheduledOffsetMicros / relayHourMicros := by
+  decide
+
+theorem h1218_s2_scheduled_sequence :
+    seq (utcHourIndexFromRelayEpoch h1218S2ScheduledOffsetMicros) 2 = 6092 := by
+  decide
+
+theorem h1218_s2_scheduled_ring_index :
+    ringIndex (utcHourIndexFromRelayEpoch h1218S2ScheduledOffsetMicros) 2 = 12 := by
+  decide
+
+theorem h1218_s2_scheduled_worker :
+    ringName (ringIndex (utcHourIndexFromRelayEpoch h1218S2ScheduledOffsetMicros) 2)
+      = some "Tern Rook" := by
+  decide
+
+theorem h1218_s2_successor :
+    ringName ((ringIndex (utcHourIndexFromRelayEpoch h1218S2ScheduledOffsetMicros) 2 + 1) % 19)
+      = some "Morrow" := by
+  decide
+
+theorem h1218_s2_started_worker_same :
+    selectedLabelFromOffset h1218S2StartedOffsetMicros 2 = some "Tern Rook" := by
+  decide
+
+theorem h1218_s2_scheduled_and_started_selection_same :
+    selectedLabelFromOffset h1218S2ScheduledOffsetMicros 2 =
+      selectedLabelFromOffset h1218S2StartedOffsetMicros 2 := by
+  decide
+
+theorem h1218_s2_phase_is_2 : run24_h1218.phase = 2 := rfl
+theorem h1218_s2_task_id_is_preserved :
+    run24_h1218.taskId = "6abda4c8eda88191bf23a6f2849e9a17" := rfl
+theorem h1218_s2_enabled_is_true : run24_h1218.enabled = true := rfl
+theorem h1218_s2_schedule_minute_is_24 : run24_h1218.scheduleMinute = 24 := rfl
+theorem h1218_s2_current_run_id :
+    run24_h1218.runId = "f0611dd0-a29c-8333-a99c-014a5e435354" := rfl
+theorem h1218_s2_latest_result_id :
+    run24_h1218.latestResultRunId = some "de83d8cd-d588-8328-ab44-8b37ca633d71" := rfl
+theorem h1218_s2_status_is_in_progress :
+    run24_h1218.status = .inProgress := rfl
+theorem h1218_s2_completion_is_absent : run24_h1218.completedUs = none := rfl
+theorem h1218_s2_chat_reference_is_absent : run24_h1218.chatRef = none := rfl
+
+theorem h1218_s2_run_start_delay_microseconds :
+    run24_h1218.startedUs - run24_h1218.scheduledUs = 48945858 := by
+  decide
+
+theorem h1218_s2_task_metadata_precedes_current_start :
+    run24_h1218.taskLastRunUs < run24_h1218.startedUs ∧
+    run24_h1218.taskUpdatedUs < run24_h1218.startedUs := by
+  decide
+
+#eval utcHourIndexFromRelayEpoch h1218S2ScheduledOffsetMicros
+#eval seq 1218 2
+#eval ringIndex 1218 2
+#eval ringName (ringIndex 1218 2)
+#eval ringName ((ringIndex 1218 2 + 1) % 19)
+#eval h1218S2StartedOffsetMicros - h1218S2ScheduledOffsetMicros
+#eval run24_h1218.status
+#eval run24_h1218.latestResultRunId
+#eval run24_h1218.chatRef
+
+#print axioms h1218_s2_scheduled_hour_is_1218
+#print axioms h1218_s2_started_hour_is_1218
+#print axioms h1218_s2_start_delay_microseconds
+#print axioms h1218_s2_start_within_same_utc_hour
+#print axioms h1218_s2_scheduled_sequence
+#print axioms h1218_s2_scheduled_ring_index
+#print axioms h1218_s2_scheduled_worker
+#print axioms h1218_s2_successor
+#print axioms h1218_s2_started_worker_same
+#print axioms h1218_s2_scheduled_and_started_selection_same
+#print axioms h1218_s2_phase_is_2
+#print axioms h1218_s2_task_id_is_preserved
+#print axioms h1218_s2_enabled_is_true
+#print axioms h1218_s2_schedule_minute_is_24
+#print axioms h1218_s2_current_run_id
+#print axioms h1218_s2_latest_result_id
+#print axioms h1218_s2_status_is_in_progress
+#print axioms h1218_s2_completion_is_absent
+#print axioms h1218_s2_chat_reference_is_absent
+#print axioms h1218_s2_run_start_delay_microseconds
+#print axioms h1218_s2_task_metadata_precedes_current_start
+
+end HsHVerification.TernH1218S2NominalSlotEvidence
