@@ -34,7 +34,6 @@ theorem family_common_shift_alias
         (fun j => blurVariance j - δ) := by
   funext j
   simp [familyVarianceMap, observedVariance]
-  ring
 
 /-- If the instrument family is nonempty and one positive shift is smaller
 than every free blur variance, then the shifted parameterization remains
