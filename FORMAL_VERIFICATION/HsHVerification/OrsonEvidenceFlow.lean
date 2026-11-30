@@ -740,3 +740,63 @@ theorem missing_crossed_cell :
 #print axioms missing_crossed_cell
 
 end HsHVerification.OrsonMandelaDesignIdentifiability
+
+/-!
+## Public MANBENCH prompt-count mapping (assistant reconstruction)
+
+Source basis: Xu et al., arXiv:2602.00428v2, Appendix C.4, whose generic and
+role-based short-term prompt templates both state a variable peer count {N}.
+The public implementation's eval.py instead sets the generic stated count
+to total_agents - 1 while generating one response for each of
+total_agents names. Its format_data_bbh_combined.py role-based prompt
+hardcodes six other players while generating one response for each of
+total_agents role assignments.
+
+This encodes only the integer relationships visible in that public source
+snapshot. The repository's latest main commit is dated 2026-02-03, before the
+paper's 2026-03-01 v2; the paper does not pin an experimental commit or run
+manifest. Therefore this is a public-code/template discrepancy, not proof
+that the published experiments used this exact code or that their results
+are invalid. No model output or empirical effect is inferred.
+-/
+
+namespace HsHVerification.OrsonManBenchPromptCount
+
+def genericStatedPeerCount (n : Nat) : Nat := n - 1
+def genericGeneratedPeerCount (n : Nat) : Nat := n
+
+def roleBasedStatedPeerCount (_n : Nat) : Nat := 6
+def roleBasedGeneratedPeerCount (n : Nat) : Nat := n
+
+theorem generic_public_code_prompt_is_one_short
+    (n : Nat) (hn : 0 < n) :
+    genericStatedPeerCount n + 1 = genericGeneratedPeerCount n := by
+  omega
+
+theorem generic_public_code_prompt_never_matches_for_positive_n
+    (n : Nat) (hn : 0 < n) :
+    genericStatedPeerCount n ≠ genericGeneratedPeerCount n := by
+  omega
+
+theorem role_based_public_code_prompt_matches_only_at_six
+    (n : Nat) :
+    roleBasedStatedPeerCount n = roleBasedGeneratedPeerCount n ↔ n = 6 := by
+  simp [roleBasedStatedPeerCount, roleBasedGeneratedPeerCount]
+
+theorem generic_N5_prompt_count :
+    genericStatedPeerCount 5 = 4 ∧ genericGeneratedPeerCount 5 = 5 := by
+  rfl
+
+theorem role_based_N5_prompt_count :
+    roleBasedStatedPeerCount 5 = 6 ∧ roleBasedGeneratedPeerCount 5 = 5 := by
+  rfl
+
+#eval (genericStatedPeerCount 5, genericGeneratedPeerCount 5)
+#eval (roleBasedStatedPeerCount 5, roleBasedGeneratedPeerCount 5)
+
+#print axioms generic_public_code_prompt_is_one_short
+#print axioms generic_public_code_prompt_never_matches_for_positive_n
+#print axioms role_based_public_code_prompt_matches_only_at_six
+
+end HsHVerification.OrsonManBenchPromptCount
+
