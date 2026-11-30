@@ -1,0 +1,54 @@
+import Mathlib
+
+/-!
+Source-bounded formalization of the group-level centering equation in
+Chen et al., arXiv:2609.02122, Methods M1, equation (2).
+
+The result is conditional on a balanced complete panel: every participant
+contributes the same T rounds, and the run mean is the arithmetic mean over
+all N × T participant-round cells. It checks only the algebraic consequence
+of the transcribed equation; it does not validate the source transcription,
+the released implementation, missing-data handling, embeddings, or empirical
+interpretation.
+-/
+
+namespace HsHVerification.GroupConsensusCentering
+
+def participantMean {N T : ℕ} (y : Fin N → Fin T → ℝ) (i : Fin N) : ℝ :=
+  (∑ t : Fin T, y i t) / (T : ℝ)
+
+def runMean {N T : ℕ} (y : Fin N → Fin T → ℝ) : ℝ :=
+  (∑ i : Fin N, ∑ t : Fin T, y i t) / ((N : ℝ) * (T : ℝ))
+
+def centeredGroupMean {N T : ℕ} (y : Fin N → Fin T → ℝ) (t : Fin T) : ℝ :=
+  (∑ i : Fin N, (y i t - participantMean y i + runMean y)) / (N : ℝ)
+
+def rawGroupMean {N T : ℕ} (y : Fin N → Fin T → ℝ) (t : Fin T) : ℝ :=
+  (∑ i : Fin N, y i t) / (N : ℝ)
+
+theorem balanced_centering_cancels
+    {N T : ℕ} (hN : 0 < N) (hT : 0 < T)
+    (y : Fin N → Fin T → ℝ) (t : Fin T) :
+    centeredGroupMean y t = rawGroupMean y t := by
+  classical
+  have hN0 : (N : ℝ) ≠ 0 := by
+    exact_mod_cast (Nat.ne_of_gt hN)
+  have hT0 : (T : ℝ) ≠ 0 := by
+    exact_mod_cast (Nat.ne_of_gt hT)
+  unfold centeredGroupMean rawGroupMean participantMean runMean
+  rw [Finset.sum_add_distrib, Finset.sum_sub_distrib, Finset.sum_div]
+  have hconst :
+      (∑ i : Fin N,
+        (∑ j : Fin N, ∑ s : Fin T, y j s) /
+          ((N : ℝ) * (T : ℝ))) =
+      (N : ℝ) *
+        ((∑ j : Fin N, ∑ s : Fin T, y j s) /
+          ((N : ℝ) * (T : ℝ))) := by
+    simp
+  rw [hconst]
+  field_simp [hN0, hT0]
+  ring
+
+#print axioms balanced_centering_cancels
+
+end HsHVerification.GroupConsensusCentering
