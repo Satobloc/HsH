@@ -3035,3 +3035,73 @@ theorem h1218_s2_task_metadata_precedes_current_start :
 #print axioms h1218_s2_task_metadata_precedes_current_start
 
 end HsHVerification.TernH1218S2NominalSlotEvidence
+
+
+/-!
+## h1218:s2 second readback — same run ID, changed start field
+
+The first h1218:s2 observation is retained above. A later exact-ID scheduler
+peek returned the same run ID, scheduled slot, status, and absent chat reference,
+but a different reported started_at field. No attempt identifier or
+append-only attempt history was exposed. These declarations compare only the
+two returned snapshots; they do not classify a retry, restart, duplicate, or
+backend cause.
+-/
+
+namespace HsHVerification.TernH1218S2ReadbackChangeEvidence
+
+open HsHVerification.TernH743SchedulerSnapshotEvidence
+
+def h1218S2FirstReadback : RunStampObservation :=
+  { runId := "f0611dd0-a29c-8333-a99c-014a5e435354"
+    scheduledUs := us 18 24 0 0
+    startedUs := us 18 24 48 945858
+    status := .inProgress
+    chatRef := none }
+
+def h1218S2LaterReadback : RunStampObservation :=
+  { runId := "f0611dd0-a29c-8333-a99c-014a5e435354"
+    scheduledUs := us 18 24 0 0
+    startedUs := us 18 52 3 21933
+    status := .inProgress
+    chatRef := none }
+
+theorem h1218_s2_same_run_schedule_status_and_chat_across_readbacks :
+    h1218S2FirstReadback.runId = h1218S2LaterReadback.runId ∧
+    h1218S2FirstReadback.scheduledUs = h1218S2LaterReadback.scheduledUs ∧
+    h1218S2FirstReadback.status = h1218S2LaterReadback.status ∧
+    h1218S2FirstReadback.chatRef = h1218S2LaterReadback.chatRef := by
+  exact ⟨rfl, rfl, rfl, rfl⟩
+
+theorem h1218_s2_started_at_field_changed :
+    h1218S2FirstReadback.startedUs ≠ h1218S2LaterReadback.startedUs := by
+  decide
+
+theorem h1218_s2_started_at_delta_us :
+    h1218S2LaterReadback.startedUs - h1218S2FirstReadback.startedUs =
+      1634076075 := by
+  decide
+
+theorem h1218_s2_both_snapshots_in_progress :
+    h1218S2FirstReadback.status = .inProgress ∧
+    h1218S2LaterReadback.status = .inProgress := by
+  exact ⟨rfl, rfl⟩
+
+theorem h1218_s2_both_start_fields_remain_in_hour_1218 :
+    utcHourIndexFromRelayEpoch h1218S2FirstReadback.startedUs = 1218 ∧
+    utcHourIndexFromRelayEpoch h1218S2LaterReadback.startedUs = 1218 := by
+  decide
+
+#eval h1218S2FirstReadback.startedUs
+#eval h1218S2LaterReadback.startedUs
+#eval h1218S2LaterReadback.startedUs - h1218S2FirstReadback.startedUs
+#eval h1218S2LaterReadback.status
+#eval h1218S2LaterReadback.chatRef
+
+#print axioms h1218_s2_same_run_schedule_status_and_chat_across_readbacks
+#print axioms h1218_s2_started_at_field_changed
+#print axioms h1218_s2_started_at_delta_us
+#print axioms h1218_s2_both_snapshots_in_progress
+#print axioms h1218_s2_both_start_fields_remain_in_hour_1218
+
+end HsHVerification.TernH1218S2ReadbackChangeEvidence
