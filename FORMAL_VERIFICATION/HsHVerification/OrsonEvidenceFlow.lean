@@ -653,3 +653,90 @@ theorem repeated_disclosure_remains_admissible :
 #print axioms repeated_disclosure_remains_admissible
 
 end HsHVerification.OrsonEvidenceFlowAdmission
+
+
+/-!
+## MANBENCH: group size and role-protocol identifiability
+
+Source: Naen Xu et al., "When Agents 'Misremember' Collectively: Exploring the
+Mandela Effect in LLM-based Multi-Agent Systems," ICLR 2026,
+arXiv:2602.00428v2 (2026-03-01), Table 7 and Appendix C.3.
+
+The paper's role-based group-size sequence changes both N and the role protocol:
+N=5 uses E,D,G,A,Q; N=6 uses E,D,G,G,A,Q. The authors explicitly describe
+the additional role insertion as a deliberate strategy to maximize persuasive
+impact. This module formalizes only the two observed design cells and one
+missing crossed cell. It does not reproduce model outputs, estimate an effect,
+or establish that any empirical result is biased. It demonstrates that a
+pure group-size effect at fixed role protocol is not identified by these
+diagonal cells without additional assumptions or crossed observations.
+
+The constructed Boolean response surfaces below are logical witnesses, not
+study data, model outputs, physical fixtures, or evidence of cognition.
+This is a separate future-methods sandbox addition, not a P1 protocol change,
+trial, dataset expansion, or manuscript edit.
+-/
+
+namespace HsHVerification.OrsonMandelaDesignIdentifiability
+
+inductive RoleProtocol where
+  | fiveArchetype
+  | sixWithExtraConsensus
+  deriving DecidableEq
+
+/-- The two role-based cells used for the N=5 versus N=6 comparison. -/
+def observedDesign (n : Nat) (protocol : RoleProtocol) : Prop :=
+  (n = 5 ∧ protocol = .fiveArchetype) ∨
+  (n = 6 ∧ protocol = .sixWithExtraConsensus)
+
+/-- Two possible outcome surfaces that agree on every observed design cell. -/
+def surfaceA (n : Nat) (protocol : RoleProtocol) : Bool :=
+  if n = 6 ∧ protocol = .sixWithExtraConsensus then true else false
+
+/-- A second surface differs only at the missing N=6 / five-archetype cell. -/
+def surfaceB (n : Nat) (protocol : RoleProtocol) : Bool :=
+  if n = 6 ∧ protocol = .sixWithExtraConsensus then true
+  else if n = 6 ∧ protocol = .fiveArchetype then true
+  else false
+
+def sameObservedOutputs
+    (left right : Nat → RoleProtocol → Bool) : Prop :=
+  ∀ n protocol, observedDesign n protocol →
+    left n protocol = right n protocol
+
+/-- The controlled group-size contrast at one fixed role protocol. -/
+def fixedProtocolSizeEffect
+    (surface : Nat → RoleProtocol → Bool)
+    (protocol : RoleProtocol) : Prop :=
+  surface 5 protocol ≠ surface 6 protocol
+
+theorem observed_cells_do_not_identify_fixed_protocol_size_effect :
+    sameObservedOutputs surfaceA surfaceB ∧
+      ¬ fixedProtocolSizeEffect surfaceA .fiveArchetype ∧
+      fixedProtocolSizeEffect surfaceB .fiveArchetype := by
+  constructor
+  · intro n protocol h
+    rcases h with ⟨hn, hp⟩ | ⟨hn, hp⟩
+    · subst n
+      subst protocol
+      simp [surfaceA, surfaceB]
+    · subst n
+      subst protocol
+      simp [surfaceA, surfaceB]
+  · constructor <;> decide
+
+theorem missing_crossed_cell :
+    ¬ observedDesign 6 .fiveArchetype := by
+  simp [observedDesign]
+
+#eval (surfaceA 5 .fiveArchetype,
+  surfaceA 6 .sixWithExtraConsensus)
+#eval (surfaceB 5 .fiveArchetype,
+  surfaceB 6 .sixWithExtraConsensus)
+#eval (surfaceA 6 .fiveArchetype,
+  surfaceB 6 .fiveArchetype)
+
+#print axioms observed_cells_do_not_identify_fixed_protocol_size_effect
+#print axioms missing_crossed_cell
+
+end HsHVerification.OrsonMandelaDesignIdentifiability
