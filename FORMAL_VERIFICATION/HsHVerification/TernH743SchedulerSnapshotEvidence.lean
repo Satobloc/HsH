@@ -2803,3 +2803,96 @@ theorem h1142_s3_next_label :
 #print axioms h1142_s3_next_label
 
 end HsHVerification.RevivalRingSelection
+
+
+/-!
+## h1214:s3 — nominal-slot selection across a delayed UTC-hour boundary
+
+The automation record for the existing :36 lease reports
+`scheduled_for = 2026-11-30T14:36:00Z` and
+`started_at = 2026-11-30T15:24:22.645080Z`. The nominal ring hour is
+computed from `scheduled_for`, not from the later execution start. The
+offsets below are transcribed in microseconds from the relay epoch
+2026-10-11T00:00:00Z. Lean checks the arithmetic on those supplied offsets;
+it does not parse or authenticate the source timestamps.
+-/
+
+namespace HsHVerification.TernH1214NominalSlotEvidence
+
+open HsHVerification.RevivalRingSelection
+
+/-- Microseconds in one UTC hour. -/
+def relayHourMicros : Nat := 3600000000
+
+/-- 2026-11-30T14:36:00Z relative to 2026-10-11T00:00:00Z. -/
+def h1214S3ScheduledOffsetMicros : Nat := 4372560000000
+
+/-- 2026-11-30T15:24:22.645080Z relative to 2026-10-11T00:00:00Z. -/
+def h1214S3StartedOffsetMicros : Nat := 4375462645080
+
+/-- The nominal UTC-hour index is derived from the scheduled timestamp. -/
+def utcHourIndexFromRelayEpoch (offsetMicros : Nat) : Nat :=
+  offsetMicros / relayHourMicros
+
+/-- Apply the fixed five-slots-per-hour ring formula to a UTC offset. -/
+def selectedIndexFromOffset (offsetMicros phase : Nat) : Nat :=
+  ringIndex (utcHourIndexFromRelayEpoch offsetMicros) phase
+
+def selectedLabelFromOffset (offsetMicros phase : Nat) : Option String :=
+  ringName (selectedIndexFromOffset offsetMicros phase)
+
+theorem h1214_s3_scheduled_hour_is_1214 :
+    utcHourIndexFromRelayEpoch h1214S3ScheduledOffsetMicros = 1214 := by
+  decide
+
+theorem h1214_s3_started_hour_is_1215 :
+    utcHourIndexFromRelayEpoch h1214S3StartedOffsetMicros = 1215 := by
+  decide
+
+theorem h1214_s3_start_delay_microseconds :
+    h1214S3StartedOffsetMicros - h1214S3ScheduledOffsetMicros = 2902265080 := by
+  decide
+
+theorem h1214_s3_scheduled_sequence :
+    seq (utcHourIndexFromRelayEpoch h1214S3ScheduledOffsetMicros) 3 = 6073 := by
+  decide
+
+theorem h1214_s3_scheduled_ring_index :
+    selectedIndexFromOffset h1214S3ScheduledOffsetMicros 3 = 12 := by
+  decide
+
+theorem h1214_s3_scheduled_worker :
+    selectedLabelFromOffset h1214S3ScheduledOffsetMicros 3 = some "Tern Rook" := by
+  decide
+
+theorem h1214_s3_scheduled_successor :
+    ringName ((selectedIndexFromOffset h1214S3ScheduledOffsetMicros 3 + 1) % 19)
+      = some "Morrow" := by
+  decide
+
+/-- Substituting the delayed execution-start hour would select Ravel instead. -/
+theorem h1214_s3_started_hour_would_select_ravel :
+    selectedLabelFromOffset h1214S3StartedOffsetMicros 3 = some "Ravel" := by
+  decide
+
+theorem h1214_s3_scheduled_and_started_selection_differ :
+    selectedLabelFromOffset h1214S3ScheduledOffsetMicros 3 ≠
+      selectedLabelFromOffset h1214S3StartedOffsetMicros 3 := by
+  decide
+
+#eval utcHourIndexFromRelayEpoch h1214S3ScheduledOffsetMicros
+#eval selectedLabelFromOffset h1214S3ScheduledOffsetMicros 3
+#eval utcHourIndexFromRelayEpoch h1214S3StartedOffsetMicros
+#eval selectedLabelFromOffset h1214S3StartedOffsetMicros 3
+
+#print axioms h1214_s3_scheduled_hour_is_1214
+#print axioms h1214_s3_started_hour_is_1215
+#print axioms h1214_s3_start_delay_microseconds
+#print axioms h1214_s3_scheduled_sequence
+#print axioms h1214_s3_scheduled_ring_index
+#print axioms h1214_s3_scheduled_worker
+#print axioms h1214_s3_scheduled_successor
+#print axioms h1214_s3_started_hour_would_select_ravel
+#print axioms h1214_s3_scheduled_and_started_selection_differ
+
+end HsHVerification.TernH1214NominalSlotEvidence
