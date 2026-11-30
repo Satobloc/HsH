@@ -771,25 +771,28 @@ def roleBasedGeneratedPeerCount (n : Nat) : Nat := n
 theorem generic_public_code_prompt_is_one_short
     (n : Nat) (hn : 0 < n) :
     genericStatedPeerCount n + 1 = genericGeneratedPeerCount n := by
+  change n - 1 + 1 = n
   omega
 
 theorem generic_public_code_prompt_never_matches_for_positive_n
     (n : Nat) (hn : 0 < n) :
     genericStatedPeerCount n ≠ genericGeneratedPeerCount n := by
+  change n - 1 ≠ n
   omega
 
 theorem role_based_public_code_prompt_matches_only_at_six
     (n : Nat) :
     roleBasedStatedPeerCount n = roleBasedGeneratedPeerCount n ↔ n = 6 := by
-  simp [roleBasedStatedPeerCount, roleBasedGeneratedPeerCount]
+  change 6 = n ↔ n = 6
+  constructor <;> intro h <;> omega
 
 theorem generic_N5_prompt_count :
     genericStatedPeerCount 5 = 4 ∧ genericGeneratedPeerCount 5 = 5 := by
-  rfl
+  norm_num [genericStatedPeerCount, genericGeneratedPeerCount]
 
 theorem role_based_N5_prompt_count :
     roleBasedStatedPeerCount 5 = 6 ∧ roleBasedGeneratedPeerCount 5 = 5 := by
-  rfl
+  norm_num [roleBasedStatedPeerCount, roleBasedGeneratedPeerCount]
 
 #eval (genericStatedPeerCount 5, genericGeneratedPeerCount 5)
 #eval (roleBasedStatedPeerCount 5, roleBasedGeneratedPeerCount 5)
