@@ -45,7 +45,7 @@ inductive SourceKind where
   | behavior
   | task
   | handoff
-  deriving DecidableEq, Fintype, Repr
+  deriving DecidableEq, Repr
 
 /-- Finite union of all selector outputs as reported in issue #2848. -/
 def reportedSelectorRange : List SourceKind :=
@@ -65,22 +65,29 @@ def taskHandoffKinds : List SourceKind :=
 def familySelected (wanted family : List SourceKind) : Prop :=
   ∃ kind, kind ∈ wanted ∧ kind ∈ family
 
+/-- Executable Boolean form of the same finite intersection test. -/
+def familySelectedBool (wanted family : List SourceKind) : Bool :=
+  wanted.any (fun kind => family.contains kind)
+
 /-- The reported selector range omits both preference-runtime kinds. -/
 theorem preference_runtime_disjoint_from_reported_range :
     ∀ kind, kind ∈ reportedSelectorRange → kind ∉ preferenceRuntimeKinds := by
-  decide
+  intro kind hkRange hkPreference
+  cases kind <;> simp [reportedSelectorRange, preferenceRuntimeKinds] at hkRange hkPreference
 
 /-- Conditional finite result: the reported range cannot select preference_runtime. -/
 theorem preference_runtime_unreachable :
     ¬ familySelected reportedSelectorRange preferenceRuntimeKinds := by
-  decide
+  rintro ⟨kind, hkRange, hkPreference⟩
+  exact (preference_runtime_disjoint_from_reported_range kind hkRange) hkPreference
 
 /-- The reported selector range also omits the direct task/handoff kinds.
     This does not imply that the HsH Common family is wholly unreachable:
     the report says it may be selected indirectly through other kinds. -/
 theorem task_handoff_kinds_absent_from_reported_range :
     ∀ kind, kind ∈ reportedSelectorRange → kind ∉ taskHandoffKinds := by
-  decide
+  intro kind hkRange hkTaskHandoff
+  cases kind <;> simp [reportedSelectorRange, taskHandoffKinds] at hkRange hkTaskHandoff
 
 /-- If every output of a classifier lies in the reported range, no event
     can select the preference-runtime family under the report's intersection
@@ -95,8 +102,8 @@ theorem range_bound_implies_preference_runtime_unreachable
   have hkRange : kind ∈ reportedSelectorRange := hRange tag kind hkClassifier
   exact (preference_runtime_disjoint_from_reported_range kind hkRange) hkPreference
 
-#eval familySelected reportedSelectorRange preferenceRuntimeKinds
-#eval familySelected reportedSelectorRange taskHandoffKinds
+#eval familySelectedBool reportedSelectorRange preferenceRuntimeKinds
+#eval familySelectedBool reportedSelectorRange taskHandoffKinds
 #eval reportedSelectorRange.length
 
 #print axioms preference_runtime_unreachable
