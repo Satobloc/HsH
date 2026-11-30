@@ -58,6 +58,30 @@ structure FitSnapshot where
   standardArm : ModelArmFit
 deriving Repr, DecidableEq
 
+/-- Required fit-state identifiers and digests must be present, not merely
+    equal to the same empty string on both sides. -/
+def ParameterState.complete (p : ParameterState) : Bool :=
+  decide (p.vectorDigest ≠ "") &&
+  decide (p.jointUncertaintyDigest ≠ "")
+
+def ModelArmFit.complete (a : ModelArmFit) : Bool :=
+  decide (a.fitRunId ≠ "") &&
+  decide (a.modelVersion ≠ "") &&
+  decide (a.objectiveDigest ≠ "") &&
+  decide (a.estimatorDigest ≠ "") &&
+  a.specificState.complete
+
+def FitSnapshot.complete (s : FitSnapshot) : Bool :=
+  decide (s.sourceSnapshotId ≠ "") &&
+  decide (s.fitInputManifestDigest ≠ "") &&
+  decide (s.calibrationStateDigest ≠ "") &&
+  decide (s.measurementCovarianceDigest ≠ "") &&
+  decide (s.candidateFamilyDigest ≠ "") &&
+  decide (s.selectionRuleDigest ≠ "") &&
+  s.sharedState.complete &&
+  s.hshArm.complete &&
+  s.standardArm.complete
+
 /-- Both model fits must finish before the complete snapshot is frozen. -/
 structure FitCommitment where
   snapshot : FitSnapshot
@@ -86,6 +110,8 @@ def fitStateGate (f : FitCommitment) (h : HoldoutSpec)
     (e : EvaluationRecord) : Bool :=
   decide (f.hshFitCompletedAt ≤ f.frozenAt) &&
   decide (f.standardFitCompletedAt ≤ f.frozenAt) &&
+  f.snapshot.complete &&
+  decide (h.id ≠ "") &&
   decide (f.frozenAt < h.firstAccessAt) &&
   decide (f.snapshot.hshArm.modelVersion ≠ f.snapshot.standardArm.modelVersion) &&
   decide (e.snapshot = f.snapshot) &&
@@ -97,6 +123,8 @@ structure ConfirmatoryFitWitness
     (f : FitCommitment) (h : HoldoutSpec) (e : EvaluationRecord) : Prop where
   hshFitCompletedBeforeFreeze : f.hshFitCompletedAt ≤ f.frozenAt
   standardFitCompletedBeforeFreeze : f.standardFitCompletedAt ≤ f.frozenAt
+  snapshotComplete : f.snapshot.complete = true
+  holdoutIdentityNonempty : h.id ≠ ""
   freezeBeforeFirstHoldoutAccess : f.frozenAt < h.firstAccessAt
   distinctModelVersions :
     f.snapshot.hshArm.modelVersion ≠ f.snapshot.standardArm.modelVersion
@@ -108,8 +136,20 @@ theorem witness_implies_gate_true
     {f : FitCommitment} {h : HoldoutSpec} {e : EvaluationRecord}
     (w : ConfirmatoryFitWitness f h e) :
     fitStateGate f h e = true := by
-  rcases w with ⟨hH, hS, hF, hV, hSnap, hHoldout, hEval⟩
-  simp [fitStateGate, hH, hS, hF, hV, hSnap, hHoldout, hEval]
+  rcases w with ⟨hH, hS, hComplete, hId, hF, hV, hSnap, hHoldout, hEval⟩
+  simp [fitStateGate, hH, hS, hComplete, hId, hF, hV, hSnap, hHoldout, hEval]
+
+theorem incomplete_fit_snapshot_blocks_gate
+    {f : FitCommitment} {h : HoldoutSpec} {e : EvaluationRecord}
+    (hincomplete : f.snapshot.complete = false) :
+    fitStateGate f h e = false := by
+  simp [fitStateGate, hincomplete]
+
+theorem empty_holdout_id_blocks_gate
+    {f : FitCommitment} {h : HoldoutSpec} {e : EvaluationRecord}
+    (hempty : h.id = "") :
+    fitStateGate f h e = false := by
+  simp [fitStateGate, hempty]
 
 theorem changed_fit_snapshot_blocks_gate
     {f : FitCommitment} {h : HoldoutSpec} {e : EvaluationRecord}
@@ -280,6 +320,9 @@ def changedSharedSnapshot : FitSnapshot :=
 def postHocSelectionSnapshot : FitSnapshot :=
   { demoSnapshot with selectionRuleDigest := "selection-rule-post-hoc" }
 
+def emptySelectionSnapshot : FitSnapshot :=
+  { demoSnapshot with selectionRuleDigest := "" }
+
 #eval fitStateGate demoFit demoHoldout demoEvaluation
 #eval fitStateGate
   { demoFit with snapshot := changedSharedSnapshot }
@@ -290,8 +333,13 @@ def postHocSelectionSnapshot : FitSnapshot :=
 #eval fitStateGate
   { demoFit with snapshot := postHocSelectionSnapshot }
   demoHoldout demoEvaluation
+#eval fitStateGate
+  { demoFit with snapshot := emptySelectionSnapshot }
+  demoHoldout demoEvaluation
 
 #print axioms witness_implies_gate_true
+#print axioms incomplete_fit_snapshot_blocks_gate
+#print axioms empty_holdout_id_blocks_gate
 #print axioms changed_fit_snapshot_blocks_gate
 #print axioms changed_shared_parameter_vector_blocks_gate
 #print axioms changed_shared_joint_uncertainty_blocks_gate
