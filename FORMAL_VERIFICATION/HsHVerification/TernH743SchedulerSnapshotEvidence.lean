@@ -3088,8 +3088,10 @@ theorem h1218_s2_both_snapshots_in_progress :
   exact ⟨rfl, rfl⟩
 
 theorem h1218_s2_both_start_fields_remain_in_hour_1218 :
-    utcHourIndexFromRelayEpoch h1218S2FirstReadback.startedUs = 1218 ∧
-    utcHourIndexFromRelayEpoch h1218S2LaterReadback.startedUs = 1218 := by
+    us 18 0 0 0 ≤ h1218S2FirstReadback.startedUs ∧
+    h1218S2FirstReadback.startedUs < us 19 0 0 0 ∧
+    us 18 0 0 0 ≤ h1218S2LaterReadback.startedUs ∧
+    h1218S2LaterReadback.startedUs < us 19 0 0 0 := by
   decide
 
 #eval h1218S2FirstReadback.startedUs
