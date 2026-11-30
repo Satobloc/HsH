@@ -14,11 +14,13 @@ interpretation.
 
 namespace HsHVerification.GroupConsensusCentering
 
+noncomputable section
+
 def participantMean {N T : ℕ} (y : Fin N → Fin T → ℝ) (i : Fin N) : ℝ :=
-  (∑ t : Fin T, y i t) / (T : ℝ)
+  (∑ t : Fin T, y i t) * (T : ℝ)⁻¹
 
 def runMean {N T : ℕ} (y : Fin N → Fin T → ℝ) : ℝ :=
-  (∑ i : Fin N, ∑ t : Fin T, y i t) / ((N : ℝ) * (T : ℝ))
+  (∑ i : Fin N, ∑ t : Fin T, y i t) * ((N : ℝ) * (T : ℝ))⁻¹
 
 def centeredGroupMean {N T : ℕ} (y : Fin N → Fin T → ℝ) (t : Fin T) : ℝ :=
   (∑ i : Fin N, (y i t - participantMean y i + runMean y)) / (N : ℝ)
@@ -35,20 +37,30 @@ theorem balanced_centering_cancels
     exact_mod_cast (Nat.ne_of_gt hN)
   have hT0 : (T : ℝ) ≠ 0 := by
     exact_mod_cast (Nat.ne_of_gt hT)
-  unfold centeredGroupMean rawGroupMean participantMean runMean
-  rw [Finset.sum_add_distrib, Finset.sum_sub_distrib, Finset.sum_div]
+  let S : ℝ := ∑ i : Fin N, ∑ s : Fin T, y i s
+  have hpart :
+      (∑ i : Fin N, (∑ s : Fin T, y i s) * (T : ℝ)⁻¹) =
+      S * (T : ℝ)⁻¹ := by
+    simp [S, Finset.sum_mul]
   have hconst :
-      (∑ i : Fin N,
-        (∑ j : Fin N, ∑ s : Fin T, y j s) /
-          ((N : ℝ) * (T : ℝ))) =
-      (N : ℝ) *
-        ((∑ j : Fin N, ∑ s : Fin T, y j s) /
-          ((N : ℝ) * (T : ℝ))) := by
+      (∑ i : Fin N, S * ((N : ℝ) * (T : ℝ))⁻¹) =
+      (N : ℝ) * (S * ((N : ℝ) * (T : ℝ))⁻¹) := by
     simp
-  rw [hconst]
+  unfold centeredGroupMean rawGroupMean participantMean runMean
+  rw [Finset.sum_add_distrib, Finset.sum_sub_distrib]
+  change
+    (∑ i : Fin N, y i t -
+      ∑ i : Fin N, (∑ s : Fin T, y i s) * (T : ℝ)⁻¹ +
+      ∑ i : Fin N, (∑ j : Fin N, ∑ s : Fin T, y j s) *
+        ((N : ℝ) * (T : ℝ))⁻¹) / (N : ℝ)
+      = (∑ i : Fin N, y i t) / (N : ℝ)
+  rw [hpart, hconst]
+  dsimp [S]
   field_simp [hN0, hT0]
   ring
 
 #print axioms balanced_centering_cancels
+
+end
 
 end HsHVerification.GroupConsensusCentering
