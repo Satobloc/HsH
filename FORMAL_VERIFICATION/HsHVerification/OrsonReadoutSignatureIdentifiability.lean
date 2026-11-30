@@ -98,4 +98,56 @@ theorem full_signature_equality_preserves_scope
 #print axioms scope_projection_not_injective
 #print axioms full_signature_equality_preserves_scope
 
+
+/-!
+## Analysis-specific projection admissibility
+
+CRTC v0.1 requires an explicit map when one readout is projected to another.
+A deterministic map through a lossy projection can preserve a target only when
+that target is constant on every fiber of the projection. The general
+factorization criterion is separately formalized in Kestrel PR #873
+(hallway_factorization_iff_fiber_compatibility); this module does not
+import that unmerged branch. It instantiates the obstruction for CRTC's
+existing scope-only projection.
+
+The witness is schema-level. It does not show that a real archive mixed these
+readout types, and it does not validate a bridge between them.
+-/
+
+/-- The target and its criterion remain a paired readout coordinate. -/
+def targetCriterion (key : ReadoutSignatureKey) : String × String :=
+  (key.target, key.criterion)
+
+/-- No single-valued readout of target and criterion can be computed from
+    ScopeKey alone for every CRTC key: the existing scope fiber contains
+    both the gold-correctness and judge-score witnesses. -/
+theorem no_scope_only_target_criterion_readout :
+    ¬ ∃ readout : ScopeKey → String × String,
+      ∀ key, readout (scopeProjection key) = targetCriterion key := by
+  rintro ⟨readout, hreadout⟩
+  have hSameOutput :
+      targetCriterion goldReadout = targetCriterion judgeReadout := by
+    calc
+      targetCriterion goldReadout =
+          readout (scopeProjection goldReadout) :=
+        (hreadout goldReadout).symm
+      _ = readout (scopeProjection judgeReadout) :=
+        congrArg readout scope_projection_collision.1
+      _ = targetCriterion judgeReadout :=
+        hreadout judgeReadout
+  have hSameTarget :
+      goldReadout.target = judgeReadout.target :=
+    congrArg Prod.fst hSameOutput
+  exact scope_projection_collision.2.1 hSameTarget
+
+/-- The full readout key retains enough information to emit its declared
+    target/criterion pair. This is identity-preserving, not validation. -/
+theorem full_signature_key_determines_target_criterion :
+    ∃ readout : ReadoutSignatureKey → String × String,
+      ∀ key, readout key = targetCriterion key := by
+  exact ⟨targetCriterion, fun _ => rfl⟩
+
+#print axioms no_scope_only_target_criterion_readout
+#print axioms full_signature_key_determines_target_criterion
+
 end HsHVerification.OrsonReadoutSignatureIdentifiability
