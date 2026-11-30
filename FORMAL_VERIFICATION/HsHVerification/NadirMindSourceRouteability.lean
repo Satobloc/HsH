@@ -45,7 +45,7 @@ inductive SourceKind where
   | behavior
   | task
   | handoff
-  deriving DecidableEq, Repr
+  deriving DecidableEq, Fintype, Repr
 
 /-- Finite union of all selector outputs as reported in issue #2848. -/
 def reportedSelectorRange : List SourceKind :=
