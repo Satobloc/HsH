@@ -85,6 +85,14 @@ jobs:
           echo "Expected PR head: $EXPECTED_HEAD"
           echo "Actual checkout: $actual"
           test "$actual" = "$EXPECTED_HEAD"
+      - name: Generate Lake dependency manifest
+        working-directory: FORMAL_VERIFICATION
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/lake" update
       - name: Install Lean and Mathlib cache without building unrelated modules
         uses: leanprover/lean-action@v1
         with:
