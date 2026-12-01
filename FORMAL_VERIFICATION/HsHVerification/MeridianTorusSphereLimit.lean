@@ -145,7 +145,6 @@ theorem topBottomReflection_involutive (θ : ℝ) :
 theorem innerOuterReflection_involutive (θ : ℝ) :
     innerOuterReflection (innerOuterReflection θ) = θ := by
   simp [innerOuterReflection]
-  ring
 
 /-- Top/bottom reflection preserves the major-circumference scale. -/
 theorem azimuthalScale_topBottom_invariant (R r θ : ℝ) :
@@ -165,14 +164,12 @@ theorem azimuthalScaleSlope_topBottom_odd (r θ : ℝ) :
     azimuthalScaleSlope r (topBottomReflection θ) =
       -azimuthalScaleSlope r θ := by
   simp [azimuthalScaleSlope, topBottomReflection, Real.sin_neg]
-  ring
 
 /-- The standard coordinate slope is invariant under inner/outer reflection. -/
 theorem azimuthalScaleSlope_innerOuter_invariant (r θ : ℝ) :
     azimuthalScaleSlope r (innerOuterReflection θ) =
       azimuthalScaleSlope r θ := by
   simp [azimuthalScaleSlope, innerOuterReflection, Real.sin_sub]
-  ring
 
 /-- Explicit Euclidean cross product on Cartesian triples. -/
 def crossProduct (a b : Point3) : Point3 :=
