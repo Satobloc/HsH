@@ -23,6 +23,8 @@ import HsHVerification.NadirE989MeasuredAcceptance
 import HsHVerification.NadirE989ClosureProjection
 import HsHVerification.ScreenedExteriorMassGate
 import HsHVerification.UIRadialAngularIdentity
+import HsHVerification.MeridianTorusSphereLimit
+import HsHVerification.MeridianTemporalPhaseGate
 import Mathlib
 
 /-! Smoke test for the HsH formal-verification pipeline.
