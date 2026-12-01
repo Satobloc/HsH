@@ -24,7 +24,7 @@ def UniformlyConverges
     (F : ℕ → Θ → Y)
     (F₀ : Θ → Y) : Prop :=
   ∀ δ : ℝ, 0 < δ →
-    ∀ᶠ n : ℕ in atTop, ∀ θ : Θ, dist (F n θ) (F₀ θ) < δ
+    ∀ᶠ n : ℕ in Filter.atTop, ∀ θ : Θ, dist (F n θ) (F₀ θ) < δ
 
 /-- Pointwise convergence on the same parameter domain. -/
 def PointwiseConverges
@@ -32,7 +32,7 @@ def PointwiseConverges
     (F : ℕ → Θ → Y)
     (F₀ : Θ → Y) : Prop :=
   ∀ θ : Θ, ∀ δ : ℝ, 0 < δ →
-    ∀ᶠ n : ℕ in atTop, dist (F n θ) (F₀ θ) < δ
+    ∀ᶠ n : ℕ in Filter.atTop, dist (F n θ) (F₀ θ) < δ
 
 /-- Uniform convergence implies pointwise convergence. -/
 theorem uniform_implies_pointwise
@@ -55,7 +55,7 @@ theorem uniform_limit_controls_parameter_path
     (θ : ℕ → Θ)
     (h : UniformlyConverges F F₀) :
     ∀ δ : ℝ, 0 < δ →
-      ∀ᶠ n : ℕ in atTop, dist (F n (θ n)) (F₀ (θ n)) < δ := by
+      ∀ᶠ n : ℕ in Filter.atTop, dist (F n (θ n)) (F₀ (θ n)) < δ := by
   intro δ hδ
   filter_upwards [h δ hδ] with n hn
   exact hn (θ n)
