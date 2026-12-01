@@ -37,6 +37,7 @@ import HsHVerification.RavelFilamentScaleDimensionAudit
 import HsHVerification.RavelDirectedSliceChainComposition
 import HsHVerification.RavelHeterogeneousProjectionErrorTransfer
 import HsHVerification.RavelProjectedObservableIdentifiability
+import HsHVerification.RavelGroupAggregationIdentity
 import Mathlib
 
 /-! Smoke test for the HsH formal-verification pipeline.
