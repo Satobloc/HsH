@@ -134,13 +134,13 @@ theorem finite_message_weighted_mean_minus_member_mean_eq_centered_count_score
     simp_rw [sub_mul]
     rw [Finset.sum_sub_distrib, Finset.mul_sum]
   rw [hCentered]
-  field_simp [hTotalR, hkR]
-  ring
+  field_simp [hTotalR, hkR] <;> ring
 
 #eval (constantOutcome mixedAssignment,
   compositionSensitiveOutcome mixedAssignment)
 
 #print axioms three_member_weighted_mean_difference_eq_pairwise_concordance
 #print axioms homogeneous_support_does_not_identify_mixed_outcome
+#print axioms finite_message_weighted_mean_minus_member_mean_eq_centered_count_score
 
 end HsHVerification.HumanGroupDeliberationSupport
