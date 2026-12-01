@@ -1427,9 +1427,8 @@ def semanticFidelityPresentationCurrent
     (e : HsHVerification.CodeGrurpleWorkflowScope.WorkflowTriggerEvidence)
     (f : PresentationFidelityWitness S D Token)
     (w : RouteObservationWitness) : Bool :=
-  decide (
-    routeObservationCurrent s e w = true ∧
-    semanticFidelityRouteCurrent f (routeDigestProjectionOf w) = true)
+  routeObservationCurrent s e w &&
+  semanticFidelityRouteCurrent f (routeDigestProjectionOf w)
 
 theorem semantic_fidelity_route_current_requires_exact_bindings
     {S D Token : Type}
@@ -1463,9 +1462,12 @@ theorem semantic_fidelity_presentation_requires_full_binding
     w.derivativeDigest = f.derivativeDigest ∧
     w.derivativeDigest = w.servedDigest ∧
     w.servedDigest = w.visualTargetDigest := by
-  simp [semanticFidelityPresentationCurrent, semanticFidelityRouteCurrent,
-    routeDigestProjectionOf, routeReadbackDigestChainCurrent] at h
-  exact h
+  unfold semanticFidelityPresentationCurrent at h
+  rcases Bool.and_eq_true.mp h with ⟨hr, hf⟩
+  have hbind :=
+    semantic_fidelity_route_current_requires_exact_bindings
+      f (routeDigestProjectionOf w) hf
+  simpa [routeDigestProjectionOf] using And.intro hr hbind
 
 #print axioms required_source_has_ordered_derivative_representation
 #print axioms required_source_payload_is_reconstructed_in_order
@@ -1513,12 +1515,12 @@ def unitDemo : PresentationFidelityWitness Unit Unit Nat where
     intro s d hd
     cases s
     cases d
-    simp [unitDemoSegments, unitDemoOwner]
+    simp [unitDemoOwner]
   orderedSegmentsComplete := by
     intro s d hs howner
     cases s
     cases d
-    simp [unitDemoSegments, unitDemoOwner]
+    simp [unitDemoSegments]
   orderedPayloadReconstructs := by
     intro s hs
     cases s
@@ -1537,7 +1539,7 @@ def unitDemo : PresentationFidelityWitness Unit Unit Nat where
   paratextUnmapped := by
     intro d hp
     cases d
-    simp [unitDemoOwner] at hp
+    simp at hp
 
 def unitDemoRoute : RouteDigestProjection where
   sourceBlob := unitDemo.sourceBlob
