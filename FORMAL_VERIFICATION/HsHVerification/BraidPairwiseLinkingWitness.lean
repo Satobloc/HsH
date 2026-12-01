@@ -51,7 +51,7 @@ theorem pairwise_commutator_matrix_value :
     pairwiseCommutatorMatrix = !![13, 8; 8, 5] := by
   ext i j
   fin_cases i <;> fin_cases j <;>
-    norm_num [pairwiseCommutatorMatrix, sigma1Mat, sigma2Mat,
+    norm_num [pow_two, pairwiseCommutatorMatrix, sigma1Mat, sigma2Mat,
       sigma1InvMat, sigma2InvMat, Matrix.mul_apply, Fin.sum_univ_two]
 
 /-- The displayed matrix image is not the identity. -/
@@ -67,7 +67,7 @@ theorem abelian_hom_erases_commutator
     {G A : Type*} [Group G] [CommGroup A]
     (f : G →* A) (x y : G) :
     f (x * y * x⁻¹ * y⁻¹) = 1 := by
-  simp [map_mul, map_inv, mul_comm, mul_left_comm, mul_assoc]
+  simp
 
 /--
 A pure-braid witness invisible to endpoint permutation and to every
