@@ -79,10 +79,38 @@ theorem h1232_successor :
 
 /-- The published Ariadne/index-7 combination is inconsistent with the frozen ring. -/
 theorem h1232_published_Ariadne_header_rejected :
-    ¬ selectionWitnessValid h1232AriadneReport := by decide
+    ¬ selectionWitnessValid h1232AriadneReport := by
+  intro h
+  change enabledRelaySlot 3 ∧
+    6163 = 5 * (4_437_360 / 3600) + 3 ∧
+    7 = 6163 % 19 ∧
+    ringAt 7 = some "Ariadne" ∧
+    8 = (7 + 1) % 19 ∧
+    ringAt 8 = some "Hale" at h
+  rcases h with ⟨_, _, _, hName, _, _⟩
+  have hCalder : ringAt 7 = some "Calder" := by rfl
+  rw [hCalder] at hName
+  cases hName
 
 theorem h1232_corrected_Calder_header_valid :
-    selectionWitnessValid h1232CalderCorrection := by decide
+    selectionWitnessValid h1232CalderCorrection := by
+  change enabledRelaySlot 3 ∧
+    6163 = 5 * (4_437_360 / 3600) + 3 ∧
+    7 = 6163 % 19 ∧
+    ringAt 7 = some "Calder" ∧
+    8 = (7 + 1) % 19 ∧
+    ringAt 8 = some "Hale"
+  constructor
+  · simp [enabledRelaySlot]
+  constructor
+  · norm_num
+  constructor
+  · norm_num
+  constructor
+  · rfl
+  constructor
+  · norm_num
+  · rfl
 
 theorem h1233_scheduled_hour : 4_440_960 / 3600 = 1233 := by decide
 theorem h1233_sequence : 5 * 1233 + 3 = 6168 := by decide
@@ -93,7 +121,24 @@ theorem h1233_successor :
     ringAt ((rotationIndex 1233 3 + 1) % 19) = some "Morrow" := by rfl
 
 theorem h1233_current_header_valid :
-    selectionWitnessValid h1233TernSelection := by decide
+    selectionWitnessValid h1233TernSelection := by
+  change enabledRelaySlot 3 ∧
+    6168 = 5 * (4_440_960 / 3600) + 3 ∧
+    12 = 6168 % 19 ∧
+    ringAt 12 = some "Tern Rook" ∧
+    13 = (12 + 1) % 19 ∧
+    ringAt 13 = some "Morrow"
+  constructor
+  · simp [enabledRelaySlot]
+  constructor
+  · norm_num
+  constructor
+  · norm_num
+  constructor
+  · rfl
+  constructor
+  · norm_num
+  · rfl
 
 /-- Scheduler terminal state is separate from the cached latest-result pointer. -/
 inductive RelayRunStatus where
@@ -108,31 +153,40 @@ inductive RelayRunStatus where
 /-- Count a run only when its own record is terminal-completed and has a completion time. -/
 def countsAsCompletedActivation
     (status : RelayRunStatus) (completedAt : Option Nat) : Prop :=
-  status = .completed ∧ completedAt.isSome
+  status = .completed ∧ completedAt ≠ none
 
 theorem current_in_progress_run_not_counted :
-    ¬ countsAsCompletedActivation .inProgress none := by decide
+    ¬ countsAsCompletedActivation .inProgress none := by
+  intro h
+  cases h.1
 
 theorem failed_run_not_counted :
-    ¬ countsAsCompletedActivation .failed (some 1) := by decide
+    ¬ countsAsCompletedActivation .failed (some 1) := by
+  intro h
+  cases h.1
 
 theorem completed_without_timestamp_not_counted :
-    ¬ countsAsCompletedActivation .completed none := by decide
+    ¬ countsAsCompletedActivation .completed none := by
+  intro h
+  exact h.2 rfl
 
 theorem completed_with_timestamp_counted (t : Nat) :
     countsAsCompletedActivation .completed (some t) := by
-  exact ⟨rfl, rfl⟩
+  exact ⟨rfl, by simp⟩
 
 /-- A cached result is bound only when both run ID and nominal slot match. -/
 def cachedResultBound
-    (runId : String) (scheduledOffsetSeconds : Nat)
-    (resultRunId : Option String) (resultOffsetSeconds : Option Nat) : Prop :=
+    {RunId : Type} (runId : RunId) (scheduledOffsetSeconds : Nat)
+    (resultRunId : Option RunId) (resultOffsetSeconds : Option Nat) : Prop :=
   resultRunId = some runId ∧
   resultOffsetSeconds = some scheduledOffsetSeconds
 
 theorem prior_cached_result_not_bound_to_current_run :
     ¬ cachedResultBound "current-run" 4_440_960
-        (some "prior-run") (some 4_437_360) := by decide
+        (some "prior-run") (some 4_437_360) := by
+  intro h
+  have hSlot : some 4_437_360 = some 4_440_960 := h.2
+  cases hSlot
 
 #print axioms h1232_published_Ariadne_header_rejected
 #print axioms h1232_corrected_Calder_header_valid
