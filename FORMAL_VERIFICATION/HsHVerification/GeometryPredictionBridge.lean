@@ -112,7 +112,7 @@ theorem baseline_prediction_family_included :
   intro prediction hprediction
   rcases hprediction with ⟨theta, rfl⟩
   exact ⟨B.extendParameter theta,
-    (B.neutral_parameter_extension_preserves_prediction theta).symm⟩
+    B.neutral_parameter_extension_preserves_prediction theta⟩
 
 /--
 Within the admissible domain, two extended geometries with the same
