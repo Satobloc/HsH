@@ -39,15 +39,18 @@ theorem three_member_weighted_mean_difference_eq_pairwise_concordance
   have hDen : 3 * (n₁ + n₂ + n₃) ≠ 0 := by
     exact mul_ne_zero (by norm_num) hN
   field_simp [hN, hDen]
-  <;> ring
+  ring
 
 /-- A treatment assignment to the three members of one discussion group. -/
 abbrev Assignment := Fin 3 → Bool
 
-/-- The observed homogeneous-assignment support: every member receives
-    the same pre-deliberation condition. -/
+/-- A computable flag for the three-member homogeneous-assignment support. -/
+def homogeneousFlag (a : Assignment) : Bool :=
+  decide (a 0 = a 1 ∧ a 1 = a 2)
+
+/-- Every member receives the same pre-deliberation condition. -/
 def Homogeneous (a : Assignment) : Prop :=
-  ∀ i j, a i = a j
+  homogeneousFlag a = true
 
 /-- One mixed assignment: member 0 receives AIR and members 1 and 2 do not. -/
 def mixedAssignment : Assignment :=
@@ -59,14 +62,12 @@ def constantOutcome : Assignment → ℕ :=
 
 /-- A second outcome model that agrees on homogeneous assignments but
     differs on mixed compositions. This is a logical counterexample only. -/
-def compositionSensitiveOutcome : Assignment → ℕ :=
-  fun a => if Homogeneous a then 0 else 1
+def compositionSensitiveOutcome (a : Assignment) : ℕ :=
+  if homogeneousFlag a then 0 else 1
 
 theorem mixed_assignment_is_not_homogeneous :
     ¬ Homogeneous mixedAssignment := by
-  intro h
-  have h01 := h 0 1
-  norm_num [mixedAssignment] at h01
+  simp [Homogeneous, homogeneousFlag, mixedAssignment]
 
 /-- Two potential-outcome functions can agree on every assignment represented
     by this study's homogeneous-group design while disagreeing on a mixed
@@ -79,9 +80,9 @@ theorem homogeneous_support_does_not_identify_mixed_outcome :
         compositionSensitiveOutcome mixedAssignment := by
   constructor
   · intro a ha
-    simp [constantOutcome, compositionSensitiveOutcome, ha]
+    simp [constantOutcome, compositionSensitiveOutcome, Homogeneous, ha]
   · simp [constantOutcome, compositionSensitiveOutcome,
-      mixed_assignment_is_not_homogeneous]
+      homogeneousFlag, mixedAssignment]
 
 #eval (constantOutcome mixedAssignment,
   compositionSensitiveOutcome mixedAssignment)
