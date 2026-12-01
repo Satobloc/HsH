@@ -117,6 +117,63 @@ theorem ringTorus_azimuthalMetric_positive
     0 < azimuthalMetricCoefficient R r θ := by
   exact sq_pos_of_pos (ringTorus_azimuthalScale_positive R r θ hr hR)
 
+
+/-!
+## Cross-section reflection distinction
+
+These are standard-coordinate candidates for a circular ring-torus cross-section.
+They are not source-defined Gendarme parity operators. The distinction is
+important: the top/bottom reflection preserves the radial coordinate
+(r cos θ), whereas the inner/outer reflection reverses it. A signed slope
+therefore changes under the first coordinate reflection but not the second.
+This is a coordinate statement, not a physical chirality result.
+-/
+
+/-- Candidate top/bottom reflection in the standard cross-section angle. -/
+def topBottomReflection (θ : ℝ) : ℝ := -θ
+
+/-- Candidate inner/outer reflection in the standard cross-section angle. -/
+def innerOuterReflection (θ : ℝ) : ℝ := Real.pi - θ
+
+/-- The coordinate slope of the standard azimuthal scale R + r cos θ. -/
+def azimuthalScaleSlope (r θ : ℝ) : ℝ := -r * Real.sin θ
+
+theorem topBottomReflection_involutive (θ : ℝ) :
+    topBottomReflection (topBottomReflection θ) = θ := by
+  simp [topBottomReflection]
+
+theorem innerOuterReflection_involutive (θ : ℝ) :
+    innerOuterReflection (innerOuterReflection θ) = θ := by
+  simp [innerOuterReflection]
+  ring
+
+/-- Top/bottom reflection preserves the major-circumference scale. -/
+theorem azimuthalScale_topBottom_invariant (R r θ : ℝ) :
+    azimuthalScale R r (topBottomReflection θ) =
+      azimuthalScale R r θ := by
+  simp [azimuthalScale, topBottomReflection, Real.cos_neg]
+
+/-- Inner/outer reflection changes R + r cos θ to R - r cos θ. -/
+theorem azimuthalScale_innerOuter_reflected (R r θ : ℝ) :
+    azimuthalScale R r (innerOuterReflection θ) =
+      R - r * Real.cos θ := by
+  simp [azimuthalScale, innerOuterReflection, Real.cos_sub]
+  ring
+
+/-- The standard coordinate slope is odd under top/bottom reflection. -/
+theorem azimuthalScaleSlope_topBottom_odd (r θ : ℝ) :
+    azimuthalScaleSlope r (topBottomReflection θ) =
+      -azimuthalScaleSlope r θ := by
+  simp [azimuthalScaleSlope, topBottomReflection, Real.sin_neg]
+  ring
+
+/-- The standard coordinate slope is invariant under inner/outer reflection. -/
+theorem azimuthalScaleSlope_innerOuter_invariant (r θ : ℝ) :
+    azimuthalScaleSlope r (innerOuterReflection θ) =
+      azimuthalScaleSlope r θ := by
+  simp [azimuthalScaleSlope, innerOuterReflection, Real.sin_sub]
+  ring
+
 /-- Explicit Euclidean cross product on Cartesian triples. -/
 def crossProduct (a b : Point3) : Point3 :=
   ⟨a.y * b.z - a.z * b.y,
