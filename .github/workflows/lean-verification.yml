@@ -156,3 +156,16 @@ jobs:
         run: |
           set -euo pipefail
           lake env lean HsHVerification/ObservationIndexedGeometryPredictionBridge.lean
+
+      - name: Build the observation-indexed bridge dependency for composition
+        working-directory: FORMAL_VERIFICATION
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake build HsHVerification.ObservationIndexedGeometryPredictionBridge
+      - name: Compile and run the two-stage projection-composition module
+        working-directory: FORMAL_VERIFICATION
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake env lean HsHVerification/ObservationIndexedProjectionComposition.lean
