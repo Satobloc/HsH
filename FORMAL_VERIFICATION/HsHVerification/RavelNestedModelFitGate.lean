@@ -80,9 +80,10 @@ theorem nested_model_infimum_not_worse
   apply hInfimum1.1
   rcases hValue with ⟨theta, rfl⟩
   refine ⟨embed theta, ?_⟩
-  congr 1
-  funext d
-  exact hEmbed theta d
+  have hPrediction : predict1 (embed theta) = predict0 theta :=
+    funext (hEmbed theta)
+  change score (predict1 (embed theta)) = score (predict0 theta)
+  rw [hPrediction]
 
 end HsHVerification
 
