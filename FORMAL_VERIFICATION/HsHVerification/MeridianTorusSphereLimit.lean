@@ -141,7 +141,8 @@ def azimuthalScaleSlope (r θ : ℝ) : ℝ := -r * Real.sin θ
 /-- The coordinate-slope expression is the actual derivative of R + r cos θ. -/
 theorem azimuthalScale_hasDerivAt (R r θ : ℝ) :
     HasDerivAt (azimuthalScale R r) (azimuthalScaleSlope r θ) θ := by
-  convert ((Real.hasDerivAt_cos θ).const_mul r).const_add R using 1 <;> ring
+  simpa [azimuthalScale, azimuthalScaleSlope, mul_neg, neg_mul] using
+    ((Real.hasDerivAt_cos θ).const_mul r).const_add R
 
 theorem topBottomReflection_involutive (θ : ℝ) :
     topBottomReflection (topBottomReflection θ) = θ := by
