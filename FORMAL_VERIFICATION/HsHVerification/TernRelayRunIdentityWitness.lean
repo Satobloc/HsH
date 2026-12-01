@@ -4,12 +4,12 @@ import Mathlib
 /-!
 # Relay run identity witness
 
-This module extends the existing Tern scheduler formalization. It checks the
-reported ring label against the nominal UTC hour, enabled slot, fixed ring,
-and successor. It also separates terminal run completion from cached-result
-binding. These are formal checks of transcribed records and predicates only;
-they do not authenticate a worker/thread, prove delivery, or explain backend
-scheduler behavior.
+This module extends the existing Tern scheduler formalization. The selection
+record stores indices, not a separately typed worker name: display labels are
+derived from the frozen ring. It also separates terminal run completion from
+cached-result binding. These are formal checks of transcribed records and
+predicates only; they do not authenticate a worker/thread, prove delivery, or
+explain backend scheduler behavior.
 -/
 
 namespace HsHVerification.TernRelayRunIdentityWitness
@@ -20,45 +20,36 @@ open HsHVerification.TernH743SchedulerSnapshotEvidence
 def enabledRelaySlot (s : Nat) : Prop :=
   s = 0 ∨ s = 2 ∨ s = 3 ∨ s = 4
 
-/-- All fields needed to validate a human-readable rotation header. -/
+/-- Store the numeric selection witness; do not duplicate the ring label as free text. -/
 structure ReportedSelection where
   scheduledOffsetSeconds : Nat
   slot : Nat
   sequence : Nat
   index : Nat
-  selectedName : String
   nextIndex : Nat
-  nextName : String
   deriving DecidableEq, Repr
 
-/-- A report is valid only when time, slot, sequence, index, label and successor agree. -/
+/-- A report is valid only when time, slot, sequence, index and successor agree. -/
 def selectionWitnessValid (r : ReportedSelection) : Prop :=
   enabledRelaySlot r.slot ∧
   r.sequence = 5 * (r.scheduledOffsetSeconds / 3600) + r.slot ∧
   r.index = r.sequence % 19 ∧
-  ringAt r.index = some r.selectedName ∧
-  r.nextIndex = (r.index + 1) % 19 ∧
-  ringAt r.nextIndex = some r.nextName
+  r.nextIndex = (r.index + 1) % 19
 
-/-- The h1232:s3 header as published in issue #2911. -/
-def h1232AriadneReport : ReportedSelection :=
+/-- Human-readable names are computed from the frozen ring, never supplied independently. -/
+def selectedLabel (r : ReportedSelection) : Option String :=
+  ringAt r.index
+
+def successorLabel (r : ReportedSelection) : Option String :=
+  ringAt r.nextIndex
+
+/-- The numeric h1232:s3 selection from issue #2911; its separately typed name was wrong. -/
+def h1232SelectionFromIssue2911 : ReportedSelection :=
   { scheduledOffsetSeconds := 4_437_360
     slot := 3
     sequence := 6163
     index := 7
-    selectedName := "Ariadne"
-    nextIndex := 8
-    nextName := "Hale" }
-
-/-- The same h1232:s3 arithmetic with the correct fixed-ring label. -/
-def h1232CalderCorrection : ReportedSelection :=
-  { scheduledOffsetSeconds := 4_437_360
-    slot := 3
-    sequence := 6163
-    index := 7
-    selectedName := "Calder"
-    nextIndex := 8
-    nextName := "Hale" }
+    nextIndex := 8 }
 
 /-- The current h1233:s3 selection from the live scheduled UTC slot. -/
 def h1233TernSelection : ReportedSelection :=
@@ -66,9 +57,7 @@ def h1233TernSelection : ReportedSelection :=
     slot := 3
     sequence := 6168
     index := 12
-    selectedName := "Tern Rook"
-    nextIndex := 13
-    nextName := "Morrow" }
+    nextIndex := 13 }
 
 theorem h1232_scheduled_hour : 4_437_360 / 3600 = 1232 := by decide
 theorem h1232_sequence : 5 * 1232 + 3 = 6163 := by decide
@@ -77,40 +66,25 @@ theorem h1232_worker : ringAt (rotationIndex 1232 3) = some "Calder" := by rfl
 theorem h1232_successor :
     ringAt ((rotationIndex 1232 3 + 1) % 19) = some "Hale" := by rfl
 
-/-- The published Ariadne/index-7 combination is inconsistent with the frozen ring. -/
-theorem h1232_published_Ariadne_header_rejected :
-    ¬ selectionWitnessValid h1232AriadneReport := by
-  intro h
+theorem h1232_numeric_selection_valid :
+    selectionWitnessValid h1232SelectionFromIssue2911 := by
   change enabledRelaySlot 3 ∧
     6163 = 5 * (4_437_360 / 3600) + 3 ∧
     7 = 6163 % 19 ∧
-    ringAt 7 = some "Ariadne" ∧
-    8 = (7 + 1) % 19 ∧
-    ringAt 8 = some "Hale" at h
-  rcases h with ⟨_, _, _, hName, _, _⟩
-  have hCalder : ringAt 7 = some "Calder" := by rfl
-  rw [hCalder] at hName
-  cases hName
-
-theorem h1232_corrected_Calder_header_valid :
-    selectionWitnessValid h1232CalderCorrection := by
-  change enabledRelaySlot 3 ∧
-    6163 = 5 * (4_437_360 / 3600) + 3 ∧
-    7 = 6163 % 19 ∧
-    ringAt 7 = some "Calder" ∧
-    8 = (7 + 1) % 19 ∧
-    ringAt 8 = some "Hale"
+    8 = (7 + 1) % 19
   constructor
   · simp [enabledRelaySlot]
   constructor
   · norm_num
   constructor
   · norm_num
-  constructor
-  · rfl
-  constructor
   · norm_num
-  · rfl
+
+theorem h1232_label_is_ring_derived :
+    selectedLabel h1232SelectionFromIssue2911 = some "Calder" := by rfl
+
+theorem h1232_successor_label_is_ring_derived :
+    successorLabel h1232SelectionFromIssue2911 = some "Hale" := by rfl
 
 theorem h1233_scheduled_hour : 4_440_960 / 3600 = 1233 := by decide
 theorem h1233_sequence : 5 * 1233 + 3 = 6168 := by decide
@@ -120,25 +94,25 @@ theorem h1233_worker :
 theorem h1233_successor :
     ringAt ((rotationIndex 1233 3 + 1) % 19) = some "Morrow" := by rfl
 
-theorem h1233_current_header_valid :
+theorem h1233_current_selection_valid :
     selectionWitnessValid h1233TernSelection := by
   change enabledRelaySlot 3 ∧
     6168 = 5 * (4_440_960 / 3600) + 3 ∧
     12 = 6168 % 19 ∧
-    ringAt 12 = some "Tern Rook" ∧
-    13 = (12 + 1) % 19 ∧
-    ringAt 13 = some "Morrow"
+    13 = (12 + 1) % 19
   constructor
   · simp [enabledRelaySlot]
   constructor
   · norm_num
   constructor
   · norm_num
-  constructor
-  · rfl
-  constructor
   · norm_num
-  · rfl
+
+theorem h1233_label_is_ring_derived :
+    selectedLabel h1233TernSelection = some "Tern Rook" := by rfl
+
+theorem h1233_successor_label_is_ring_derived :
+    successorLabel h1233TernSelection = some "Morrow" := by rfl
 
 /-- Scheduler terminal state is separate from the cached latest-result pointer. -/
 inductive RelayRunStatus where
@@ -188,9 +162,10 @@ theorem prior_cached_result_not_bound_to_current_run :
   have hSlot : some 4_437_360 = some 4_440_960 := h.2
   cases hSlot
 
-#print axioms h1232_published_Ariadne_header_rejected
-#print axioms h1232_corrected_Calder_header_valid
-#print axioms h1233_current_header_valid
+#print axioms h1232_numeric_selection_valid
+#print axioms h1232_label_is_ring_derived
+#print axioms h1233_current_selection_valid
+#print axioms h1233_label_is_ring_derived
 #print axioms current_in_progress_run_not_counted
 #print axioms completed_with_timestamp_counted
 #print axioms prior_cached_result_not_bound_to_current_run
