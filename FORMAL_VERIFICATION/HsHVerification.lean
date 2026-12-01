@@ -24,10 +24,11 @@ import HsHVerification.HaleNeutronJointProduct
 import HsHVerification.HaleP1ProviderSensitivity
 import HsHVerification.OrsonConjunctionNull
 import HsHVerification.GroupConsensusCentering
+import HsHVerification.GroupAggregationIdentity
 import Mathlib
 
 /-! Smoke test for the HsH formal-verification pipeline.
-    Compilation proves only the stated mathematics, not a physical model. -/
+    Compilation checks only the formalized mathematics, not a physical model. -/
 
 namespace HsHVerification
 
