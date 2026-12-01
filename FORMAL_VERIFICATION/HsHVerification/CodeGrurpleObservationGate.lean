@@ -1271,3 +1271,270 @@ theorem repository_stale_makes_paper_b_projection_safe :
 #print axioms fresh_snapshot_alone_does_not_enable_pending_presentation
 
 end HsHVerification.CodeGrurpleDiscoveryProjection
+
+
+/-!
+# Source-to-derivative semantic fidelity witness
+
+This is an operational presentation contract, not a physical-theory statement.
+sourcePayload and segmentPayload are already-normalized semantic token
+sequences produced under the declared canonicalization contract. Lean checks
+the supplied witness; it does not validate the parser, the normalizer, the
+source-to-token translation, visual rendering, or the external digest binding.
+
+D denotes ordered derivative segments, not necessarily whole display blocks.
+Multiple segments may occupy one rendered block; a source unit may be split
+across segments. The ordered list is the reconstruction map for that source
+unit. A segment has one source owner or is explicitly approved paratext.
+-/
+
+namespace HsHVerification.CodeGrurpleSemanticFidelity
+
+open HsHVerification.CodeGrurpleObservationGate
+open HsHVerification.CodeGrurplePresentationOutcome
+
+/-- A source-to-derivative semantic mapping witness. The source and derivative
+    identities are external Git/content identities. Token payloads are outputs
+    of a versioned common canonicalization contract, not raw bytes. -/
+structure PresentationFidelityWitness (S D Token : Type) where
+  sourceBlob : GitBlobSha1
+  derivativeDigest : Sha256Digest
+  canonicalizationContract : String
+  canonicalizationContractPresent : canonicalizationContract.length > 0
+  requiredSource : S → Prop
+  substantiveSegment : D → Prop
+  approvedParatext : D → Prop
+  segmentOwner : D → Option S
+  documentOrder : D → Nat
+  orderedSegments : S → List D
+  sourcePayload : S → List Token
+  segmentPayload : D → List Token
+  requiredSegmentsNonempty :
+    ∀ s, requiredSource s → (orderedSegments s).Nonempty
+  orderedSegmentsNodup :
+    ∀ s, (orderedSegments s).Nodup
+  orderedSegmentsStrictlyOrdered :
+    ∀ s, (orderedSegments s).Pairwise (fun a b => documentOrder a < documentOrder b)
+  orderedSegmentsOwned :
+    ∀ s d, d ∈ orderedSegments s → segmentOwner d = some s
+  orderedSegmentsComplete :
+    ∀ s d, requiredSource s → segmentOwner d = some s → d ∈ orderedSegments s
+  orderedPayloadReconstructs :
+    ∀ s, requiredSource s →
+      sourcePayload s = (orderedSegments s).flatMap segmentPayload
+  substantiveSegmentHasRequiredSource :
+    ∀ d, substantiveSegment d →
+      ∃ s, requiredSource s ∧ segmentOwner d = some s
+  derivativeSegmentClassified :
+    ∀ d, substantiveSegment d ∨ approvedParatext d
+  classificationDisjoint :
+    ∀ d, substantiveSegment d → ¬ approvedParatext d
+  paratextUnmapped :
+    ∀ d, approvedParatext d → segmentOwner d = none
+
+theorem required_source_has_ordered_derivative_representation
+    {S D Token : Type}
+    (w : PresentationFidelityWitness S D Token)
+    (s : S) (hs : w.requiredSource s) :
+    (w.orderedSegments s).Nonempty :=
+  w.requiredSegmentsNonempty s hs
+
+theorem required_source_payload_is_reconstructed_in_order
+    {S D Token : Type}
+    (w : PresentationFidelityWitness S D Token)
+    (s : S) (hs : w.requiredSource s) :
+    w.sourcePayload s = (w.orderedSegments s).flatMap w.segmentPayload :=
+  w.orderedPayloadReconstructs s hs
+
+theorem substantive_segment_has_unique_required_source
+    {S D Token : Type}
+    (w : PresentationFidelityWitness S D Token)
+    (d : D) (hd : w.substantiveSegment d) :
+    ∃! s, w.requiredSource s ∧ w.segmentOwner d = some s := by
+  rcases w.substantiveSegmentHasRequiredSource d hd with ⟨s, hs, howner⟩
+  refine ⟨s, ⟨hs, howner⟩, ?_⟩
+  intro t ht
+  exact Option.some.inj (howner.symm.trans ht.2)
+
+theorem substantive_segment_occurs_in_its_ordered_source_map
+    {S D Token : Type}
+    (w : PresentationFidelityWitness S D Token)
+    (d : D) (hd : w.substantiveSegment d) :
+    ∃ s, w.requiredSource s ∧ d ∈ w.orderedSegments s := by
+  rcases w.substantiveSegmentHasRequiredSource d hd with ⟨s, hs, howner⟩
+  exact ⟨s, hs, w.orderedSegmentsComplete s d hs howner⟩
+
+theorem derivative_segment_is_classified
+    {S D Token : Type}
+    (w : PresentationFidelityWitness S D Token) (d : D) :
+    w.substantiveSegment d ∨ w.approvedParatext d :=
+  w.derivativeSegmentClassified d
+
+theorem substantive_segment_is_not_paratext
+    {S D Token : Type}
+    (w : PresentationFidelityWitness S D Token)
+    (d : D) (hd : w.substantiveSegment d) :
+    ¬ w.approvedParatext d :=
+  w.classificationDisjoint d hd
+
+theorem approved_paratext_has_no_source_owner
+    {S D Token : Type}
+    (w : PresentationFidelityWitness S D Token)
+    (d : D) (hp : w.approvedParatext d) :
+    w.segmentOwner d = none :=
+  w.paratextUnmapped d hp
+
+/-- The four identity fields needed to compose semantic fidelity with the
+    existing route-readback witness. -/
+structure RouteDigestProjection where
+  sourceBlob : GitBlobSha1
+  derivativeDigest : Sha256Digest
+  servedDigest : Sha256Digest
+  visualTargetDigest : Sha256Digest
+deriving DecidableEq, Repr
+
+def routeDigestProjectionOf (w : RouteObservationWitness) : RouteDigestProjection :=
+  { sourceBlob := w.sourceBlob
+    derivativeDigest := w.derivativeDigest
+    servedDigest := w.servedDigest
+    visualTargetDigest := w.visualTargetDigest }
+
+/-- A semantic-fidelity manifest is current for a route only when the exact
+    source and derivative identities match and the existing registered /
+    served / visual-target digest chain is equal. Shape checks are repeated
+    here so this predicate is independently safe to compose. -/
+def semanticFidelityRouteCurrent
+    {S D Token : Type}
+    (f : PresentationFidelityWitness S D Token)
+    (r : RouteDigestProjection) : Bool :=
+  gitBlobSha1Shape r.sourceBlob &&
+  sha256Shape r.derivativeDigest &&
+  sha256Shape r.servedDigest &&
+  sha256Shape r.visualTargetDigest &&
+  decide (r.sourceBlob = f.sourceBlob) &&
+  decide (r.derivativeDigest = f.derivativeDigest) &&
+  routeReadbackDigestChainCurrent
+    r.derivativeDigest r.servedDigest r.visualTargetDigest
+
+/-- Compose the existing full route-observation predicate with the new
+    source-to-derivative semantic witness. This does not replace any existing
+    run, deployment, capture, disclosure, or visual checks. -/
+def semanticFidelityPresentationCurrent
+    {S D Token : Type}
+    (s : State) (e : WorkflowTriggerEvidence)
+    (f : PresentationFidelityWitness S D Token)
+    (w : RouteObservationWitness) : Bool :=
+  routeObservationCurrent s e w &&
+  semanticFidelityRouteCurrent f (routeDigestProjectionOf w)
+
+theorem semantic_fidelity_route_current_requires_exact_bindings
+    {S D Token : Type}
+    (f : PresentationFidelityWitness S D Token)
+    (r : RouteDigestProjection)
+    (h : semanticFidelityRouteCurrent f r = true) :
+    gitBlobSha1Shape r.sourceBlob = true ∧
+    sha256Shape r.derivativeDigest = true ∧
+    sha256Shape r.servedDigest = true ∧
+    sha256Shape r.visualTargetDigest = true ∧
+    r.sourceBlob = f.sourceBlob ∧
+    r.derivativeDigest = f.derivativeDigest ∧
+    r.derivativeDigest = r.servedDigest ∧
+    r.servedDigest = r.visualTargetDigest := by
+  simp [semanticFidelityRouteCurrent, routeReadbackDigestChainCurrent] at h
+  exact h
+
+theorem semantic_fidelity_presentation_requires_full_binding
+    {S D Token : Type}
+    (s : State) (e : WorkflowTriggerEvidence)
+    (f : PresentationFidelityWitness S D Token)
+    (w : RouteObservationWitness)
+    (h : semanticFidelityPresentationCurrent s e f w = true) :
+    routeObservationCurrent s e w = true ∧
+    gitBlobSha1Shape w.sourceBlob = true ∧
+    sha256Shape w.derivativeDigest = true ∧
+    sha256Shape w.servedDigest = true ∧
+    sha256Shape w.visualTargetDigest = true ∧
+    w.sourceBlob = f.sourceBlob ∧
+    w.derivativeDigest = f.derivativeDigest ∧
+    w.derivativeDigest = w.servedDigest ∧
+    w.servedDigest = w.visualTargetDigest := by
+  simp [semanticFidelityPresentationCurrent, semanticFidelityRouteCurrent,
+    routeDigestProjectionOf, routeReadbackDigestChainCurrent] at h
+  exact h
+
+#print axioms required_source_has_ordered_derivative_representation
+#print axioms required_source_payload_is_reconstructed_in_order
+#print axioms substantive_segment_has_unique_required_source
+#print axioms substantive_segment_occurs_in_its_ordered_source_map
+#print axioms derivative_segment_is_classified
+#print axioms substantive_segment_is_not_paratext
+#print axioms approved_paratext_has_no_source_owner
+#print axioms semantic_fidelity_route_current_requires_exact_bindings
+#print axioms semantic_fidelity_presentation_requires_full_binding
+
+/-! A deliberately synthetic, non-paper fixture exercises ordered splitting and
+route-digest composition. The identifiers are shape-only test values, not
+actual Git or derivative hashes and not evidence about Paper A or Paper B. -/
+
+def unitDemo : PresentationFidelityWitness Unit Unit Nat where
+  sourceBlob := ⟨"0000000000000000000000000000000000000000"⟩
+  derivativeDigest := ⟨"1111111111111111111111111111111111111111111111111111111111111111"⟩
+  canonicalizationContract := "unit-demo-v1"
+  canonicalizationContractPresent := by decide
+  requiredSource := fun _ => True
+  substantiveSegment := fun _ => True
+  approvedParatext := fun _ => False
+  segmentOwner := fun _ => some ()
+  documentOrder := fun _ => 0
+  orderedSegments := fun _ => [()]
+  sourcePayload := fun _ => [1, 2]
+  segmentPayload := fun _ => [1, 2]
+  requiredSegmentsNonempty := by
+    intro s hs
+    simp [orderedSegments]
+  orderedSegmentsNodup := by
+    intro s
+    simp [orderedSegments]
+  orderedSegmentsStrictlyOrdered := by
+    intro s
+    simp [orderedSegments]
+  orderedSegmentsOwned := by
+    intro s d hd
+    cases s
+    cases d
+    simp [orderedSegments, segmentOwner]
+  orderedSegmentsComplete := by
+    intro s d hs howner
+    cases s
+    cases d
+    simp [orderedSegments]
+  orderedPayloadReconstructs := by
+    intro s hs
+    cases s
+    simp [sourcePayload, orderedSegments, segmentPayload]
+  substantiveSegmentHasRequiredSource := by
+    intro d hd
+    cases d
+    exact ⟨(), trivial, rfl⟩
+  derivativeSegmentClassified := by
+    intro d
+    left
+    trivial
+  classificationDisjoint := by
+    intro d hd hp
+    exact hp
+  paratextUnmapped := by
+    intro d hp
+    exact False.elim hp
+
+def unitDemoRoute : RouteDigestProjection where
+  sourceBlob := unitDemo.sourceBlob
+  derivativeDigest := unitDemo.derivativeDigest
+  servedDigest := unitDemo.derivativeDigest
+  visualTargetDigest := unitDemo.derivativeDigest
+
+#eval unitDemo.sourcePayload ()
+#eval (unitDemo.orderedSegments ()).flatMap unitDemo.segmentPayload
+#eval semanticFidelityRouteCurrent unitDemo unitDemoRoute
+
+end HsHVerification.CodeGrurpleSemanticFidelity
