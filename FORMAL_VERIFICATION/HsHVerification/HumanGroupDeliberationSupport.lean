@@ -7,13 +7,14 @@ arXiv:2610.37862v1 (2026-10-27).
 
 The paper's three-person discussion groups were formed from participants in
 the same experimental condition. The AI interaction occurred before the
-human-only group discussion.
+human-only group discussion. The three conditions are AIR, static reflection,
+and control.
 
 This module formalizes:
 * an exact three-member weighted-mean identity, assuming all three member
   means are defined and the total message count is nonzero; and
-* a finite support counterexample: observing only homogeneous group
-  assignments cannot identify potential outcomes for mixed assignments.
+* a finite support counterexample: observing only the three homogeneous
+  group assignments cannot identify potential outcomes for a mixed assignment.
 
 It does NOT formalize the paper's observed treatment effects, validate its
 causal assumptions, or establish a general property of human or LLM cognition.
@@ -41,8 +42,15 @@ theorem three_member_weighted_mean_difference_eq_pairwise_concordance
   field_simp [hN, hDen]
   ring
 
+/-- The study's three pre-deliberation conditions. -/
+inductive Condition
+  | air
+  | staticReflection
+  | control
+  deriving DecidableEq, Repr
+
 /-- A treatment assignment to the three members of one discussion group. -/
-abbrev Assignment := Fin 3 → Bool
+abbrev Assignment := Fin 3 → Condition
 
 /-- A computable flag for the three-member homogeneous-assignment support. -/
 def homogeneousFlag (a : Assignment) : Bool :=
@@ -52,9 +60,9 @@ def homogeneousFlag (a : Assignment) : Bool :=
 def Homogeneous (a : Assignment) : Prop :=
   homogeneousFlag a = true
 
-/-- One mixed assignment: member 0 receives AIR and members 1 and 2 do not. -/
+/-- One mixed assignment: one member receives AIR and two receive control. -/
 def mixedAssignment : Assignment :=
-  fun i => decide (i = 0)
+  fun i => if i = 0 then Condition.air else Condition.control
 
 /-- An outcome model constant across all group compositions. -/
 def constantOutcome : Assignment → ℕ :=
@@ -70,9 +78,9 @@ theorem mixed_assignment_is_not_homogeneous :
   simp [Homogeneous, homogeneousFlag, mixedAssignment]
 
 /-- Two potential-outcome functions can agree on every assignment represented
-    by this study's homogeneous-group design while disagreeing on a mixed
-    assignment. Thus mixed-composition spillover outcomes are not identified
-    by homogeneous-arm support alone. -/
+    by the study's three homogeneous treatment arms while disagreeing on a
+    mixed AIR/control assignment. Thus mixed-composition spillover outcomes
+    are not identified by homogeneous-arm support alone. -/
 theorem homogeneous_support_does_not_identify_mixed_outcome :
     (∀ a : Assignment, Homogeneous a →
       constantOutcome a = compositionSensitiveOutcome a)
