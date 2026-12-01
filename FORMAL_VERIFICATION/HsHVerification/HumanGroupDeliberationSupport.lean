@@ -95,6 +95,48 @@ theorem homogeneous_support_does_not_identify_mixed_outcome :
       simp [homogeneousFlag, mixedAssignment]
     simp [constantOutcome, compositionSensitiveOutcome, hm]
 
+
+/-- For any nonempty finite group, the difference between a message-weighted
+    mean of member scores and the equal-member mean is exactly the centered
+    message-count/score cross-product divided by total message count.
+
+    Message counts are natural numbers, so negative weights are excluded.
+    The theorem assumes a defined score for every included member and a
+    nonzero total message count. It is an algebraic aggregation identity,
+    not a measured effect or a causal claim. -/
+theorem finite_message_weighted_mean_minus_member_mean_eq_centered_count_score
+    (k : ℕ) (hk : 0 < k)
+    (messageCount : Fin k → ℕ)
+    (memberScore : Fin k → ℝ)
+    (hTotal : (∑ i : Fin k, messageCount i) ≠ 0) :
+    (∑ i : Fin k, (messageCount i : ℝ) * memberScore i) /
+        (∑ i : Fin k, (messageCount i : ℝ))
+      - (∑ i : Fin k, memberScore i) / (k : ℝ)
+    =
+    (∑ i : Fin k,
+      ((messageCount i : ℝ) -
+        (∑ j : Fin k, (messageCount j : ℝ)) / (k : ℝ)) *
+        memberScore i) /
+      (∑ i : Fin k, (messageCount i : ℝ)) := by
+  have hkR : (k : ℝ) ≠ 0 := by
+    exact_mod_cast (Nat.ne_of_gt hk)
+  have hTotalR : (∑ i : Fin k, (messageCount i : ℝ)) ≠ 0 := by
+    exact_mod_cast hTotal
+  have hCentered :
+      (∑ i : Fin k,
+        ((messageCount i : ℝ) -
+          (∑ j : Fin k, (messageCount j : ℝ)) / (k : ℝ)) *
+          memberScore i)
+      =
+      (∑ i : Fin k, (messageCount i : ℝ) * memberScore i)
+        - ((∑ j : Fin k, (messageCount j : ℝ)) / (k : ℝ)) *
+          (∑ i : Fin k, memberScore i) := by
+    simp_rw [sub_mul]
+    rw [Finset.sum_sub_distrib, Finset.mul_sum]
+  rw [hCentered]
+  field_simp [hTotalR, hkR]
+  ring
+
 #eval (constantOutcome mixedAssignment,
   compositionSensitiveOutcome mixedAssignment)
 
