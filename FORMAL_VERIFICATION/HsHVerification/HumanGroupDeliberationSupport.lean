@@ -75,7 +75,8 @@ def compositionSensitiveOutcome (a : Assignment) : ℕ :=
 
 theorem mixed_assignment_is_not_homogeneous :
     ¬ Homogeneous mixedAssignment := by
-  simp [Homogeneous, homogeneousFlag, mixedAssignment]
+  change homogeneousFlag mixedAssignment ≠ true
+  simp [homogeneousFlag, mixedAssignment]
 
 /-- Two potential-outcome functions can agree on every assignment represented
     by the study's three homogeneous treatment arms while disagreeing on a
@@ -88,9 +89,11 @@ theorem homogeneous_support_does_not_identify_mixed_outcome :
         compositionSensitiveOutcome mixedAssignment := by
   constructor
   · intro a ha
-    simp [constantOutcome, compositionSensitiveOutcome, Homogeneous, ha]
-  · simp [constantOutcome, compositionSensitiveOutcome,
-      homogeneousFlag, mixedAssignment]
+    change homogeneousFlag a = true at ha
+    simp [constantOutcome, compositionSensitiveOutcome, ha]
+  · have hm : homogeneousFlag mixedAssignment = false := by
+      simp [homogeneousFlag, mixedAssignment]
+    simp [constantOutcome, compositionSensitiveOutcome, hm]
 
 #eval (constantOutcome mixedAssignment,
   compositionSensitiveOutcome mixedAssignment)
