@@ -52,7 +52,8 @@ theorem nested_model_fit_not_worse
   have hPrediction : predict1 (embed theta) = predict0 theta :=
     funext (hEmbed theta)
   change score (predict1 (embed theta)) = minimum0
-  rw [hPrediction, hTheta]
+  rw [hPrediction]
+  exact hTheta
 
 end HsHVerification
 
