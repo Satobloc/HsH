@@ -40,9 +40,6 @@ theorem two_stage_readout_factorization
     (upper :
       ObservationIndexedGeometryReadoutBridge
         Theta1 Theta2 Geometry1 Geometry2 Domain Observation)
-    (middleGeometry :
-      ∀ theta d,
-        upper.baselineGeometry theta d = lower.extendedGeometry theta d)
     (middleReadout :
       upper.baselineReadout = lower.extendedReadout)
     (intermediateAdmissible :
@@ -148,7 +145,7 @@ theorem two_stage_neutral_parameter_extension_preserves_prediction
           (upper.extendedGeometry
             (upper.extendParameter (lower.extendParameter theta)) d) d) d :=
       two_stage_readout_factorization
-        lower upper middleGeometry middleReadout intermediateAdmissible
+        lower upper middleReadout intermediateAdmissible
         (upper.extendedGeometry
           (upper.extendParameter (lower.extendParameter theta)) d)
         d hTopAdmissible
