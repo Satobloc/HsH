@@ -78,4 +78,59 @@ theorem nonunit_area_jacobian_forces_area_density_mismatch
 #print axioms unit_area_jacobian_squared_of_equal_area_density
 #print axioms nonunit_area_jacobian_forces_area_density_mismatch
 
+
+/-- A real number whose square is one has one of the two orientation signs. -/
+theorem real_sq_eq_one_sign_cases (x : ℝ) (h : x ^ 2 = 1) :
+    x = 1 ∨ x = -1 := by
+  rcases le_total x 0 with hnonpos | hnonneg
+  · right
+    nlinarith
+  · left
+    nlinarith
+
+/-- Equal positive area densities under a supplied pullback metric constrain
+the differential to unit absolute area Jacobian, but do not choose orientation. -/
+theorem equal_area_density_leaves_orientation_parity
+    (A sourceMetric targetMetric : Mat2)
+    (hPullback : A.transpose * targetMetric * A = sourceMetric)
+    (hSameAreaDensity : Matrix.det sourceMetric = Matrix.det targetMetric)
+    (hTargetPositive : 0 < Matrix.det targetMetric) :
+    Matrix.det A = 1 ∨ Matrix.det A = -1 := by
+  have hUnit := unit_area_jacobian_squared_of_equal_area_density
+    A sourceMetric targetMetric hPullback hSameAreaDensity hTargetPositive
+  exact real_sq_eq_one_sign_cases (Matrix.det A) hUnit
+
+/-- A separately supplied positive orientation selects the +1 branch. -/
+theorem positive_orientation_selects_area_jacobian_one
+    (A sourceMetric targetMetric : Mat2)
+    (hPullback : A.transpose * targetMetric * A = sourceMetric)
+    (hSameAreaDensity : Matrix.det sourceMetric = Matrix.det targetMetric)
+    (hTargetPositive : 0 < Matrix.det targetMetric)
+    (hOrientationPreserving : 0 < Matrix.det A) :
+    Matrix.det A = 1 := by
+  have hCases := equal_area_density_leaves_orientation_parity
+    A sourceMetric targetMetric hPullback hSameAreaDensity hTargetPositive
+  rcases hCases with hPos | hNeg
+  · exact hPos
+  · linarith
+
+/-- A separately supplied negative orientation selects the -1 branch. -/
+theorem negative_orientation_selects_area_jacobian_neg_one
+    (A sourceMetric targetMetric : Mat2)
+    (hPullback : A.transpose * targetMetric * A = sourceMetric)
+    (hSameAreaDensity : Matrix.det sourceMetric = Matrix.det targetMetric)
+    (hTargetPositive : 0 < Matrix.det targetMetric)
+    (hOrientationReversing : Matrix.det A < 0) :
+    Matrix.det A = -1 := by
+  have hCases := equal_area_density_leaves_orientation_parity
+    A sourceMetric targetMetric hPullback hSameAreaDensity hTargetPositive
+  rcases hCases with hPos | hNeg
+  · linarith
+  · exact hNeg
+
+#print axioms real_sq_eq_one_sign_cases
+#print axioms equal_area_density_leaves_orientation_parity
+#print axioms positive_orientation_selects_area_jacobian_one
+#print axioms negative_orientation_selects_area_jacobian_neg_one
+
 end HsHVerification.AldusBoundaryAreaJacobian
