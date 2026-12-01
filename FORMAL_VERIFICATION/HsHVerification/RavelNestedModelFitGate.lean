@@ -55,7 +55,37 @@ theorem nested_model_fit_not_worse
   rw [hPrediction]
   exact hTheta
 
+/-- The infimum version removes the attainment assumption. If the extended
+prediction family contains the baseline family and both score sets have
+greatest lower bounds, the extended model's best possible in-sample score
+cannot be worse, even when neither model attains its infimum.
+
+IsGLB carries the existence/ordering facts for each infimum; this theorem
+does not assert that those bounds exist for an arbitrary score family. -/
+theorem nested_model_infimum_not_worse
+    {Theta0 Theta1 D Y : Type*}
+    (predict0 : Theta0 → D → Y)
+    (predict1 : Theta1 → D → Y)
+    (embed : Theta0 → Theta1)
+    (score : (D → Y) → ℝ)
+    (hEmbed : PredictionPreservingEmbedding predict0 predict1 embed)
+    {infimum0 infimum1 : ℝ}
+    (hInfimum0 :
+      IsGLB (Set.range (fun theta => score (predict0 theta))) infimum0)
+    (hInfimum1 :
+      IsGLB (Set.range (fun theta => score (predict1 theta))) infimum1) :
+    infimum1 ≤ infimum0 := by
+  apply hInfimum0.2
+  intro value hValue
+  apply hInfimum1.1
+  rcases hValue with ⟨theta, rfl⟩
+  refine ⟨embed theta, ?_⟩
+  congr 1
+  funext d
+  exact hEmbed theta d
+
 end HsHVerification
 
 #print axioms HsHVerification.nested_prediction_family_subset
 #print axioms HsHVerification.nested_model_fit_not_worse
+#print axioms HsHVerification.nested_model_infimum_not_worse
