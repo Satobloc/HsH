@@ -13,6 +13,7 @@ import HsHVerification.CognitionSourceOverlap
 import HsHVerification.SwitchboardStickyGate
 import HsHVerification.GeometryProvenanceSeparation
 import HsHVerification.GeometryPredictionBridge
+import HsHVerification.ObservationIndexedGeometryPredictionBridge
 import HsHVerification.MiraSchemaTypeGate
 import HsHVerification.RevivalEligibilityGate
 import HsHVerification.NadirFrameTelescoping
