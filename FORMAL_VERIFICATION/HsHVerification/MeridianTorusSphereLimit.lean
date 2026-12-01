@@ -138,6 +138,11 @@ def innerOuterReflection (θ : ℝ) : ℝ := Real.pi - θ
 /-- The coordinate slope of the standard azimuthal scale R + r cos θ. -/
 def azimuthalScaleSlope (r θ : ℝ) : ℝ := -r * Real.sin θ
 
+/-- The coordinate-slope expression is the actual derivative of R + r cos θ. -/
+theorem azimuthalScale_hasDerivAt (R r θ : ℝ) :
+    HasDerivAt (azimuthalScale R r) (azimuthalScaleSlope r θ) θ := by
+  convert ((Real.hasDerivAt_cos θ).const_mul r).const_add R using 1 <;> ring
+
 theorem topBottomReflection_involutive (θ : ℝ) :
     topBottomReflection (topBottomReflection θ) = θ := by
   simp [topBottomReflection]
@@ -205,6 +210,13 @@ theorem tangentPlane_orientedTriple_zero
 #print axioms sphereLimit_deck_invariant
 #print axioms ringTorus_azimuthalMetric_positive
 #print axioms tangentPlane_orientedTriple_zero
+#print axioms azimuthalScale_hasDerivAt
+#print axioms topBottomReflection_involutive
+#print axioms innerOuterReflection_involutive
+#print axioms azimuthalScale_topBottom_invariant
+#print axioms azimuthalScale_innerOuter_reflected
+#print axioms azimuthalScaleSlope_topBottom_odd
+#print axioms azimuthalScaleSlope_innerOuter_invariant
 
 end
 
