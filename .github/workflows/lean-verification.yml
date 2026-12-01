@@ -169,3 +169,46 @@ jobs:
         run: |
           set -euo pipefail
           lake env lean HsHVerification/ObservationIndexedProjectionComposition.lean
+
+  verify-blockwave-exact-oneform:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - name: Assert exact PR-head checkout
+        if: github.event_name == 'pull_request'
+        env:
+          EXPECTED_HEAD: ${{ github.event.pull_request.head.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          actual="$(git rev-parse HEAD)"
+          echo "Expected PR head: $EXPECTED_HEAD"
+          echo "Actual checkout: $actual"
+          test "$actual" = "$EXPECTED_HEAD"
+      - name: Generate Lake dependency manifest
+        working-directory: FORMAL_VERIFICATION
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/lake" update
+      - name: Install Lean and Mathlib cache without building unrelated modules
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: FORMAL_VERIFICATION
+          use-mathlib-cache: "true"
+          build: "false"
+          test: "false"
+          lint: "false"
+      - name: Compile and run the Blockwave exact-one-form module
+        working-directory: FORMAL_VERIFICATION
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake env lean HsHVerification/BlockwaveExactOneForm.lean
+
