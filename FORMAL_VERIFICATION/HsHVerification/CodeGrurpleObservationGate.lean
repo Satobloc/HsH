@@ -1427,7 +1427,7 @@ def semanticFidelityPresentationCurrent
     (e : HsHVerification.CodeGrurpleWorkflowScope.WorkflowTriggerEvidence)
     (f : PresentationFidelityWitness S D Token)
     (w : RouteObservationWitness) : Bool :=
-  routeObservationCurrent s e w &&
+  presentationAccepted s e (some w) &&
   semanticFidelityRouteCurrent f (routeDigestProjectionOf w)
 
 theorem semantic_fidelity_route_current_requires_exact_bindings
@@ -1453,7 +1453,7 @@ theorem semantic_fidelity_presentation_requires_full_binding
     (f : PresentationFidelityWitness S D Token)
     (w : RouteObservationWitness)
     (h : semanticFidelityPresentationCurrent s e f w = true) :
-    routeObservationCurrent s e w = true ∧
+    presentationAccepted s e (some w) = true ∧
     gitBlobSha1Shape w.sourceBlob = true ∧
     sha256Shape w.derivativeDigest = true ∧
     sha256Shape w.servedDigest = true ∧
