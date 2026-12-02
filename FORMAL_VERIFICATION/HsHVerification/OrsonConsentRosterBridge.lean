@@ -122,7 +122,7 @@ theorem borrowed_roster_member_has_witness
           entry.participant.binding.verification,
           entry.participant.consent.verification,
           entry.agentRepresentation⟩
-      · obtain ⟨w, hw, hAgent, hBinding, hConsent, hRep⟩ := ih agent hRest
+      · obtain ⟨w, hw, hAgent, hBinding, hConsent, hRep⟩ := ih hRest
         exact ⟨w, by simp [hw], hAgent, hBinding, hConsent, hRep⟩
 
 /-- A newly admitted roster member (one not already in the base roster) can
