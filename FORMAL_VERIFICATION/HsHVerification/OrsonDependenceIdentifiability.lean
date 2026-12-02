@@ -572,15 +572,7 @@ def failureAuc : ℚ :=
   auc failed recovered
 
 theorem detection_auc_is_perfect : detectionAuc = 1 := by
-  have hprod :
-      corrupted.product clean =
-        {((0 : Fin 4), (2 : Fin 4)), ((0 : Fin 4), (3 : Fin 4)),
-         ((1 : Fin 4), (2 : Fin 4)), ((1 : Fin 4), (3 : Fin 4))} := by
-    ext pair
-    rcases pair with ⟨i, j⟩
-    simp [corrupted, clean]
-  rw [detectionAuc, auc, hprod]
-  norm_num [pairCredit, probeScore]
+  norm_num [detectionAuc, auc, corrupted, clean, pairCredit, probeScore]
 
 theorem failure_auc_is_chance : failureAuc = (1 / 2 : ℚ) := by
   norm_num [failureAuc, auc, failed, recovered, pairCredit, probeScore]
