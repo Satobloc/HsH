@@ -21,7 +21,7 @@ The recovered sources do not provide a transition map between them.
 
 This module is an abstract type-level workflow contract. It does NOT assert
 that any particular transition map exists, that two branches are equivalent,
-or that a physical prediction transfers. It proves only that:
+or that a physical prediction transfers. It formalizes only that:
 * each map names its source and target branch through dependent type indices;
 * staged maps compose only when their intermediate branch indices match;
 * composition additionally requires an explicit intermediate-domain
@@ -233,7 +233,7 @@ structure EdgeEvidence where
   targetMetadata : RepresentationMetadata
 
 /-- A partial inverse on an explicitly declared target subset. If its domain
-is True, the two inverse laws provide a total two-sided inverse. -/
+is True, the two inverse equations provide a total two-sided inverse. -/
 structure PartialInverse {A B : Type v} (f : A → B) where
   domain : B → Prop
   apply : ∀ y, domain y → A
@@ -241,7 +241,7 @@ structure PartialInverse {A B : Type v} (f : A → B) where
   right_inverse : ∀ x, ∀ hx : domain (f x), apply (f x) hx = x
 
 /-- Either no inverse is asserted, or a partial inverse is supplied with
-actual left- and right-inverse proofs on its declared domain. -/
+explicit left- and right-inverse equations on its declared domain. -/
 inductive EdgeDirectionality {A B : Type v} (f : A → B) : Type v
   | forwardOnly
   | partialInverse (witness : PartialInverse f)
@@ -258,6 +258,29 @@ structure TypedEdge (Source Target : RepresentationNode) where
     evidence.targetMetadata = Target.metadata
   map : BranchMap (fun node => node.carrier) Source Target
   directionality : EdgeDirectionality map.apply
+  /-- A supplied partial inverse is defined only on values admitted by this
+      edge's target map. It may cover a strict subset of that region. -/
+  inverseDomainSubset :
+    match directionality with
+    | .forwardOnly => True
+    | .partialInverse witness =>
+        ∀ y, witness.domain y → map.targetAdmissible y
+
+/-- A partial inverse cannot silently enlarge the edge's target-admissible
+    region: its declared domain is explicitly contained in that region. -/
+theorem partialInverseDomain_subset_targetAdmissible
+    {Source Target : RepresentationNode}
+    (edge : TypedEdge Source Target)
+    (witness : PartialInverse edge.map.apply)
+    (hdir : edge.directionality = .partialInverse witness) :
+    ∀ y, witness.domain y → edge.map.targetAdmissible y := by
+  cases edge with
+  | mk evidence metadataMatches map directionality inverseDomainSubset =>
+    cases directionality with
+    | forwardOnly => cases hdir
+    | partialInverse actual =>
+      cases hdir
+      exact inverseDomainSubset
 
 /-- Composition restricted to the exact intersection of the two admissible
 domains. Unlike BranchMap.compose, this does not require global inclusion of
@@ -465,5 +488,6 @@ theorem readoutCoherence_vacuous_of_empty_common_domain
 #print axioms carrierCoherence_implies_readoutCoherence
 #print axioms readoutMismatch_refutes_pathCoherence
 #print axioms readoutCoherence_vacuous_of_empty_common_domain
+#print axioms partialInverseDomain_subset_targetAdmissible
 
 end HsHVerification.EnheduannaFiveObjectTypedGraph
