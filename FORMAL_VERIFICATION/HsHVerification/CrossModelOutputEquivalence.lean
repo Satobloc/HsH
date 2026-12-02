@@ -21,6 +21,52 @@ a relation does not prove distinguishability.
 
 namespace HsHVerification.CrossModelOutputEquivalence
 
+/--
+Two coefficient maps into one already-aligned coefficient space are
+indistinguishable when each model's coefficient image is covered by the
+other. The common codomain must already encode the same input/output
+differential-monomial basis and normalization. This definition does not
+derive or authenticate that alignment.
+-/
+def CoefficientImageEquivalence {P Q C : Type}
+    (standardCoefficients : P → C)
+    (candidateCoefficients : Q → C) : Prop :=
+  (∀ p, ∃ q, standardCoefficients p = candidateCoefficients q) ∧
+  (∀ q, ∃ p, standardCoefficients p = candidateCoefficients q)
+
+/-- Two-sided coefficient coverage is exactly equality of the coefficient-map images. -/
+theorem coefficientImageEquivalence_iff_range_eq
+    {P Q C : Type}
+    (standardCoefficients : P → C)
+    (candidateCoefficients : Q → C) :
+    CoefficientImageEquivalence standardCoefficients candidateCoefficients ↔
+      Set.range standardCoefficients = Set.range candidateCoefficients := by
+  constructor
+  · intro h
+    apply Set.ext
+    intro value
+    constructor
+    · rintro ⟨p, hp⟩
+      obtain ⟨q, hq⟩ := h.1 p
+      exact ⟨q, hq.symm.trans hp⟩
+    · rintro ⟨q, hq⟩
+      obtain ⟨p, hp⟩ := h.2 q
+      exact ⟨p, hp.trans hq⟩
+  · intro h
+    constructor
+    · intro p
+      have hp : standardCoefficients p ∈ Set.range candidateCoefficients := by
+        rw [← h]
+        exact ⟨p, rfl⟩
+      obtain ⟨q, hq⟩ := hp
+      exact ⟨q, hq.symm⟩
+    · intro q
+      have hq : candidateCoefficients q ∈ Set.range standardCoefficients := by
+        rw [h]
+        exact ⟨q, rfl⟩
+      obtain ⟨p, hp⟩ := hq
+      exact ⟨p, hp⟩
+
 /-- A discrete-time model with an explicitly shared input and output type. -/
 structure DiscreteObservationSystem (State Input Output : Type) where
   step : State → Input → State
