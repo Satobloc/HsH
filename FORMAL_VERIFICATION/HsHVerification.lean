@@ -11,6 +11,7 @@ import HsHVerification.ArchiveEQ0010
 import HsHVerification.ArchiveEQ0011
 import HsHVerification.CognitionSourceOverlap
 import HsHVerification.ReviewMindAssemblyBonusMetricSeparation
+import HsHVerification.ReviewMindArimaCrossMemberEdgeRatio
 import HsHVerification.SwitchboardStickyGate
 import HsHVerification.GeometryProvenanceSeparation
 import HsHVerification.MiraSchemaTypeGate
