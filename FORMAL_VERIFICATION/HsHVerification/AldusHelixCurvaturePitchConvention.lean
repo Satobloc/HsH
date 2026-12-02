@@ -164,7 +164,10 @@ theorem circularHelixCurve_hasDerivAt (R P phase : ℝ) :
     convert (Real.hasDerivAt_sin phase).const_mul R using 1 <;> ring
   have h3 : HasDerivAt (fun t : ℝ => P * t / (2 * Real.pi))
       (P / (2 * Real.pi)) phase := by
-    convert (hasDerivAt_id phase).const_mul (P / (2 * Real.pi)) using 1 <;> ring
+    convert (hasDerivAt_id phase).const_mul (P / (2 * Real.pi)) using 1
+    · ext t
+      ring
+    · ring
   exact h1.prodMk (h2.prodMk h3)
 
 /-- Euclidean speed: the norm of the derivative vector in R^3. -/
@@ -204,9 +207,9 @@ theorem circularHelixLengthPerTurn_sq (R P : ℝ) :
       (2 * Real.pi * R) ^ 2 + P ^ 2 := by
   rw [circularHelixLengthPerTurn_eq_constant_speed]
   have hnonneg : 0 ≤ R ^ 2 + (P / (2 * Real.pi)) ^ 2 := by positivity
-  rw [Real.sq_sqrt hnonneg]
+  rw [mul_pow, Real.sq_sqrt hnonneg]
   field_simp [Real.pi_ne_zero]
-  <;> ring
+  ring
 
 /-- The one-turn Euclidean arc length is exactly the source's
     sqrt((2*pi*R)^2 + P^2) formula. -/
