@@ -518,3 +518,74 @@ theorem no_relation_blind_verifier :
 #print axioms no_relation_blind_verifier
 
 end HsHVerification.OrsonMemoryDerivation
+
+
+/-!
+# Detection versus failure prediction (assistant reconstruction)
+
+This finite witness separates the two AUROC targets defined by Goel,
+Bandyopadhyay, and Shenk (2026), arXiv:2608.07528:
+(1) detecting an injected corruption against a clean trace, and
+(2) predicting failure versus recovery within corrupted traces.
+
+The four-point sample is a logical counterexample only. It is not the
+paper's dataset, an LLM output, a measured cognition result, or a physical
+fixture. It demonstrates that perfect corruption detection does not
+logically entail failure prediction above chance.
+-/
+namespace HsHVerification.OrsonDetectionFailureAUC
+
+/-- The two corrupted traces are indices 0 and 1. -/
+def injected (i : Fin 4) : Prop := i.val < 2
+
+/-- Among the corrupted traces, index 0 fails and index 1 recovers. -/
+def fails (i : Fin 4) : Prop := i.val = 0
+
+/-- The probe detects corruption, but is constant across corrupted traces. -/
+def probeScore (i : Fin 4) : Nat :=
+  if injected i then 1 else 0
+
+def positive (p : Fin 4 → Prop) : Finset (Fin 4) :=
+  Finset.univ.filter p
+
+/-- Standard empirical AUC pair credit: win = 1, tie = 1/2, loss = 0. -/
+def pairCredit (positiveScore negativeScore : Nat) : ℚ :=
+  if positiveScore > negativeScore then 1
+  else if positiveScore = negativeScore then (1 / 2 : ℚ)
+  else 0
+
+/-- Pairwise empirical AUC over finite positive and negative subsets. -/
+def auc (pos neg : Finset (Fin 4)) : ℚ :=
+  (pos.product neg).sum (fun pair =>
+    pairCredit (probeScore pair.1) (probeScore pair.2)) /
+    ((pos.card * neg.card : ℕ) : ℚ)
+
+/-- Target 1: distinguish injected-corruption traces from clean traces. -/
+def detectionAuc : ℚ :=
+  auc (positive injected) (positive (fun i => ¬ injected i))
+
+/-- Target 2: distinguish failed from recovered traces within the corrupted subset. -/
+def failureAuc : ℚ :=
+  auc
+    (positive (fun i => injected i ∧ fails i))
+    (positive (fun i => injected i ∧ ¬ fails i))
+
+theorem detection_auc_is_perfect : detectionAuc = 1 := by
+  norm_num [detectionAuc, auc, positive, pairCredit, probeScore, injected]
+
+theorem failure_auc_is_chance : failureAuc = (1 / 2 : ℚ) := by
+  norm_num [failureAuc, auc, positive, pairCredit, probeScore, injected, fails]
+
+/-- A finite witness refuting the implication from perfect detection to
+    above-chance prediction of downstream failure. -/
+theorem perfect_detection_does_not_imply_failure_prediction :
+    detectionAuc = 1 ∧ failureAuc = (1 / 2 : ℚ) := by
+  exact ⟨detection_auc_is_perfect, failure_auc_is_chance⟩
+
+#eval (detectionAuc, failureAuc)
+
+#print axioms detection_auc_is_perfect
+#print axioms failure_auc_is_chance
+#print axioms perfect_detection_does_not_imply_failure_prediction
+
+end HsHVerification.OrsonDetectionFailureAUC
