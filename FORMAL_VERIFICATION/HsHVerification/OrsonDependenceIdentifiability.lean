@@ -535,18 +535,21 @@ logically entail failure prediction above chance.
 -/
 namespace HsHVerification.OrsonDetectionFailureAUC
 
-/-- The two corrupted traces are indices 0 and 1. -/
-def injected (i : Fin 4) : Prop := i.val < 2
+/-- Two corrupted traces, one failed and one recovered. -/
+def corrupted : Finset (Fin 4) := {0, 1}
 
-/-- Among the corrupted traces, index 0 fails and index 1 recovers. -/
-def fails (i : Fin 4) : Prop := i.val = 0
+/-- Two matched clean traces. -/
+def clean : Finset (Fin 4) := {2, 3}
+
+/-- The corrupted trace at index 0 fails. -/
+def failed : Finset (Fin 4) := {0}
+
+/-- The corrupted trace at index 1 recovers. -/
+def recovered : Finset (Fin 4) := {1}
 
 /-- The probe detects corruption, but is constant across corrupted traces. -/
 def probeScore (i : Fin 4) : Nat :=
-  if injected i then 1 else 0
-
-def positive (p : Fin 4 → Prop) : Finset (Fin 4) :=
-  Finset.univ.filter p
+  if i.val < 2 then 1 else 0
 
 /-- Standard empirical AUC pair credit: win = 1, tie = 1/2, loss = 0. -/
 def pairCredit (positiveScore negativeScore : Nat) : ℚ :=
@@ -562,19 +565,17 @@ def auc (pos neg : Finset (Fin 4)) : ℚ :=
 
 /-- Target 1: distinguish injected-corruption traces from clean traces. -/
 def detectionAuc : ℚ :=
-  auc (positive injected) (positive (fun i => ¬ injected i))
+  auc corrupted clean
 
 /-- Target 2: distinguish failed from recovered traces within the corrupted subset. -/
 def failureAuc : ℚ :=
-  auc
-    (positive (fun i => injected i ∧ fails i))
-    (positive (fun i => injected i ∧ ¬ fails i))
+  auc failed recovered
 
 theorem detection_auc_is_perfect : detectionAuc = 1 := by
-  norm_num [detectionAuc, auc, positive, pairCredit, probeScore, injected]
+  norm_num [detectionAuc, auc, corrupted, clean, pairCredit, probeScore]
 
 theorem failure_auc_is_chance : failureAuc = (1 / 2 : ℚ) := by
-  norm_num [failureAuc, auc, positive, pairCredit, probeScore, injected, fails]
+  norm_num [failureAuc, auc, failed, recovered, pairCredit, probeScore]
 
 /-- A finite witness refuting the implication from perfect detection to
     above-chance prediction of downstream failure. -/
