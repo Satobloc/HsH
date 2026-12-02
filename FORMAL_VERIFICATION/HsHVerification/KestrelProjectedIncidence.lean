@@ -337,3 +337,110 @@ theorem exists_locally_separating_geometry_direction
 #print axioms exists_locally_separating_geometry_direction
 
 end HsHVerification.KestrelProjectedIncidence
+
+/-!
+## Blockwave smooth-sector exact-form gate
+
+Source artifact: DEVELOPMENT_FULL_CONVOS/MOSTLY_EARLY_NLM/🧱BLOCKWAVE.txt,
+Git blob ffdb8aadb6ac93e3c9d5f48aad8153dcedaf997d, upload event
+2025-09-16T16:31:26.687Z. The artifact is assistant-voiced and its
+authorship is unresolved; this is not a Nathan Direct equation.
+
+Verbatim source equations under examination:
+F_{mu nu}(theta) = nabla_[mu A_{nu]}(theta) and
+A_mu(theta) = alpha_* nabla_mu theta, with local term
+(g_h/2) F_{mu nu} J^{mu nu}.
+
+This module formalizes only the smooth, torsion-free scalar-Hessian
+sector with constant scalar alpha. Symmetry of the supplied Hessian
+is an explicit premise; it is not derived from a physical connection.
+The compact/singular phase, distributional defect support, torsion,
+patching, and spacetime-varying alpha are not modeled. The theorem
+therefore establishes a conditional smooth-sector null, not a
+disproof of a possible singular-defect construction or any H(s)H law.
+-/
+
+namespace HsHVerification.KestrelBlockwaveSmoothSectorGate
+
+abbrev SpacetimeIndex := Fin 4
+
+/-- Component form of the antisymmetrized derivative of A = alpha * d theta.
+H mu nu represents the supplied scalar Hessian component. -/
+def exactGradientFieldStrength
+    (alpha : ℝ)
+    (H : SpacetimeIndex → SpacetimeIndex → ℝ)
+    (mu nu : SpacetimeIndex) : ℝ :=
+  (alpha / 2) * (H mu nu - H nu mu)
+
+/-- Finite-index analogue of the local F_{mu nu} J^{mu nu} contraction. -/
+def localCurrentCoupling
+    (g_h : ℝ)
+    (F J : SpacetimeIndex → SpacetimeIndex → ℝ) : ℝ :=
+  (g_h / 2) *
+    ∑ mu : SpacetimeIndex, ∑ nu : SpacetimeIndex, F mu nu * J mu nu
+
+/-- A constant scalar coefficient times a symmetric scalar Hessian
+has identically zero antisymmetrized derivative. -/
+theorem exactGradientFieldStrength_zero_of_symmetricHessian
+    (alpha : ℝ)
+    (H : SpacetimeIndex → SpacetimeIndex → ℝ)
+    (hH : ∀ mu nu, H mu nu = H nu mu) :
+    ∀ mu nu, exactGradientFieldStrength alpha H mu nu = 0 := by
+  intro mu nu
+  simp [exactGradientFieldStrength, hH mu nu]
+
+/-- Consequently, the local F.J coupling vanishes for every current
+in this smooth-sector/constant-coefficient case. -/
+theorem localCurrentCoupling_zero_of_symmetricHessian
+    (alpha g_h : ℝ)
+    (H J : SpacetimeIndex → SpacetimeIndex → ℝ)
+    (hH : ∀ mu nu, H mu nu = H nu mu) :
+    localCurrentCoupling g_h (exactGradientFieldStrength alpha H) J = 0 := by
+  simp [localCurrentCoupling,
+    exactGradientFieldStrength_zero_of_symmetricHessian alpha H hH]
+
+/-- A finite symmetric Hessian used only to exercise the executable
+component evaluator; it is not a physical fixture or measurement. -/
+def sampleSymmetricHessian : SpacetimeIndex → SpacetimeIndex → ℝ :=
+  fun mu nu =>
+    if (mu.val = 0 ∧ nu.val = 1) ∨ (mu.val = 1 ∧ nu.val = 0) then 3
+    else if mu = nu then 2
+    else 0
+
+/-- A finite antisymmetric current used only for the algebraic #eval. -/
+def sampleAntisymmetricCurrent : SpacetimeIndex → SpacetimeIndex → ℝ :=
+  fun mu nu =>
+    if mu.val = 0 ∧ nu.val = 1 then 1
+    else if mu.val = 1 ∧ nu.val = 0 then -1
+    else 0
+
+#eval exactGradientFieldStrength 2 sampleSymmetricHessian 0 1
+#eval localCurrentCoupling 3
+  (exactGradientFieldStrength 2 sampleSymmetricHessian)
+  sampleAntisymmetricCurrent
+
+/-- If the coefficient is a spacetime field, its exterior-product
+contribution need not vanish. This is a logical counterexample to
+dropping the constant-coefficient premise, not a physical example. -/
+def variableCoefficientFieldStrength
+    (dAlpha dTheta : SpacetimeIndex → ℝ)
+    (mu nu : SpacetimeIndex) : ℝ :=
+  dAlpha mu * dTheta nu - dAlpha nu * dTheta mu
+
+theorem variableCoefficientCanBeNonzero :
+    variableCoefficientFieldStrength
+      (fun i => if i.val = 0 then 1 else 0)
+      (fun i => if i.val = 1 then 1 else 0)
+      0 1 = 1 := by
+  norm_num [variableCoefficientFieldStrength]
+
+#eval variableCoefficientFieldStrength
+  (fun i => if i.val = 0 then 1 else 0)
+  (fun i => if i.val = 1 then 1 else 0)
+  0 1
+
+#print axioms exactGradientFieldStrength_zero_of_symmetricHessian
+#print axioms localCurrentCoupling_zero_of_symmetricHessian
+#print axioms variableCoefficientCanBeNonzero
+
+end HsHVerification.KestrelBlockwaveSmoothSectorGate
