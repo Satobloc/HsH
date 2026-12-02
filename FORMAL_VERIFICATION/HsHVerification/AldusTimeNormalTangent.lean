@@ -43,3 +43,44 @@ theorem unit_normal_derivative_is_tangent
 #print axioms unit_normal_derivative_is_tangent
 
 end HsHVerification.AldusTimeNormalTangent
+
+
+/-!
+# Rank-one normal bundle: no independent infinitesimal normal rotation
+
+This is a conditional algebraic result for a one-dimensional real
+inner-product fiber. A metric-compatible infinitesimal rotation of that
+fiber is represented by a skew-adjoint endomorphism. Such an endomorphism
+must vanish on a real line.
+
+This does NOT say that a unit normal field cannot change direction in the
+ambient manifold. Its ambient covariant derivative can be tangent to a
+hypersurface and encode extrinsic curvature. The result only excludes a
+nonzero continuous rotation *within the rank-one normal fiber*. It does not
+identify the user's source-level "torsion" phrase with a normal-bundle
+connection, nor establish that an H(s)H timesheet is a hypersurface.
+-/
+
+namespace HsHVerification.AldusNormalLineRotation
+
+/-- Skew-adjointness for an endomorphism of the standard real inner-product line. -/
+def IsSkewAdjointOnRealLine (A : ℝ →ₗ[ℝ] ℝ) : Prop :=
+  ∀ x y : ℝ, x * A y = -(A x) * y
+
+/-- Every skew-adjoint endomorphism of a one-dimensional real inner-product
+space is zero: the Lie algebra so(1) is trivial. -/
+theorem skew_adjoint_endomorphism_of_real_line_eq_zero
+    (A : ℝ →ₗ[ℝ] ℝ)
+    (hA : IsSkewAdjointOnRealLine A) : A = 0 := by
+  ext x
+  have h1 : A 1 = 0 := by
+    have h := hA 1 1
+    norm_num at h
+    linarith
+  have hx : A x = x * A 1 := by
+    simpa using (A.map_smul x (1 : ℝ))
+  simp [hx, h1]
+
+#print axioms skew_adjoint_endomorphism_of_real_line_eq_zero
+
+end HsHVerification.AldusNormalLineRotation
