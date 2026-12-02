@@ -9,7 +9,7 @@
 >
 > **THERE IS NO “MYSEARCH TOOL EXPOSURE” OR “MERSEARCH TOOL EXPOSURE” TO LOOK FOR.**
 >
-> Mysearch and Mersearch are bespoke archive search systems. Their code, documentation, request formats, workflows, and result structures live **inside the archives**. Invoke them **through the connected archive connector**, using its repository read/write, workflow-dispatch/Actions, and artifact-retrieval operations to operate the archive-resident interfaces. The archive connector is the access surface; Mysearch/Mersearch are the search systems used through it.
+> Mysearch and Mersearch are bespoke archive search systems. Their code, documentation, request formats, workflows, and result structures live **inside the archives**. Invoke Mersearch through the connected archive connector's repository read/write and read-only Actions/artifact operations. For the connector-only Mersearch route, the trigger is a **push to main that changes the selected request-lane JSON file**; the matching path-filtered GitHub Actions workflow then runs automatically. A separate workflow-dispatch tool is not required. The archive connector is the access surface; Mersearch is the search system.
 >
 > When the task is archive search, these bespoke systems **take the place of the connector's generic search functions** wherever their documented route supports the request. Do not decide they are unavailable because no standalone Mysearch/Mersearch tool appears in a tool list. Do not silently replace them with generic GitHub code search or ordinary file search.
 >
@@ -42,6 +42,40 @@ Treat `PRIOR_ART` and `QUARANTINE` as excluded. Do not silently limit a historic
 **Do not confuse the human Pages interface with research search.** The public web page is a curated conversation-*title/path* catalog until a separately reviewed public full-text index goes live. It does not expose the whole research corpus.
 
 > **2026-10-26 publication containment and recursion control (live):** All four bridge workflows now publish only `RUN_MANIFEST.json`, `SEARCH_RECEIPT.json`, and `SEARCH_RECEIPT.md`. New raw `SEARCH_RESULTS.json/.md` are withheld in temporary job storage, not durable public artifacts; older runs may still have raw results and remain a separate exposure-remediation problem. This preserves public-safe bounded navigation but **does not satisfy an exhaustive full-hit inventory request**. The bridge also passes stable Mersearch's existing `--exclude mersearch_requests` option, preventing prior generated request outputs from recursively dominating fresh source searches. The manifest records `bridge_exclusions`. First post-containment execution observed: Lane 2 run #44818799476 (attempt 1, completed successfully) records `bridge_exclusions: ["mersearch_requests"]` and publishes only the three compact artifacts. Job logs confirm that raw `SEARCH_RESULTS.json/.md` remained in temporary Actions job storage and were not copied to `main`. This verifies the containment/exclusion path for this one run only, not every lane, exhaustive hit retrieval, or semantic completeness. The run used a runtime-only hotfix injecting `TOOL_NAME` and `TOOL_VERSION`; the `mersearch-stable-1.0` branch remained unchanged, and the stable/runtime script hashes are separately recorded in the manifest. The lane request remains `requested`; the lane is not released. For exhaustive, access-controlled results, use a local pinned checkout or obtain an approved restricted artifact path; do not overwrite occupied lanes or claim full results from a compact receipt.
+
+## Verified connector-only use protocol (read before touching a lane)
+
+The four bridge workflows are **push-triggered**, not manually dispatched. Each listens only for its own request JSON path on main:
+
+| Lane | Request file | Workflow |
+| --- | --- | --- |
+| 1 | WORKSPACES/COMMON/MERSEARCH_REQUEST.json | .github/workflows/mersearch-request-bridge.yml |
+| 2 | WORKSPACES/COMMON/MERSEARCH_REQUEST_LANE_2.json | .github/workflows/mersearch-request-bridge-lane-2.yml |
+| 3 | WORKSPACES/COMMON/MERSEARCH_REQUEST_LANE_3.json | .github/workflows/mersearch-request-bridge-lane-3.yml |
+| 4 | WORKSPACES/COMMON/MERSEARCH_REQUEST_LANE_4.json | .github/workflows/mersearch-request-bridge-lane-4.yml |
+
+Follow this sequence exactly:
+
+1. **Read before write.** Fetch all four request files from main. Record each lane's current request ID and request-file blob SHA. Do not infer availability from the JSON status field alone.
+2. **Resolve the previous request.** For each candidate lane, look for its exact request-scoped folder, indexes/mersearch_requests/<request_id>/. If a manifest exists, read it and both compact receipts. Then find the Actions run whose head_sha equals the manifest's request_commit (or the request-file-changing commit) and whose workflow path is the lane's matching workflow. The run's ID, attempt, status and conclusion—not a stale request-file label—establish execution state.
+3. **Classify the lane.**
+   - OCCUPIED: matching run is queued/in progress, or a prior run has not yet been reconciled to its request-scoped outputs.
+   - COMPLETED_VERIFIED: matching run conclusion is success, job is completed successfully, and the request-scoped manifest plus both compact receipts have been independently read back.
+   - FAILED: matching run failed/cancelled, or required outputs are absent after the run has terminated. Preserve the failed request and evidence; do not silently overwrite it.
+   - UNRESOLVED: request exists but the matching run/output binding cannot be established. Treat as occupied until resolved.
+   A lane is reusable only after COMPLETED_VERIFIED or after an explicit owner decision to abandon a preserved failed request.
+4. **Prepare a fresh request.** Use a globally unique request_id; include requester, timezone-aware requested_at, all three repository names, a nonempty stable-1.0 query, purpose, exclusions and lane number. Keep request IDs immutable once submitted. Do not edit an existing request merely to change its status.
+5. **Commit the request-file change to main.** The push is the trigger. A write to another branch, a PR branch, or a similarly named file does not trigger this workflow. The resulting commit SHA is the key for finding the run.
+6. **Verify the run by exact head SHA.** Query Actions runs with head_sha=<request commit SHA>; select the run whose workflow path matches the lane. Record run ID, attempt, workflow ID/name, event, head branch/SHA, conclusion and job ID. Do not rely on the latest 100 repository runs or a broad date query; those can omit the relevant run.
+7. **Verify execution details.** Read the job and step summaries. Confirm successful HsH, stable Mersearch, original SAT archive and HSH_RESOURCES checkouts, plus the Run Mersearch, manifest-build, receipt-build and publication steps. If the manifest lacks checkout step IDs or actual commits, inspect the job logs and record the exact checkout commits separately.
+8. **Read back the three durable outputs** from the request-scoped folder: RUN_MANIFEST.json, SEARCH_RECEIPT.json, SEARCH_RECEIPT.md. Compare their Git blob SHAs and the manifest's SHA-256 values. Confirm all three roots, exact source commits, stable ref/commit, default exclusions, bridge_exclusions, runtime hotfix status and publication policy. The compact receipt is a bounded navigation sample, not the full hit inventory.
+9. **Close the loop.** Record the request-file blob SHA, request commit, run/attempt/job IDs, checkout commits, manifest/receipt blob SHAs, and final lane classification. Only then may another request reuse that lane.
+
+### Write-permission and signature gate
+
+A connector's ability to read files does not prove it can submit a valid request. The request change must be committed to main, and repository rules may require a **verified commit signature**. If the connector's file-write operation is rejected by a signature rule (for example, GitHub HTTP 409, “Commits must have verified signatures”), stop: no workflow was triggered. Do not retry with an unsigned Git Data API commit, edit a request on a side branch and call it dispatched, or substitute generic code search. Use an authorized signing path for the main-branch request commit, then resume at step 6.
+
+**Important stale-state rule:** the bridge does not necessarily rewrite the request JSON after completion. A request may still say status=requested even though its run succeeded and all outputs were published. Conversely, a request file marked complete is not proof that the corresponding run and outputs exist. The Actions run plus exact request-scoped outputs control the classification.
 
 ## GitHub connector route: parallel request lanes
 
