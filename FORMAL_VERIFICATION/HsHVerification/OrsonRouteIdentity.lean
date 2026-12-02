@@ -199,4 +199,95 @@ theorem borrowed_participant_has_binding_and_consent
 #print axioms verified_route_bindings_agree
 #print axioms resolveWithEvidence_is_unique
 
+
+/-! ## Deterministic 19-ring schedule geometry
+
+The current Nathan Direct relay instruction supplies the five-slot arithmetic
+`(5 * hour + phase) % 19`, with the :00 task using phase 0. This section
+formalizes only that index map and the explicitly defined ring successor.
+It does not authenticate a worker/thread, change task enablement, or imply
+that a disabled phase is renumbered.
+-/
+
+/-- A phase coordinate in the five-slot hourly rotation. -/
+abbrev RelayPhase := Fin 5
+
+/-- The direct schedule index: (5*h+s) mod 19. -/
+def selectedRingIndex (hour : Nat) (phase : RelayPhase) : Fin 19 :=
+  ⟨(5 * hour + phase.val) % 19, by omega⟩
+
+/-- The ring-neighbor successor used by the instruction's separate `next`
+    field: index + 1 modulo 19. -/
+def ringSuccessorIndex (index : Fin 19) : Fin 19 :=
+  ⟨(index.val + 1) % 19, by omega⟩
+
+/-- The same phase's next hourly selection advances by five ring positions. -/
+def ringAdvanceFive (index : Fin 19) : Fin 19 :=
+  ⟨(index.val + 5) % 19, by omega⟩
+
+/-- Advancing one nominal hour at a fixed phase moves five ring positions. -/
+theorem selectedRingIndex_next_hour (hour : Nat) (phase : RelayPhase) :
+    selectedRingIndex (hour + 1) phase =
+      ringAdvanceFive (selectedRingIndex hour phase) := by
+  apply Fin.ext
+  simp [selectedRingIndex, ringAdvanceFive]
+  omega
+
+/-- Every fixed phase returns to the same ring index after nineteen hours. -/
+theorem selectedRingIndex_period_19 (hour : Nat) (phase : RelayPhase) :
+    selectedRingIndex (hour + 19) phase =
+      selectedRingIndex hour phase := by
+  apply Fin.ext
+  simp [selectedRingIndex]
+  omega
+
+/-- A fixed phase visits distinct ring indices throughout a 19-hour window. -/
+theorem selectedRingIndex_injective_on_19_hour_window (phase : RelayPhase) :
+    Function.Injective (fun hour : Fin 19 => selectedRingIndex hour.val phase) := by
+  intro left right h
+  apply Fin.ext
+  have hv := congrArg Fin.val h
+  have hleft : left.val < 19 := left.isLt
+  have hright : right.val < 19 := right.isLt
+  simp [selectedRingIndex] at hv
+  omega
+
+/-- The instruction's ring-neighbor `next` is not the next scheduled worker
+    at the same phase on the following hour: the two maps advance by 1 and 5. -/
+theorem ringSuccessor_differs_from_next_hour_same_phase
+    (hour : Nat) (phase : RelayPhase) :
+    ringSuccessorIndex (selectedRingIndex hour phase) ≠
+      selectedRingIndex (hour + 1) phase := by
+  intro h
+  have hv := congrArg Fin.val h
+  simp [ringSuccessorIndex, selectedRingIndex] at hv
+  omega
+
+/-- Current :00 selection, using h=1250 and phase 0: ring index 18. -/
+theorem current_h1250_phase0_index :
+    (selectedRingIndex 1250 (0 : RelayPhase)).val = 18 := by
+  norm_num [selectedRingIndex]
+
+/-- The separately requested ring successor is index 0 (Sable). -/
+theorem current_h1250_phase0_ring_successor_index :
+    (ringSuccessorIndex (selectedRingIndex 1250 (0 : RelayPhase))).val = 0 := by
+  norm_num [ringSuccessorIndex, selectedRingIndex]
+
+/-- The next :00 scheduled hour is h=1251, whose index is 4 (Alberr). -/
+theorem next_hour_h1251_phase0_index :
+    (selectedRingIndex 1251 (0 : RelayPhase)).val = 4 := by
+  norm_num [selectedRingIndex]
+
+#eval (selectedRingIndex 1250 (0 : RelayPhase)).val
+#eval (ringSuccessorIndex (selectedRingIndex 1250 (0 : RelayPhase))).val
+#eval (selectedRingIndex 1251 (0 : RelayPhase)).val
+
+#print axioms selectedRingIndex_next_hour
+#print axioms selectedRingIndex_period_19
+#print axioms selectedRingIndex_injective_on_19_hour_window
+#print axioms ringSuccessor_differs_from_next_hour_same_phase
+#print axioms current_h1250_phase0_index
+#print axioms current_h1250_phase0_ring_successor_index
+#print axioms next_hour_h1251_phase0_index
+
 end HsHVerification.OrsonRouteIdentity
