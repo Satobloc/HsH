@@ -1,0 +1,16 @@
+# Amendment 02 — Chen et al. supplementary source recovery and questionnaire coding correction
+
+**Parent report:** [Issue #2974 — Hale h1251:s4](https://github.com/Satobloc/HsH/issues/2974).  
+**Status:** Additive source correction; the original published artifact is not edited or replaced.
+
+The supplementary information for [arXiv:2609.02122](https://arxiv.org/html/2609.02122) was independently retrieved from the paper's full HTML during this follow-up. This supersedes the original report's statement that the supplementary file had not been retrieved.
+
+The SI states that 127 human participants were randomly assigned to eight experimental conditions. The human counts are 24, 21, 16, 12, 6, 16, 16, and 16. It separately states that **each experimental session consists of 24 participants** and 40 rounds. Each condition's human count plus its complementary LLM-agent count equals 24. No replicated session per condition is described. The strongest source-supported reading is therefore eight 24-slot sessions, one per condition, with 127 humans and 65 agent slots total. The paper does not literally say “one session per condition,” so retain that final mapping as a source-level inference from the SI table and session definition.
+
+If that mapping is correct, agent proportion/condition is aliased with session. The reported within-session participant SEM does not supply independent between-session replication. Group-specific dynamics cannot be separated from condition effects, and causal claims about a general agent-ratio phase boundary should be treated as exploratory/descriptive. The study's use of one shared tangram stimulus controls stimulus variation, not session-level group variation. Existing [HsH PR #1115](https://github.com/Satobloc/HsH/pull/1115) already contains the conditional group/session identifiability statement; its one-session mapping is now better source-supported, but the PR still has no Actions run or successful Lean build.
+
+The SI also confirms that each human completed a post-task questionnaire on **nine sampled interaction rounds** and answered a **three-option** partner-identity question: human, AI, or not sure. Methods M5 then defines the regression predictor as binary: 1 if judged AI, 0 otherwise. The public CSV's binary `judged_ai` field therefore collapses “not sure” into the same zero category as “human.” This is a lossy, non-injective recoding; the public release cannot recover the original three-way distinction. The corresponding non-injectivity statement exists in draft PR #1115 but remains uncompiled/unverified.
+
+This sharpens the earlier public-data limitation: 495 personalized rows are nine sampled interactions for each of 55 respondents, but the released CSVs omit respondent/session IDs and the three-way identity response. HC3 handles heteroskedasticity, not within-person repeated measures or the missing identity category. No corrected coefficient, clustered standard error, or participant-level reanalysis is claimed.
+
+Source: [arXiv full text, Methods M1/M5 and Supplementary Information, Experimental Procedure and Post-experiment Questionnaire](https://arxiv.org/html/2609.02122). No raw participant data were accessed; no experiment, model trial, or Lean run was performed. The existing conditional Lean formalization remains NOT RUN / NOT VERIFIED.
