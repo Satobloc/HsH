@@ -124,6 +124,104 @@ theorem half_inverse_length_curvature_requires_full_turn_pitch
   field_simp [Real.pi_ne_zero, hell] at hCurvature
   nlinarith [hCurvature]
 
+
+/-!
+## 2026 measured helical-vortex loop-length cross-check
+
+Source: Xu, Thompson, Le Dizès & Leweke, "Short-wave displacement
+instability of a helical vortex", Journal of Fluid Mechanics 1041 (2026),
+A23, DOI 10.1017/jfm.2026.11930. The paper defines the ideal one-turn
+helix length as L = sqrt((2*pi*R)^2 + P^2), where P is axial advance
+per full turn. The following proves that formula for the standard
+Euclidean constant-pitch centerline parameterization.
+
+This is a mathematical geometry check, not a physical calculation. The
+paper's measured R and P are not imported as numerical fixtures. The
+proof does not establish that an evolving measured vortex is exactly an
+ideal helix, nor does it prove the paper's instability mechanism or an
+H(s)H worldtube equivalence.
+-/
+
+/-- Standard constant-pitch circular helix, with P the axial rise per full turn. -/
+def circularHelixCurve (R P phase : ℝ) : ℝ × ℝ × ℝ :=
+  (R * Real.cos phase, R * Real.sin phase,
+    P * phase / (2 * Real.pi))
+
+/-- Velocity components obtained by differentiating the ideal helix parameterization. -/
+def circularHelixVelocity (R P phase : ℝ) : ℝ × ℝ × ℝ :=
+  (-R * Real.sin phase, R * Real.cos phase, P / (2 * Real.pi))
+
+/-- The derivative of the standard constant-pitch helix is its stated velocity. -/
+theorem circularHelixCurve_hasDerivAt (R P phase : ℝ) :
+    HasDerivAt (fun t : ℝ => circularHelixCurve R P t)
+      (circularHelixVelocity R P phase) phase := by
+  dsimp [circularHelixCurve, circularHelixVelocity]
+  have h1 : HasDerivAt (fun t : ℝ => R * Real.cos t)
+      (-R * Real.sin phase) phase := by
+    convert (Real.hasDerivAt_cos phase).const_mul R using 1 <;> ring
+  have h2 : HasDerivAt (fun t : ℝ => R * Real.sin t)
+      (R * Real.cos phase) phase := by
+    convert (Real.hasDerivAt_sin phase).const_mul R using 1 <;> ring
+  have h3 : HasDerivAt (fun t : ℝ => P * t / (2 * Real.pi))
+      (P / (2 * Real.pi)) phase := by
+    convert (hasDerivAt_id phase).const_mul (P / (2 * Real.pi)) using 1 <;> ring
+  exact h1.prodMk (h2.prodMk h3)
+
+/-- Euclidean speed: the norm of the derivative vector in R^3. -/
+def circularHelixSpeed (R P phase : ℝ) : ℝ :=
+  Real.sqrt (
+    (circularHelixVelocity R P phase).1 ^ 2
+      + (circularHelixVelocity R P phase).2.1 ^ 2
+      + (circularHelixVelocity R P phase).2.2 ^ 2)
+
+/-- The ideal helix has constant speed in its phase parameter. -/
+theorem circularHelixSpeed_eq_constant (R P phase : ℝ) :
+    circularHelixSpeed R P phase =
+      Real.sqrt (R ^ 2 + (P / (2 * Real.pi)) ^ 2) := by
+  unfold circularHelixSpeed circularHelixVelocity
+  rw [show (-R * Real.sin phase) ^ 2 + (R * Real.cos phase) ^ 2 =
+      R ^ 2 * (Real.sin phase ^ 2 + Real.cos phase ^ 2) by ring]
+  rw [Real.sin_sq_add_cos_sq]
+  congr 1
+  ring
+
+/-- Arc length of one full turn, defined as the integral of Euclidean speed. -/
+def circularHelixLengthPerTurn (R P : ℝ) : ℝ :=
+  ∫ phase in (0 : ℝ)..(2 * Real.pi), circularHelixSpeed R P phase
+
+/-- Constant-speed integration gives the one-turn length. -/
+theorem circularHelixLengthPerTurn_eq_constant_speed (R P : ℝ) :
+    circularHelixLengthPerTurn R P =
+      2 * Real.pi * Real.sqrt (R ^ 2 + (P / (2 * Real.pi)) ^ 2) := by
+  unfold circularHelixLengthPerTurn
+  simp_rw [circularHelixSpeed_eq_constant]
+  simp only [intervalIntegral.integral_const, sub_zero, smul_eq_mul]
+
+/-- The squared one-turn arc length equals the squared Euclidean
+    circumference-plus-pitch expression. -/
+theorem circularHelixLengthPerTurn_sq (R P : ℝ) :
+    (circularHelixLengthPerTurn R P) ^ 2 =
+      (2 * Real.pi * R) ^ 2 + P ^ 2 := by
+  rw [circularHelixLengthPerTurn_eq_constant_speed]
+  have hnonneg : 0 ≤ R ^ 2 + (P / (2 * Real.pi)) ^ 2 := by positivity
+  rw [Real.sq_sqrt hnonneg]
+  field_simp [Real.pi_ne_zero]
+  <;> ring
+
+/-- The one-turn Euclidean arc length is exactly the source's
+    sqrt((2*pi*R)^2 + P^2) formula. -/
+theorem circularHelixLengthPerTurn_eq_source_formula (R P : ℝ) :
+    circularHelixLengthPerTurn R P =
+      Real.sqrt ((2 * Real.pi * R) ^ 2 + P ^ 2) := by
+  have hsq := circularHelixLengthPerTurn_sq R P
+  have hlen : 0 ≤ circularHelixLengthPerTurn R P := by
+    rw [circularHelixLengthPerTurn_eq_constant_speed]
+    positivity
+  have hroot : 0 ≤ Real.sqrt ((2 * Real.pi * R) ^ 2 + P ^ 2) := by
+    positivity
+  nlinarith [hsq, hlen, hroot]
+
+
 #print axioms full_turn_pitch_identity
 #print axioms curvature_le_pi_over_full_turn_pitch
 #print axioms curvature_attains_pi_over_full_turn_pitch
@@ -131,6 +229,11 @@ theorem half_inverse_length_curvature_requires_full_turn_pitch
 #print axioms curvature_radius_at_equal_full_turn_pitch
 #print axioms sqrt_two_excursion_requires_full_turn_pitch
 #print axioms half_inverse_length_curvature_requires_full_turn_pitch
+#print axioms circularHelixCurve_hasDerivAt
+#print axioms circularHelixSpeed_eq_constant
+#print axioms circularHelixLengthPerTurn_eq_constant_speed
+#print axioms circularHelixLengthPerTurn_sq
+#print axioms circularHelixLengthPerTurn_eq_source_formula
 
 end
 
