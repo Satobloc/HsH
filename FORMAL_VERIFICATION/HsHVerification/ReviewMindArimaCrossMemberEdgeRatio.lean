@@ -97,12 +97,12 @@ theorem crossMemberEdgeRatio_eq_zero_of_all_same {V : Type*}
     crossMemberEdgeRatio E owner hE = 0 := by
   have hfilter : crossMemberEdges E owner = ∅ := by
     ext e
-    simp only [crossMemberEdges, Finset.mem_filter, Finset.mem_empty]
+    simp only [crossMemberEdges, Finset.mem_filter]
     constructor
     · rintro ⟨heE, hcross⟩
-      exact hcross (hSame e heE)
+      exact False.elim (hcross (hSame e heE))
     · intro hfalse
-      exact False.elim hfalse
+      exact False.elim (by simpa using hfalse)
   simp [crossMemberEdgeRatio, hfilter]
 
 theorem crossMemberEdgeRatio_eq_one_of_all_cross {V : Type*}
