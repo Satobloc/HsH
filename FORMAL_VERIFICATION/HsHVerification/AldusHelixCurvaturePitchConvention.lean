@@ -166,6 +166,7 @@ theorem circularHelixCurve_hasDerivAt (R P phase : ℝ) :
       (P / (2 * Real.pi)) phase := by
     convert (hasDerivAt_id phase).const_mul (P / (2 * Real.pi)) using 1
     · ext t
+      simp [id_eq]
       ring
     · ring
   exact h1.prodMk (h2.prodMk h3)
@@ -209,7 +210,6 @@ theorem circularHelixLengthPerTurn_sq (R P : ℝ) :
   have hnonneg : 0 ≤ R ^ 2 + (P / (2 * Real.pi)) ^ 2 := by positivity
   rw [mul_pow, Real.sq_sqrt hnonneg]
   field_simp [Real.pi_ne_zero]
-  ring
 
 /-- The one-turn Euclidean arc length is exactly the source's
     sqrt((2*pi*R)^2 + P^2) formula. -/
@@ -220,9 +220,20 @@ theorem circularHelixLengthPerTurn_eq_source_formula (R P : ℝ) :
   have hlen : 0 ≤ circularHelixLengthPerTurn R P := by
     rw [circularHelixLengthPerTurn_eq_constant_speed]
     positivity
-  have hroot : 0 ≤ Real.sqrt ((2 * Real.pi * R) ^ 2 + P ^ 2) := by
-    positivity
-  nlinarith [hsq, hlen, hroot]
+  let L := circularHelixLengthPerTurn R P
+  let S := Real.sqrt ((2 * Real.pi * R) ^ 2 + P ^ 2)
+  have hroot : 0 ≤ S := by positivity
+  have hroot_sq : S ^ 2 = (2 * Real.pi * R) ^ 2 + P ^ 2 := by
+    dsimp [S]
+    exact Real.sq_sqrt (by positivity)
+  have hprod : (L - S) * (L + S) = 0 := by
+    dsimp [L]
+    nlinarith [hsq, hroot_sq]
+  rcases mul_eq_zero.mp hprod with hdiff | hsum
+  · dsimp [L, S] at hdiff
+    linarith
+  · dsimp [L, S] at hsum
+    linarith
 
 
 #print axioms full_turn_pitch_identity
