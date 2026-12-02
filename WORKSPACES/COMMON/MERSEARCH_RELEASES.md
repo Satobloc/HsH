@@ -157,7 +157,7 @@ The Actions run head SHA exactly matches the manifest request_commit. The run/jo
 
 **Stale request status observed:** the request JSON still reports status=requested even though the matching Actions run succeeded and all three outputs exist. Therefore request-file status is not a reliable lane-occupancy signal. Determine lane state from the exact request ID, request commit/head SHA, matching workflow run, job conclusion, and independently read-back outputs. See the controlling step-by-step protocol in MERSEARCH_WORKER_START_HERE.md.
 
-**Current write gate:** the bridge is triggered by a push to main that changes the exact lane request file. Repository rules may reject connector-generated unsigned commits (GitHub HTTP 409, “Commits must have verified signatures”). A rejected write does not dispatch a workflow. Use an authorized verified-signature path; do not treat a side-branch edit, PR, or generic search as a dispatched Mersearch request.
+**Current write gate (observed 2026-12-01):** the bridge is triggered by a push to main that changes the exact lane request file. An attempted connector contents-API write to Lane 2 on main was rejected with HTTP 409: “Commits must have verified signatures.” No request commit was created and no fresh workflow was triggered by that attempt. This is a repository-signature gate on dispatch, not a Mersearch search-engine failure. Use an authorized verified-signature path; do not treat a side-branch edit, PR, or generic search as a dispatched Mersearch request. The connector can create a documentation branch, but that branch does not trigger the Mersearch workflow.
 
 ## Version-note template
 
@@ -181,7 +181,9 @@ For each promoted release record:
 Use results as discovery evidence. For consequential historical, mathematical, currentness or supersession claims, follow through to the underlying sources and relevant provenance review.
 
 
-## Shared request bridge for connector-only workers (live implementation checked 2026-10-11)
+## Historical bridge notes (2026-10-11; superseded by current four-lane protocol below)
+
+The single-slot request description in this historical section is retained for provenance only. Current workers must follow the four-lane protocol in MERSEARCH_WORKER_START_HERE.md and the 2026-11-28 operational verification below.
 
 **Use `WORKSPACES/COMMON/MERSEARCH_WORKER_START_HERE.md` for the controlling worker procedure.** This section updates the original *single-archive* bridge instructions in this release record. The tool's **stable search implementation remains `mersearch-stable-1.0`** (pinned commit above), while the **bridge workflow on HsH `main`** has evolved.
 
