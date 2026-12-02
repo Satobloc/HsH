@@ -25,6 +25,7 @@ import HsHVerification.HaleP1ProviderSensitivity
 import HsHVerification.OrsonConjunctionNull
 import HsHVerification.OrsonCRTCGroupProjection
 import HsHVerification.OrsonRouteIdentity
+import HsHVerification.OrsonConsentRosterBridge
 import HsHVerification.OrsonEvidenceFlow
 import HsHVerification.OrsonEvidenceFlowScope
 import HsHVerification.OrsonCRTCEventEvidenceBridge
