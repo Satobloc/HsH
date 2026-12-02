@@ -1467,7 +1467,10 @@ theorem semantic_fidelity_presentation_requires_full_binding
     w.derivativeDigest = w.servedDigest ∧
     w.servedDigest = w.visualTargetDigest := by
   unfold semanticFidelityPresentationCurrent at h
-  rcases boolAndTruePartsOfSemanticFidelity _ _ h with ⟨hr, hf⟩
+  rcases boolAndTruePartsOfSemanticFidelity
+    (presentationAccepted s e (some w))
+    (semanticFidelityRouteCurrent f (routeDigestProjectionOf w))
+    h with ⟨hr, hf⟩
   have hbind :=
     semantic_fidelity_route_current_requires_exact_bindings
       f (routeDigestProjectionOf w) hf
