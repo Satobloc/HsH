@@ -164,7 +164,7 @@ theorem compositeRangeEmbedding_injective
     Function.Injective (compositeRangeEmbedding C0 C1 P2) := by
   intro x y h
   apply Subtype.ext
-  exact congrArg Subtype.val h
+  exact congrArg (fun z : Set.range P2 => z.1) h
 
 /-- The final image point produced by the two witness-carrying stages. -/
 noncomputable def stagedImagePoint
