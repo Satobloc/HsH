@@ -217,7 +217,7 @@ structure RepresentationMetadata where
 /-- A representation object with an explicit carrier and source revision. -/
 structure RepresentationNode where
   level : RepresentationLevel
-  Carrier : Type v
+  carrier : Type v
   metadata : RepresentationMetadata
   sourceRevisionId : String
 
@@ -256,17 +256,17 @@ structure TypedEdge (Source Target : RepresentationNode) where
     evidence.targetRevisionId = Target.sourceRevisionId ∧
     evidence.sourceMetadata = Source.metadata ∧
     evidence.targetMetadata = Target.metadata
-  map : BranchMap (fun node => node.Carrier) Source Target
+  map : BranchMap (fun node => node.carrier) Source Target
   directionality : EdgeDirectionality map.apply
 
 /-- Composition restricted to the exact intersection of the two admissible
 domains. Unlike BranchMap.compose, this does not require global inclusion of
 the first image in the second domain. -/
-def composeRestricted {Branch : Type u} {Carrier : Branch → Type v}
+def composeRestricted {Branch : Type u} {carrier : Branch → Type v}
     {A B C : Branch}
-    (first : BranchMap Carrier A B)
-    (second : BranchMap Carrier B C) :
-    BranchMap Carrier A C where
+    (first : BranchMap carrier A B)
+    (second : BranchMap carrier B C) :
+    BranchMap carrier A C where
   apply := fun x => second.apply (first.apply x)
   admissible := fun x =>
     first.admissible x ∧ second.admissible (first.apply x)
@@ -277,11 +277,11 @@ def composeRestricted {Branch : Type u} {Carrier : Branch → Type v}
 
 /-- The restricted composite is defined exactly on the intersection domain. -/
 theorem composeRestricted_domain_iff
-    {Branch : Type u} {Carrier : Branch → Type v}
+    {Branch : Type u} {carrier : Branch → Type v}
     {A B C : Branch}
-    (first : BranchMap Carrier A B)
-    (second : BranchMap Carrier B C)
-    (x : Carrier A) :
+    (first : BranchMap carrier A B)
+    (second : BranchMap carrier B C)
+    (x : carrier A) :
     (composeRestricted first second).admissible x ↔
       first.admissible x ∧ second.admissible (first.apply x) :=
   Iff.rfl
@@ -290,13 +290,13 @@ theorem composeRestricted_domain_iff
 the first map's domain; the existing compose is the non-restricting special
 case. -/
 theorem composeRestricted_domain_eq_first_of_compatible
-    {Branch : Type u} {Carrier : Branch → Type v}
+    {Branch : Type u} {carrier : Branch → Type v}
     {A B C : Branch}
-    (first : BranchMap Carrier A B)
-    (second : BranchMap Carrier B C)
+    (first : BranchMap carrier A B)
+    (second : BranchMap carrier B C)
     (compatible : ∀ x, first.admissible x →
       second.admissible (first.apply x))
-    (x : Carrier A) :
+    (x : carrier A) :
     (composeRestricted first second).admissible x ↔ first.admissible x := by
   constructor
   · intro h
@@ -306,11 +306,11 @@ theorem composeRestricted_domain_eq_first_of_compatible
 
 /-- Both parenthesizations perform the same composite function. -/
 theorem composeRestricted_assoc_apply
-    {Branch : Type u} {Carrier : Branch → Type v}
+    {Branch : Type u} {carrier : Branch → Type v}
     {A B C D : Branch}
-    (first : BranchMap Carrier A B)
-    (second : BranchMap Carrier B C)
-    (third : BranchMap Carrier C D) :
+    (first : BranchMap carrier A B)
+    (second : BranchMap carrier B C)
+    (third : BranchMap carrier C D) :
     (composeRestricted (composeRestricted first second) third).apply =
       (composeRestricted first (composeRestricted second third)).apply := by
   funext x
@@ -318,12 +318,12 @@ theorem composeRestricted_assoc_apply
 
 /-- Both parenthesizations also retain exactly the same intersection domain. -/
 theorem composeRestricted_assoc_domain
-    {Branch : Type u} {Carrier : Branch → Type v}
+    {Branch : Type u} {carrier : Branch → Type v}
     {A B C D : Branch}
-    (first : BranchMap Carrier A B)
-    (second : BranchMap Carrier B C)
-    (third : BranchMap Carrier C D)
-    (x : Carrier A) :
+    (first : BranchMap carrier A B)
+    (second : BranchMap carrier B C)
+    (third : BranchMap carrier C D)
+    (x : carrier A) :
     (composeRestricted (composeRestricted first second) third).admissible x ↔
       (composeRestricted first (composeRestricted second third)).admissible x := by
   simp [composeRestricted, and_assoc]
@@ -353,7 +353,7 @@ def TypedPath.edgeKinds (path : TypedPath Source Target) : List EdgeKind :=
 intersection domain at its intermediate representation. -/
 def TypedPath.toMap :
     TypedPath Source Target →
-      BranchMap (fun node => node.Carrier) Source Target
+      BranchMap (fun node => node.carrier) Source Target
   | .edge edge => edge.map
   | .concat first second =>
       composeRestricted first.toMap second.toMap
@@ -384,7 +384,7 @@ theorem pathDomain_assoc
     (first : TypedPath A B)
     (second : TypedPath B C)
     (third : TypedPath C D)
-    (x : A.Carrier) :
+    (x : A.carrier) :
     (TypedPath.concat (TypedPath.concat first second) third).toMap.admissible x ↔
       (TypedPath.concat first (TypedPath.concat second third)).toMap.admissible x := by
   exact composeRestricted_assoc_domain first.toMap second.toMap third.toMap x
@@ -408,7 +408,7 @@ than equality of the full target carriers. -/
 def readoutCoherentOnCommonDomain
     {Source Target : RepresentationNode} {Readout : Type w}
     (left right : TypedPath Source Target)
-    (readout : Target.Carrier → Readout) : Prop :=
+    (readout : Target.carrier → Readout) : Prop :=
   ∀ x, left.toMap.admissible x → right.toMap.admissible x →
     readout (left.toMap.apply x) = readout (right.toMap.apply x)
 
@@ -416,7 +416,7 @@ def readoutCoherentOnCommonDomain
 theorem carrierCoherence_implies_readoutCoherence
     {Source Target : RepresentationNode} {Readout : Type w}
     (left right : TypedPath Source Target)
-    (readout : Target.Carrier → Readout)
+    (readout : Target.carrier → Readout)
     (coherent : carrierCoherentOnCommonDomain left right) :
     readoutCoherentOnCommonDomain left right readout := by
   intro x hleft hright
@@ -428,8 +428,8 @@ counterexample to any physical model until real paths and data are supplied. -/
 theorem readoutMismatch_refutes_pathCoherence
     {Source Target : RepresentationNode} {Readout : Type w}
     (left right : TypedPath Source Target)
-    (readout : Target.Carrier → Readout)
-    (x : Source.Carrier)
+    (readout : Target.carrier → Readout)
+    (x : Source.carrier)
     (hleft : left.toMap.admissible x)
     (hright : right.toMap.admissible x)
     (mismatch :
@@ -444,7 +444,7 @@ domain or identify the relevant observed subset. -/
 theorem readoutCoherence_vacuous_of_empty_common_domain
     {Source Target : RepresentationNode} {Readout : Type w}
     (left right : TypedPath Source Target)
-    (readout : Target.Carrier → Readout)
+    (readout : Target.carrier → Readout)
     (empty : ¬ commonDomainNonempty left right) :
     readoutCoherentOnCommonDomain left right readout := by
   intro x hleft hright
