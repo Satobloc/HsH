@@ -1,5 +1,11 @@
 # SAT / H(s)H Federated Archive Map
 
+
+> **SEARCH-SOFTWARE ACCESS — USE THE CONNECTED GITHUB TOOL**
+>
+> For assistant/worker access, use the connected **GitHub tool** to inspect and maintain this repository-resident search component, its indexes and configuration, and its documented GitHub Actions workflow. Invoke the workflow through GitHub when a rebuild or execution is required, then retrieve and verify outputs through GitHub. The interactive search itself runs in the Conversation Viewer browser UI; GitHub code search is not a substitute for that UI or an engine run. If a required GitHub operation is unavailable, disclose the blocker rather than claiming execution.
+>
+
 > Cross-repository navigation surface. This is a router, not a theory-status ranking.
 
 The project record is distributed across three repositories with different jobs. Search all three when the question spans development history, current formulation, external literature, public exposure, or priority—but do **not** treat all three as equivalent public link targets.

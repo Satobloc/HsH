@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+
+
+Assistant/worker access: use the connected **GitHub tool** to inspect and maintain this repository-resident search component, invoke its documented GitHub Actions workflow when a rebuild is required, and retrieve the resulting artifacts/commits through GitHub. The Conversation Viewer’s interactive search itself runs in the browser UI; GitHub code search is not a substitute for that query interface. If the workflow cannot be dispatched or verified, disclose that limitation.
 """Build a compact sharded conversation-body search index for the public Viewer.
 
 The index stores token -> conversation-number postings only; it does not duplicate

@@ -1,5 +1,10 @@
 # Mersearch assignable upgrade job
 
+> **SEARCH-SOFTWARE ACCESS — USE THE CONNECTED GITHUB TOOL**
+>
+> Mysearch and Mersearch are repository-resident search systems, not standalone ChatGPT connector tools. Operate their documented interfaces through the connected **GitHub tool**: inspect and write request/configuration files, invoke the documented GitHub Actions/workflow interface when available, and retrieve run artifacts, manifests, receipts, and results through GitHub. GitHub code search is not execution of Mysearch or Mersearch. If the required GitHub operation is unavailable in the current session, state that blocker and do not claim a search ran; label any generic GitHub search as fallback.
+>
+
 **Job ID:** `INFRA-MERSEARCH-1.1-PROMOTION`  
 **Status:** ACTIVE / SUPPORTING INFRASTRUCTURE  
 **Nathan-direct priority:** 2026-09-21 — attend to the pending search-script upgrades because they are now relieving bottlenecks in other lanes; make the work Comptroller-assignable and worker-requestable.  
