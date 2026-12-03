@@ -34,10 +34,9 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       request_id: ${{ steps.request.outputs.request_id }}
-      query: ${{ steps.request.outputs.query }}
-      accepted_at: ${{ steps.request.outputs.accepted_at }}
+      runner_started_at_utc: ${{ steps.request.outputs.runner_started_at_utc }}
     steps:
-      - name: Validate immutable request and emit immediate runner acknowledgement
+      - name: Validate immutable request and record runner-start time
         id: request
         shell: bash
         env:
@@ -45,7 +44,7 @@ jobs:
           QUERY: ${{ inputs.query }}
         run: |
           python - <<'PY'
-          import os, re, hashlib, datetime
+          import os, re, datetime
           rid=os.environ["REQUEST_ID"].strip()
           query=os.environ["QUERY"].strip()
           if not re.fullmatch(r"my-[A-Za-z0-9._-]{1,110}",rid):
@@ -53,13 +52,10 @@ jobs:
           if not query:
               raise SystemExit("query must be nonempty")
           now=datetime.datetime.now(datetime.timezone.utc).isoformat()
-          digest=hashlib.sha256(query.encode("utf-8")).hexdigest()
           with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f:
               f.write("request_id="+rid+"\n")
-              f.write("query<<EOF\n"+query+"\nEOF\n")
-              f.write("accepted_at="+now+"\n")
-              f.write("query_sha256="+digest+"\n")
-          print("MYSEARCH_ACK state=RUNNING accepted_at_utc="+now+" query_sha256="+digest)
+              f.write("runner_started_at_utc="+now+"\n")
+          print("MYSEARCH_RUNNER_STARTED request_id="+rid+" runner_started_at_utc="+now)
           PY
       - name: Checkout HsH
         uses: actions/checkout@v4
@@ -122,7 +118,7 @@ jobs:
         env:
           REQUEST_ID: ${{ inputs.request_id }}
           QUERY: ${{ inputs.query }}
-          ACCEPTED_AT: ${{ steps.request.outputs.accepted_at }}
+          RUNNER_STARTED_AT: ${{ steps.request.outputs.runner_started_at_utc }}
         run: |
           python hsh-main/tools/test_mersearch_compact_receipt.py
           python hsh-main/tools/mersearch_compact_receipt.py --results /tmp/mysearch-results/SEARCH_RESULTS.json --out-dir /tmp/mysearch-results
@@ -132,8 +128,8 @@ jobs:
           def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
           def git(root,*args): return subprocess.check_output(["git","-C",root,*args],text=True).strip()
           repos=[("Satobloc/HsH","hsh-main"),("Satobloc/SAT_THEORY_ARCHIVE_2023-25","archive"),("Satobloc/HSH_RESOURCES","resources")]
-          manifest={"request_id":os.environ["REQUEST_ID"],"accepted_at_utc":os.environ["ACCEPTED_AT"],
-            "completed_at_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),
+          manifest={"request_id":os.environ["REQUEST_ID"],"runner_started_at_utc":os.environ["RUNNER_STARTED_AT"],
+            "manifest_prepared_at_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),
             "tool":"Mercer_Searcher_1.0","stable_ref":"mersearch-stable-1.0","engine_commit":git("mersearch","rev-parse","HEAD"),
             "query_sha256":hashlib.sha256(os.environ["QUERY"].encode()).hexdigest(),
             "source_repositories":[{"repository":n,"commit":git(p,"rev-parse","HEAD")} for n,p in repos],

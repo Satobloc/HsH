@@ -80,3 +80,13 @@ Mysearch is operational only when a Nathan Direct request can be submitted into 
 ## Validation correction | 2026-11-20
 
 The dedicated workflow and status files were independently read after commit. Source inspection found two material scaffold limitations: (1) GitHub `workflow_dispatch` and concurrency do not implement a durable pre-runner request queue, immediate queue position, or ordered timestamps for requests ahead; (2) the workflow records checkout SHA observations in a temporary file but does not emit complete per-checkout run/job/step/ref/depth/timestamp identities to, or append them to, the canonical clone ledger. These gaps are explicit blockers to production status. Also, a `completed_at_utc` value is created before publication completes; treat it as search/manifest preparation time rather than overall request completion until corrected. No Actions run has been started for this new workflow.
+
+
+## Validation correction | 2026-12-02
+
+The dedicated workflow source was re-read and two timestamp/input-handling defects were corrected on the hardening branch:
+
+1. The unused query output was removed from `GITHUB_OUTPUT`. It previously used a fixed `EOF` multiline delimiter even though the query was not consumed as a job output; a query containing a delimiter-matching line could corrupt output parsing. The query continues to reach the search step through the workflow input environment.
+2. The timestamp emitted after a runner begins is now named `runner_started_at_utc`, not `accepted_at_utc`. The manifest timestamp previously called `completed_at_utc` is now `manifest_prepared_at_utc`, because it is generated before publication and independent readback.
+
+These are source-level corrections only. They do **not** create a pre-runner durable acknowledgement or queue, do not verify publication, and do not make Mysearch production-ready. The workflow has not yet been dispatched or run after this change. Three-repository result parity, full checkout-event identity and canonical clone-ledger append, durable status/receipt readback, and a trusted direct-chat dispatch adapter remain open gates.
