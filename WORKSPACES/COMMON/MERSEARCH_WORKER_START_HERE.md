@@ -148,4 +148,4 @@ Default notice for generated results:
 
 This presentation rule does not authorize public release of raw results or restricted source material; existing access, source-class and publication controls remain in force.
 
-**Signature:** `--NM 02DEC26 [OWL]`
+**Signature:** `--NM 2DEC26 [OWL]`
