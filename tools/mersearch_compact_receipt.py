@@ -129,7 +129,8 @@ def build(data, source_sha, limit=24, per_root=12):
                 caveats=['Not a substitute for full SEARCH_RESULTS.json or primary sources',
                          'Input search may exclude files by size, extension or quarantine',
                          'Status, authorship and date fields are not independently verified',
-                         'Only the full run manifest establishes input Git commit provenance'])
+                         'Only the full run manifest establishes input Git commit provenance',
+                         'A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution'))
 
 
 def markdown(receipt):
