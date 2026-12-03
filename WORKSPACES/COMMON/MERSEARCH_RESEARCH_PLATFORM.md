@@ -1,5 +1,10 @@
 # Mersearch Research Platform
 
+> **SEARCH-SOFTWARE ACCESS — USE THE CONNECTED GITHUB TOOL**
+>
+> Mysearch and Mersearch are repository-resident search systems, not standalone ChatGPT connector tools. Operate their documented interfaces through the connected **GitHub tool**: read/write the repository request/configuration files, invoke the documented GitHub Actions/workflow interfaces when that operation is available, and retrieve the resulting artifacts/receipts through GitHub. Do not treat GitHub code search as execution of Mysearch or Mersearch. If the required GitHub operation is not exposed in the current session, state that exact blocker and do not claim a search ran; use generic GitHub search only as an explicitly labelled fallback when appropriate.
+>
+
 **Status:** ACTIVE infrastructure / research-tool project  
 **Owner / primary lane:** Mercer (archive/index/retrieval/provenance QA); shared consumers include research workers, Conversation Viewer, and public-site clients.  
 **Authority / epistemic type:** retrieval and provenance infrastructure. Search output is not theory authority, mathematical validation, currentness, supersession, or physical validation.  
