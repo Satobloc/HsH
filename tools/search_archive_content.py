@@ -19,6 +19,19 @@ from datetime import datetime,timezone
 from pathlib import Path
 from typing import Any,Iterable
 
+# This literal is intentionally retained in the search software itself.
+# Derived search output replaces it with the provenance-neutral display token.
+SIGNET = "🦉"
+PROVENANCE_NOTICE = "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. Check the original file and surrounding context before assuming Nathan Direct provenance or interpreting an excerpt as Nathan's direct words."
+
+def display_text(value:Any)->str:
+ return str(value).replace(SIGNET, "[OWL]")
+def display_value(value:Any)->Any:
+ if isinstance(value,str):return display_text(value)
+ if isinstance(value,list):return [display_value(x) for x in value]
+ if isinstance(value,dict):return {display_text(k):display_value(v) for k,v in value.items()}
+ return value
+
 TEXT_EXTS={".txt",".md",".csv",".tsv",".yaml",".yml",".py",".js",".html",".htm",".xml",".tex",".rst"}
 DEFAULT_EXCLUDES={".git","node_modules","__pycache__",".venv","venv","QUARANTINE","PRIOR_ART"}
 WORD_RE=re.compile(r"\w+(?:['’.-]\w+)*",re.UNICODE)
@@ -315,24 +328,27 @@ def main()->int:
  sort_hits(hits,args.sort,args.descending)
  if args.limit>0:hits=hits[:args.limit]
  args.out.mkdir(parents=True,exist_ok=True);generated=datetime.now(timezone.utc).isoformat()
- manifest={"schema_version":2,"generated_at_utc":generated,"tool_name":TOOL_NAME,"tool_version":TOOL_VERSION,"tool_path":"tools/search_archive_content.py","query":query,
+ manifest={"schema_version":3,"generated_at_utc":generated,"tool_name":TOOL_NAME,"tool_version":TOOL_VERSION,"tool_path":"tools/search_archive_content.py","query":query,
   "query_rpn":rpn(query),"default_near_window_tokens":args.near,"filters":{"authors":args.author,"roles":args.role,"date_from":args.date_from,"date_to":args.date_to},
   "sort":{"key":args.sort,"descending":args.descending,"group_by":args.group_by},"roots":[str(x) for x in args.roots],
   "excluded_path_names":sorted(DEFAULT_EXCLUDES|set(args.exclude)),"coverage":{"files_scanned":files,"records_scanned":records,"hits":len(hits)},
   "epistemic_note":"status signals and topic co-occurrences are retrieval aids, not authority/currentness/supersession judgments",
-  "hits":[asdict(h) for h in hits],"concept_graph":{"edges":[{"source":a,"target":b,"cooccurrence_records":n} for (a,b),n in edges.most_common()]}}
+  "signet_display_policy":{"source_codepoint":"U+1F989","display_form":"[OWL]","scope":"derived search output only; source files, source hashes and search matching remain unchanged","provenance_notice":PROVENANCE_NOTICE},
+  "provenance_notice":PROVENANCE_NOTICE,
+  "hits":[dict(asdict(h),provenance_notice=PROVENANCE_NOTICE) for h in hits],"concept_graph":{"edges":[{"source":a,"target":b,"cooccurrence_records":n} for (a,b),n in edges.most_common()]}}
+ manifest=display_value(manifest)
  (args.out/"SEARCH_RESULTS.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  with (args.out/"SEARCH_RESULTS.jsonl").open("w",encoding="utf-8") as fh:
-  for h in hits:fh.write(json.dumps(asdict(h),ensure_ascii=False)+"\n")
- fields=list(Hit.__dataclass_fields__)
+  for h in hits:fh.write(json.dumps(display_value(dict(asdict(h),provenance_notice=PROVENANCE_NOTICE)),ensure_ascii=False)+"\n")
+ fields=list(Hit.__dataclass_fields__)+["provenance_notice"]
  with (args.out/"SEARCH_RESULTS.csv").open("w",encoding="utf-8",newline="") as fh:
   w=csv.DictWriter(fh,fieldnames=fields);w.writeheader()
   for h in hits:
-   d=asdict(h)
+   d=display_value(dict(asdict(h),provenance_notice=PROVENANCE_NOTICE))
    for k,v in list(d.items()):
     if isinstance(v,(list,dict)):d[k]=json.dumps(v,ensure_ascii=False)
    w.writerow(d)
- lines=[f"# {TOOL_NAME} Results","",f"Generated: {generated}",f"Query: `{query}`",
+ lines=[f"# {TOOL_NAME} Results","",f"Generated: {generated}",f"Query: `{display_text(query)}`","",f"> **Provenance notice:** {PROVENANCE_NOTICE}","","> The literal signet is replaced by [OWL] in reproduced search output; [OWL] is a display substitution, not an independent authorship mark.","",
   f"Coverage: {files:,} files / {records:,} records / {len(hits):,} hits.",
   f"Sort: {args.sort} {'descending' if args.descending else 'ascending'}; group: {args.group_by}.","",
   "Status labels are lexical retrieval signals only; they do not establish supersession or authority.",""]
@@ -351,7 +367,7 @@ def main()->int:
   lines.append(f"  - Excerpt: “{h.excerpt}”")
  lines+=["","## Concept graph",""]
  lines += [f"- `{a}` ↔ `{b}` — {n} co-occurring hit record(s)" for (a,b),n in edges.most_common()] or ["_No configured topic co-occurrences._"]
- (args.out/"SEARCH_RESULTS.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
+ (args.out/"SEARCH_RESULTS.md").write_text(display_text("\n".join(lines))+"\n",encoding="utf-8")
  print(json.dumps({"tool":TOOL_NAME,"version":TOOL_VERSION,"files_scanned":files,"records_scanned":records,"hits":len(hits),"sort":args.sort,
   "outputs":[str(args.out/x) for x in ("SEARCH_RESULTS.json","SEARCH_RESULTS.jsonl","SEARCH_RESULTS.csv","SEARCH_RESULTS.md")]},ensure_ascii=False))
  return 0
