@@ -130,7 +130,7 @@ def build(data, source_sha, limit=24, per_root=12):
                          'Input search may exclude files by size, extension or quarantine',
                          'Status, authorship and date fields are not independently verified',
                          'Only the full run manifest establishes input Git commit provenance',
-                         'A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution'))
+                         'A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution']))
 
 
 def markdown(receipt):
