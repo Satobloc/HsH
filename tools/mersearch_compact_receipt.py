@@ -11,7 +11,22 @@ import hashlib
 import json
 from pathlib import Path
 
-SCHEMA = 'mersearch-compact-receipt-v1'
+SCHEMA = 'mersearch-compact-receipt-v2'
+SIGNET = chr(0x1F989)
+PROVENANCE_NOTICE = "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. Check the original file and surrounding context before assuming Nathan Direct provenance or interpreting an excerpt as Nathan's direct words."
+
+def display_text(value):
+    return str(value).replace(SIGNET, '[OWL]')
+
+def display_value(value):
+    if isinstance(value, str):
+        return display_text(value)
+    if isinstance(value, list):
+        return [display_value(x) for x in value]
+    if isinstance(value, dict):
+        return {display_text(k): display_value(v) for k, v in value.items()}
+    return value
+
 ROOTS = ('archive', 'hsh-main', 'resources')
 
 
@@ -24,7 +39,7 @@ def sha256(path):
 
 
 def clean(s, length=260):
-    return ' '.join(str(s or '').split())[:length]
+    return display_text(' '.join(str(s or '').split())[:length])
 
 
 def root_of(hit):
@@ -94,12 +109,14 @@ def build(data, source_sha, limit=24, per_root=12):
         if len(first) >= 8:
             break
 
-    return dict(schema=SCHEMA,
+    return display_value(dict(schema=SCHEMA,
                 derived_from='SEARCH_RESULTS.json; not an independent search or an exhaustive result listing',
                 source_results_sha256=source_sha,
                 tool=data.get('tool_name'), tool_version=data.get('tool_version'),
                 source_generated_at_utc=data.get('generated_at_utc'),
                 query=data.get('query'),
+                signet_display_policy={'source_codepoint':'U+1F989','display_form':'[OWL]','scope':'derived output only; source files, hashes and matching unchanged'},
+                provenance_notice=PROVENANCE_NOTICE,
                 roots=data.get('roots', []),
                 coverage=data.get('coverage', {}),
                 counted_hits=len(hits),
@@ -119,6 +136,8 @@ def markdown(receipt):
     esc = lambda v: str(v).replace('\x60', "'").replace('|', '/')
     lines = ['# Mersearch compact receipt', '',
              f"**Source query:** \x60{esc(receipt['query'])}\x60", '',
+             f"> **Provenance notice:** {receipt['provenance_notice']}", '',
+             '**Signet display:** [OWL] substitutes for the literal signet in derived output; consult the original source and surrounding context.', '',
              f"**Search implementation:** \x60{esc(receipt['tool'])}\x60 / \x60{esc(receipt['tool_version'])}\x60",
              f"**Source JSON SHA-256:** \x60{receipt['source_results_sha256']}\x60",
              f"**Files scanned:** {receipt['coverage'].get('files_scanned', 'unknown')}; "
