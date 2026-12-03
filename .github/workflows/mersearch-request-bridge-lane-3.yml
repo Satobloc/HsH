@@ -118,7 +118,7 @@ jobs:
           def sha256(p): return hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
           manifest={
             'request_id':os.environ['REQUEST_ID'],
-            'query':os.environ['QUERY'],
+            'query':os.environ['QUERY'].replace(chr(0x1F989), '[OWL]'),
             'tool':'Mercer_Searcher_1.0',
             'mersearch_ref':'mersearch-stable-1.0',
             'mersearch_commit':os.environ['MERSEARCH_SHA'],
@@ -137,6 +137,12 @@ jobs:
             'read_roots':['archive/','hsh-main/','resources/'],
             'write_root':'indexes/mersearch_requests/<request_id>/',
             'write_class':'derived/generated output',
+            'signet_display_policy':{
+              'source_codepoint':'U+1F989',
+              'display_form':'[OWL]',
+              'scope':'derived search output only; source files, hashes and search matching unchanged',
+              'provenance_notice':"Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct."
+            },
             'publication_policy':{
               'public_files':['RUN_MANIFEST.json','SEARCH_RECEIPT.json','SEARCH_RECEIPT.md'],
               'withheld_raw_files':['SEARCH_RESULTS.json','SEARCH_RESULTS.md'],
