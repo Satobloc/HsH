@@ -138,6 +138,14 @@ Use the IANA zone `America/New_York`, not a fixed `EST` or `EDT` offset. The zon
 
 This is a presentation-layer preference, not a requirement to store local-time timestamps or to change cross-system ordering, sorting, signatures, hashes, or protocol semantics. If a user-facing interface cannot perform timezone conversion, it must disclose the canonical timezone rather than silently presenting an unlabeled local-looking time.
 
-**Signature / attribution:** This directive is recorded at Nathan's request. Reproduce the signet only as **[OWL]** in documents, comments, generated materials, and acknowledgments. Never recreate or emit the actual signet glyph or its entity/emoji representation. Exact authorized signature text:
+**Signet provenance and display (Nathan Direct, 2 December 2026):** The literal owl signet in an original archived document or conversation is a strong Nathan-authorship signal: Nathan generally typed it himself, either in the document or in the conversation before archival upload, subject only to rare explicit exceptions. Search and indexing are permitted. In derived search results, excerpts, receipts and exports, substitute **[OWL]** for the literal signet. Preserve original source bytes, hashes, locators and search matching. The search software's own source code may contain the literal signet to recognize and replace it; this exception applies only to the software itself, not excerpts reproduced from it.
 
-`--NM 20NOV26 [OWL]`
+**[OWL]** means the source contained the signet and the display has substituted a neutral text marker. It is not itself the signet, not an independent authentication, and not a guarantee that the excerpt is complete or correctly interpreted. It is not inherently suspect. Always inspect the original file and surrounding context before attributing or interpreting a short excerpt.
+
+Default notice for generated results:
+
+> Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.
+
+This presentation rule does not authorize public release of raw results or restricted source material; existing access, source-class and publication controls remain in force.
+
+**Signature:** `--NM 2DEC26 [OWL]`
