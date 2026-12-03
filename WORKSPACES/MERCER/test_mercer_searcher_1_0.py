@@ -84,3 +84,7 @@ assert "QUARANTINE" in m.DEFAULT_EXCLUDES
 assert "PRIOR_ART" in m.DEFAULT_EXCLUDES
 
 print("PASS: Mercer_Searcher_1.0 synthetic acceptance suite")
+
+# Include the source-preserving signet display regression in the pinned release gate.
+import runpy
+runpy.run_path("tools/test_mersearch_signet_display_policy.py", run_name="__main__")
