@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+
+
+Operational access: assistants and research workers are expected to operate the archive search system through the connected **GitHub tool**. Use GitHub repository operations for request/configuration and source access, the documented GitHub Actions workflow for execution when available, and GitHub artifact/receipt retrieval for outputs. This Python module is the engine used by the workflow; it is not a standalone ChatGPT connector. If workflow dispatch is unavailable, disclose that limitation and do not claim the engine ran.
 """Mercer_Searcher_1.0 — transparent multi-format archive search with Boolean/NEAR queries.
 
 Read-only. Default exclusions include QUARANTINE and PRIOR_ART. Search results and
