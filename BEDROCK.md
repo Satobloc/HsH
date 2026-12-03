@@ -18,7 +18,7 @@ Search and indexing are permitted. This rule governs reproduction in derived out
 
 **Implementation and verification:** the primary stable searcher, compact receipt generator, all four request-bridge workflows, and worker instructions must implement the same substitution and provenance notice. Test the transformation on synthetic inputs containing the literal signet; verify that generated outputs contain [OWL] and not the literal signet, while source files and source hashes remain unchanged. Record code, tests, workflow and readback evidence; do not describe the policy as deployed until the relevant branch/PR is merged and the live implementation is independently read back.
 
-**Signature:** --NM 02DEC26 [OWL]
+**Signature:** --NM 2DEC26 [OWL]
 
 ---
 
