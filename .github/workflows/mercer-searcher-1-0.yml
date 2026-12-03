@@ -6,11 +6,13 @@ on:
     paths:
       - 'tools/search_archive_content.py'
       - 'WORKSPACES/MERCER/test_mercer_searcher_1_0.py'
+      - 'tools/test_mersearch_signet_display_policy.py'
       - '.github/workflows/mercer-searcher-1-0.yml'
   pull_request:
     paths:
       - 'tools/search_archive_content.py'
       - 'WORKSPACES/MERCER/test_mercer_searcher_1_0.py'
+      - 'tools/test_mersearch_signet_display_policy.py'
 
 permissions:
   contents: read
@@ -39,3 +41,5 @@ jobs:
         run: python -m py_compile tools/search_archive_content.py
       - name: Run synthetic acceptance suite
         run: python WORKSPACES/MERCER/test_mercer_searcher_1_0.py
+      - name: Verify signet substitution and source preservation
+        run: python tools/test_mersearch_signet_display_policy.py
