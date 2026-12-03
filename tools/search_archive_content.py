@@ -19,6 +19,7 @@ from datetime import datetime,timezone
 from pathlib import Path
 from typing import Any,Iterable
 
+# Regression coverage: tools/test_mersearch_signet_display_policy.py runs in the stable acceptance suite.
 # This literal is intentionally retained in the search software itself.
 # Derived search output replaces it with the provenance-neutral display token.
 SIGNET = "🦉"
