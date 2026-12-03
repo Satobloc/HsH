@@ -11,3 +11,8 @@ This file documents the first repository-backed implementation scaffold. It does
 - Current request-lane-2 search remains untouched and in progress as of the observed run readback.
 
 **Disposition:** SCAFFOLD ONLY / NOT VALIDATED / NOT YET A PRODUCTION SEARCH SERVICE.
+
+
+## Hardening update | 2026-12-02
+
+A source-level correction is prepared on branch `mysearch-hardening-20261202`: the unused fixed-`EOF` query output was removed, runner-start time is no longer mislabeled as request acceptance, and manifest preparation time is no longer mislabeled as overall completion. This branch has not yet been merged or run. The disposition remains **SCAFFOLD ONLY / NOT VALIDATED / NOT YET A PRODUCTION SEARCH SERVICE** until the Definition of Done and all required acceptance gates pass.
