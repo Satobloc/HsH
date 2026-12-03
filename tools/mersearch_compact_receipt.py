@@ -13,7 +13,7 @@ from pathlib import Path
 
 SCHEMA = 'mersearch-compact-receipt-v2'
 SIGNET = chr(0x1F989)
-PROVENANCE_NOTICE = "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. Check the original file and surrounding context before assuming Nathan Direct provenance or interpreting an excerpt as Nathan's direct words."
+PROVENANCE_NOTICE = "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct."
 
 def display_text(value):
     return str(value).replace(SIGNET, '[OWL]')
