@@ -12,7 +12,7 @@ The literal owl signet is Nathan's direct-authorship marker. When it appears in 
 
 **Default provenance notice in search results:**
 
-> Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. Check the original file and surrounding context before assuming Nathan Direct provenance or interpreting an excerpt as Nathan's direct words.
+> Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.
 
 Search and indexing are permitted. This rule governs reproduction in derived output; it does not prohibit searching, matching, indexing or retrieval. Existing source-class, privacy, access and publication controls remain in force. In particular, this clarification does not by itself authorize public publication of withheld raw result files or private-source excerpts.
 
