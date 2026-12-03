@@ -22,7 +22,7 @@ from typing import Any,Iterable
 # This literal is intentionally retained in the search software itself.
 # Derived search output replaces it with the provenance-neutral display token.
 SIGNET = "🦉"
-PROVENANCE_NOTICE = "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. Check the original file and surrounding context before assuming Nathan Direct provenance or interpreting an excerpt as Nathan's direct words."
+PROVENANCE_NOTICE = "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct."
 
 def display_text(value:Any)->str:
  return str(value).replace(SIGNET, "[OWL]")
