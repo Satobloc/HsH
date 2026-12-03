@@ -1,5 +1,10 @@
 # Mersearch Throughput and Concurrency Plan
 
+> **SEARCH-SOFTWARE ACCESS — USE THE CONNECTED GITHUB TOOL**
+>
+> Mysearch and Mersearch are repository-resident search systems, not standalone ChatGPT connector tools. Operate their documented interfaces through the connected **GitHub tool**: inspect and write request/configuration files, invoke the documented GitHub Actions/workflow interface when available, and retrieve run artifacts, manifests, receipts, and results through GitHub. GitHub code search is not execution of Mysearch or Mersearch. If the required GitHub operation is unavailable in the current session, state that blocker and do not claim a search ran; label any generic GitHub search as fallback.
+>
+
 **Status:** ACTIVE development plan  
 **Stable worker release remains:** `mersearch-stable-1.0` at `89933c358b67ccbfbbaa680aadeb1f35d22d91b2`  
 **Development target:** 1.1+ indexed multi-reader architecture  
