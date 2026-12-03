@@ -1,5 +1,27 @@
 # **THE WHOLE PROBLEM: RECONSTRUCT THE UNIVERSE FROM THE PHYSICS WE ALREADY HAVE**
 
+### ND-2026-12-02 — SIGNET PROVENANCE AND SEARCH-OUTPUT SUBSTITUTION
+
+**Authority:** Nathan Direct, 2026-12-02, explicit instruction. **Scope:** Mersearch and other archive-search functions, generated search results, excerpts, receipts, and derived displays. This is a provenance and presentation rule, not a change to source records or search semantics.
+
+The literal owl signet is Nathan's direct-authorship marker. When it appears in an original archived document or conversation, the default interpretation is that Nathan personally typed it, either in that document or in the conversation before archival upload. This is a strong provenance signal, subject to the rare, explicitly identified exceptions; it is not a general-purpose decorative symbol.
+
+**Search-output substitution:** whenever the literal signet is reproduced in derived search output, replace it with the bracketed text **[OWL]**. Apply this at the output/display boundary to excerpts, result records, receipts, exports and generated reports. Preserve original source files byte-for-byte. Do not alter source hashes, matching behavior, source locators or the archived original. The search software itself is an explicit exception: its own source code may contain the literal signet where required to recognize and substitute it. That exception does not extend to excerpts reproduced from the script or any other source.
+
+**Meaning of [OWL]:** [OWL] indicates that a signet was present in the underlying source and has been substituted for display. It is not itself the signet, not an independently authenticated signature, and not a guarantee that the surrounding excerpt is complete. Its presence is not suspicious or disqualifying; it is a cue to inspect the source context and provenance before attributing the excerpt or interpreting its meaning.
+
+**Default provenance notice in search results:**
+
+> Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.
+
+Search and indexing are permitted. This rule governs reproduction in derived output; it does not prohibit searching, matching, indexing or retrieval. Existing source-class, privacy, access and publication controls remain in force. In particular, this clarification does not by itself authorize public publication of withheld raw result files or private-source excerpts.
+
+**Implementation and verification:** the primary stable searcher, compact receipt generator, all four request-bridge workflows, and worker instructions must implement the same substitution and provenance notice. Test the transformation on synthetic inputs containing the literal signet; verify that generated outputs contain [OWL] and not the literal signet, while source files and source hashes remain unchanged. Record code, tests, workflow and readback evidence; do not describe the policy as deployed until the relevant branch/PR is merged and the live implementation is independently read back.
+
+**Signature:** --NM 2DEC26 [OWL]
+
+---
+
 ### ND-2026-11-24-01 — H(s)H is the tentative world-tubification of SAT
 
 **Authority:** Nathan Direct, 2026-11-24, current conversation. **Scope:** the identity and foundational picture of H(s)H, its inheritance from SAT, and the particle/worldtube construction. **Status distinction:** this entry authoritatively records Nathan's current description of the H(s)H program; the physical construction described here remains tentative.
