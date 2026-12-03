@@ -144,7 +144,7 @@ This is a presentation-layer preference, not a requirement to store local-time t
 
 Default notice for generated results:
 
-> Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. Check the original file and surrounding context before assuming Nathan Direct provenance or interpreting an excerpt as Nathan's direct words.
+> Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.
 
 This presentation rule does not authorize public release of raw results or restricted source material; existing access, source-class and publication controls remain in force.
 
