@@ -1,5 +1,8 @@
 # HsH Conversation Viewer
 
+
+Assistant/worker access: use the connected **GitHub tool** to inspect and maintain this repository-resident search component, invoke its documented GitHub Actions workflow when a rebuild is required, and retrieve the resulting artifacts/commits through GitHub. The Conversation Viewer’s interactive search itself runs in the browser UI; GitHub code search is not a substitute for that query interface. If the workflow cannot be dispatched or verified, disclose that limitation.
+
 A static, source-preserving viewer for the public conversation archive.
 
 ## What it does
