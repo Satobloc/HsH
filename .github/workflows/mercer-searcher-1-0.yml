@@ -13,6 +13,7 @@ on:
       - 'tools/search_archive_content.py'
       - 'WORKSPACES/MERCER/test_mercer_searcher_1_0.py'
       - 'tools/test_mersearch_signet_display_policy.py'
+      - '.github/workflows/mercer-searcher-1-0.yml'
 
 permissions:
   contents: read
