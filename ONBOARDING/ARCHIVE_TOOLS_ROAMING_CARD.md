@@ -1,5 +1,11 @@
 # SAT/H(s)H Archive Tools — Roaming Card
 
+
+> **SEARCH-SOFTWARE ACCESS — USE THE CONNECTED GITHUB TOOL**
+>
+> For assistant/worker access, use the connected **GitHub tool** to inspect and maintain this repository-resident search component, its indexes and configuration, and its documented GitHub Actions workflow. Invoke the workflow through GitHub when a rebuild or execution is required, then retrieve and verify outputs through GitHub. The interactive search itself runs in the Conversation Viewer browser UI; GitHub code search is not a substitute for that UI or an engine run. If a required GitHub operation is unavailable, disclose the blocker rather than claiming execution.
+>
+
 Use the broadest useful archive surface. Do not assume the current repo or current vocabulary contains the thing you are looking for.
 
 ## Search / retrieval
