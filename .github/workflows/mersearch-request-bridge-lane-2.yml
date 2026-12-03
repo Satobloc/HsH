@@ -141,7 +141,7 @@ jobs:
               'source_codepoint':'U+1F989',
               'display_form':'[OWL]',
               'scope':'derived search output only; source files, hashes and search matching unchanged',
-              'provenance_notice':"Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. Check the original file and surrounding context before assuming Nathan Direct provenance or interpreting an excerpt as Nathan's direct words."
+              'provenance_notice':"Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct."
             },
             'publication_policy':{
               'public_files':['RUN_MANIFEST.json','SEARCH_RECEIPT.json','SEARCH_RECEIPT.md'],
