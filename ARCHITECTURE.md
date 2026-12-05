@@ -20,21 +20,21 @@ Status: active scaffold. This document governs archive organization, not theory 
 | `WORKSPACES/` | Agent/user working rooms and cross-agent coordination | Working layer; never theory authority by itself |
 | `staging/` | Incomplete or fragile assembled work | Noncanonical working area |
 
-External evidence lives in the private `Satobloc/HSH_RESOURCES` repository.
-Raw papers and datasets remain separate from conversation sources and from public
-HsH theory-control surfaces. Any imported result must cite an exact resource record and keep
-standard-source support distinct from H(s)H interpretation.
+External evidence and supporting literature live in the public `Satobloc/HSH_RESOURCES` repository.
+Raw papers and datasets remain distinct from conversation sources and from HsH
+theory-control surfaces. Any imported result must identify the exact resource record
+and original external source, and keep standard-source support distinct from H(s)H interpretation.
 
 ## Public cross-link boundary
 
-There are two public project-record repositories and one private reference repository, and they must not be treated symmetrically.
+There are three public repositories with distinct roles; public visibility does not make their contents interchangeable or grant theory authority.
 
 - `Satobloc/HsH` and `Satobloc/SAT_THEORY_ARCHIVE_2023-25` **should cross-link bidirectionally** when a current construction, historical source, conversation, derivation, timeline entry, or provenance record has a useful counterpart in the other public repository.
-- `Satobloc/HSH_RESOURCES` is a **private reference warehouse**, not a public navigation target. Public HsH/archive documents must not depend on links into HSH_RESOURCES as their evidence surface.
-- When material found through HSH_RESOURCES is used publicly, carry the information across the boundary in a public-usable form: normally a **Chicago-style citation to the original external source**, an accurately attributed **quotation/extract with page or location information**, or a clearly identified **summary/paraphrase with source citation/provenance**. Raw/private project data should be represented by an appropriate public-safe extract or summary with enough provenance to understand what was analyzed.
-- Internal citation ledgers and private research work may retain the exact HSH_RESOURCES path/content hash needed to recover the source, but that private locator is not a substitute for the public citation.
+- `Satobloc/HSH_RESOURCES` is a **public reference library**. HsH/archive documents may link directly to relevant resource indexes, source records, papers, datasets, and tools when this improves navigation or reproducibility. Do not duplicate large source collections merely to create a second copy.
+- When material from HSH_RESOURCES supports a scientific statement, cite the **original external source** as the primary bibliographic reference and optionally link the exact HSH_RESOURCES copy/path/hash as the archived artifact inspected. Add page, section, figure, version, and date anchors as appropriate.
+- Public visibility does not establish scientific validity, source endorsement, or permission to redistribute/reuse. Respect the original source's license, consent, privacy, and publication restrictions. Keep theory status and source support explicit.
 
-In short: **cross-link HsH ↔ historical archive; cite or extract from HSH_RESOURCES.**
+In short: **cross-link all three repositories by role; cite original external sources and use HSH_RESOURCES links as reproducible archive locators.**
 
 Only directories that are needed should be created. Empty architecture should
 not be manufactured merely to resemble a finished project.
@@ -47,7 +47,7 @@ not be manufactured merely to resemble a finished project.
 - Workspaces may disagree, branch, or contain unfinished reasoning. Their contents do not acquire theory authority merely by being in the repository.
 - Cross-agent information sharing belongs in `WORKSPACES/COMMON/`. Use it for short handoffs, active coordination, blockers, shared questions, and pointers to work in progress.
 - Durable results must be promoted out of the common area to the proper destination: source/provenance records, ledgers, audits, formalization, indexes, timeline documents, or the explicit BEDROCK status process for theory-bearing results. Do not treat synthesis as an automatic promotion destination while its current control surface is quarantined/non-controlling.
-- Do not duplicate large source material into workspaces. Link to public project sources; for private HSH_RESOURCES material, use a bibliographic identifier/citation handoff and a public-safe summary rather than making the public workspace depend on a private link.
+- Do not duplicate large source material into workspaces. Link to public project sources; for HSH_RESOURCES material, link to the public source record when useful and retain the original bibliographic citation, exact path, and content hash where reproducibility requires them.
 - The historical archive's `.[⚙️_AI_FILES]/SHARED_RESOURCES/` remains the archive-side shared-resource area; `HsH/WORKSPACES/COMMON/` is the current-build coordination area.
 
 See `WORKSPACES/README.md` and `WORKSPACES/COMMON/README.md` for the lightweight operating convention.
