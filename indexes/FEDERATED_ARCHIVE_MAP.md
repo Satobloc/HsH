@@ -12,14 +12,14 @@ The public project record is the **two-way pair**:
 
 Cross-link these two repositories freely and bidirectionally when doing so improves provenance, chronology, navigation, or theory-development traceability.
 
-`Satobloc/HSH_RESOURCES` is **private and reference-only**. It is searchable research infrastructure, not a public evidence destination. A public HsH/archive document should therefore not rely on an HSH_RESOURCES GitHub link. When information found there is used publicly, export the evidence across that boundary as one of the following:
+`Satobloc/HSH_RESOURCES` is **public and reference-only**. It is a public evidence and research destination for source recovery, browsing, extraction, and reproducibility; HsH/archive documents may link to relevant records directly. When an archived external source supports a scientific claim, cite the original source and optionally include the HSH_RESOURCES locator as the specific archived copy inspected.
 
 - a **Chicago-style citation** to the original external paper/source;
 - an accurately attributed **quotation or extract**, with page/location and source identification;
 - a clearly identified **summary/paraphrase**, with source citation/provenance;
-- for private/raw project data, an appropriate **public-safe extract or summary** that records what was analyzed and where/when it came from.
+- for data or material subject to separate access, consent, license, privacy, or publication conditions, an appropriately scoped extract or summary with full provenance and compliance with those conditions.
 
-Internal/private research records may preserve the exact HSH_RESOURCES path and content hash for retrieval. That locator is not a replacement for the public citation.
+Research records should preserve the exact HSH_RESOURCES path and content hash for retrieval. That locator supplements, rather than replaces, the original-source citation.
 
 ## 1. Current development — `Satobloc/HsH`
 
@@ -75,7 +75,7 @@ This repository and HsH should carry reciprocal links where useful: historical s
 
 Purpose: outside literature, prior art, research updates, exposure/publication data, datasets, bibliography, extracted text, and research tooling.
 
-**Boundary:** use this repository to locate, inspect, compare, extract, and verify reference material. Do not make public HsH/archive navigation depend on private HSH_RESOURCES URLs. Carry useful results outward as citations, quotations/extracts, or sourced summaries.
+**Boundary:** use this repository to locate, inspect, compare, extract, and verify reference material. Use public HSH_RESOURCES links directly where useful; retain original-source citation and provenance. Carry useful results outward as citations, quotations/extracts, or sourced summaries.
 
 Start with:
 
@@ -130,11 +130,11 @@ For exact wording, equations, figures, dates, or priority evidence, always retur
 
 For the two public project-record repositories, preserve a stable public path/link plus any useful content identity.
 
-For private HSH_RESOURCES-derived work, preserve internally at least:
+For HSH_RESOURCES-derived work, preserve at least:
 
 `repository + repository-relative path + content hash`
 
-A private research record may render a retrieval URI such as:
+A research record may render a retrieval URI such as:
 
 `repo://HSH_RESOURCES/PRIOR_ART/1802.06039v2.pdf`
 
@@ -152,7 +152,7 @@ but that is an **internal locator only**. Public-facing work should point to the
 
 **What mathematical machinery is available for a build?** Search `H(s)H_Toolkit` through its derived toolkit index/cards once generated, while distinguishing imported standard machinery from H(s)H constructions. Carry the selected machinery into public work with source citation and/or a sourced summary.
 
-**What evidence exists for public exposure or chronology?** Use `EXPOSURE_STATS` and dated public-record material. Exposure statistics can document availability/reach; they do not alone establish influence. If private/raw statistics are used publicly, publish a sufficiently described extract or summary rather than relying on the private repository location.
+**What evidence exists for public exposure or chronology?** Use `EXPOSURE_STATS` and dated public-record material. Exposure statistics can document availability/reach; they do not alone establish influence. If private/raw statistics are used publicly, publish a sufficiently described extract or summary with an exact public repository locator where that improves reproducibility.
 
 **Where should agents coordinate?** Use individual `HsH/WORKSPACES/<name>/` areas for sustained focused work and `HsH/WORKSPACES/COMMON/` for concise current-build coordination. Use the historical archive's `.[⚙️_AI_FILES]/SHARED_RESOURCES/` for durable archive-side shared resources and reconstruction aids.
 
