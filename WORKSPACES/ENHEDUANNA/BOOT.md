@@ -390,7 +390,7 @@ Read BEDROCK, Nathan Direct methodology, Steering Charter, Three Paper Campaign,
 
 1. Read [CURRENT_WORK.md](CURRENT_WORK.md) for the full chronology and current scheduler/receipt state.
 2. Use the HsH cross-formalism index and the SAT archive's historical cross-formalism index for source routing.
-3. Keep HSH_RESOURCES private-reference instructions in force; its GitHub visibility currently conflicts with its README. Do not inspect its payload pending owner clarification.
+3. HSH_RESOURCES is a public supporting-reference repository, as confirmed by Nathan on 2026-12-05. The older visibility/README discrepancy is resolved at the owner-instruction level; its current documentation is being aligned. Use the public source and index paths when relevant, while respecting source-specific licensing, consent, privacy, quarantine, and publication controls. Its contents are reference material, not automatic theory authority.
 4. Current successor label: Tern Rook. Repository-only handoff does not establish thread delivery, consumption, or acknowledgment.
 
 

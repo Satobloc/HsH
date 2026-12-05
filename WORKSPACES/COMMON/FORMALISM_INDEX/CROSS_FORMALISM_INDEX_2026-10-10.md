@@ -5,7 +5,7 @@
 ## Three-repository boundary
 - **SAT archive:** historical genealogy and original equation/source locators, including discarded proposals.
 - **HsH:** active typed mathematical objects, solver contracts, map relationships, verification states and current work.
-- **HSH_RESOURCES:** internal/private mathematical reference, toolkit, source and tool discovery. **Public HsH/SAT pages must not link to or depend on private HSH_RESOURCES URLs.** Use original external citations or public-safe extracts when needed.
+- **HSH_RESOURCES:** public mathematical reference, toolkit, source and tool discovery. HsH/SAT pages may link to relevant public indexes and source records. Cite original external sources for scholarly claims and use HSH_RESOURCES paths/hashes as archive locators where useful; repository inclusion does not grant theory authority or override source restrictions.
 
 ## Object identity / translation rules
 Every future record: `object_id`, `source_repository`, `source_path`, `source_locator`, `source_ref_or_blob_sha`, `original_notation`, `qualified_namespace`, `object_type`, `units_dimensions`, `metric_signature`, `domain`, `frame_or_orientation`, `claim_status`, `solver_ids`, `relation_edges`, `reviewed_at`. Missing values are explicitly `UNRESOLVED`, never fabricated.
@@ -40,7 +40,7 @@ Three equal R4 hyperspheres with equilateral center separation d and radius R: `
 2. Build a JSONL object-and-edge index with automated dimension, signature, and inverse-map checks. Mark uncertain genealogy `UNRESOLVED`.
 3. Add direct historical document boundaries from the 134-document BigBook index and the SAT26 toolbox manifest, without assuming embedded assistant text is Nathan-authored.
 4. Independently test Three-Spheres/Hagalaz RUN099 frame perturbation and a separate path-dependent transport/holonomy fixture.
-5. Maintain each repository's own index and regenerate public-safe navigation; do not publish private reference paths or links.
+5. Maintain each repository's own index and regenerate navigation; use public reference paths where useful and preserve source-specific access, licensing, and publication controls.
 
 ## Authority and source restrictions
 Start at `Satobloc/HsH/WORKSPACES/COMMON/NEW_INSTANCE_START_HERE.md`; symbol controls `WORKSPACES/COMMON/NONNEGOTIABLE_SYMBOL_MANAGEMENT.md`, `terminology/SYMBOL_REGISTRY.md`, `terminology/TOOLBOX_NAMESPACE_LEDGER.md`. Hypothesis H proper and directly Schreiber-authored material remain off limits. Other outside comparisons require internal-first source provenance and per-item permission. Nothing here is a physical claim.

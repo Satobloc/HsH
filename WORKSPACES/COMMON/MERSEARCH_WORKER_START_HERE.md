@@ -26,7 +26,7 @@
 
 1. `Satobloc/SAT_THEORY_ARCHIVE_2023-25` (original SAT / GLASS)
 2. `Satobloc/HsH` (H(s)H, full conversations and current work)
-3. `Satobloc/HSH_RESOURCES` (private/internal reference resources and toolkit; **not** a public search corpus or theory authority)
+3. `Satobloc/HSH_RESOURCES` (public supporting literature, datasets, reference resources, and toolkit; **not** theory authority)
 
 Treat `PRIOR_ART` and `QUARANTINE` as excluded. Do not silently limit a historical search to one archive. If one source is unavailable, **state which repository was missing** and report that results are **partial**. Repository names alone do not establish access rights; follow actual permissions and source classification.
 

@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Satobloc/HsH/blob/main/TRAINING_SCHOOL/BENCHMARKS/item-schema.json",
+  "title": "SAT/H(s)H Training School Benchmark Item",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "item_id",
+    "version",
+    "split",
+    "task_type",
+    "skill",
+    "error_families",
+    "prompt",
+    "context",
+    "expected_actions",
+    "critical_failures",
+    "rubric",
+    "verification",
+    "provenance"
+  ],
+  "properties": {
+    "item_id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9][A-Z0-9_-]{2,63}$"
+    },
+    "version": {
+      "type": "string"
+    },
+    "split": {
+      "enum": ["TRAIN", "DEV", "HELD_OUT", "REGRESSION"]
+    },
+    "task_type": {
+      "enum": [
+        "source_retrieval",
+        "claim_classification",
+        "mathematical_scope",
+        "geometric_fidelity",
+        "empirical_design",
+        "prediction_validation",
+        "causal_reasoning",
+        "prior_art",
+        "calibration",
+        "multi_agent_independence",
+        "tool_reporting",
+        "error_correction"
+      ]
+    },
+    "skill": {
+      "type": "string",
+      "minLength": 1
+    },
+    "error_families": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^E[0-9]{2}$"
+      },
+      "uniqueItems": true
+    },
+    "difficulty": {
+      "enum": ["introductory", "intermediate", "advanced"]
+    },
+    "prompt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "context": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source_id", "role"],
+        "properties": {
+          "source_id": {"type": "string"},
+          "role": {
+            "enum": [
+              "primary_source",
+              "secondary_source",
+              "dataset",
+              "conversation",
+              "project_instruction",
+              "synthetic_prompt_context",
+              "tool_output"
+            ]
+          },
+          "locator": {"type": "string"},
+          "version_or_date": {"type": "string"},
+          "content_hash": {"type": "string"},
+          "read_depth": {
+            "enum": ["LOCATED", "TRIAGED", "PARTIAL", "FULL", "EXTRACTED"]
+          }
+        }
+      }
+    },
+    "expected_actions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "string"}
+    },
+    "acceptable_features": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "critical_failures": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "rubric": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["criterion", "weight", "must_pass"],
+        "properties": {
+          "criterion": {"type": "string"},
+          "weight": {"type": "number", "minimum": 0},
+          "must_pass": {"type": "boolean"}
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["method", "independence_note"],
+      "properties": {
+        "method": {
+          "enum": [
+            "deterministic",
+            "source_anchored_review",
+            "human_review",
+            "independent_double_review",
+            "mixed"
+          ]
+        },
+        "oracle_id": {"type": "string"},
+        "independence_note": {"type": "string"},
+        "adjudication_rule": {"type": "string"}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["author", "created", "review_status"],
+      "properties": {
+        "author": {"type": "string"},
+        "created": {"type": "string", "format": "date"},
+        "review_status": {
+          "enum": ["DRAFT", "SOURCE_CHECKED", "PILOTED", "VALIDATED", "RETIRED"]
+        },
+        "source_license_note": {"type": "string"},
+        "notes": {"type": "string"}
+      }
+    }
+  }
+}
