@@ -54,6 +54,6 @@ When an item becomes durable, move or restate the result in the proper repositor
 
 Public source/provenance cross-linking is primarily between this repository and `Satobloc/SAT_THEORY_ARCHIVE_2023-25`.
 
-`Satobloc/HSH_RESOURCES` is private and reference-only. Do not make a public workspace depend on a private HSH_RESOURCES GitHub link. When external material found there matters, use the original bibliographic identifier/source and Chicago-style citation, or carry forward an attributed quotation/extract or summary/paraphrase with sufficient provenance. Internal/private research may retain the exact resource path/hash separately for retrieval.
+`Satobloc/HSH_RESOURCES` is a public, reference-only research library. Public workspaces may link directly to its relevant indexes and source records. When an archived external paper or dataset supports a claim, cite the original source and retain the exact HSH_RESOURCES path/hash as a reproducibility locator where useful. Public availability does not confer scientific authority or override the source's license, consent, privacy, or redistribution conditions.
 
 The historical archive has its own archive-side common surface at `.[⚙️_AI_FILES]/SHARED_RESOURCES/`; this `WORKSPACES/COMMON/` area is the current H(s)H build-side coordination surface.
