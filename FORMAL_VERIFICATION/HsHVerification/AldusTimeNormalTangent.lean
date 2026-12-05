@@ -1,6 +1,6 @@
 import Mathlib
 
-/-!
+/-
 # Unit-normal derivative is tangent to the unit sphere
 
 This module proves a conditional kinematic identity for a differentiable
@@ -45,7 +45,7 @@ theorem unit_normal_derivative_is_tangent
 end HsHVerification.AldusTimeNormalTangent
 
 
-/-!
+/-
 # Rank-one normal bundle: no independent infinitesimal normal rotation
 
 This is a conditional algebraic result for a one-dimensional real
@@ -72,7 +72,8 @@ space is zero: the Lie algebra so(1) is trivial. -/
 theorem skew_adjoint_endomorphism_of_real_line_eq_zero
     (A : ℝ →ₗ[ℝ] ℝ)
     (hA : IsSkewAdjointOnRealLine A) : A = 0 := by
-  ext x
+  apply LinearMap.ext
+  intro x
   have h1 : A 1 = 0 := by
     have h := hA 1 1
     norm_num at h
