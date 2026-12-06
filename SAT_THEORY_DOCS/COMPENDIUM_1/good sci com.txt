@@ -1,0 +1,485 @@
+
+
+Chapter 1: Einstein’s most important equation
+0:000 seconds(logo swooshing) (audience applauds) - Thank you.
+0:088 seconds(audience applauds) I don't know if you've wandered around the Royal Institution here, but you notice that on various walls there are video screens showing a kind of greatest hits clip show.
+0:2121 secondsYou get to see David Attenborough and others with animals doing fiercely clever things right here at this desk.
+0:2828 secondsAnd others are doing demonstrations with extremes of high and low temperature, or a Rube Goldberg machine with the marble running down.
+0:3737 secondsAnd I'm watching this before my own lecture, and I'm thinking, you know, those poor audience members
+0:4444 secondsforced to sit through all this mummery when what they really want are some good old equations.
+0:5050 seconds(audience laughs) You have come to the right lecture.
+0:5454 seconds(audience laughs) We all know the importance of equations in physics, and we also know that they're treated as kind of scary.
+1:011 minute, 1 secondYou're not supposed to tell people about them.
+1:031 minute, 3 secondsStephen Hawkings says, "Every equation cuts your book sales in half." My publisher didn't like that idea.
+1:101 minute, 10 secondsBut there's also a level of appreciation and understanding you get when faced with a good equation. Here is a famous equation.
+1:171 minute, 17 secondsThis is an equation that we all know, was given to us by Albert Einstein, E equals mc squared.
+1:231 minute, 23 secondsThe energy of an object just sitting there is equal to the mass of the object times the speed of light squared.
+1:301 minute, 30 secondsIt's almost a an icon of inscrutability, but it's actually not that hard to understand. It's, you know, a little multiplication.
+1:371 minute, 37 secondsThere is a super script exponent for the two, but that's okay. We know how to square a number. It's not really that hard.
+1:441 minute, 44 secondsIt's also not what physicists think of when they say the phrase Einstein's equation.
+1:501 minute, 50 secondsHere is Einstein's equation as physicists think about it.
+1:561 minute, 56 secondsThis equation is the dynamical equation telling us how the curvature of spacetime responds to energy and mass and momentum in the universe.
+2:072 minutes, 7 secondsIf you were to say it out loud, R mu/nu minus one half Rg mu/nu equals eight pi GT mu/nu. We never show you this equation.
+2:162 minutes, 16 secondsYou don't see this one for obvious reasons. It seems very intimidating, doesn't it? There's all these symbols.
+2:232 minutes, 23 secondsSome of them are big, some of them are small, some of them are Greek.
+2:272 minutes, 27 secondsAnd it seems like it would be an effort to explain it to people, but I'm trying to imagine that maybe the effort is a little bit worth it, at least at some level.
+2:372 minutes, 37 secondsYou know, an equation is often related to a poem in some sense, and it's actually very similar.
+2:452 minutes, 45 secondsEquations are short, and they're powerful and they're precise.
+2:492 minutes, 49 secondsEvery little bit counts, every little notation, every little dash, et cetera, means something.
+2:562 minutes, 56 secondsAnd it is a little bit of work to dig into what those symbols mean, but it's very doable work. We have 58 minutes left; we're gonna do it.
+3:033 minutes, 3 seconds(audience laughs) And I think it's worth doing it because, you know, I'm not gonna give you homework unless you really want some. I have good homework available.
+3:113 minutes, 11 secondsBut the point is that if you understand the equation, you appreciate the science at another level that you wouldn't otherwise do.
+3:203 minutes, 20 secondsSo it's worth the effort to at least think about it. What I'm hiding from you is that it's also kind of fun. I think that it's not just a matter of effort.
+3:293 minutes, 29 secondsYou'll see this and you'll say like, why did they always hide it from me for all those years? So we'll start gradually, okay?
+Chapter 2: Why Newton’s equations are so important
+3:383 minutes, 38 secondsWith the idea of classical mechanics.
+3:413 minutes, 41 secondsSir Isaac Newton, a famous English person, gave us classical mechanics in the 17th century,
+3:483 minutes, 48 secondsand it really boils down at the end of the day to a single equation: F equals ma.
+3:533 minutes, 53 secondsThere is a little bit of intimidating factor here because the F and the a have little arrows over them.
+4:014 minutes, 1 secondThat's because they're vectors.
+4:034 minutes, 3 secondsWhat this equation means is that the force that acts on an object is proportional to its acceleration,
+4:114 minutes, 11 secondshow fast it starts moving, the rate at which it starts moving, and the constant proportionality is, once again, it's mass, m, four is equals mass times acceleration.
+4:204 minutes, 20 secondsThis seems straightforward enough.
+4:224 minutes, 22 secondsIt was a big deal at the time because it used to be thought that nothing could move at a constant velocity forever unless you kept pushing it.
+4:304 minutes, 30 secondsAnd Newton comes along and says, no, no, no, if you don't push something, that's exactly when things move at a constant velocity, it's friction and so forth that slow them down.
+4:414 minutes, 41 secondsSo what is so great about this equation? Why is it such a big deal? Well, it's both precise and it's everywhere.
+4:494 minutes, 49 secondsBy precise, we mean it's not just a suggestion, right?
+4:534 minutes, 53 secondsIt's not saying, well, you know, the more you push, the faster things go. That's true so far as it goes.
+4:594 minutes, 59 secondsBut this is numerical, and quantitative and precise, and if you wanna fly a rocket to the moon, you're gonna need to know exactly how much fuel you need.
+5:065 minutes, 6 secondsThis kind of equation takes that into consideration. But the everywhereness is even more important.
+5:125 minutes, 12 secondsThis equation doesn't say that one time that I pushed my car, I acted a force on it and it accelerated a little bit.
+5:195 minutes, 19 secondsIt says, every time anybody in the history of the universe pushes a car or anything else,
+5:265 minutes, 26 secondsthe force that they exert on it will be proportional to the acceleration.
+5:315 minutes, 31 secondsThat's really why the equations are so great, because they give you, even though you're just sitting here thinking about it in this room right now,
+5:395 minutes, 39 secondssuddenly you have an insight into the workings of the whole entire universe throughout its entire history if things go well.
+5:475 minutes, 47 secondsThat's why it's worth kind of contemplating what's going on here.
+5:515 minutes, 51 secondsIt also doesn't tell you anything until you tell me what the force is, how much force am I putting on things?
+5:575 minutes, 57 secondsWell, here's another famous equation also from Sir Isaac.
+6:026 minutes, 2 secondsThe story of him sitting under the tree and having the apple fall on his head is probably apocryphal, and certainly was promulgated by Newton himself,
+6:116 minutes, 11 secondswho thought it kind of burnished his reputation a little bit as a inscrutable genius.
+6:176 minutes, 17 secondsWhen the apple fell from the tree, the point is not that Newton discovered gravity. Guess what?
+6:226 minutes, 22 secondsEven before Newton we knew that there was something called gravity.
+6:266 minutes, 26 secondsWhat Newton realised is that universality, that everywhereness of gravity.
+6:326 minutes, 32 secondsHis inspiration was that the apple falling from the tree is explained by the same set of rules that explains the planets moving around the sun, et cetera.
+6:426 minutes, 42 secondsThe rules apply everywhere.
+6:446 minutes, 44 secondsAnd in this case, the rule is that the force due to gravity is inversely proportional to the distance between two objects.
+6:526 minutes, 52 secondsSo if we have a heavy object, capital M, light object little m, we make another little vector called e, which is just the directionality of where the force is pointing.
+7:037 minutes, 3 secondsIt goes from little thing to big thing.
+7:057 minutes, 5 secondsAnd the force is the mass of the big object times the mass of little objects divided by the distance
+7:127 minutes, 12 secondsbetween them squared times a constant capital G, which we call Newton's constant for obvious reasons.
+7:197 minutes, 19 secondsAnd this pair of equations, F equals ma and F equals GMn over r squared times the unit factor,
+7:267 minutes, 26 secondsthey make the universe go, or at least we thought they made the universe go until Professor Einstein came along. They did a pretty good job.
+7:347 minutes, 34 secondsIf you wanna get a rocket to the moon, you don't need to know about Einstein's equation. You definitely need to know about Newton's.
+7:417 minutes, 41 secondsAnd already well before Einstein there's a really important implication of this, which is going to be important later on in the talk,
+7:497 minutes, 49 secondsbut it's also showing you some of the power of thinking in terms of equations, because if the force that you act on something
+7:567 minutes, 56 secondsis the mass times acceleration, and the force acting on something is the mass of the other thing acting on it times Newton's constant
+8:048 minutes, 4 secondstimes its own mass divided by r squared, then the masses cancel out. You can divide by little m. There, we just did some math.
+8:138 minutes, 13 secondsPause to congratulate ourselves for doing some math. We divided by little m on both sides.
+8:188 minutes, 18 secondsAnd you instantly learn something profound and counterintuitive about nature: the acceleration due to gravity
+8:268 minutes, 26 secondsthat acts on an object doesn't care how heavy that object is. This seems counterintuitive.
+8:338 minutes, 33 secondsI take a hammer and a feather and I drop them, they will drop at different weights, the different rates, sorry.
+8:408 minutes, 40 secondsAnd in my brain, I think that's because the hammer is heavier.
+8:438 minutes, 43 secondsSo here is an artist impression of a experiment that was actually done by the Apollo astronauts. They took a hammer and a feather up there, they dropped it.
+8:528 minutes, 52 secondsThey had very bad video cameras for some reason. So this is a painting remembering the event.
+8:578 minutes, 57 secondsBut the point is, on the moon, the hammer and the feather fall at the same rate.
+9:029 minutes, 2 secondsThe real reason the hammer and the feather on earth do not fall at the same rate is 'cause of air resistance clearly.
+9:099 minutes, 9 secondsBut this is a crucially important insight into how gravity works, because again, it's everywhere, it's universal.
+9:169 minutes, 16 secondsAll objects accelerate under the same way, the same rate under the force of gravity. Universal, gravity is a universal force.
+9:259 minutes, 25 secondsKeep that in mind, it's gonna be on the test, it's gonna be coming up later.
+9:299 minutes, 29 seconds(audience laughs) And, you know, for centuries, classical mechanics was so successful that people thought they had figured out the basic framework
+Chapter 3: The two kinds of relativity
+9:389 minutes, 38 secondsaccording to which the universe works, and it was just a matter of getting, all right, what are the forces, what are the things acting, will put it into this framework that we have,
+9:479 minutes, 47 secondsbut then the 20th century comes along, quantum mechanics. That will be book two, by the way.
+9:539 minutes, 53 secondsSo I'll be back here to be talking about quantum mechanics later. But the other thing that happened is relativity. And relativity came in two pieces.
+10:0010 minutesOne is special relativity in 1905.
+10:0410 minutes, 4 secondsIt's good occasionally in science talks to see photographs of Albert Einstein when he was young, when he was thinking up all this stuff.
+10:1210 minutes, 12 secondsYou know, he kind of went to see later on, he looks avuncular. Here, he looks like the smartest guy in the world. He looks smarter than you, right? Like you would talk to him and you would feel intimidated.
+10:2110 minutes, 21 secondsSomeone was combing his hair.
+10:2410 minutes, 24 seconds(audience laughs) And special relativity, there's a list of things going on about the speed of light and time dilation. It's all wonderful.
+10:3110 minutes, 31 secondsWe're not gonna get into it. The book gets into it, read the book. But we don't have time for that right now.
+10:3710 minutes, 37 secondsWhat I want to do is simply use it as a springboard to general relativity.
+10:4210 minutes, 42 secondsGeneral relativity was where Einstein really became a celebrity in a very real sense.
+10:4710 minutes, 47 secondsSpecial relativity was Einstein was at the right place at the right time, and he put a sort of capstone, put things together that other people had already been working on.
+10:5610 minutes, 56 secondsGeneral relativity was his baby, but he kind of got there reluctantly, 'cause this is 1905 special relativity.
+11:0411 minutes, 4 secondsIn 1907, Hermann Minkowski, who had been Einstein's math professor says, you know,
+11:1211 minutes, 12 secondsyour math professors read your famous scientific papers, and Minkowski said, "I have a better way of thinking about this.
+11:2011 minutes, 20 secondsWhen you talk about special relativity and time dilation, all that stuff, it's more mathematically elegant
+11:2711 minutes, 27 secondsto imagine that what's going on really is that you have unified space and time." And he has a quote, "Henceforth space by itself
+11:3511 minutes, 35 secondsand time by itself are doomed to fade away into mere shadows, and only a kind of union of the two will preserve an independent reality." They made very poetic scientists back in those days.
+11:4711 minutes, 47 secondsPeople were, you know, sceptical actually. They were not immediately impressed. One person who was sceptical, Albert Einstein.
+11:5511 minutes, 55 secondsHe says to his old professor, "Minkowski formulation makes rather great demands on the reader in its mathematical aspects."
+12:0312 minutes, 3 secondsSo if you're ever reading something and you're like, the math is too hard here, imagine that you're Einstein and you think, yeah, yeah, the math is too hard here, I'm not gonna bother.
+12:1112 minutes, 11 seconds(audience laughs) As good as Einstein was, in fact I would argue that in some sense he's underrated as a physicist.
+12:2012 minutes, 20 secondsBut he was a physicist at heart. He was not a mathematician. He didn't love math for its own sake.
+12:2612 minutes, 26 secondsHe learned exactly as much math as he needed to know and no more than that.
+12:3112 minutes, 31 secondsSo he looks at Minkowski's work and he says, okay, you're doing some formalism, it's all very elegant. It doesn't really do me any good.
+12:3912 minutes, 39 secondsI'm a down to earth kind of guy.
+12:4112 minutes, 41 secondsI wanna imagine people going to the speed of light, things like that. But why did Minkowski think this? Because guess what?
+12:4912 minutes, 49 secondsEinstein was totally wrong, and he's gonna change his mind very quickly.
+Chapter 4: Why is it the geometry of spacetime that matters?
+12:5312 minutes, 53 secondsIt's the geometry of spacetime that really makes it an interesting thing to think about rather than space and time separately.
+13:0113 minutes, 1 secondThink about what we mean by the geometry of space. There's a lot going on in the geometry of space.
+13:0613 minutes, 6 secondsWe're imagining here, good old Euclidean geometry, the geometry of the tabletop. And it's useful to us.
+13:1213 minutes, 12 secondsFor example, if you have coordinates, if you have an x and y coordinate system on the tabletop or on the city here or whatever, you can use that to figure out how far you've gone.
+13:2313 minutes, 23 secondsThis is a typical geometry problem. You can invoke Pythagoras's theorem, right?
+13:2813 minutes, 28 secondsIf you're moving on a straight line, but it's diagonal compared to the x-axis and y-axis, the distance you travel is going to be the square root of x squared plus y squared, okay?
+13:4013 minutes, 40 secondsThe hypotonus squared is the other two sides squared, their sum.
+13:4413 minutes, 44 secondsThat's something that you might use when you have the guy who's supposed to have little odometer here counting his steps, figuring out how far he's gone.
+13:5213 minutes, 52 secondsSo it's a practical kind of down to earth thing.
+13:5513 minutes, 55 secondsWhat Minkowski says is that you can think about Einstein's special relativity as exactly the same kind of thing,
+14:0314 minutes, 3 secondsbut replace distance travelled with time elapsed.
+14:1014 minutes, 10 secondsSo before Einstein and Minkowski come along, time was this universal thing, according to Newton. Everyone agrees on what time is.
+14:1714 minutes, 17 secondsNot everyone agrees on the distance you travel. That depends on the path you take, right?
+14:2214 minutes, 22 secondsBetween two points, you can go with a straight line, you can go in curvy lines, different distances, but time you thought was universal,
+14:2914 minutes, 29 secondsMinkowski says no, what you have to do is use Pythagoras's theorem for spacetime, which involves a little trick, namely a minus sign.
+14:3914 minutes, 39 secondsSo Minkowski says that the elapsed time between two events in spacetime can also be calculated in terms of a coordinate system.
+14:4914 minutes, 49 secondsBut now your coordinates are x, y, z on space and T in the time direction.
+14:5614 minutes, 56 secondsAnd there's a difference between T, the universal time coordinate on all of the world, versus tau, what we call the proper time.
+15:0515 minutes, 5 secondsWhat you actually experience, what you actually measure on your wristwatch.
+15:0915 minutes, 9 secondsAnd there's a formula for it, and it looks very much like Pythagoras's theorem, but not quite. Pythagoras says d squared is x squared plus y squared.
+15:1815 minutes, 18 secondsMinkowski says the time you measure squared is t squared minus x squared.
+15:2615 minutes, 26 secondsIf you've ever tried to wonder which twin it was that aged more in the twin paradox, you know, like, 'cause I know I've had to wonder, just remember this equation.
+15:3715 minutes, 37 secondsThe minus sign means the more you travel in space, the less time you are going to feel elapsing.
+15:4515 minutes, 45 secondsThat is a brilliant codification of all of the ideas of special relativity right there.
+15:5215 minutes, 52 secondsSo meanwhile, while Minkowski was saying all these mathematical niceties, Einstein was worried about gravity.
+16:0016 minutesWhen we talked about classical mechanics, the first thing we did is say, okay, let's imagine a specific force of nature, gravity.
+16:0816 minutes, 8 secondsIt all worked out very nicely in the "Principia Mathematica." Newton told us both the rules of classical mechanics and his inverse square law for gravity.
+16:1816 minutes, 18 secondsSo Einstein very naturally figured he had special relativity replacing classical mechanics. Now he needs to replace Newtonian gravity.
+16:2716 minutes, 27 secondsIt didn't work.
+16:2816 minutes, 28 secondsYou know, there's sort of an obvious set of guesses you go through as a theoretical physicist. None of them worked. You need to come up with something a little more profound.
+16:3616 minutes, 36 secondsSo Einstein hit on something called the principle of equivalence.
+Chapter 5: The principle of equivalence
+16:3916 minutes, 39 secondsRemember, even Newton had figured out that gravity is a universal force.
+16:4416 minutes, 44 secondsDrop two things, they will fall at the same rate no matter what their mass is, but also no matter what they're made of, no matter what time of day it is, and so on.
+16:5316 minutes, 53 secondsSo Einstein puts this into thought experiment form. He was the best thought experimenter in history.
+16:5916 minutes, 59 secondsAnd he says what this means is, in some way gravity isn't really a force at all, because I can't tell if I'm in a gravitational field.
+17:0917 minutes, 9 secondsYou know, I can sit here and I can do experiments, I can drop things and they will fall, and I will say, aha, gravity made something fall.
+17:1717 minutes, 17 secondsBut he says, I would say exactly the same thing if the earth had disappeared and this whole lecture hall was in a rocket ship accelerating upward at 1G.
+17:2717 minutes, 27 secondsThat hasn't happened. Do not be alarmed.
+17:2917 minutes, 29 secondsBut Einstein says there's no experiment you can do as long as we're locked in the lecture hall that would tell the difference.
+17:3617 minutes, 36 secondsGravity and acceleration are indistinguishable from each other.
+17:4117 minutes, 41 secondsNow, you and I, that's the principle equivalence, and you and I would say, aren't we clever for having thought of that equivalence? And then we'd move on with our lives.
+17:4917 minutes, 49 secondsBut Einstein was Einstein and he's like, this means something, I gotta be able to use this to come up with the right way to marry relativity and gravity.
+18:0018 minutesAnd he suspected that what he needed was more math.
+18:0418 minutes, 4 seconds(audience laughs) And he wasn't very good at math, like I said. I mean, he was good at it when he needed to be. He didn't do it for his spare time though.
+18:0918 minutes, 9 secondsHappily, one of his friends from graduate school, Marcel Grossman, was an expert
+18:1618 minutes, 16 secondsin what at that time was the fanciest mathematics and geometry out there. Here's Grossman on the left.
+18:2418 minutes, 24 secondsAnd so Einstein says, "Marcel, you gotta help me with this." And Marcel Grossman taught Einstein, what at that time was the most modern ideas in geometry.
+18:3518 minutes, 35 secondsSo what does that mean? What counts as a modern idea in geometry?
+Chapter 6: Types of non-Euclidean geometry
+18:3918 minutes, 39 secondsWell, Euclidean geometry, which we talked about with Pythagoras's theorem, is based, as you might know on a set of axioms.
+18:4618 minutes, 46 secondsAnd the famously weird axiom is the parallel postulate.
+18:5018 minutes, 50 secondsThe idea that if you start with a little line segment, take two perpendicular rays and let them move off to infinity,
+18:5918 minutes, 59 secondsEuclid says they will stay exactly parallel at the same distance forever.
+19:0419 minutes, 4 secondsFor many years, for literally centuries, millennia, I suppose, people tried to prove this feature of geometry based on Euclid's other axioms.
+19:1519 minutes, 15 secondsWhen I was in high school, our geometry teacher gave this to us as an extra credit assignment to prove the parallel postulate.
+19:2419 minutes, 24 secondsHe was very cruel because you cannot prove the parallel postulate (audience laughs) as they realised in the 1830s,
+19:3119 minutes, 31 secondsbecause you can replace it with other perfectly good postulates.
+19:3519 minutes, 35 secondsYou can say either those initially parallel lines converge at a constant rate, or maybe they diverge at a constant rate,
+19:4419 minutes, 44 secondsand you get perfectly good theories of geometry different than Euclidean geometry, but perfectly good in their own right.
+19:5219 minutes, 52 secondsIf the lines start to converge at a constant rate, you get spherical or positively curve geometry.
+19:5919 minutes, 59 secondsIf they diverge at a constant rate, you get a saddle, or hyperbolic or negatively curved geometry.
+20:0720 minutes, 7 secondsAnd these were investigated and they were just as good as Euclidean geometry.
+20:1220 minutes, 12 secondsSo people started to say, well, why does Euclidean geometry work so well in the world? What's going on?
+20:1920 minutes, 19 secondsOther people said, "We're still making an assumption here.
+20:2320 minutes, 23 secondsThe assumption we're making is that if those lines start to converge or to diverge, they do so at a constant rate."
+20:3120 minutes, 31 secondsIt was Gauss, Carl Friedrich Gauss, one of the greatest mathematicians in history, who said, "Look, you know, once you tell me that I can have a sphere,
+20:3920 minutes, 39 secondsor a saddle or a potato chip, I can have any wild thing that I want.
+20:4420 minutes, 44 secondsI could even have a three dimensional space, or a four dimensional or a 29 dimensional space, and they could be diverging some places these lines
+20:5220 minutes, 52 secondsand converging other places, like there's suddenly an infinite number of geometries that I could think about." Happily for Gauss,
+21:0121 minutes, 1 secondhe had a very talented graduate student, Bernard Riemann, and Riemann was already a well-known mathematician, but in the German system,
+21:0921 minutes, 9 secondslike there's a never ending series of exams you have to pass before you can become a professor.
+21:1421 minutes, 14 secondsAnd so the last one, the habilitation exam, Riemann gave gauss a list of possible topics that he could study, and Gauss pointed to the one
+21:2321 minutes, 23 secondsthat Riemann thought was the most boring: the foundations of geometry, "Do that one," and Riemann goes off.
+21:3121 minutes, 31 secondsAnd it's hilarious to read this.
+21:3321 minutes, 33 secondsI did this, you know, for writing the book for the first time I actually looked at Riemann's paper. And he can't stop kvetching within the paper.
+21:4021 minutes, 40 secondsHe's like, "I don't like doing this, but you know, I've told to do this.
+21:4321 minutes, 43 seconds(audience laughs) It's not my natural metier." Riemann's purpose was to figure out how to,
+21:5121 minutes, 51 secondsin absolute perfect generality, capture the geometric structures of a space in any number of dimensions without embedding it in any other space, just its own intrinsic character.
+22:0322 minutes, 3 secondsSo that's obviously, there's a lot of ways that space could curve, or twist, or bend or whatever.
+22:0722 minutes, 7 secondsWhat is the simplest way to distil that down to some usable information?
+22:1222 minutes, 12 secondsAnd Riemann, 'cause he was quite clever, he figured out that if you know the length of every curve
+22:1922 minutes, 19 secondsthat you can draw, so imagine on this tabletop, you just draw every single curve, both straight lines and curve lines and everything,
+22:2622 minutes, 26 secondsif you had the information in your brain about the length of every curve, that would completely fix the geometry of the space.
+22:3522 minutes, 35 secondsThe only way that those curves can fit together is if the space is flagged.
+22:3922 minutes, 39 secondsOr in this picture, these are spheres with little walls of yarn, little lines crossing on them.
+22:4522 minutes, 45 secondsRiemann's insight is that all you need to know is the length of every possible curve that fixes the geometry of the space. And how does it work?
+22:5322 minutes, 53 secondsIt's kind of like Pythagoras's theorem again, but because things are arbitrarily twisty, you zoom in.
+23:0023 minutesFor those of you who know calculus, this is the traditional calculus trick.
+23:0423 minutes, 4 secondsWhen things are curvy and changing, you zoom in, and if you zoom in carefully enough, everything looks straight and flat and constant.
+23:1123 minutes, 11 secondsSo Riemann says, I can take some arbitrary twisty curve, I can zoom in on it and I can use Pythagoras's theorem.
+23:1823 minutes, 18 secondsSo in this case, this little three dimensional diagram, the length of a tiny little line segment is x squared plus y squared plus z squared, the square root of that.
+23:2723 minutes, 27 secondsSo Riemann self-appointed task is, let's generalise this.
+23:3223 minutes, 32 secondsThe nice thing about this picture we drew is that it's actually in flat space. So I've drawn coordinates x, y, z.
+23:3923 minutes, 39 secondsIf the space is not flat, if I'm on a sphere, or a torus or something crazy, I might not be able to use such convenient coordinates as x, y and z.
+23:5023 minutes, 50 secondsAnd in fact, what happens is when your coordinates begin to get a little bendy and curved themselves, the formulas begin to look a little bit more elaborate and less intuitive.
+24:0224 minutes, 2 secondsSo this may or may not mean anything to you.
+24:0524 minutes, 5 secondsThis is just for those of you who are familiar with the idea of spherical coordinates.
+24:0924 minutes, 9 secondsSo you have x, y, z, but you could also just say, what is the distance to the point, what is the angle from some line of longitude,
+24:1724 minutes, 17 secondsor what is the angle from the North Pole that gives you spherical coordinates, which are very useful when you have spherical symmetry?
+24:2424 minutes, 24 secondsAnd here is the formula for the distance of a little infinitesimal line in terms of r, the distance theta and phi, those two angles.
+24:3424 minutes, 34 secondsNo information about that particular equation needs to penetrate into your brain other than the equation becomes more complicated when the situation becomes more complicated.
+24:4524 minutes, 45 secondsSo what Riemann needs is what is the maximal complication? What is the most arbitrary way that we can think about this?
+24:5424 minutes, 54 secondsYou stare at this expression, you ask what is going on?
+24:5724 minutes, 57 secondsAnd if you're Riemann anyway, you say, okay, I think what's going on is that I have on the left hand side some interval,
+25:0625 minutes, 6 secondsI would like to say some distance, but in spacetime it's gonna be some time. So we use the word interval to mean either space or time.
+25:1325 minutes, 13 secondsSome interval squared is on the left hand side. That's what we inherit from Pythagoras.
+25:1925 minutes, 19 secondsOn the right we have a sum of terms with all the different coordinates, time, some numbers, some quantity, right?
+25:2725 minutes, 27 secondsSo dr squared all by itself.
+25:3025 minutes, 30 secondsBut then the theta squared term has an r squared outside, the phi squared has r squared, like there's a whole bunch of things going on.
+25:3725 minutes, 37 secondsThe general pattern is some number times a coordinate, times the other coordinate. So coordinate squared times some number.
+25:4525 minutes, 45 secondsIn other words, in spacetime, for example, where you have t, x, y and z, you're gonna have a formula for the interval in spacetime just like Minkowski gave us, but maybe more general.
+25:5825 minutes, 58 secondsSo the interval squared is gonna have some number times t squared plus some number times t times x plus some number times t times y.
+26:0626 minutes, 6 secondsIf you have four dimensions: t, x, y, z, there's gonna be 16 terms. Four times four is 16, right, tttx, tytz.
+26:1626 minutes, 16 secondsYou can go through them all at home or right now in your head, if you're that good. It quickly becomes unwieldy, right?
+26:2426 minutes, 24 secondsToo many terms you have to write out. It becomes boring.
+Chapter 7: The Metric Tensor and equations
+26:2626 minutes, 26 secondsIf there's one thing that mathematicians are very, very good at, it is inventing notation that makes unwieldy
+26:3326 minutes, 33 secondsbut understandable things into very elegant but impenetrable things.
+26:3826 minutes, 38 seconds(audience laughs) So they do that. They invent something called the metric tensor.
+26:4526 minutes, 45 secondsAnd the first step here is to relabel your coordinates.
+26:4826 minutes, 48 secondsYou thought you were happy with t, x, y, z, coordinates on spacetime, but someone reminds you you might want to use spherical coordinates or something
+26:5626 minutes, 56 secondsor something more complicated, so rather than t, x, y, z, let's call them x0, x1, x2, x3.
+27:0427 minutes, 4 secondsImmediately someone says, "Why did you start numbering with zero?" Well, it's because physicists, bless their hearts,
+27:1127 minutes, 11 secondslike to imagine more or fewer numbers of spatial dimensions, right?
+27:1627 minutes, 16 secondsMaybe only two spatial dimensions, maybe nine spatial dimensions, if you're a string theorist. But we only always have one time dimension.
+27:2427 minutes, 24 secondsSo give time the label x0 and all the spatial dimensions are x1, x2, x3, et cetera. And then the whole shebang, you call it x mu.
+27:3527 minutes, 35 secondsSo mu, the Greek letter mu, is an index, it runs 0, 1, 2, 3, or if you want, t, x, y, z, completely equivalent.
+27:4327 minutes, 43 secondsx0 is time, x1 is x and so forth. That's where the mu is coming from.
+27:5027 minutes, 50 secondsRemember the mu, the muse in the news, from Einstein's equation, right on the second slide there? Here's where they come in.
+27:5627 minutes, 56 secondsThey're labels on directions you can move in spacetime, t, x, y, z.
+28:0228 minutes, 2 secondsSo it's not really that new and crazy.
+28:0728 minutes, 7 secondsAnd then rather than saying some number times T squared plus some number times tx, invent a new notation, g mu/nu.
+28:1728 minutes, 17 secondsAnd g mu/nu is simply the number that gets multiplied by x mu, x nu in that equation.
+28:2528 minutes, 25 secondsSo the interval squared in perfect generality is g00 times x0 squared, g01 times x0, x1 and so on.
+28:3728 minutes, 37 secondsWe have not yet achieved perfect inscrutability or compactness, so this is just the sum
+28:4428 minutes, 44 secondsover all those values the indices take of g mu/nu times x mu times x nu.
+28:5028 minutes, 50 secondsThat big sigma is another Greek letter, it means you sum over all the different possibilities. So these two expressions are exactly the same thing.
+28:5928 minutes, 59 secondsThis little purple thing, sum over mu and nu g mu x mu x nu, is just g00 x0 squared plus g0, et cetera, okay?
+29:0829 minutes, 8 secondsNow, onto the stage comes Albert Einstein, who as you might imagine was doing his homework for Marcel Grossman trying to teach him geometry.
+29:1729 minutes, 17 secondsAnd he goes, "This is very tiring, writing all these summation signs.
+29:2129 minutes, 21 secondsI'm gonna invent a new notation in which you write the same thing but you don't write the summation sign." (audience laughs) He was so proud of himself.
+29:2929 minutes, 29 secondsHe literally was telling jokes. He said, "I've made a great discovery in mathematics. You don't need to write the summation sign.
+29:3629 minutes, 36 secondsAs long as you have repeated indices you imagine that we mean you should be summing over them. This is called the Einstein Summation Convention.
+29:4329 minutes, 43 secondsNot the most important thing Einstein ever did, but he got a kick out of it. Now, we have reached full inscrutability.
+29:5129 minutes, 51 secondsIt's very compact, g mu/nu x mu x nu.
+29:5429 minutes, 54 secondsI'm even leaving out some of the complications 'cause I like you, (audience laughs) but this is, you see what's going on.
+30:0130 minutes, 1 secondWe've taken the question, how do we generalise an arbitrary geometry? Well, you know, the length of every curve. How do you encode that information?
+30:0930 minutes, 9 secondsHere's how you encode that information in the values of the components, g mu/nu. Let's see that at work.
+30:1630 minutes, 16 secondsOkay, so g mu/nu knew is the metric tensor. We've already secretly seen it.
+30:2230 minutes, 22 secondsWhen Minkowski told us about spacetime, he said that the time interval you measure, tau, is related to the coordinates, t, x, y, z,
+30:3130 minutes, 31 secondsby tau equals t squared minus x squared minus y squared minus z squared.
+30:3630 minutes, 36 secondsIn terms of that little formula we had on the previous slide, that means that g mu/nu is usually zero, right?
+30:4330 minutes, 43 secondsThere's no term in the equation that is x times y, for example. That's why you get all the zeros on the right here.
+30:5130 minutes, 51 secondsBut in principle, the rest of them you can read off, the g00 or gtt is plus one, gxx or g11 is minus one and so on.
+31:0331 minutes, 3 secondsAnd furthermore, all of these symbols have meaning.
+31:0731 minutes, 7 secondsI mean, you knew that they did, but we can even tell you what the meaning is.
+31:1231 minutes, 12 secondsThe spatial ones, the x's, y's and z's all by themselves not involving t, those really are just the generalisation of Pythagoras's theorem.
+31:2231 minutes, 22 secondsMaybe in a curved spatial geometry, those are the spatial distances. gtt, what is that doing?
+31:3031 minutes, 30 secondsIt's telling you how fast time flows.
+31:3431 minutes, 34 secondsNow, that's an entirely preposterous idea, how fast time flows, because time flows at one second per second, there's no other rate at which time...
+31:4231 minutes, 42 secondsTime will never flow at two seconds per second, okay?
+31:4531 minutes, 45 secondsBut the time that you experience tau can flow at different rates with respect to the time coordinate.
+31:5231 minutes, 52 secondsThe time coordinate is nothing physical, it's just something that we use as a convenience.
+31:5631 minutes, 56 secondsSo gtt, that component of the metric, tells you how fast time flows compared to the coordinate that everyone has agreed to use.
+32:0332 minutes, 3 secondsAnd then the ones that mix space and time literally tell you how time and space can twist into each other.
+32:1232 minutes, 12 secondsNow, we don't have any of that in the Minkowski metric, that's not going on.
+32:1532 minutes, 15 secondsYou might say like when is time and space gonna twist into each other?
+32:1832 minutes, 18 secondsWhen will I ever see a major Hollywood blockbuster in which that happens?
+Chapter 8: Interstellar and time and space twisting
+32:2432 minutes, 24 secondsWell, (audience laughs) you have ,because time and space twists into each other when you are close to a rotating black hole.
+32:3332 minutes, 33 secondsThis is a famous image from "Interstellar," right?
+32:3632 minutes, 36 secondsThe movie, "This is the black hole, Gargantua." And all of the image here, all of the little filaments of light were calculated numerically
+32:4632 minutes, 46 secondsby using a metric tensor which had significant rotation, twisting of time and space into each other.
+32:5332 minutes, 53 secondsIt was so much work that Kip Thorne, Caltech Nobel prize winner, who is also the executive producer and inspiration behind "Interstellar,"
+33:0233 minutes, 2 secondscollaborated with the special effects folks here in the UK to write a paper.
+33:0933 minutes, 9 secondsI mean, they also made a movie, but they wrote a paper more importantly in classical and quantum gravity where they explained all the mathematical details that go into making this picture.
+33:1833 minutes, 18 secondsAnd if it weren't for the components of the metric tensor that let time and space bend into each other, it couldn't have happened.
+33:2633 minutes, 26 secondsI hope you enjoyed that little pop cultural interlude because that's it.
+33:2933 minutes, 29 seconds(audience laughs) No more of that.
+33:3133 minutes, 31 seconds(audience laughs) Getting serious once again.
+Chapter 9: The Riemann tensor
+33:3333 minutes, 33 secondsOkay, so Einstein is taught that Riemann figured out how to capture the information you need to characterise a perfectly arbitrary curve geometry.
+33:4533 minutes, 45 secondsNow, you need to put it to work. How do you make money out of this metric tensor?
+33:5033 minutes, 50 secondsBecause what you care about is not the distance along a curve, what you care about is the curvature of spacetime. What does that mean?
+33:5933 minutes, 59 secondsWell, if Euclid says that you start with two initially parallel lines and they stay perfectly parallel.
+34:0734 minutes, 7 secondsAnd Euclidean geometry is flat geometry, then curved geometry is not flat geometry,
+34:1634 minutes, 16 secondscurvature is all of the different ways in which those initially parallel lines can fail to be perfectly parallel forever.
+34:2534 minutes, 25 secondsSo we have a way of characterising this called the Riemann tensor, much better than the metric tensor because the metric tensor only has two Greek indices.
+34:3534 minutes, 35 secondsA Riemann tensor has four Greek indices. That's twice as many.
+34:4034 minutes, 40 seconds(audience laughs) And the game that you play is you tell me what point you start with, what line segment you start with, what direction your initially parallel lines go at.
+34:5034 minutes, 50 secondsYou ask the Riemann tensor the question, what happens to them as I extend those lines?
+34:5534 minutes, 55 secondsAnd the Riemann tensor tells you how they twist around, or converge or diverge or whatever.
+35:0035 minutesSo the Riemann tensor is really capturing what you care about in the geometry, that is to say it's curvature.
+35:0735 minutes, 7 secondsThe g mu/nu is the raw data, the metric tensor. But what you want is the Riemann tensor.
+35:1435 minutes, 14 secondsSo just to get this, you know, in context here, we've seen secretly different kinds of tensors,
+35:2135 minutes, 21 secondsdifferent kinds of quantities that are geometric and have different numbers of components. A momentum in spacetime.
+35:2835 minutes, 28 secondsin ordinary Newtonian mechanics, momentum is a three-dimensional vector. But guess what?
+35:3335 minutes, 33 secondsIn spacetime it's four dimensional because you have a time-like component as well.
+35:3835 minutes, 38 secondsYou've seen the metric tensor, four by four, so 16 components.
+35:4235 minutes, 42 secondsThe Riemann tensor has four indices, so it is a four by four matrix of four by four matrices.
+35:5135 minutes, 51 secondsAnd I swear if anyone says they see a typo in this, I'm gonna smack them.
+35:5535 minutes, 55 seconds(audience laughs) Again, this is one of those slides you're not supposed to get any knowledge out of it, you're just supposed to be impressed and go, wow, there's a lot of Riemann tensor out there, okay?
+36:0636 minutes, 6 secondsAnd if you're a graduate student in physics, you spend, sorry, in my day you would calculate the Riemann tensor.
+36:1236 minutes, 12 secondsThese days they have their fancy computers and everything, and they don't know what that's like.
+36:1736 minutes, 17 seconds(audience laughs) So this was a lot, so let me just capture what you're supposed to take away from this, okay?
+36:2536 minutes, 25 secondsThe geometry of spacetime is what you need to talk about in general relativity. This is Einstein's insight.
+36:3136 minutes, 31 secondsIf gravity is a universal phenomenon, then it is not like electromagnetism or other forces, it is a feature of spacetime itself.
+36:4236 minutes, 42 secondsWhat feature is it? It's the geometry of space-time. He needed the math to describe that. He was taught it.
+36:4936 minutes, 49 secondsIt's Riemannian geometry or differential geometry.
+36:5236 minutes, 52 secondsThat can be arbitrarily complicated, but Riemann let us whittle it down to a little usable piece of information: how to calculate the length of every infinitesimal curve?
+37:0437 minutes, 4 secondsAnd from that you can build up the geometry as a whole.
+37:0837 minutes, 8 secondsThat information in turn is captured in the metric tensor, four by four, tensor in four spacetime dimensions.
+37:1437 minutes, 14 secondsAnd that tensor has a curvature characterised by the Riemann tensor.
+37:1837 minutes, 18 secondsSo in other words, the metric tensor and the Riemann tensor aren't completely separate.
+37:2237 minutes, 22 secondsThe whole point of the metric tensor is it tells you everything you need to know as long as you can extract it.
+37:2837 minutes, 28 secondsSo the Riemann tensor is defined in terms of the metric tensor.
+37:3337 minutes, 33 secondsIf you're a working general relativist, your day job is usually figuring out either the Riemann tensor from the metric tensor or some vice versa kind of version of that.
+Chapter 10: A physical theory of gravity
+37:4537 minutes, 45 secondsThe next question, if your Einstein is, how are you gonna use that technology to come up with a physical theory, a theory of gravity?
+37:5537 minutes, 55 secondsWell, you knew what Newton did, remember?
+37:5837 minutes, 58 secondsThis was not just showing off when we talked about this before.
+38:0038 minutesThis is Newton's way of telling you the acceleration due to gravity, right?
+38:0538 minutes, 5 secondsThe acceleration depends on Newton's constant times the mass of the earth or whatever it is causing the gravity,
+38:1238 minutes, 12 secondsdivided by the distance between you and the earth square, the centre of the earth in this case. So Einstein needs to replace both sides of this equation.
+38:2238 minutes, 22 secondsOn the left side, the acceleration due to gravity, he needs to have some measure of the curvature of space-time.
+38:3038 minutes, 30 secondsOn the right hand side, the source of gravity.
+38:3438 minutes, 34 secondsFor Newton, the source is the mass of the gravitating object.
+38:3738 minutes, 37 secondsWhat's it gonna be for Einstein in this relativistic context?
+38:4238 minutes, 42 secondsYou already know it's not just gonna be the mass because Einstein told you that E equals mc squared, which is a hint that energy and mass are somehow unified, they're somehow part of the same thing.
+38:5538 minutes, 55 secondsSo mass is not the primarily important thing that it was for Newton in relativity, mass, and energy, and heat, and momentum,
+39:0339 minutes, 3 secondsand strain and pressure, all of these things are somehow going to be sources for gravity.
+39:1039 minutes, 10 secondsWhat we need, I should ask if anyone can guess. Do you know what we need?
+39:1639 minutes, 16 secondsWe need a tensor, (audience laughs) and we have one. I didn't give you time to guess. Sorry about that.
+39:2339 minutes, 23 secondsI didn't wanna be shown up by someone actually guessing.
+39:2539 minutes, 25 secondsSo the energy momentum tensor is basically another four by four matrix that tells you all of those things.
+39:3339 minutes, 33 secondsIt's called T mu/nu, and it encapsulates all of the different forms that energy and momentum and other related quantities can take.
+39:4239 minutes, 42 secondsAnd once again, we can look at it component by component.
+39:4539 minutes, 45 secondsThere is a 00 component or tt component, if you like, that tells you the energy including the mass.
+39:5339 minutes, 53 secondsThat's what we usually think of as the amount of energy in the good old Newtonian sense.
+39:5839 minutes, 58 secondsThese diagonal components, t, xx, yy, zz, that's the pressure.
+40:0440 minutes, 4 secondsSo we're thinking here, not just of a single object like Newton would've thought of, we're thinking of maybe a fluid or a solid.
+40:1040 minutes, 10 secondsSo you take some little region of it and there's pressure in the x-direction, the y-direction, the z-direction, those different directions are the diagonal components of the energy momentum tensor.
+40:2140 minutes, 21 secondsAnd then there are off diagonal components which you can sometimes ignore, not always, but they tell you about how energy is changing and moving from place to place, the heat flow, the momentum and so forth, okay?
+40:3340 minutes, 33 secondsSo altogether, all the different ways that you can think about energy are bundled up in this tensor.
+40:3840 minutes, 38 secondsThis is definitely going to be something we're going to use as we construct the new equation for gravity that Einstein is looking for.
+40:4740 minutes, 47 secondsWe have the metric.
+40:4940 minutes, 49 secondsThe metric defines the Riemann tensor, which characterises the curvature of spacetime. Mass is a kind of energy.
+40:5640 minutes, 56 secondsSo we're beginning to see left hand side and right hand side come together. We wanna replace Newton's equation, okay?
+41:0441 minutes, 4 secondsThere's an obvious guess that it's not gonna last very long.
+41:0741 minutes, 7 secondsOn the left hand side, acceleration maybe should be replaced by the curvature of spacetime, which is, as we know, characterised by the Riemann tensor, R lambda row mu/nu.
+41:2041 minutes, 20 secondsAnd the right hand side of the equation, which has the mass in it in Newton's equation, should have the energy momentum tensor, T mu/nu.
+41:2941 minutes, 29 secondsSo we have curvature of spacetime, on the left stuff, energy, momentum and mass and so forth, on the right.
+41:3741 minutes, 37 secondsIt obviously doesn't work.
+41:3941 minutes, 39 secondsI can just imagine Einstein going like, (growls) it was so close, and it didn't work.
+41:4341 minutes, 43 secondsIt doesn't work because the Riemann tensor is a four by four matrix of four by four matrices.
+41:5041 minutes, 50 secondsThe energy momentum tensor is a four by four matrix of numbers. They don't match up. They can't be proportional to each other.
+41:5841 minutes, 58 secondsFortunately there were some very industrious Italians who read Riemann's paper back in the 19th century and figure out all sorts of things you can do to the Riemann tensor.
+42:0842 minutes, 8 secondsBasically you can distil it down.
+42:1042 minutes, 10 secondsSo you can contract, as they say, the Riemann tensor to make something called the Ricci tensor, after Professor Ricci.
+42:1842 minutes, 18 secondsAnd the Ricci tensor only has two indices, and then you can actually contract that again to get something called the curvature scaler.
+42:2542 minutes, 25 secondsSo when Einstein is trying to think of what can he put on the left hand side of his new equation for gravity, he has various ingredients to play with.
+42:3342 minutes, 33 secondsHe has the Riemann tensor, but also the Ricci tensor and also the curvature scaler.
+42:3942 minutes, 39 secondsNow, you're instantly gonna guess I wanna take the Ricci tensor 'cause it has two indices.
+42:4342 minutes, 43 secondsI'm gonna set it equal to the energy-momentum tensor, which also has two indices.
+42:4842 minutes, 48 secondsIf you're guessing that, congratulations, you are just as smart as Albert Einstein 'cause he guessed that, and it didn't work,
+42:5642 minutes, 56 secondsit doesn't work because energy is not conserved in various other problematic things.
+43:0043 minutesBut again, because he was Einstein, he worked harder and he came up with this thing, R mu/nu minus one half Rg mu/nu equals eight pi GT mu/nu.
+43:1243 minutes, 12 secondsThat is the correct generalisation of Newton's equation to the relativistic context. And we now call this Einstein's equation.
+43:2043 minutes, 20 secondsYou saw it a few minutes ago, but now you perfectly understand it.
+43:2443 minutes, 24 seconds(audience laughs) But the point is you don't, you see why even if your understanding is only 99%,
+Chapter 11: How to solve Einstein’s equation
+43:3143 minutes, 31 secondsnot a hundred percent, you see that it's not just showing off or egregious, right? Like these symbols have meaning.
+43:3943 minutes, 39 secondsThese muse and news talk about directions in spacetime. They will take on different values, 0, 1, 2, 3.
+43:4643 minutes, 46 secondsR on the left, and G on the left are different geometric quantities telling you about the curvature of spacetime.
+43:5443 minutes, 54 secondsT mu/nu on the right is telling you about energy-momentum. G is Newton's constant of gravity. 8 and pi you've met before.
+44:0344 minutes, 3 secondsSo if you get this far and you appreciate that now you have an equation, the next step of course, just like for Newton's equation, is to solve the equation.
+44:1344 minutes, 13 secondsWhat that means is what you want to know is the metric on spacetime.
+44:1844 minutes, 18 secondsSo the metric is what you need to actually calculate, the force on a rocket ship or a planet or whatever, or a black hole, okay?
+44:2644 minutes, 26 secondsThe metric is implicit here because you use the metric to define the Riemann tensor and the Riemann tensor to define the Ricci tensor and the curvature scaler.
+44:3544 minutes, 35 secondsBut it's a little indirect. In fact, it's kind of like super duper indirect.
+44:4144 minutes, 41 secondsSo just to let you know, I've written out one component of the Riemann tensor in terms of the metric. Here it is.
+44:4844 minutes, 48 seconds(audience laughs) So in principle, you could say, all right, I'm gonna be plucky.
+44:5644 minutes, 56 secondsYou know, you assign your least favourite graduate student the job of trying very hard to solve this.
+45:0245 minutes, 2 secondsAnd Einstein himself realised the level of complication, the number of mathematical operations you have to go through
+45:1045 minutes, 10 secondsto go from metric to Riemann and back and forth and solve his equation. And he said this, no one's ever gonna do this. I'm not gonna do this and I'm Einstein.
+45:1845 minutes, 18 secondsSo no one else is gonna do this. Karl Schwarzschild went and did it. Schwarzschild is a fascinating story.
+45:2645 minutes, 26 secondsHe was an astronomer and mathematician by trade, but it was, remember, look at the dates on this, 1917, there was a war on, you might remember, right?
+45:3745 minutes, 37 secondsWorld War I.
+45:3845 minutes, 38 secondsAnd Schwarzschild because he was good at math, was given the task of calculating ballistic trajectories for the Germans fighting the Russians on the eastern front.
+45:4945 minutes, 49 secondsAnd, but they were, I don't know what the details were, but apparently there was shore leave or something.
+45:5545 minutes, 55 secondsAnd it's not the Navy, so it's not shore leave, but he had some time off from fighting at the front and he was allowed to go to Berlin.
+46:0346 minutes, 3 secondsAnd he spent his time off listening to lectures by Einstein on relativity. It's a choice, you know, you can't argue that.
+46:1146 minutes, 11 secondsAnd Einstein gives his equations and he says, no one's gonna solve them.
+46:1546 minutes, 15 secondsSchwarzschild goes back to the front and he sits down and solves them. And so how can you possibly do this?
+46:2046 minutes, 20 secondsWell, you make a lot of guesses, you make a lot of assumptions, right? You say, that doesn't sound very sciencey.
+46:2746 minutes, 27 secondsI'm going to use the German word, I'm gonna call it an (speaks in German). An (speaks in German) is a guess.
+46:3246 minutes, 32 secondsAnd in this case, what Schwarzschild said is, "Look, I don't care about the general arbitrary solution to anything, I care about the Earth movement around the sun.
+46:4146 minutes, 41 secondsSo I'm gonna ignore actually the Earth and Jupiter and everything.
+46:4446 minutes, 44 secondsI'm gonna take the sun, put it the middle of my coordinate system.
+46:4746 minutes, 47 secondsI'm gonna use spherical coordinates," just like we talked about.
+46:5046 minutes, 50 seconds"So rather than t, x, y, z, it's Tr theta phi, as you can see in the equation up here,
+46:5746 minutes, 57 secondsand I'm gonna assume all the off diagonal elements are zero and et cetera, et cetera.
+47:0147 minutes, 1 secondAnd I'm gonna assume everything is static, nothing is vibrating." And then he actually whittled the problem down to something you could actually solve.
+47:0947 minutes, 9 secondsAnd this expression here is the celebrated Schwarzschild metric.
+47:1547 minutes, 15 secondsThis is the exact metric for a perfectly spherical, empty space solution to Einstein's equation outside of star or planet or something like that.
+47:2547 minutes, 25 secondsAnd Einstein himself saw it, and was instantly impressed.
+47:2947 minutes, 29 secondsThat's memorable because Einstein was handed lots of papers and he was not usually instantly impressed. He usually had a reason to disbelieve them.
+47:3747 minutes, 37 secondsFor Schwarzschild, he was very, very happy.
+47:4047 minutes, 40 secondsNow, from here, now you're cooking with gas, now you can calculate the motion of the earth and around the sun, or more importantly, the motion of Mercury.
+Chapter 12: Using the equation to make predictions
+47:5047 minutes, 50 secondsYou can calculate gravitational lensing and gravitational redshift and a whole bunch of other predictions.
+47:5547 minutes, 55 secondsOne of the reason why Einstein so quickly became a celebrity is because his equation led to predictions which were tested and successful at them.
+48:0548 minutes, 5 secondsArthur Eddington led an expedition to look for the gravitational lensing of light during a solar eclipse.
+48:1348 minutes, 13 secondsIt is believed that he was less than perfectly rigorous with the data, but he got the answer that he knew he wanted to get, (audience laughs) and Einstein was very happy.
+48:2348 minutes, 23 secondsBut I don't wanna talk about that now, we were running out of time so let me just talk about one fact that you can glean from this equation.
+48:3148 minutes, 31 secondsI wanna let you know that it's not just, you know, some symbols here, you can get something out of them.
+48:3748 minutes, 37 secondsSo remember we have interpretations or meaning for these different components of the metric tensor, right?
+48:4548 minutes, 45 secondsgtt is the rate at which time flows for an observer compared to the time coordinate, et cetera.
+48:5248 minutes, 52 secondsAnd then you stare, you look at this and you look at gtt, it's the upper left hand corner, right? One minus 2GM over r. r is the radial coordinate.
+49:0049 minutesG is Newton's constant, M is the mass of the thing.
+49:0349 minutes, 3 secondsAnd you go, wait a minute, when r equals 2GM, this whole quantity equals 0,
+49:1049 minutes, 10 secondsit's 1 minus 1, so time isn't flowing or something like that? What is going on at r equals 2GM?
+49:2049 minutes, 20 secondsAnd then you look at the rr component, the next one down diagonally, and it is if the tt component was 0,
+49:3049 minutes, 30 secondsthis one is minus the reciprocal of 0, 1 over 0, which is infinity, and that's bad.
+49:3749 minutes, 37 secondsSo as soon as you write this down, you're like, hmm, something weird seems to be happening at r equals 2GM.
+49:4549 minutes, 45 secondsSo what did people do? Well, they calculated the value of r equals 2GM.
+49:5149 minutes, 51 secondsSo you know the mass of the sun, you know the radius of the sun, at what radius are we talking about here?
+49:5849 minutes, 58 secondsAnd what you very quickly find is that the relevant value of r, which is now called the Schwarzschild radius, for obvious reasons, is much, much smaller than the actual radius of the sun.
+50:1050 minutes, 10 secondsAnd the solution is only supposed to be valid outside the surface of the sun, not deep into the interior.
+50:1650 minutes, 16 secondsSo people said and correctly, the fact that this metric seems to go haywire when r equals 2GM is not physically relevant.
+50:2550 minutes, 25 secondsFor things like the sun, the earth, et cetera, it only refers to places where the solution is not supposed to be valid anyway.
+50:3450 minutes, 34 secondsSome more imaginative astronomers said, yes, but what if the thing collapses?
+50:4350 minutes, 43 secondsYou can see a three hour biopic about one of them if you go to see Oppenheimer.
+50:4750 minutes, 47 secondsOppenheimer and his student, Harlan Snyder, solved not for the static case, but they allowed a sphere of mass to collapse
+50:5650 minutes, 56 secondsand they showed that it collapsed and went right beyond the Schwarzschild radius. So this could be relevant physically. What is it?
+Chapter 13: How its been used to find black holes
+51:0551 minutes, 5 secondsYou all know what it is. It's a black hole.
+51:1051 minutes, 10 secondsHere's a picture of a black hole, not the black hole. You know what I mean. It's the picture of the light going nearby a black hole. This is from the Event Horizon Telescope.
+51:1951 minutes, 19 secondsBut here, just to make it vivid, remember what is g00, gtt? It's how fast time flows compared to the time coordinate.
+51:2851 minutes, 28 secondsI'm plotting it now, 1 minus 2GM over r.
+51:3151 minutes, 31 secondsSo this is r in units of GM on the horizontal axis and there's g00.
+51:3751 minutes, 37 secondsAnd so you see that at r equals 2GM, this number goes to 0.
+51:4251 minutes, 42 secondsSo at that place, the rate of passage of time experienced is 0.
+51:4851 minutes, 48 secondsFrom the point of view of an outside observer, we call that place the Event Horizon. It took decades of clever mathematical work.
+51:5751 minutes, 57 secondsIt wasn't really until the '50s that people figured out how to just change coordinates.
+52:0252 minutes, 2 secondsAnd there was nothing, there wasn't a barrier that you hit at the Event Horizon, you could just go right through it if you wanted to.
+52:0952 minutes, 9 secondsThese coordinates aren't very good there. But coordinates are just human inventions. They're nothing very deep.
+52:1552 minutes, 15 secondsAnd furthermore, there was work by people like Chandrasekhar and others that showed that these collapses can actually happen in the real world.
+52:2352 minutes, 23 secondsAnd finally they started saying in the '50s and '60s, maybe these black holes actually exist.
+52:2852 minutes, 28 secondsNowadays, of course, we take pictures of them, we give out Nobel Prizes like candy for people who are observing them in various ways.
+52:3652 minutes, 36 secondsAnd the point of this is the last slide, which is that the reason why we care about these equations so much is because the equations are smarter than we are.
+52:4952 minutes, 49 secondsAlbert Einstein was pretty smart.
+52:5152 minutes, 51 secondsHe derived that equation that we show you here in the middle of the slide, but he never knew about black holes.
+52:5952 minutes, 59 secondsHe never fully understood gravitational waves.
+53:0253 minutes, 2 secondsHe was always somewhat uncomfortable with the idea of the Big Bang.
+53:0653 minutes, 6 secondsThe equations just sat back smugly and said, you'll figure it out eventually. And we're getting there.
+53:1253 minutes, 12 secondsSame thing with Newton's equations, or with Maxwell's equations or with Schrodinger's equation of quantum mechanics.
+53:1853 minutes, 18 secondsWe do some experiments locally here in our short brief lifetimes, we make some bleeps of imagination to distil all of this complex physical behaviour
+53:2753 minutes, 27 secondsdown to this little concrete poem, and then we blindly extend it to circumstances we haven't even imagined seeing yet.
+53:3653 minutes, 36 secondsAnd a good equation is gonna teach us something that we'll go, yep, the equation knew it all along. Thank you.
+53:4353 minutes, 43 seconds(audience applauds)
+
+Sync to video timevvvvvvvvvvvvvvv
+
+
