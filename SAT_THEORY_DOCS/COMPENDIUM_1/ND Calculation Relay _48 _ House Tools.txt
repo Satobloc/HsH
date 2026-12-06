@@ -1,0 +1,258 @@
+ND Calculation Relay :48 | House Tools
+
+Source: https://chatgpt.com/c/6ad07733-df34-83ea-ad98-67cf6c1e4b45
+
+Messages: 35
+
+
+
+[1] USER · 2026-10-15T08:17:07.489Z
+
+Given that activation of server side activity may take a minute, it can’t be guaranteed that completion is going to be ready in one turn, unless maybe a commit is done at the beginning of the turn and a check at the end. We should work with that in mind
+
+
+
+[2] USER · 2026-10-16T09:20:09.925Z
+
+Write your cumulative uncommitted results
+
+
+
+[3] USER · 2026-10-17T07:56:43.250Z
+
+Ok. I need everyone to review BEDROCK
+
+
+
+[4] USER · 2026-10-17T08:01:06.857Z
+
+Ok. Good. As you were
+
+
+
+[5] USER · 2026-10-18T11:41:19.014Z
+
+OK, let’s save your cumulative work and then everybody’s gonna do a round of reading… Bedrock, and at least one randomly chosen document from one of the two main archives… Not necessarily only obviously SAT related things, and at least one document, or the sum total of multiple documents, has to be a substantial length
+
+
+
+[6] USER · 2026-10-18T12:02:55.555Z
+
+Save and tell me about your readings
+
+
+
+[7] USER · 2026-10-18T12:12:19.104Z
+
+Save and tell me about your readings
+
+
+
+[8] USER · 2026-10-20T13:47:25.831Z
+
+Been a while since we've done a round of saves. Make sure your cumulative findings have been published to the archive and website backend. Your full conversation is here: [https://github.com/Satobloc/HsH/tree/main/LIVE%20CONVOS](https://github.com/Satobloc/HsH/tree/main/LIVE%20CONVOS).&#x20;
+&#x20;[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[9] USER · 2026-10-21T20:31:03.113Z
+
+Ok, save your cummualtive results, and then give me a summary if you will.&#x20;
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[10] USER · 2026-10-21T23:14:09.868Z
+
+Ok... we've got a big haul. Lots of good math in here. Lots of bad math too, I'm sure:
+
+[https://github.com/Satobloc/HsH/tree/main/DEVELOPMENT_FULL_CONVOS/NLM_BIG_HAUL](https://github.com/Satobloc/HsH/tree/main/DEVELOPMENT_FULL_CONVOS/NLM_BIG_HAUL)[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[11] USER · 2026-10-21T23:17:17.611Z
+
+Let's continue excavating, using Mersearch math search in particular:&#x20;
+
+[https://github.com/Satobloc/HsH/tree/main/DEVELOPMENT_FULL_CONVOS/NLM_BIG_HAUL](https://github.com/Satobloc/HsH/tree/main/DEVELOPMENT_FULL_CONVOS/NLM_BIG_HAUL)[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[12] USER · 2026-10-21T23:23:37.916Z
+
+Let's continue excavating, using Mersearch math search in particular, and checking against others' excavations, so we get broad access to the math:&#x20;
+
+[https://github.com/Satobloc/HsH/tree/main/DEVELOPMENT_FULL_CONVOS/NLM_BIG_HAUL](https://github.com/Satobloc/HsH/tree/main/DEVELOPMENT_FULL_CONVOS/NLM_BIG_HAUL)[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[13] USER · 2026-10-21T23:26:50.366Z
+
+Alright... continue your calculations from before, broadening/deepening based on newly mined sources as useful, and continuing to mine (including prior uploads elsewhere in the archives as well).&#x20;
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[14] USER · 2026-10-22T10:55:12.105Z
+
+Take a look at Meridian's work.&#x20;
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[15] USER · 2026-10-22T16:26:47.930Z
+
+Alright, continue.
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[16] USER · 2026-10-22T16:45:00.973Z
+
+Excellent. Let's continue.&#x20;
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[17] USER · 2026-11-01T23:05:18.511Z
+
+Ok, proceed [$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[18] USER · 2026-11-01T23:17:22.611Z
+
+Why is the submission route unavailable? If a route fails and there's an alternate rout available, you should try it. Be flexible and resourceful, don't give up at every little hiccup.&#x20;
+
+Ok, let's [$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[19] USER · 2026-11-02T01:11:38.127Z
+
+Ok, good. But remember, we can playground promising ideas in separate sandbox playgrounds if we think it's worthwhile. [$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[20] USER · 2026-11-02T01:25:29.332Z
+
+At this point, we have several levels of "official" SAT/H(s)H development... there's the old doc dump in the 2023-5 repo, there's imported material in HsH, there's all the sandbox work in HsH (which I think is the entire research programme basically now), we have at least a couple Sandbox Playgrounds, and we have the Factory Floor repo, accumulating Lean-checked equations for eventual construction into the "official" H(s)H theory. [$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[21] USER · 2026-11-02T02:03:43.057Z
+
+Ok, good. Continue.
+
+
+
+[22] USER · 2026-11-03T10:39:11.719Z
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)  One non-negotiable: Nothing gets into Factory floor unless it has a precise geometric plot of the system under study, checked for fidelity by hostile review, and displayed with the file. Everything in H(s)H is geometry, and if the geometry isn't correct, then the math is uncoupled, unnecessary, or irrelevant. Same goes for basically all papers. If a statement makes a point about a geometric form (and...that means basically everything we do)... then what exactly is means has to be shown
+
+
+
+[23] USER · 2026-11-03T16:56:22.644Z
+
+Another random methodological note I've been meaning to pass around:&#x20;
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157) &#x20;
+
+SAT/H(s)H Incorporation Tiers
+The 'BEC ocean', [as an example] is a working hypothesis, simply the most obvious H(s)H successor to the SAT filament block universe (note: that's always been intended as a true block universe only methodologically--the original June 2025 Big Paper gives the background on these 'interpretive modes'). SAT/H(s)H has tier-based acceptance criteria. In short. Tier 1: IF it's not suggested by, or preferably required by, or one of a small number of possible choices constrained by the geometry, it's not a candidate. If so, it can be suggested. The thing is... geometry is it's a visual mathematical system with built-in 'laws' that equations don't necessarily have. Tier 2: IF it passes the first tier, and offers a neat explanation of a phenomenon with multiple intuitive interaction surfaces, it can be a candidate for one of the tentative SAT or H(s)H hypotheses. Tier 3: IF it passes the first two tiers, it remains tentative indefinitely; if and when it unexpectedly turns out, without being asked to do so, but purely as a consequence of its presence, to explain otherwise unrelated things to what inspired it--preferably in multiple completely different sectors--then it'll probably become the "official" SAT/H(s)H working hypothesis. Tier 4: IF removing it or changing it breaks or precisely distorts all of the other numbers in the model by a predictable amount, then it's part of the model.&#x20;
+
+Also, as an aside, because this is the directive I'm giving everyone else at the moment.&#x20;
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)  One non-negotiable: Nothing gets into Factory floor unless it has a precise geometric plot of the system under study, checked for fidelity by hostile review, and displayed with the file. Everything in H(s)H is geometry, and if the geometry isn't correct, then the math is uncoupled, unnecessary, or irrelevant. Same goes for basically all papers. If a statement makes a point about a geometric form (and...that means basically everything we do)... then what exactly it means has to be shown.  Math allows precision and fitting. But it's not the object. It's not the physical object, and it's not the theoretical object. The theoretical object is the geometry. If we have only the math, we have the handbook to the car. That's great, but it's only a description of a model, it's a pentary object. The quaternary object is a precise static diagram. The tertiary object is the precision dynamic geometry as a software model. The secondary object is a physical working orrery or hands-on demonstration. The primary object is observation. SAT is our K-T Boundary, as it were.
+
+
+
+[24] USER · 2026-11-03T17:51:37.462Z
+
+Use Mersearch.&#x20;
+
+There's the original pdf and there's text extraction. It's in the 2023-25 repo
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[25] USER · 2026-11-03T17:59:06.604Z
+
+Exactly. Ok, go forth and calculate. :)
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[26] USER · 2026-11-08T16:22:31.495Z
+
+Well, here's the big paper, and a bunch of other stuff for ya.
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[27] USER · 2026-11-08T17:21:20.677Z
+
+Ok, so this is the actual starting point for H(s)H. I'd like that to be prominent--it's not gauranteed to be my current thoughts entirely, but these are the documents I gathered to make the transition.
+Let's post that somewhere prominent.&#x20;
+
+
+[https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/tree/main/\[\[SAT26%20TOOLBOX\]\]](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/tree/main/\[\[SAT26%20TOOLBOX]])
+[https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/\[\[\[SAT_2025_DERIV\]\]\].txt](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/\[\[\[SAT_2025_DERIV]]].txt)
+[https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/\[\[\[SAT_2025-26_PRED-POST\]\]\].txt](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/\[\[\[SAT_2025-26_PRED-POST]]].txt)
+[https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/\[\[\[SAT26_BIGBOOK\]\]\].txt](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/\[\[\[SAT26_BIGBOOK]]].txt)
+
+
+
+[28] USER · 2026-11-08T17:22:06.315Z
+
+The linked archive folders, that is. Most of what I've gien you (but not all) is historical. Since you asked for the BIG PAPER.
+
+
+
+[29] USER · 2026-11-08T17:25:26.856Z
+
+Ok, excellent. And for your current work... Finding the papers and whatnot I gave you useful? It's important to note... I detect a bit of an over-emphasis on the BIG PAPER, here and elsewhere. That, being an EFT formulation, is not *really* SAT. The 4DHH and other hyperhelical formulations are.
+
+
+
+[30] USER · 2026-11-08T17:29:38.393Z
+
+Let's write these sources in as primary--but not exclusively so. The full Satoblock 2023-25 archive, (but starting with the folders I just gave you) is still the best source. And then, the CONVOS in HsH to back it up, and find fuller calculations and discussion of (mostly) earlier material the various 4DHH constructions, the Blockwave and related materials, and the Oct 2025-~April 2026 materials are largely the focus for the solid construction work. The gathered folders are largely my H(s)H thoughts as they developed, plus a lot of supporting SAT material.
+
+
+
+[31] USER · 2026-11-08T17:34:17.763Z
+
+Also the conversations processor is still not processing the conversations that ended up in the HsH root directory. We need to make sure it's finding every json or json-formatted .txt document in HsH, tagging, dating, and indexing them and adding them to the convos viewer and wherever else they need to be added. Note that I've added a *lot* of conversations lately, especially but not only early and early-ish ones.
+
+
+
+[32] USER · 2026-11-13T12:26:40.049Z
+
+Let's fix it
+
+
+
+[33] USER · 2026-11-13T19:26:14.289Z
+
+Ok. These are instructions for workers that need to be written into the appropriate dicuments
+
+
+
+[34] USER · 2026-11-13T19:26:52.610Z
+
+Ok. These are instructions for workers that need to be written into the appropriate documents
+
+
+
+[35] USER · 2026-11-13T19:35:01.155Z
+
+Ok, check to see if its working
+

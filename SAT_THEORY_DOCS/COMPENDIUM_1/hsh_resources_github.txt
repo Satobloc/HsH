@@ -1,0 +1,1059 @@
+##HSH_RESOURCES
+
+Commits
+DateTime
+Commits
+2025-12-07
+0
+2025-12-14
+0
+2025-12-21
+0
+2025-12-28
+0
+2026-01-04
+0
+2026-01-11
+0
+2026-01-18
+0
+2026-01-25
+0
+2026-02-01
+0
+2026-02-08
+0
+2026-02-15
+0
+2026-02-22
+0
+2026-03-01
+0
+2026-03-08
+0
+2026-03-15
+0
+2026-03-22
+0
+2026-03-29
+0
+2026-04-05
+0
+2026-04-12
+0
+2026-04-19
+0
+2026-04-26
+0
+2026-05-03
+0
+2026-05-10
+0
+2026-05-17
+0
+2026-05-24
+0
+2026-05-31
+0
+2026-06-07
+0
+2026-06-14
+0
+2026-06-21
+0
+2026-06-28
+0
+2026-07-05
+0
+2026-07-12
+0
+2026-07-19
+0
+2026-07-26
+0
+2026-08-02
+0
+2026-08-09
+0
+2026-08-16
+0
+2026-08-23
+0
+2026-08-30
+0
+2026-09-06
+323
+2026-09-13
+281
+2026-09-20
+227
+2026-09-27
+143
+2026-10-04
+74
+2026-10-11
+84
+2026-10-18
+99
+2026-10-25
+196
+2026-11-01
+218
+2026-11-08
+133
+2026-11-15
+33
+2026-11-22
+548
+2026-11-29
+2
+
+Skip to content
+Satobloc
+HSH_RESOURCES
+Repository navigation
+Code
+Issues
+6
+ (6)
+Pull requests
+Agents
+Discussions
+Actions
+Projects
+Security and quality
+Insights
+Settings
+Pulse
+Contributors
+Community
+Community standards
+Traffic
+Commits
+Code frequency
+Dependency graph
+Network
+Forks
+Actions usage metrics
+Actions performance metrics
+Insights: Satobloc/HSH_RESOURCES
+November 22, 2026 – November 29, 2026
+Overview
+2 Active pull requests
+0 Active issues
+ 2
+Merged pull requests
+ 0
+Open pull requests
+ 0
+Closed issues
+ 0
+New issues
+Summary
+Excluding merges, 2 authors have pushed 540 commits to main and 547 commits to all branches.
+
+On main, 113 files have changed and there have been 1,650,080 additions and 423 deletions
+
+Top committers
+Bar chart with 2 bars.
+View as data table, Chart
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying Commits. Data ranges from 144 to 403.
+End of interactive chart.
+ 2 pull requests merged by 1 person
+Add SAT/H(s)H equation compendium machine records
+#8 merged 2 days ago
+
+Add b/h reading lenses and archive-search routing
+#7 merged 5 days ago
+
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+
+
+Skip to content
+Satobloc
+HSH_RESOURCES
+Repository navigation
+Code
+Issues
+6
+ (6)
+Pull requests
+Agents
+Discussions
+Actions
+Projects
+Security and quality
+Insights
+Settings
+Pulse
+Contributors
+Community
+Community standards
+Traffic
+Commits
+Code frequency
+Dependency graph
+Network
+Forks
+Actions usage metrics
+Actions performance metrics
+Insights: Satobloc/HSH_RESOURCES
+Actions Performance Metrics
+Showing data from 11/1/2026 to 1 hour ago
+Avg job run time
+3m 23s
+Average run time of jobs in this repository for current month
+
+Avg job queue time
+2s
+Average queue time of jobs in this repository for current month
+
+Job failure rate
+12%
+Failure rate across jobs in this repository for current month
+
+Failed job usage
+185
+Total minutes used across failed jobs in this repository for current month
+
+Metrics navigation
+Workflows
+Jobs
+Runtime OS
+Runner type
+Filter
+Search or filter
+Workflow
+Has job failures
+Avg run time
+Workflow runs
+Jobs
+Actions
+extract-papers.yml
+100%
+3m 54s
+16
+1
+source-inventory.yml
+<1%
+3m 29s
+319
+1
+cross-archive-audience-catalog.yml
+100%
+3m 1s
+29
+1
+cross-diffusion-data.yml
+0%
+2m 12s
+19
+1
+bibliography-coverage.yml
+0%
+48s
+4
+1
+Showing 1 through 5 of 5
+1 through ‒5 of 5
+
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+
+
+Skip to content
+Satobloc
+HSH_RESOURCES
+Repository navigation
+Code
+Issues
+6
+ (6)
+Pull requests
+Agents
+Discussions
+Actions
+Projects
+Security and quality
+Insights
+Settings
+Pulse
+Contributors
+Community
+Community standards
+Traffic
+Commits
+Code frequency
+Dependency graph
+Network
+Forks
+Actions usage metrics
+Actions performance metrics
+Insights: Satobloc/HSH_RESOURCES
+Actions Performance Metrics
+Showing data from 11/1/2025 to 1 hour ago
+Avg job run time
+2m 49s
+Average run time of jobs in this repository for last year
+
+Avg job queue time
+2s
+Average queue time of jobs in this repository for last year
+
+Job failure rate
+11%
+Failure rate across jobs in this repository for last year
+
+Failed job usage
+415
+Total minutes used across failed jobs in this repository for last year
+
+Metrics navigation
+Workflows
+Jobs
+Runtime OS
+Runner type
+Filter
+Search or filter
+Workflow
+Has job failures
+Avg run time
+Workflow runs
+Jobs
+Actions
+cross-podcast-transcript-index.yml
+0%
+3m 22s
+9
+1
+cross-archive-audience-catalog.yml
+100%
+3m
+43
+1
+source-inventory.yml
+<1%
+2m 58s
+797
+1
+extract-papers.yml
+56%
+2m 42s
+117
+1
+update-graph
+0%
+1m 46s
+3
+1
+cross-diffusion-data.yml
+3%
+1m 41s
+71
+1
+arxiv-longitudinal-topic-atlas-pilot.yml
+100%
+59s
+1
+1
+sync-arxiv-random-sample.yml
+0%
+57s
+1
+1
+prepare-arxiv-blind-xray.yml
+0%
+54s
+1
+1
+bibliography-coverage.yml
+10%
+51s
+20
+1
+consolidate-audience-metrics.yml
+0%
+50s
+1
+1
+Showing 1 through 11 of 11
+1 through ‒11 of 11
+
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+
+
+Network graph
+8 commits loaded.
+Commits
+Repo
+Branch
+Ahead / behind
+Commit Date
+Author
+Commit Description
+Commit
+Compare Repo
+Compare Branch
+Compare Date
+Compare Author
+Compare Commit Description
+Compare Commit
+Satobloc/HSH_RESOURCES
+main
+Default
+Sun, Nov 29, 2026
+
+H(s)H Source Inventory Bot (@github-actions[bot])
+[skip source-inventory] Refresh three-repo source inventory
+78c12e878c12e81096c7d1575732963a770e460f01c63f6
+—
+Not available
+—
+Not available
+—
+Not available
+—
+Not available
+—
+Not available
+—
+Not available
+Satobloc/HSH_RESOURCES
+calder-equation-compendium-seed-20261127
+1 ahead, 21 behind1 commit ahead, 21 commits behind main
+Fri, Nov 27, 2026
+
+Nathan Bellomy-McKnight (@Satobloc)
+Add SAT/H(s)H equation compendium machine records
+74a0e1974a0e19571e709eedd5b59fb2dbb3943af0f2ea0
+Satobloc/HSH_RESOURCES
+main
+Fri, Nov 27, 2026
+
+H(s)H Source Inventory Bot (@github-actions[bot])
+[skip source-inventory] Refresh three-repo source inventory
+4ade9014ade9017b350534a2006eb127be59a41a52b185d
+Satobloc/HSH_RESOURCES
+workshop/bh-lenses-search-and-normalization-codes-2026-11-24
+6 ahead, 432 behind6 commits ahead, 432 commits behind main
+Tue, Nov 24, 2026
+
+Nathan Bellomy-McKnight (@Satobloc)
+Replace superseded S lens row in workshop code ledger
+7119d4b7119d4bdfe4c406c7eba46bd6d9ca47e236a6b6d
+Satobloc/HSH_RESOURCES
+main
+Tue, Nov 24, 2026
+
+Nathan Bellomy-McKnight (@Satobloc)
+Correct complete workshop signature with explicit reorientation sequence
+562518956251895c21b1473e374cec681d07c2f4c70304a
+Satobloc/HSH_RESOURCES
+research/4d-history-harvester-2026-11-05
+835 behind835 commits behind main
+Thu, Nov 5, 2026
+
+H(s)H Source Inventory Bot (@github-actions[bot])
+[skip source-inventory] Refresh three-repo source inventory
+5d1871a5d1871a9187d6c514a093e24f1fd577132ea70d6
+Satobloc/HSH_RESOURCES
+main
+Thu, Nov 5, 2026
+
+H(s)H Source Inventory Bot (@github-actions[bot])
+[skip source-inventory] Refresh three-repo source inventory
+d90cc15d90cc156ce945b3a0927c4c1423ccd314d850b30
+Satobloc/HSH_RESOURCES
+infra/complete-checkout-bridge-aster-vii
+582 behind582 commits behind research/4d-history-harvester-2026-11-05
+Wed, Sep 30, 2026
+
+H(s)H Source Inventory Bot (@github-actions[bot])
+[skip source-inventory] Refresh three-repo source inventory
+4bb49bd4bb49bdb1498d89ba202ae9bcf5174630d90f1d9
+Satobloc/HSH_RESOURCES
+research/4d-history-harvester-2026-11-05
+Wed, Sep 30, 2026
+
+Nathan Bellomy-McKnight (@Satobloc)
+Route 30SEP Resources intake to Mira
+2fbd2722fbd2727c497ff39d3a1588f11a0faec30ccfe79
+Satobloc/HSH_RESOURCES
+review/rook-iv-bibliography-policy
+644 behind644 commits behind research/4d-history-harvester-2026-11-05
+Wed, Sep 30, 2026
+
+H(s)H Source Inventory Bot (@github-actions[bot])
+[skip source-inventory] Refresh three-repo source inventory
+296fd66296fd66e0ded7b3017748b4d17b2c75be3c134d6
+Satobloc/HSH_RESOURCES
+research/4d-history-harvester-2026-11-05
+Tue, Sep 29, 2026
+
+H(s)H Source Inventory Bot (@github-actions[bot])
+[skip source-inventory] Refresh three-repo source inventory
+b115bbfb115bbf1732142ed89491ef61f7478fecf5a6d10
+Satobloc/HSH_RESOURCES
+review/mercer-iii-bibliography-policy
+647 behind647 commits behind research/4d-history-harvester-2026-11-05
+Tue, Sep 29, 2026
+
+H(s)H Source Inventory Bot (@github-actions[bot])
+[skip source-inventory] Refresh three-repo source inventory
+87bac1887bac18750a86bc6df96524397f6e5e03a993942
+Satobloc/HSH_RESOURCES
+research/4d-history-harvester-2026-11-05
+Tue, Sep 29, 2026
+
+H(s)H Source Inventory Bot (@github-actions[bot])
+[skip source-inventory] Refresh three-repo source inventory
+6820b746820b746040ec1b5f6cd3073b3e189f9c95b362d
+Satobloc/HSH_RESOURCES
+mira-voss-reboot-refresh-2026-09-22
+910 behind910 commits behind research/4d-history-harvester-2026-11-05
+Tue, Sep 22, 2026
+
+Satobloc (@Satobloc)
+Add files via upload
+5740d025740d02bb935486b8d6506283f473957adebeb98
+Satobloc/HSH_RESOURCES
+research/4d-history-harvester-2026-11-05
+Tue, Sep 22, 2026
+
+H(s)H Source Inventory Bot (@github-actions[bot])
+[skip source-inventory] Refresh three-repo source inventory
+4a908294a90829d0a7d17b81773f8e47e496f05dcbfd445
+Skip to content
+Satobloc
+HSH_RESOURCES
+Repository navigation
+Code
+Issues
+6
+ (6)
+Pull requests
+Agents
+Discussions
+Actions
+Projects
+Security and quality
+Insights
+Settings
+Pulse
+Contributors
+Community
+Community standards
+Traffic
+Commits
+Code frequency
+Dependency graph
+Network
+Forks
+Actions usage metrics
+Actions performance metrics
+Insights: Satobloc/HSH_RESOURCES
+Network graph
+The network graph is also available as a data table.
+Timeline of the most recent commits to this repository and its network ordered by most recently pushed to and updated daily.
+
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+8 commits loaded.
+
+Skip to content
+Satobloc
+HSH_RESOURCES
+Repository navigation
+Code
+Issues
+6
+ (6)
+Pull requests
+Agents
+Discussions
+Actions
+Projects
+Security and quality
+Insights
+Settings
+Pulse
+Contributors
+Community
+Community standards
+Traffic
+Commits
+Code frequency
+Dependency graph
+Network
+Forks
+Actions usage metrics
+Actions performance metrics
+Insights: Satobloc/HSH_RESOURCES
+Traffic
+Git clones
+Clones in last 14 days
+4,405 Clones
+Line chart with 14 data points.
+View as data table, Chart
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying Clones. Data ranges from 6 to 2179.
+End of interactive chart.
+Unique cloners in last 14 days
+870 Unique cloners
+Line chart with 14 data points.
+View as data table, Chart
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying Cloners. Data ranges from 3 to 547.
+End of interactive chart.
+Visitors
+Total views in last 14 days
+99 Views
+Line chart with 14 data points.
+View as data table, Chart
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying Total views. Data ranges from 0 to 74.
+End of interactive chart.
+Unique visitors in last 14 days
+2 Unique visitors
+Line chart with 14 data points.
+View as data table, Chart
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying Unique visitors. Data ranges from 0 to 1.
+End of interactive chart.
+Referring sites
+Site
+Views
+Unique Visitors
+github.com
+8
+1
+Popular content
+Content
+Views
+Unique Visitors
+Overview
+28
+1
+/tree/main/HAUL 9
+15
+1
+/upload
+12
+1
+/upload/main/HAUL 9
+9
+1
+/upload/main/OUTSIDE RESEARCH LIBRARY/PULSAR GLITCH
+6
+1
+/tree/main
+5
+2
+/graphs/traffic
+3
+1
+/tree/main/EXPOSURE_STATS
+3
+1
+/tree/main/OUTSIDE RESEARCH LIBRARY
+3
+1
+/blob/main/ND Review Workflow State - raw.json
+2
+1
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+8 commits loaded.
+
+Skip to content
+Satobloc
+HSH_RESOURCES
+Repository navigation
+Code
+Issues
+6
+ (6)
+Pull requests
+Agents
+Discussions
+Actions
+Projects
+Security and quality
+Insights
+Settings
+Pulse
+Contributors
+Community
+Community standards
+Traffic
+Commits
+Code frequency
+Dependency graph
+Network
+Forks
+Actions usage metrics
+Actions performance metrics
+Insights: Satobloc/HSH_RESOURCES
+Contributors
+Contributions per week to main, excluding merge commits
+Commits over time
+Weekly from Aug 29, 2026 to Nov 28, 2026
+Combination chart with 2 data series.
+View as data table, Chart
+The chart has 2 X axes displaying Time, and navigator-x-axis.
+The chart has 2 Y axes displaying Contributions, and navigator-y-axis.
+End of interactive chart.
+Satobloc
+Satobloc
+'s Commits
+1,425 commits
+8,346,900 ++
+9,012 --
+#1
+Bar chart with 13 bars.
+View as data table, Chart
+The chart has 1 X axis displaying Time. Data ranges from 2026-09-06 00:00:00 to 2026-11-29 00:00:00.
+The chart has 1 Y axis displaying Contributions. Data ranges from 0 to 401.
+End of interactive chart.
+github-actions[bot]
+github-actions[bot]
+'s Commits
+936 commits
+3,032,816 ++
+80,227 --
+#2
+Bar chart with 13 bars.
+View as data table, Chart
+The chart has 1 X axis displaying Time. Data ranges from 2026-09-06 00:00:00 to 2026-11-29 00:00:00.
+The chart has 1 Y axis displaying Contributions. Data ranges from 2 to 147.
+End of interactive chart.
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+8 commits loaded.
+
+Skip to content
+Satobloc
+HSH_RESOURCES
+Repository navigation
+Code
+Issues
+6
+ (6)
+Pull requests
+Agents
+Discussions
+Actions
+Projects
+Security and quality
+Insights
+Settings
+Pulse
+Contributors
+Community
+Community standards
+Traffic
+Commits
+Code frequency
+Dependency graph
+Network
+Forks
+Actions usage metrics
+Actions performance metrics
+Insights: Satobloc/HSH_RESOURCES
+Contributors
+Contributions per week to main, excluding merge commits
+Commits over time
+Weekly from Sep 5, 2026 to Nov 28, 2026
+Combination chart with 2 data series.
+View as data table, Chart
+The chart has 2 X axes displaying Time, and navigator-x-axis.
+The chart has 2 Y axes displaying Contributions, and navigator-y-axis.
+End of interactive chart.
+Satobloc
+Satobloc
+'s Commits
+1,425 commits
+8,346,900 ++
+9,012 --
+#1
+Bar chart with 13 bars.
+View as data table, Chart
+The chart has 1 X axis displaying Time. Data ranges from 2026-09-06 00:00:00 to 2026-11-29 00:00:00.
+The chart has 1 Y axis displaying Contributions. Data ranges from 0 to 401.
+End of interactive chart.
+github-actions[bot]
+github-actions[bot]
+'s Commits
+936 commits
+3,032,816 ++
+80,227 --
+#2
+Bar chart with 13 bars.
+View as data table, Chart
+The chart has 1 X axis displaying Time. Data ranges from 2026-09-06 00:00:00 to 2026-11-29 00:00:00.
+The chart has 1 Y axis displaying Contributions. Data ranges from 2 to 147.
+End of interactive chart.
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+8 commits loaded.
+
+Skip to content
+Satobloc
+HSH_RESOURCES
+Repository navigation
+Code
+Issues
+6
+ (6)
+Pull requests
+Agents
+Discussions
+Actions
+Projects
+Security and quality
+Insights
+Settings
+Pulse
+Contributors
+Community
+Community standards
+Traffic
+Commits
+Code frequency
+Dependency graph
+Network
+Forks
+Actions usage metrics
+Actions performance metrics
+Insights: Satobloc/HSH_RESOURCES
+October 29, 2026 – November 29, 2026
+Overview
+2 Active pull requests
+0 Active issues
+ 2
+Merged pull requests
+ 0
+Open pull requests
+ 0
+Closed issues
+ 0
+New issues
+Summary
+Excluding merges, 2 authors have pushed 1113 commits to main and 1120 commits to all branches.
+
+On main, 530 files have changed and there have been 2,384,777 additions and 12,014 deletions
+
+Top committers
+Bar chart with 2 bars.
+View as data table, Chart
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying Commits. Data ranges from 397 to 723.
+End of interactive chart.
+ 2 pull requests merged by 1 person
+Add SAT/H(s)H equation compendium machine records
+#8 merged 2 days ago
+
+Add b/h reading lenses and archive-search routing
+#7 merged 5 days ago
+
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+8 commits loaded.
+
+Skip to content
+Satobloc
+HSH_RESOURCES
+Repository navigation
+Code
+Issues
+6
+ (6)
+Pull requests
+Agents
+Discussions
+Actions
+Projects
+Security and quality
+Insights
+Settings
+Pulse
+Contributors
+Community
+Community standards
+Traffic
+Commits
+Code frequency
+Dependency graph
+Network
+Forks
+Actions usage metrics
+Actions performance metrics
+Insights: Satobloc/HSH_RESOURCES
+Traffic
+Git clones
+Clones in last 14 days
+4,405 Clones
+Line chart with 14 data points.
+View as data table, Chart
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying Clones. Data ranges from 6 to 2179.
+End of interactive chart.
+Unique cloners in last 14 days
+870 Unique cloners
+Line chart with 14 data points.
+View as data table, Chart
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying Cloners. Data ranges from 3 to 547.
+End of interactive chart.
+Visitors
+Total views in last 14 days
+99 Views
+Line chart with 14 data points.
+View as data table, Chart
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying Total views. Data ranges from 0 to 74.
+End of interactive chart.
+Unique visitors in last 14 days
+2 Unique visitors
+Line chart with 14 data points.
+View as data table, Chart
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying Unique visitors. Data ranges from 0 to 1.
+End of interactive chart.
+Referring sites
+Site
+Views
+Unique Visitors
+github.com
+8
+1
+Popular content
+Content
+Views
+Unique Visitors
+Overview
+28
+1
+/tree/main/HAUL 9
+15
+1
+/upload
+12
+1
+/upload/main/HAUL 9
+9
+1
+/upload/main/OUTSIDE RESEARCH LIBRARY/PULSAR GLITCH
+6
+1
+/tree/main
+5
+2
+/graphs/traffic
+3
+1
+/tree/main/EXPOSURE_STATS
+3
+1
+/tree/main/OUTSIDE RESEARCH LIBRARY
+3
+1
+/blob/main/ND Review Workflow State - raw.json
+2
+1
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+8 commits loaded.

@@ -1,0 +1,6 @@
+Workflow,Has job failures,Avg run time,Workflow runs,Jobs
+.github/workflows/extract-papers.yml,100.00,234427,16,1
+.github/workflows/source-inventory.yml,0.94,209384,319,1
+.github/workflows/cross-archive-audience-catalog.yml,100.00,181386,29,1
+.github/workflows/cross-diffusion-data.yml,0.00,131569,19,1
+.github/workflows/bibliography-coverage.yml,0.00,48174,4,1

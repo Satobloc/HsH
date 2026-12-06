@@ -1,0 +1,6 @@
+Workflow,Total minutes,Workflow runs,Jobs,Runner type,Runtime OS
+.github/workflows/source-inventory.yml,1300,319,1,hosted,linux
+.github/workflows/cross-archive-audience-catalog.yml,102,29,1,hosted,linux
+.github/workflows/extract-papers.yml,71,16,1,hosted,linux
+.github/workflows/cross-diffusion-data.yml,52,19,1,hosted,linux
+.github/workflows/bibliography-coverage.yml,4,4,1,hosted,linux

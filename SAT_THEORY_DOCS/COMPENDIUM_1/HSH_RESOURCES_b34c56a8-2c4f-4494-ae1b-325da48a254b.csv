@@ -1,0 +1,12 @@
+Workflow,Has job failures,Avg run time,Workflow runs,Jobs
+.github/workflows/cross-podcast-transcript-index.yml,0.00,202328,9,1
+.github/workflows/cross-archive-audience-catalog.yml,100.00,179692,43,1
+.github/workflows/source-inventory.yml,0.63,178487,797,1
+.github/workflows/extract-papers.yml,55.56,161697,117,1
+dynamic/dependabot/update-graph,0.00,106404,3,1
+.github/workflows/cross-diffusion-data.yml,2.82,101326,71,1
+.github/workflows/arxiv-longitudinal-topic-atlas-pilot.yml,100.00,58552,1,1
+.github/workflows/sync-arxiv-random-sample.yml,0.00,56504,1,1
+.github/workflows/prepare-arxiv-blind-xray.yml,0.00,54083,1,1
+.github/workflows/bibliography-coverage.yml,10.00,50792,20,1
+.github/workflows/consolidate-audience-metrics.yml,0.00,50148,1,1
