@@ -1,0 +1,11 @@
+Measured ratio nu(1S-3S)/nu(2S-8D5/2): 3.79257113013604
+Naive uncorrelated standard uncertainty: 9.88677e-12
+S3 direct l(l+2) mapping ratio: 0.133333333333333
+S3 relative model-minus-measurement residual: -96.484355104803%
+Measured/S3 ratio: 28.444283476
+Coulomb 1/n^2 comparator ratio: 3.79259259259259
+Measured/Coulomb ratio: 0.999994340954
+Naive z, Grinin 2020 vs Fleurbaey 2018 (1S-3S): -2.11648
+Naive z, Brandt 2022 vs de Beauvoir 1997 (2S-8D5/2): -1.98352
+Predicted S3 nu(2S-8D)/nu(1S-3S): 7.5
+Measured nu(2S-8D)/nu(1S-3S): 0.26367336714

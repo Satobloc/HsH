@@ -1,0 +1,200 @@
+{
+  "2.5": {
+    "volume": 5.361651462126581,
+    "centroid": [
+      -0.918354738324598,
+      0.015239340616780738,
+      4.800716092417879
+    ],
+    "covariance": [
+      [
+        0.1388897788183392,
+        0.002765563413422203,
+        -0.0047989691177861005
+      ],
+      [
+        0.002765563413422203,
+        0.30550255827598555,
+        -0.2891959789611407
+      ],
+      [
+        -0.0047989691177861005,
+        -0.2891959789611407,
+        0.600000000000005
+      ]
+    ],
+    "eigenvalues": [
+      0.7773243340264003,
+      0.13884388657093674,
+      0.12822411649699267
+    ]
+  },
+  "5.0": {
+    "volume": 5.3616514621265825,
+    "centroid": [
+      0.917975472780951,
+      -0.030474485693185886,
+      9.601432184835758
+    ],
+    "covariance": [
+      [
+        0.13902740502567712,
+        0.005528081489215714,
+        0.009596617032169519
+      ],
+      [
+        0.005528081489215714,
+        0.30536493206864807,
+        0.28907654573386665
+      ],
+      [
+        0.009596617032169519,
+        0.28907654573386665,
+        0.6000000000000227
+      ]
+    ],
+    "eigenvalues": [
+      0.7773243340264139,
+      0.1388438865709372,
+      0.12822411649699672
+    ]
+  },
+  "7.5": {
+    "volume": 5.36165146212659,
+    "centroid": [
+      -0.9173434795598658,
+      0.04570124084391321,
+      14.402148277253637
+    ],
+    "covariance": [
+      [
+        0.13925661364398567,
+        0.008284512243165995,
+        -0.014391622903486834
+      ],
+      [
+        0.008284512243166016,
+        0.3051357234503387,
+        -0.28887752689001217
+      ],
+      [
+        -0.014391622903486834,
+        -0.28887752689001217,
+        0.6000000000001364
+      ]
+    ],
+    "eigenvalues": [
+      0.7773243340264956,
+      0.13884388657093666,
+      0.1282241164970284
+    ]
+  },
+  "10.0": {
+    "volume": 5.36165146212659,
+    "centroid": [
+      0.9164589326552921,
+      -0.06091541399349067,
+      19.202864369671516
+    ],
+    "covariance": [
+      [
+        0.13957715227709044,
+        0.011031820394196569,
+        0.019182666619450117
+      ],
+      [
+        0.011031820394196569,
+        0.3048151848172339,
+        0.28859897722142325
+      ],
+      [
+        0.019182666619450117,
+        0.28859897722142325,
+        0.6000000000000227
+      ]
+    ],
+    "eigenvalues": [
+      0.7773243340264111,
+      0.13884388657093677,
+      0.12822411649699939
+    ]
+  },
+  "params": {
+    "R": 1.0,
+    "k": 0.5,
+    "a": 0.4,
+    "eps": 0.8,
+    "L": 30.0,
+    "b": 0.7681145747868608,
+    "D": 1.833030277982336
+  },
+  "straight_eigenvalues": [
+    0.7999999999999999,
+    0.12800000000000003,
+    0.12800000000000003
+  ],
+  "total_4volume_exact": 64.33981754551898,
+  "total_4volume_integrated": 64.33981757153387,
+  "codata": {
+    "adjustment": "2022 CODATA",
+    "quantity": "proton-electron mass ratio",
+    "units": "1",
+    "reference": "1836.152673426",
+    "standard_uncertainty": "3.2E-8",
+    "historical": "1815.9957060243108468160571024153234733703201978634526263588438595",
+    "residual": "-20.1569674016891531839428975846765266296798021365473736411561405",
+    "residual_reference_uncertainty_units": "-629905231.30278603699821554952114145717749381676710542628612939062",
+    "note": "Historical parameter independence and model uncertainties not established. No fitting performed."
+  },
+  "source_records": [
+    {
+      "repo": "Satobloc/HsH",
+      "path": "BEDROCK.md",
+      "blob": "83caab6cb3b2dc89ae4ba81cf3ff4873494ca8e8",
+      "lines": 509,
+      "status": "controlling; retrieved full"
+    },
+    {
+      "repo": "Satobloc/HsH",
+      "path": "STATE_OF_THE_THEORY.md",
+      "blob": "b5958a1056c2541f00ab4f3477d8acc32426cfe9",
+      "lines": 155,
+      "status": "subordinate; retrieved full"
+    },
+    {
+      "repo": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+      "path": "MAY_2026_SNAPSHOT.txt",
+      "blob": "c29c49b697208294d705b0a280d91808a57edc66",
+      "lines": 84,
+      "status": "real secrets.choice draw; full fetched; text sampled"
+    },
+    {
+      "repo": "Satobloc/HsH",
+      "path": "DEVELOPMENT_FULL_CONVOS/MOSTLY_EARLY_NLM/SAT-GIGAPACK.txt",
+      "blob": "99a137e4891cd4a3ecaee86cf76a2d06c5af300b",
+      "lines": 208,
+      "status": "real secrets.choice draw; full fetched; text sampled"
+    },
+    {
+      "repo": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+      "path": "Dim.txt",
+      "blob": "8f019606e52cbc8e45bd7638395f994777a3a446",
+      "lines": 111,
+      "status": "prior historical finite-core source; targeted retrieval"
+    },
+    {
+      "repo": "Satobloc/HsH",
+      "path": "WORKSPACES/ORSON_VAY/SANDBOX_2026-10-04_COAREA_SLICE_COMPENSATION.md",
+      "blob": "709e0609150532c9dd6516043f3b7f164d325c81",
+      "lines": 57,
+      "status": "existing independently authored worker comparison"
+    },
+    {
+      "repo": "Satobloc/HsH",
+      "path": "WORKSPACES/WORLDTUBE_LAB/FINITE_CORE_CROSS_SECTION_PACKET_001.md",
+      "blob": "eddd06b44ed6ae77f4c23c68b7a266b1b8941aba",
+      "lines": 148,
+      "status": "QUARANTINED. Historical lead only."
+    }
+  ]
+}
