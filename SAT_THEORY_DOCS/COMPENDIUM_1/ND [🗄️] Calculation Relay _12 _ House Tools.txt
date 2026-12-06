@@ -1,0 +1,287 @@
+ND [🗄️] Calculation Relay :12 | House Tools
+
+Source: https://chatgpt.com/c/6ad471c7-5078-83e9-81f3-86670952ca5d
+
+Messages: 36
+
+
+
+[1] USER · 2026-10-18T11:40:23.178Z
+
+OK, let’s save your work and then everybody’s gonna do a round of reading… Bedrock, and at least one randomly chosen document from one of the two main archives… Not necessarily only obviously SAT related things, and at least one document, or the sum total of multiple documents, has to be a substantial length
+
+
+
+[2] USER · 2026-10-18T12:12:54.221Z
+
+Save and tell me about your readings
+
+
+
+[3] USER · 2026-10-20T11:34:35.341Z
+
+Publish what you’ve got
+
+
+
+[4] USER · 2026-10-20T11:36:36.465Z
+
+You had published your cumulative findings
+
+
+
+[5] USER · 2026-10-20T11:39:45.069Z
+
+OK, do we have a good particle, geometry table now?
+
+
+
+[6] USER · 2026-10-20T11:44:59.191Z
+
+The spacelike and timelike designations seem appropriate… Except of course in SAT the actual relationship relationships are all spacelike… From our point of view, however, search geometry, should be potentially classifiable as spacelike or timelike… or crucially: anywhere in between. Which is the proposal for the photoneutrino—the neutrino being mostly spacelike and the photon being mostly timelike
+
+
+
+[7] USER · 2026-10-20T12:04:28.856Z
+
+Null geometry: g(v,v)=0, a precise condition.
+	•	Intermediate geometry: a worldtube containing a distribution of local timelike, null, and spacelike orientations.
+
+Well, that’s assuming multiple metrics of the same particle which may be the case for a particle but for a world tube… Less so. By SAT designation, pure vacuum has essentially two measurements associated with it: long axis θ_4, and regular θ_4. The former being 0° and the latter being 90°. Although I’m realizing there’s a wrinkle here we never addressed in historical SAT… And that is for vacuum world tube, cw=t just as with anything else… Which means, even under the presumption that no energy is transferred between the timesheet and the world to about that orientation, there’s still an angle associated with the propagation of the timesheet… Unless we want to save the long axiseven under the presumption that no energy is transferred between the timesheet and the world to about that orientation, there’s still an angle associated with the propagation of the timesheet… Unless we want to save the long axis is equivalent to the ordinary measurement or that in lacking an energy transfer, it lacks θ_4. … I guess who’s the thing, when you go from world line to world tube, the better way to think of it is no longer an angle per se… But an O’Bleness or… Lol sure it’s Irish thank you, Siri oblatrness lol . The Irish vacuum. I’m kind of thinking out loud here… So an SAT in strictly one dimensional world line model, the angle is zero and that’s what defines as vacuum and there’s no helix whatsoever. But if they have finite thickness, then it’s actually Deviation from sphericity that we’re measuring. A vacuum world tube is a perfect sphere… And actually it’s been nagging me for a while and I haven’t said it quite so plainly before but: that’s our HSUCV lattice … but take the H off. It’s just SUVC because it’s the packing of three space with intersectional spheres of vacuum world tubes. And that gives us the thickness of the timeslice, by setting unity. At least for the simplest possible case… But if there is curvature to the timesheet, then it cuts out a slight angle… And we have an SUVC lattice that is spheroidal, which we associate with vacuum energy. … but all of this is pointing towards a question: Can microscopic Kerr black hole packing add up to BECAUSE ocean
+
+
+
+[8] USER · 2026-10-20T12:04:49.512Z
+
+Null geometry: g(v,v)=0, a precise condition.
+	•	Intermediate geometry: a worldtube containing a distribution of local timelike, null, and spacelike orientations.
+
+Well, that’s assuming multiple metrics of the same particle which may be the case for a particle but for a world tube… Less so. By SAT designation, pure vacuum has essentially two measurements associated with it: long axis θ_4, and regular θ_4. The former being 0° and the latter being 90°. Although I’m realizing there’s a wrinkle here we never addressed in historical SAT… And that is for vacuum world tube, cw=t just as with anything else… Which means, even under the presumption that no energy is transferred between the timesheet and the world to about that orientation, there’s still an angle associated with the propagation of the timesheet… Unless we want to save the long axiseven under the presumption that no energy is transferred between the timesheet and the world to about that orientation, there’s still an angle associated with the propagation of the timesheet… Unless we want to save the long axis is equivalent to the ordinary measurement or that in lacking an energy transfer, it lacks θ_4. … I guess who’s the thing, when you go from world line to world tube, the better way to think of it is no longer an angle per se… But an O’Bleness or… Lol sure it’s Irish thank you, Siri oblatrness lol . The Irish vacuum. I’m kind of thinking out loud here… So an SAT in strictly one dimensional world line model, the angle is zero and that’s what defines as vacuum and there’s no helix whatsoever. But if they have finite thickness, then it’s actually Deviation from sphericity that we’re measuring. A vacuum world tube is a perfect sphere… And actually it’s been nagging me for a while and I haven’t said it quite so plainly before but: that’s our HSUCV lattice … but take the H off. It’s just SUVC because it’s the packing of three space with intersectional spheres of vacuum world tubes. And that gives us the thickness of the timeslice, by setting unity. At least for the simplest possible case… But if there is curvature to the timesheet, then it cuts out a slight angle… And we have an SUVC lattice that is spheroidal, which we associate with vacuum energy. … but all of this is pointing towards a question: Can microscopic Kerr black hole packing add up to BEC ocean
+
+
+
+[9] USER · 2026-10-20T12:16:46.252Z
+
+So setting a vacuum sphere’s radius to unity gives a characteristic length, but does not by itself determine the timesheet thickness.
+
+Definitionally, it certainly can. In a pure world line model, a 0° vacuum world line has an intersectional depth of zero, setting unity doesn’t change anything except that the thickness of the timesheet is definitionally zero. That is it’s perfectly two dimensional… The intersectional cross-section… The cobordism between the time slice and the tube is set to unity. Then the intersection is perfectly spherical, and the thickness of the timesheet is therefore definitionally equal to the cross-section of the sphere. For it to be anything else would make the spheroid either oblate or … I always forget the other one lol… prolate. … Of course, you can still define the timesheet as perfectly two dimensional, which makes what I’ve been calling It’s thickness… Into the speed of its passing: one spherical diameter per foundational time unit I guess by definition. Any curvaceousness of the tube produces apparent motion or apparent distortion of the spherical intersection
+
+
+
+[10] USER · 2026-10-20T12:26:13.234Z
+
+Right… And any additional structure that we want to propose for the timesheet is more a question of front versus wake … and becomes a question about energy transfer speed… But if we set that to c … then we get our two propagating wavefronts: the one for vacuum/light at H_0… and the one for matter… Which is necessarily extraordinarily convoluted… Into the shape of all matter in the universe, specifically because that propagation is happening at the same speed everywhere, but in vacuum and taking a straight line.
+
+And that’s the lag between the light and matter… And the old old early SAT conception of light… And later of photoneutrino production, as an overage of energy being dumped into a system by the timesheet has a simple geometric cause… And it doesn’t have to be the time sheet dumping the energy in … any energy dump or big energetic transformation causes kink in local world tube… Which gets propagated as neutrinos, by default, and photons by geometric interference with perfect propagation. So there’s a fun one. It means that photons travel slower than c (or neutrinos travel faster—or … and I think this should probably be our definition of c… the midpoint of the two. And that should be perfectly calculable by assuming the neutrino front and the photon front left at the same time from a supernova of known distance… except the distance calculation is probably got those numbers baked in so disentangling it might be a little confusing)
+
+
+
+[11] USER · 2026-10-20T12:29:14.054Z
+
+Interestingly… I think it allows us to dispense with the timesheet altogether. What we’ve been calling the timesheet might’ve been a shockwave that happened at the moment of the Big Bang, and every other propagating ripple it’s just its wake.
+
+
+
+[12] USER · 2026-10-20T12:30:32.079Z
+
+Of course, you can also have local disturbances that propagate live in the same way… And that’s what’s happening every time you turn on the light. Or every time you move.
+
+
+
+[13] USER · 2026-10-20T12:32:06.077Z
+
+I think this way of thinking has long been part of SAT. It’s just not been articulated quite this way before… We tipped out around it quite a lot and crossed over parts of it here and there, but this unifies the vision pretty well I would say.
+
+
+
+[14] USER · 2026-10-20T12:32:56.822Z
+
+I think this way of thinking has long been part of SAT. It’s just not been articulated quite this way before… We tiptoed around it quite a lot … Mostly without noting and no doubt sometimes without realizing… and crossed over parts of it here and there, some of the details being pointed out in places, but… but this unifies the vision pretty well I would say.
+
+
+
+[15] USER · 2026-10-20T12:34:11.287Z
+
+Yeah. Let’s treat this as the working hypothesis
+
+
+
+[16] USER · 2026-10-20T12:37:26.321Z
+
+The earliest conversations… look for “overage” 
+
+And no, historically the timesheet has always been … since April 11, 2025 if I recall… A reactive surfaceAnd no, historically the timesheet has always been … since April 11, 2025 if I recall… 👀
+
+A reactive surface.
+
+Actually, I think it was April 14. Which has a funny parallel with the earliest surviving… Sorry, the second earliest surviving sketches from April 15, 2004.
+
+
+
+[17] USER · 2026-10-20T12:39:49.199Z
+
+[Attachment: image_asset_pointer sediment://file_000000008988822fbeef57aa9fa2485c]
+[Attachment: image_asset_pointer sediment://file_0000000042d481fda04848abad311e44]
+[Attachment: image_asset_pointer sediment://file_0000000005f481f797700e5ca1e5476d]
+[Attachment: image_asset_pointer sediment://file_000000004cfc822f9d1fd00a9ccb0146]
+[Attachment: image_asset_pointer sediment://file_000000007de081f5ae2faafc1b9a407f]
+[Attachment: image_asset_pointer sediment://file_000000004fe481fdb90cfa5234a2b578]
+
+The assistant often does read it that way. But it’s importing assumptions of the old-fashioned black universe by doing so.  Here’s the 2025 sketches where it happened.
+
+
+
+[18] USER · 2026-10-20T12:42:52.724Z
+
+[Attachment: image_asset_pointer sediment://file_00000000a91c820c9873e9d92e50f2c0]
+[Attachment: image_asset_pointer sediment://file_0000000038bc81f79ccaad1106e06494]
+[Attachment: image_asset_pointer sediment://file_00000000393c820c8eb223816dc9cc77]
+[Attachment: image_asset_pointer sediment://file_000000000e1881f9b7fa81926eb74ebc]
+[Attachment: image_asset_pointer sediment://file_000000004b0c81f68b0828e36b845f70]
+[Attachment: image_asset_pointer sediment://file_00000000458081f59b8ab2f3d840d81a]
+[Attachment: image_asset_pointer sediment://file_0000000011c481f9ba1ae107f798a733]
+[Attachment: image_asset_pointer sediment://file_00000000ea1481f5866581fecde3d49e]
+[Attachment: image_asset_pointer sediment://file_00000000c30c822fb7cba90b519c4962]
+And here is 2003
+
+
+
+[19] USER · 2026-10-20T12:45:56.430Z
+
+[Attachment: image_asset_pointer sediment://file_000000000c84820dbf213d56efd968de]
+[Attachment: image_asset_pointer sediment://file_000000007e1c81f7a146c8de6b6d2684]
+[Attachment: image_asset_pointer sediment://file_000000007980822f9f3369222a1b7ce4]
+[Attachment: image_asset_pointer sediment://file_00000000580481f9be67e9ffa6a7ec40]
+[Attachment: image_asset_pointer sediment://file_000000001c9c822f9b0d999040f89b0c]
+[Attachment: image_asset_pointer sediment://file_00000000b84081f6ae99cbfea688e5cc]
+[Attachment: image_asset_pointer sediment://file_00000000a89481f5896ff316ab5e01c8]
+[Attachment: image_asset_pointer sediment://file_00000000c694820c85a19f87680b3660]
+[Attachment: image_asset_pointer sediment://file_00000000af0881f6a955358920138ad7]
+[Attachment: image_asset_pointer sediment://file_000000008794820cb3cbe85fcbb87b30]
+2007 I think
+
+
+
+[20] USER · 2026-10-20T12:49:21.363Z
+
+[Attachment: image_asset_pointer sediment://file_000000001150820d844d08fb844f4c6a]
+Here’s a closeup
+
+
+
+[21] USER · 2026-10-20T12:50:57.660Z
+
+Notice the classic football
+
+
+
+[22] USER · 2026-10-20T12:52:44.683Z
+
+Well, it’s not meant to be a loop. It’s meant to be a solid.
+
+
+
+[23] USER · 2026-10-20T13:19:32.496Z
+
+Sure, but that's part of the Minkowski (and Hinton... and *Abbott...and Asimov and L'Engle*) inheritance.
+
+
+
+[24] USER · 2026-10-20T13:37:28.819Z
+
+Yeah, basically no equation should be attributed to Nathan lol
+
+
+
+[25] USER · 2026-10-20T13:50:04.569Z
+
+Been a while since we've done a round of saves. Make sure your cumulative findings have been published to the archive and website backend. Your full conversation is here: [https://github.com/Satobloc/HsH/tree/main/LIVE%20CONVOS](https://github.com/Satobloc/HsH/tree/main/LIVE%20CONVOS).&#x20;
+&#x20;[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[26] USER · 2026-10-21T20:31:34.789Z
+
+Ok, save your cummualtive results, and then give me a summary if you will.&#x20;
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[27] USER · 2026-10-21T23:14:53.359Z
+
+Ok... we've got a big haul. Lots of good math in here. Lots of bad math too, I'm sure:
+
+[https://github.com/Satobloc/HsH/tree/main/DEVELOPMENT_FULL_CONVOS/NLM_BIG_HAUL](https://github.com/Satobloc/HsH/tree/main/DEVELOPMENT_FULL_CONVOS/NLM_BIG_HAUL)[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[28] USER · 2026-10-21T23:23:05.310Z
+
+Let's continue excavating, using Mersearch math search in particular, and checking against others' excavations, so we get broad access to the math:&#x20;
+
+[https://github.com/Satobloc/HsH/tree/main/DEVELOPMENT_FULL_CONVOS/NLM_BIG_HAUL](https://github.com/Satobloc/HsH/tree/main/DEVELOPMENT_FULL_CONVOS/NLM_BIG_HAUL)[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[29] USER · 2026-10-21T23:28:24.409Z
+
+Carry on&#x20;
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[30] USER · 2026-10-22T16:27:25.247Z
+
+Alright, continue.
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[31] USER · 2026-10-22T16:44:49.136Z
+
+Excellent. Let's continue.&#x20;
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[32] USER · 2026-11-01T23:05:57.305Z
+
+Ok, proceed [$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[33] USER · 2026-11-01T23:20:53.634Z
+
+Ok, continue. Let's focus on getting SAT equations Lean checked and corrected where necessary, and determining the ideal H(s)H adaptation of the SAT model, formulating the equations, and Lean checking those. [$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
+
+
+[34] USER · 2026-11-03T16:04:49.187Z
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)  One non-negotiable: Nothing gets into Factory floor unless it has a precise geometric plot of the system under study, checked for fidelity by hostile review, and displayed with the file. Everything in H(s)H is geometry, and if the geometry isn't correct, then the math is uncoupled, unnecessary, or irrelevant. Same goes for basically all papers. If a statement makes a point about a geometric form (and...that means basically everything we do)... then what exactly it means has to be shown.  Math allows precision and fitting. But it's not the object. It's not the physical object, and it's not the theoretical object. The theoretical object is the geometry. If we have only the math, we have the handbook to the car. That's great, but it's only a description of a model, it's a pentary object. The quaternary object is a precise static diagram. The tertiary object is the precision dynamic geometry as a software model. The secondary object is a physical working orrery or hands-on demonstration. The primary object is observation. SAT is our K-T Boundary, as it were.
+
+
+
+[35] USER · 2026-11-03T17:01:08.426Z
+
+Another random methodological note I've been meaning to pass around:&#x20;
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157) &#x20;
+
+SAT/H(s)H Incorporation Tiers
+The 'BEC ocean', [as an example] is a working hypothesis, simply the most obvious H(s)H successor to the SAT filament block universe (note: that's always been intended as a true block universe only methodologically--the original June 2025 Big Paper gives the background on these 'interpretive modes'). SAT/H(s)H has tier-based acceptance criteria. In short. Tier 1: IF it's not suggested by, or preferably required by, or one of a small number of possible choices constrained by the geometry, it's not a candidate. If so, it can be suggested. The thing is... geometry is it's a visual mathematical system with built-in 'laws' that equations don't necessarily have. Tier 2: IF it passes the first tier, and offers a neat explanation of a phenomenon with multiple intuitive interaction surfaces, it can be a candidate for one of the tentative SAT or H(s)H hypotheses. Tier 3: IF it passes the first two tiers, it remains tentative indefinitely; if and when it unexpectedly turns out, without being asked to do so, but purely as a consequence of its presence, to explain otherwise unrelated things to what inspired it--preferably in multiple completely different sectors--then it'll probably become the "official" SAT/H(s)H working hypothesis. Tier 4: IF removing it or changing it breaks or precisely distorts all of the other numbers in the model by a predictable amount, then it's part of the model.&#x20;
+
+
+PS: Let's make sure everyone is still regularly taking 'leg stretching' breaks--free reading of explicitly non-SAT/H(s)H readings within the archives, as well as broad and deep theory overview and context (and potentially revival/insight) survey reading as a matter of course. This should be in our working guidelines. An informed mind is a capable mind; an eclectic mind is a dynamic mind.
+
+
+
+[36] USER · 2026-11-03T17:59:45.448Z
+
+Exactly. Ok, go forth and calculate. :)
+
+[$github](app://connector_76869538009648d5b282a4bb21c3d157)
+
