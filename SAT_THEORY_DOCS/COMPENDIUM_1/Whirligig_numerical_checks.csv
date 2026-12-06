@@ -1,0 +1,47 @@
+section,metric,value,interpretation
+default solver,A_field_relative_reconstruction_error,2.1226457152048935e-16,Original uploaded diagnostic
+default solver,B_field_relative_reconstruction_error,5.276404196543759e-16,Original uploaded diagnostic
+default solver,max_torus_residual,2.842170943040401e-14,Original uploaded diagnostic
+default solver,max_pin_residual,8.899114524108741e-16,Original uploaded diagnostic
+default solver,output_endpoint_gap,0.5382610486876491,One carrier lap does not close the output
+default solver,orientation_endpoint_Frobenius_gap,0.796860005694394,Lifted ball state does not return in one lap
+default solver,output_tangent_gap,19.58714189715774,One-sided finite differences; no smooth periodic extension established
+default solver,outer_contact_material_speed_median,4.299998286284799,Nonzero: prescribed pin kinematics are not no-slip rolling on a fixed wall
+resolution,endpoint_gap_4000,0.5849515748036987,Gap persists as trajectory sampling is refined
+resolution,endpoint_gap_8000,0.5717526378367637,Gap persists as trajectory sampling is refined
+resolution,endpoint_gap_16000,0.5382610486876491,Gap persists as trajectory sampling is refined
+resolution,endpoint_gap_32000,0.5265489941587643,Gap persists as trajectory sampling is refined
+resolution,endpoint_gap_64000,0.5233715911789084,Gap persists as trajectory sampling is refined
+resolution,endpoint_gap_128000,0.5225628069087648,Gap persists as trajectory sampling is refined
+codec,positive_scaling_geometry_difference,0.0,U and 2U produce the same normalized curve; preserve scale metadata
+codec,positive_scaling_metadata_norm_ratio,2.0,Normalizing metadata retains the missing amplitude
+codec,blinded_coefficient_decode_error,2.1226457152048935e-16,Input-curve inverse does not secretly read original coefficient values
+codec,Nyquist_accepted_relative_error,0.7071067811865477,K=M/2 accepted; Nyquist sine information is lost
+rays,default_max_first_root_error,2.4269253879050074,"All 16,000 default rays checked against first positive quartic root; nonzero means wrong branch"
+rays,default_wrong_first_hit_count,28.0,Count of default samples selecting a later torus exit
+rays,counterexample_first_root,0.5500000000000002,"Correct first wall hit for R=.65, r=.55"
+rays,counterexample_returned_root,1.8499999999999999,Uploaded bisection selects a later exit after crossing another tube segment
+PDE,B_steady_vorticity_RMS_nu_0.0,0.28154439618945787,Pressure-independent stationary unforced residual on a shifted 96×96 analytic grid
+PDE,B_steady_vorticity_RMS_nu_0.1,2.2492840807009378,Pressure-independent stationary unforced residual on a shifted 96×96 analytic grid
+exact sector,analytic_EL_max_abs,3.3306690738754696e-15,Exact inverse-forcing Euler–Lagrange check
+exact sector,curvature_defect,6.249999999999998,"R²|H″|²−|H′|⁴, not a quantum eigenvalue"
+exact sector,mode_2_source_factor,1.32,Designed forcing amplification
+exact sector,mode_3_source_factor,2.62,Held-out response follows common stiffness ratio
+exact sector,action,7.330592297886421,Dimensionless periodic action
+exact sector,global_action_gap_identity_error,3.608224830031759e-16,Numerical check of the report’s exact global-minimum extension
+exact sector,SU2_unitarity_max_abs,4.44650755254682e-16,S³→SU(2) is a valid geometric lift
+exact sector,SU2_determinant_max_abs,6.66169953867201e-16,Determinant-one check
+exact sector,fourth_difference_error_128,0.2074746524913622,Maximum vector-norm error; centered fourth derivative is second-order convergent
+exact sector,fourth_difference_error_256,0.05193169441092346,Maximum vector-norm error; centered fourth derivative is second-order convergent
+exact sector,fourth_difference_error_512,0.012986926865016056,Maximum vector-norm error; centered fourth derivative is second-order convergent
+exact sector,fourth_difference_error_1024,0.003247916587189711,Maximum vector-norm error; centered fourth derivative is second-order convergent
+sidebands,iterative_relative_residual,1.021806894762063e-11,128-point preconditioned conjugate gradient
+sidebands,coordinate_1_winding_1_amplitude,0.577131413806866,Synthetic linearized mode conversion
+sidebands,coordinate_1_winding_3_amplitude,0.07535009021917476,Synthetic linearized mode conversion
+sidebands,coordinate_1_winding_5_amplitude,0.0158450904846488,Synthetic linearized mode conversion
+sidebands,coordinate_3_winding_0_amplitude,0.21390872154275897,Synthetic linearized mode conversion
+sidebands,coordinate_3_winding_2_amplitude,0.14955851240472556,Synthetic linearized mode conversion
+sidebands,coordinate_3_winding_4_amplitude,0.03225771836180355,Synthetic linearized mode conversion
+sidebands,coordinate_3_winding_6_amplitude,0.007946089210355091,Synthetic linearized mode conversion
+sidebands,forbidden_parity_max_amplitude,3.5626157519672663e-17,"First plane odd, second plane even"
+sidebands,dense_crossplane_mode2_difference,9.2148511043888e-15,Independent 64-point dense versus 128-point iterative check

@@ -1,0 +1,38 @@
+test,result,residual,interpretation
+SO4 orthogonality,EXACT IDENTITY VERIFIED,0,Full relative frame preserves Euclidean lengths
+SO4 orientation,EXACT IDENTITY VERIFIED,0,Frame is an orientation-preserving four-dimensional rotation
+double-rotation worldline,EXACT IDENTITY VERIFIED,0,Explicit continuous controls generate both independent planar rotations
+scale is full four-dimensional norm,EXACT IDENTITY VERIFIED,0,Major and coil radii cannot each be called the full sphere radius
+angular velocity antisymmetric,EXACT IDENTITY VERIFIED,0,Six SO4 channels form a skew matrix
+velocity decomposition fixed radius,EXACT IDENTITY VERIFIED,0,Exact UI velocity identity
+fitted anisotropic oscillator equation,EXACT IDENTITY VERIFIED,0,Positive proof of principle for a correctly fitted external Lagrangian
+pulled-back kinetic-potential action,EXACT IDENTITY VERIFIED,0,Exact substitution retains scale-rotation coupling
+radial control Euler Lagrange,EXACT IDENTITY VERIFIED,0,Radial stationarity contains centripetal coupling
+angular control Euler Lagrange,EXACT IDENTITY VERIFIED,0,Angular momentum equation follows from the pulled-back action
+whole connector first attachment,EXACT IDENTITY VERIFIED,0,Exact attachment to the first frame-driven sphere mark
+whole connector second attachment,EXACT IDENTITY VERIFIED,0,Exact attachment to the second frame-driven sphere mark
+whole connector first clamped slope,EXACT IDENTITY VERIFIED,0,Frame/scale-controlled endpoint tangent retained
+whole connector second clamped slope,EXACT IDENTITY VERIFIED,0,Frame/scale-controlled endpoint tangent retained
+whole connector original action equation,EXACT IDENTITY VERIFIED,0,Exact fourth-order Euler-Lagrange equation for the declared bending fitting
+whole connector scale-rotation covariance,EXACT IDENTITY VERIFIED,0,The full solved connector transforms with all prescribed boundary data
+point stabilizer freedom,EXACT IDENTITY VERIFIED,0,Different frames can represent the same marked-point history
+invisible rotation has zero point velocity,EXACT IDENTITY VERIFIED,0,A full-frame rotation can leave the selected point stationary
+frame norm is not point speed squared [expression verification],EXACT IDENTITY VERIFIED,0,A full-frame penalty and point kinetic energy are different models
+frame norm is not point speed squared,NONZERO OBSTRUCTION VERIFIED,2*w**2,A full-frame penalty and point kinetic energy are different models
+overlapping rotation generators do not commute [expression verification],EXACT IDENTITY VERIFIED,0,"Six channels require an order/history, not six commuting scalar angles"
+overlapping rotation generators do not commute,NONZERO OBSTRUCTION VERIFIED,2,"Six channels require an order/history, not six commuting scalar angles"
+correct projected geodesic equation,EXACT IDENTITY VERIFIED,0,Fixed-radius sphere geodesic has a minus projection sign
+source plus-sign geodesic residual squared [expression verification],EXACT IDENTITY VERIFIED,0,The printed universal test rejects even a great circle
+source plus-sign geodesic residual squared,NONZERO OBSTRUCTION VERIFIED,4*a**2*w**4,The printed universal test rejects even a great circle
+finite penalty derivative,EXACT IDENTITY VERIFIED,0,"Quartic expression supplies a force, not exact radius enforcement"
+unforced on-sphere bending residual formula,EXACT IDENTITY VERIFIED,0,Prescribing an oscillatory curve does not make it solve the chosen bending action
+nonzero on-sphere bending residual squared [expression verification],EXACT IDENTITY VERIFIED,0,For positive coefficients the selected nonzero circle is not a solution with G=0
+nonzero on-sphere bending residual squared,NONZERO OBSTRUCTION VERIFIED,a**2*(k + kap*w**4)**2,For positive coefficients the selected nonzero circle is not a solution with G=0
+negative quartic unbounded-leading-term,EXACT IDENTITY VERIFIED,0,Negative penalty coefficient has leading term -lam*M⁴/2
+designed crossing point,EXACT IDENTITY VERIFIED,0,An exact self-crossing can be constructed without sampling
+crossing branches have independent tangents [expression verification],EXACT IDENTITY VERIFIED,0,"The two visits are distinct branches, not a stationary turn-around"
+crossing branches have independent tangents,NONZERO OBSTRUCTION VERIFIED,4,"The two visits are distinct branches, not a stationary turn-around"
+crossing-example positive norm,EXACT IDENTITY VERIFIED,0,Norm is at least one; exact radial UI representation has no origin singularity
+linear positive scale has increasing norm squared derivative [expression verification],EXACT IDENTITY VERIFIED,0,"For t>0, equal full 4D position at two distinct times is impossible"
+linear positive scale has increasing norm squared derivative,NONZERO OBSTRUCTION VERIFIED,2*c**2*t,"For t>0, equal full 4D position at two distinct times is impossible"
+full SU2 pure-gauge curvature,EXACT IDENTITY VERIFIED,0,No automatic nonzero Yang-Mills field from g inverse dg alone

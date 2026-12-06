@@ -1,0 +1,32 @@
+group,metric,value,interpretation
+unchanged application,default_endpoint_gap,0.5382610486876491,Uploaded unmodified one-lap trace
+readout comparison,changed_first_hit_samples,28.0,External exact-root readout versus uploaded readout
+readout comparison,corrected_endpoint_gap,0.5382610486876493,Correcting ray selection alone does not supply closure
+best real-input candidate,heldout_RMS_K32,0.07544763734280213,Independent midpoint evaluation; code geometric units
+best real-input candidate,heldout_max_K32,0.6319407651338838,Independent midpoint maximum error
+best real-input candidate,heldout_RMS_K128,0.02936033405078025,Independent midpoint evaluation; code geometric units
+best real-input candidate,heldout_max_K128,0.19097298170815385,Independent midpoint maximum error
+best real-input candidate,heldout_RMS_K512,0.025825376002044848,Independent midpoint evaluation; code geometric units
+best real-input candidate,heldout_max_K512,0.18573463715217056,Independent midpoint maximum error
+best real-input candidate,heldout_RMS_K1024,0.030391361041629716,Independent midpoint evaluation; code geometric units
+best real-input candidate,heldout_max_K1024,0.24132773078673406,Independent midpoint maximum error
+best real-input candidate,coarse_closure_gap,1.6264293659226785e-14,Explicitly closed 4097-point discrete model
+best real-input candidate,fine_same_settings_closure_gap,0.005375602395577643,Same settings at 8193 points; continuous closure not certified
+best real-input candidate,fine_max_step,0.37006738516646587,Large steps warn against interpreting a smooth Fourier fit as the true trace
+sweep,K128_RMS_best,0.028383962640930217,"Best sampled setting, not global optimum"
+sweep,K128_RMS_worst,0.1334288064827604,Settings measurably change reconstruction cost
+mechanical local sensitivity,jacobian_rank_relative_1e-7,8.0,"Eight input coefficients; fixed known settings, generic tested point"
+mechanical local sensitivity,jacobian_condition_number,32.73083881575891,"Local numerical conditioning, not a global inverse claim"
+mechanical local sensitivity,smallest_singular_value,1.5819215698158011,Nonzero means no detected first-order lost coefficient direction in this sample
+mechanical local sensitivity,Jacobian_halfstep_relative_change,4.569134988401521e-09,Finite-difference stability; large values warn about branch switches
+refined candidate,pen_rate,1.1365053777979723,16385-point discrete-frame closure setting
+refined candidate,fine_closure_gap,0.004608541545496074,Same recorded refined setting at 32769 points
+refined candidate,max_step_16385,0.22590189499834212,Step-size convergence diagnostic
+refined candidate,max_step_32769,0.12712933063146398,Large persistent step needs grazing/branch analysis
+refined candidate,shared_node_RMS_difference,0.0059493868182314644,Transport/discretization difference independent of Fourier fitting
+refined candidate,heldout_RMS_K128,0.028544019777530617,"Better-resolved equation reconstruction, independent midpoints"
+refined candidate,heldout_max_K128,0.24074852811481975,Better-resolved maximum reconstruction error
+refined candidate,heldout_RMS_K512,0.024830396961896373,"Better-resolved equation reconstruction, independent midpoints"
+refined candidate,heldout_max_K512,0.24339564163800423,Better-resolved maximum reconstruction error
+refined candidate,heldout_RMS_K1024,0.024792671224415787,"Better-resolved equation reconstruction, independent midpoints"
+refined candidate,heldout_max_K1024,0.24638553828067977,Better-resolved maximum reconstruction error

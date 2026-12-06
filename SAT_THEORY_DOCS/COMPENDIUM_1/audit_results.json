@@ -1,0 +1,483 @@
+{
+  "source": "Geometric Foundations of the Zero-Parameter Worldline Ensemble (2026), synced 18-page PDF",
+  "scope": "Selected key identities and proof obligations; not a complete audit of Eqs. 1\u201359. Numerical parameters below are dimensionless stress-test values, not physical estimates.",
+  "checks": [
+    {
+      "id": "EL",
+      "location": "Eqs. 9\u201311 \u00b7 pp. 6\u20137",
+      "title": "Fourth-order Euler\u2013Lagrange equation",
+      "status": "Verified",
+      "kind": "factor / sign",
+      "detail": "All four components follow by symmetry. Two integrations by parts require \u03b4H=\u03b4H\u2032=0 at endpoints. Fixed \u03ba, \u03bbs and k; prescribed G and R.",
+      "residual": "0",
+      "assumptions": "Clamped variations; coefficients independent of H"
+    },
+    {
+      "id": "KFUNC",
+      "location": "Eq. 24 vs Eq. 11 \u00b7 p. 12",
+      "title": "Functional coupling contributes extra variation",
+      "status": "Obligation",
+      "kind": "missing step",
+      "detail": "If k=K[H,G], variation adds (1/2)||H\u2212G||\u00b2 \u03b4K (with the corresponding nonlocal functional derivative). Eq. 11 is only the frozen-k equation.",
+      "residual": "extra functional-derivative term",
+      "assumptions": "Must specify regulated overlap kernel and its H-dependence"
+    },
+    {
+      "id": "MODE",
+      "location": "Eq. 12 \u00b7 p. 7",
+      "title": "Harmonic substitution has a positive fourth derivative",
+      "status": "Verified",
+      "kind": "sign",
+      "detail": "d\u2074 cos(\u03c9\u03bb)/d\u03bb\u2074 = +\u03c9\u2074 cos(\u03c9\u03bb), not \u2212\u03c9\u2074 cos(\u03c9\u03bb).",
+      "residual": "0",
+      "assumptions": ""
+    },
+    {
+      "id": "STAB",
+      "location": "Eqs. 3, 12 \u00b7 pp. 4, 7",
+      "title": "Claimed real periodic frequency",
+      "status": "Discrepancy",
+      "kind": "sign / stability",
+      "detail": "For \u03ba, \u03bbs, rh\u00b2 > 0 the printed \u03c9\u2074=\u22122\u03bbs rh\u00b2/\u03ba has no real nonzero \u03c9. For \u03bau\u207d\u2074\u207e+a u=0 with a>0, roots include positive real parts; not every solution is bounded. A sign flip alone does not make all fourth-order modes stable.",
+      "residual": "\u03c9\u2074 + 2\u03bbs rh\u00b2/\u03ba > 0",
+      "assumptions": "Positive stiffness and restoring coefficient; \u03bb is the path parameter, not automatically physical time"
+    },
+    {
+      "id": "HESS",
+      "location": "Eq. 9 \u00b7 nearby constant-radius case",
+      "title": "Radial and tangential linearization",
+      "status": "Verified",
+      "kind": "extension",
+      "detail": "Around H\u2080=G=R e\u2081: radial coefficient 4\u03bbsR\u00b2+k; three tangential coefficients k. Fixed G and k. This is a local test, not the full expanding-background dynamics.",
+      "residual": "Matrix([[4*R**2*ls + k, k, k, k]])",
+      "assumptions": ""
+    },
+    {
+      "id": "BC",
+      "location": "\u00a72.3 \u00b7 p. 7",
+      "title": "Boundary data do not guarantee closure or uniqueness",
+      "status": "Obligation",
+      "kind": "proof",
+      "detail": "A fourth-order vector equation needs four scalar conditions per component (16 in 4D). Clamped endpoint data alone do not prove nonlinear BVP existence, uniqueness, or holonomy closure.",
+      "residual": "Provide a boundary-value theorem and closure map",
+      "assumptions": ""
+    },
+    {
+      "id": "B",
+      "location": "Eq. 6 \u00b7 p. 5",
+      "title": "Projection constant arithmetic",
+      "status": "Verified",
+      "kind": "numeric",
+      "detail": "3/(4\u03c0) = 0.238732414638. Arithmetic only: the packing-to-projection argument remains a proof obligation.",
+      "residual": "0",
+      "assumptions": ""
+    },
+    {
+      "id": "MU",
+      "location": "Eq. 7 vs Eq. 41 \u00b7 pp. 5, 17",
+      "title": "Mass-ratio formulas disagree with printed recovery",
+      "status": "Discrepancy",
+      "kind": "factor / transcription",
+      "detail": "Body \u221a3/(2B\u2075) = 1116.795558799; appendix 3/(2B\u2075) = 1934.346649507; printed target 1836.152. Both were visually checked against the PDF. Relative body difference: -39.17739%.",
+      "residual": "Body numerator \u221a3; appendix numerator 3",
+      "assumptions": ""
+    },
+    {
+      "id": "HBAR",
+      "location": "Eq. 28 \u00b7 p. 14",
+      "title": "Planck-scale numerical substitution",
+      "status": "Discrepancy",
+      "kind": "numeric",
+      "detail": "m\u2080 c \u2113f B = 5.721992812e-35 J s, versus printed 1.054e\u221234 J s (ratio 0.542884). Uses the paper\u2019s rounded anchors, not fitted values.",
+      "residual": "ratio = 0.542883568",
+      "assumptions": ""
+    },
+    {
+      "id": "G",
+      "location": "\u00a76.4 \u00b7 p. 15",
+      "title": "Gravity formula and worked substitution disagree",
+      "status": "Discrepancy",
+      "kind": "units / inverse factor",
+      "detail": "Printed c\u00b2(m\u2080/\u2113f)\u03a9 gives 1.07218990e-34 with units kg m s\u207b\u00b2, not G. The worked 7.879e11 corresponds to \u2113f/m\u2080; that inverse gives 6.65681988e-11 m\u00b3 kg\u207b\u00b9 s\u207b\u00b2. Inversion is a candidate correction, not a derivation of \u03a9.",
+      "residual": "m\u2080/\u2113f versus \u2113f/m\u2080",
+      "assumptions": ""
+    },
+    {
+      "id": "UNITS",
+      "location": "\u00a72.2 and Eq. 24 \u00b7 pp. 7, 12",
+      "title": "Coupling dimensions are inconsistent",
+      "status": "Discrepancy",
+      "kind": "units",
+      "detail": "With H and \u03bb lengths, all three Lagrangian terms have units M L\u207b\u00b9 T\u207b\u00b2 using \u00a72.2 coefficients. But Eq. 24 gives [m\u2080c\u00b2/\u2113f\u00b2]=M T\u207b\u00b2, not the stated [k]=M L\u207b\u00b3 T\u207b\u00b2 for dimensionless \u03a9. Reconcile the parameter and action conventions.",
+      "residual": "Eq. 24 differs by L\u00b3",
+      "assumptions": ""
+    },
+    {
+      "id": "GEO",
+      "location": "Eq. 27 \u00b7 p. 14",
+      "title": "Fixed sphere geodesic; expanding-radius extension",
+      "status": "Verified",
+      "kind": "extension",
+      "detail": "For ||X||\u00b2=R(\u03bb)\u00b2 and X\u2033 parallel to X, X\u2033=[R\u2032\u00b2+RR\u2033\u2212||X\u2032||\u00b2]X/R\u00b2. Eq. 27 follows when R is constant. Expanding R requires the extra radial terms.",
+      "residual": "X\u00b7X\u2033 = R\u2032\u00b2+RR\u2033\u2212||X\u2032||\u00b2",
+      "assumptions": "R>0; constrained kinetic action; X\u2033 normal to sphere"
+    },
+    {
+      "id": "SPEED",
+      "location": "\u00a76.1 vs \u00a71.1 \u00b7 pp. 5, 14",
+      "title": "Arc length versus time parameter",
+      "status": "Obligation",
+      "kind": "units",
+      "detail": "For Euclidean arc length \u03bb, ||dX/d\u03bb||=1, not c. Substituting c requires a time parameter and consistent rescaling of coefficients.",
+      "residual": "Specify \u03bb and all derivative units",
+      "assumptions": ""
+    },
+    {
+      "id": "ISO",
+      "location": "Eqs. 29\u201332 \u00b7 p. 14",
+      "title": "Spectral scaling is not an isomorphism proof",
+      "status": "Obligation",
+      "kind": "proof / missing map",
+      "detail": "n=\u2113+1 gives \u2113(\u2113+2)=n**2 - 1, not 1/n\u00b2. A specified mode-to-frequency law, amplitude normalization, and invertible structure-preserving GR\u2194QM map are absent. Eq. 31 also drops k(H\u2212G) without stating k=0 or H=G.",
+      "residual": "Need explicit operators, domains, and intertwining map",
+      "assumptions": ""
+    },
+    {
+      "id": "UV",
+      "location": "Eqs. 13, 25 \u00b7 pp. 8, 12",
+      "title": "Finite regulator is not a UV convergence proof",
+      "status": "Obligation",
+      "kind": "limits",
+      "detail": "A bounded curvature and a fixed positive regulator do not prove finiteness of all observables or the \u03b5\u21920 limit. Supply the proximity kernel, measure, domain, and a dominating bound.",
+      "residual": "\u03b5>0 statement distinct from \u03b5\u21920 convergence",
+      "assumptions": ""
+    },
+    {
+      "id": "METRIC",
+      "location": "\u00a71.2 \u00b7 p. 5",
+      "title": "Lorentzian signature needs a defined projection",
+      "status": "Obligation",
+      "kind": "proof",
+      "detail": "For a real full-rank map J, a pullback J\u1d40 I J is positive definite, not Lorentzian. A different effective-metric construction must be explicit. Radial expansion alone is not the missing metric map.",
+      "residual": "Specify effective metric, clocks and causal structure",
+      "assumptions": ""
+    },
+    {
+      "id": "LIMIT",
+      "location": "Eq. 29 \u00b7 p. 14",
+      "title": "Hydrogen ladder conditional limit",
+      "status": "Verified",
+      "kind": "limit",
+      "detail": "For fixed positive prefactor C=\u210f\u03c9\u2113f\u00b2/(2R\u00b2), E\u2099=\u2212C/n\u00b2 tends to 0 from below; E\u2082/E\u2081=1/4. This verifies an imposed ladder, not the physical derivation.",
+      "residual": "0",
+      "assumptions": ""
+    },
+    {
+      "id": "TC",
+      "location": "Eqs. 17\u201318 \u00b7 p. 10",
+      "title": "Technetium worked arithmetic",
+      "status": "Verified",
+      "kind": "numeric",
+      "detail": "From the stated rounded inputs: mlinear=6.202471509e-25 kg; Meff=1.625667782e-25 kg. Checks substitution only; external evaluated-mass accuracy and the origin of S are not verified.",
+      "residual": "vs printed Meff: 0.004170%",
+      "assumptions": ""
+    },
+    {
+      "id": "FD",
+      "location": "Eq. 11 \u00b7 independent numerical test",
+      "title": "Clamped first variation versus finite difference",
+      "status": "Verified",
+      "kind": "numeric",
+      "detail": "8,193-point quadrature on [0,1]; h=R+0.1cos(2\u03c0\u03bb), G=R, \u03b4h=sin\u00b2(\u03c0\u03bb). Central energy difference at \u03b5=1e\u22125 versus \u222bEL \u03b4h: absolute residual 3.345e-11. This probes one smooth path, not all solutions.",
+      "residual": "3.344525e-11",
+      "assumptions": ""
+    }
+  ],
+  "custom": [
+    {
+      "label": "Fourth derivative of a harmonic mode",
+      "lhs": "diff(cos(w*t),t,4)",
+      "rhs": "w**4*cos(w*t)",
+      "residual": "0",
+      "status": "Verified",
+      "maxResidual": 0.0,
+      "trials": 12
+    },
+    {
+      "label": "S3 spectrum under n=l+1",
+      "lhs": "l*(l+2)",
+      "rhs": "(l+1)**2-1",
+      "residual": "0",
+      "status": "Verified",
+      "maxResidual": 0.0,
+      "trials": 12
+    },
+    {
+      "label": "Dropped coupling: Eq. 30 to 31",
+      "lhs": "k*(h-g)",
+      "rhs": "0",
+      "residual": "k*(-g + h)",
+      "status": "Discrepancy",
+      "maxResidual": 2.1238442923762206,
+      "trials": 12
+    }
+  ],
+  "parameters": {
+    "kap": 1.0,
+    "ls": 1.0,
+    "radius": 1.0,
+    "coupling": 0.25
+  },
+  "spectrum": {
+    "radial": [
+      {
+        "re": -1.0152715924344649,
+        "im": 1.015271592434466
+      },
+      {
+        "re": -1.0152715924344649,
+        "im": -1.015271592434466
+      },
+      {
+        "re": 1.0152715924344644,
+        "im": 1.015271592434465
+      },
+      {
+        "re": 1.0152715924344644,
+        "im": -1.015271592434465
+      }
+    ],
+    "tangential": [
+      {
+        "re": -0.5000000000000002,
+        "im": 0.5000000000000001
+      },
+      {
+        "re": -0.5000000000000002,
+        "im": -0.5000000000000001
+      },
+      {
+        "re": 0.5000000000000004,
+        "im": 0.5000000000000001
+      },
+      {
+        "re": 0.5000000000000004,
+        "im": -0.5000000000000001
+      }
+    ],
+    "radius": [
+      0.0,
+      0.125,
+      0.25,
+      0.375,
+      0.5,
+      0.625,
+      0.75,
+      0.875,
+      1.0,
+      1.125,
+      1.25,
+      1.375,
+      1.5,
+      1.625,
+      1.75,
+      1.875,
+      2.0,
+      2.125,
+      2.25,
+      2.375,
+      2.5,
+      2.625,
+      2.75,
+      2.875,
+      3.0,
+      3.125,
+      3.25,
+      3.375,
+      3.5,
+      3.625,
+      3.75,
+      3.875,
+      4.0,
+      4.125,
+      4.25,
+      4.375,
+      4.5,
+      4.625,
+      4.75,
+      4.875,
+      5.0,
+      5.125,
+      5.25,
+      5.375,
+      5.5,
+      5.625,
+      5.75,
+      5.875,
+      6.0,
+      6.125,
+      6.25,
+      6.375,
+      6.5,
+      6.625,
+      6.75,
+      6.875,
+      7.0,
+      7.125,
+      7.25,
+      7.375,
+      7.5,
+      7.625,
+      7.75,
+      7.875,
+      8.0,
+      8.125,
+      8.25,
+      8.375,
+      8.5,
+      8.625,
+      8.75,
+      8.875,
+      9.0,
+      9.125,
+      9.25,
+      9.375,
+      9.5,
+      9.625,
+      9.75,
+      9.875,
+      10.0
+    ],
+    "growth": [
+      0.5000000000000004,
+      0.5286856317202824,
+      0.5946035575013606,
+      0.6713374035706631,
+      0.7476743906106101,
+      0.8204545087278227,
+      0.8891397050194617,
+      0.953946401093932,
+      1.0152715924344644,
+      1.0735190064277447,
+      1.1290504321766126,
+      1.1821770112539698,
+      1.2331628572798303,
+      1.282231767172277,
+      1.3295739742362458,
+      1.3753520435883664,
+      1.419705757216839,
+      1.4627560788039693,
+      1.5046083492172813,
+      1.5453548611299126,
+      1.5850769398613505,
+      1.623846633372784,
+      1.661728092768734,
+      1.698778706940311,
+      1.7350500409780905,
+      1.7705886170977465,
+      1.8054365684236378,
+      1.8396321895069732,
+      1.8732104024653908,
+      1.906203153768547,
+      1.9386397536915498,
+      1.970547168111505,
+      2.0019502704788517,
+      2.0328720603383115,
+      2.063333853616909,
+      2.0933554489717032,
+      2.1229552737469493,
+      2.1521505124902927,
+      2.1809572204906056,
+      2.209390424402545,
+      2.2374642116970698,
+      2.2651918104088766,
+      2.292585660429542,
+      2.319657477410776,
+      2.34641831018817,
+      2.3728785925069182,
+      2.399048189722472,
+      2.4249364410576923,
+      2.450552197920331,
+      2.4759038587189965,
+      2.500999400559384,
+      2.525846408154586,
+      2.550452100242004,
+      2.5748233537639154,
+      2.59896672603809,
+      2.6228884751183186,
+      2.6465945785217935,
+      2.6700907504801386,
+      2.6933824578535916,
+      2.716474934832404,
+      2.7393731965363592,
+      2.7620820516113502,
+      2.784606113911875,
+      2.8069498133489517,
+      2.82911740597506,
+      2.85111298337063,
+      2.8729404813900334,
+      2.8946036883197777,
+      2.916106252496209,
+      2.937451689425913,
+      2.958643388447787,
+      2.9796846189722634,
+      3.0005785363300426,
+      3.0213281872596855,
+      3.041936515060902,
+      3.062406364438158,
+      3.0827404860568626,
+      3.102941540832801,
+      3.123012103973596,
+      3.142954668789413,
+      3.1627716502889154
+    ],
+    "maxGrowth": 1.0152715924344644
+  },
+  "variations": [
+    {
+      "epsilon": 0.1,
+      "finiteDifference": -39.04948016360097,
+      "integral": -39.05526141360097,
+      "absoluteResidual": 0.005781249999998295
+    },
+    {
+      "epsilon": 0.01,
+      "finiteDifference": -39.05520360110097,
+      "integral": -39.05526141360097,
+      "absoluteResidual": 5.7812499996146016e-05
+    },
+    {
+      "epsilon": 0.001,
+      "finiteDifference": -39.05526083547572,
+      "integral": -39.05526141360097,
+      "absoluteResidual": 5.781252454539754e-07
+    },
+    {
+      "epsilon": 0.0001,
+      "finiteDifference": -39.05526140782101,
+      "integral": -39.05526141360097,
+      "absoluteResidual": 5.779959622032038e-09
+    },
+    {
+      "epsilon": 1e-05,
+      "finiteDifference": -39.05526141356752,
+      "integral": -39.05526141360097,
+      "absoluteResidual": 3.3445246572227916e-11
+    }
+  ],
+  "values": {
+    "B": 0.238732414637843,
+    "mu": 1116.7955587988965,
+    "muAppendix": 1934.3466495069642,
+    "hbar": 5.721992811678646e-35,
+    "Gprinted": 1.0721899030478777e-34,
+    "Ginverted": 6.656819877311698e-11
+  },
+  "limits": [
+    "R\u21920 with k>0: s\u2074=\u2212k/\u03ba",
+    "k\u21920: tangential roots coalesce at 0 (polynomial solutions remain)",
+    "\u03ba\u21920 is singular: differential order drops",
+    "n\u2192\u221e at fixed prefactor: E\u2099\u21920\u207b"
+  ],
+  "error": null
+}

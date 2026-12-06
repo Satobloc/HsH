@@ -1,0 +1,17 @@
+[
+  {
+    "label": "Fourth derivative of a harmonic mode",
+    "lhs": "diff(cos(w*t),t,4)",
+    "rhs": "w**4*cos(w*t)"
+  },
+  {
+    "label": "S3 spectrum under n=l+1",
+    "lhs": "l*(l+2)",
+    "rhs": "(l+1)**2-1"
+  },
+  {
+    "label": "Dropped coupling: Eq. 30 to 31",
+    "lhs": "k*(h-g)",
+    "rhs": "0"
+  }
+]

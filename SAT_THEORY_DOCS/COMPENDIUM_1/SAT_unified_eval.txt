@@ -1,0 +1,18 @@
+I’ll treat the uploads as alternative formulations of one theory, rather than judge each as a finished paper. I’ll separate what can coexist, what needs a choice between incompatible premises, and what must remain a labeled placeholder—then assemble the strongest supported equation set with source references and specific repairs.
+
+The drafts support a coherent candidate framework, but they do not yet establish a complete unified theory. Some errors are repairable; others—especially Euclidean versus Lorentzian geometry and the different meanings of topological charge—require explicit choices rather than merging equations.
+
+The strongest throughline is filament geometry → covariant fields → a shared action → localized states and measurable responses. I assembled that picture across 32 sectors, distinguishing retained equations, corrections, new proposals and placeholders. Known-incorrect placeholders are explicitly blocked from downstream predictive use.
+
+SAT_unified_theory_blueprint.md — the proposed unified architecture, selected equations, source references and completion plan. Start here.
+SAT_equation_selection_ledger.csv — competing versions, selections, reasons and specific repairs for each sector.
+SAT_consistency_checks.ipynb — executed symbolic checks and counterexamples supporting the assessment.
+The largest remaining gap is the explicit mapping from filament configurations to the metric, gauge fields and quantum states. Selecting individually plausible equations cannot replace that mapping, but the synthesis identifies where each missing piece belongs.
+
+You can find these files any time in the files panel of this chat, or in your global workspace page.
+
+responded in 0s
+23m ago
+What can I do for you?
+
+
