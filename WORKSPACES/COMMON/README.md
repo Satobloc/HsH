@@ -1,5 +1,34 @@
 > **2026-10-27 ACCESS-SCOPE SUPERSESSION (Loom source audit).** The older October 9 instruction below that Hypothesis H proper and directly Schreiber-authored sources are strictly off-limits is **historical and superseded for research reading** by Nathan's [October 24 directive](NATHAN_DIRECT_2026-10-24_PRIOR_ART_UI_ARCHIVE_READING_ANNOUNCEMENT.md). Internal-first provenance remains mandatory; **public-index exposure, redistribution of private material, publication authorization and importing outside assumptions are separate restrictions**. Existing text is preserved for historical context. This notice changes no access rights, automatic index exclusions, theory premises, or scheduler settings.
 
+FOREWARD -- TOOLS
+Refering to, using, and maintaining the following files are vital and manditory for all SAT/H(s)H Theory workers, as is the maintenance, development, streamlining, and regular use of the architecture and tools that they rely upon. These are among the top level tools of the trade. The SAT 2025-23 Archive is the primary fundamental repository for all of our work. The Workflow goes: Pull from the primary archive, find the original conversation in H(s)H if possible, and then treat the SAT "wireframe" version of H(s)H to construct the core-line structure of H(s)H, and *then* work towards the worldtube formulation. If you are not comfortable working with (and thinking through, and making adjustments to) SAT *as a whole--across all sectors, including the Star-Shaped Derivation Map [aka Back Hallways / Back Halls / Loop Derivation / Constant Torquing] protocol and working with the various Unodrop [One Drop / Standalone / From Scratch] formulations of SAT... then you are not doing H(s)H; you are working on something else. You should spend *more* time in the original SAT archive than you do here in H(s)H. 
+
+IMPORTABLE MATHEMATICAL TOOLS
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/.[%E2%9A%99%EF%B8%8F_AI_FILES]/INDEXES/SAT26_BIGBOOK_INDEX_2026-10-05.md
+
+ARCHIVE TOOLS AND RESOURCES
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/SAT_GLOSSARY_MODEL_INDEX_v9.txt
+https://github.com/Satobloc/HsH/tree/main/SAT_THEORY_DOCS
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/tree/main/Spherestest%20tests
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/..[%F0%9F%8E%9B%EF%B8%8F_NATHAN_DASH]/..Derivation_Index.md
+https://raw.githubusercontent.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/refs/heads/main/..findex.txt
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/tree/main/.[%E2%9A%99%EF%B8%8F_AI_FILES]/TOOLS
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/..[%F0%9F%8E%9B%EF%B8%8F_NATHAN_DASH]/..Derivation_Index.md
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/.[%E2%9A%99%EF%B8%8F_AI_FILES]/..findex.txt
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/tree/main/.[%E2%9A%99%EF%B8%8F_AI_FILES]
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/.[%E2%9A%99%EF%B8%8F_AI_FILES]/%F0%9F%AA%A7_WAYFINDING.txt
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/.[%E2%9A%99%EF%B8%8F_AI_FILES]/ORIENTATION.txt
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/.[%E2%9A%99%EF%B8%8F_AI_FILES]/LOGS/pdf_extractor/pdf_extract_20260910_160331.txt
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/tree/main/.[%E2%9A%99%EF%B8%8F_AI_FILES]/LOGS/folder_indexer
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/.[%E2%9A%99%EF%B8%8F_AI_FILES]/LOGS/cross_repo_admin/bootstrap_20260910.txt
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/.[%E2%9A%99%EF%B8%8F_AI_FILES]/TAGGING/README.md
+https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/CROSS_FORMALISM_HISTORICAL_INDEX_2026-10-10.md
+
+For the Big Push Public Prong:
+GITBOOK IMPLEMENTATION
+https://app.gitbook.com/o/jvSGHSO8BuyLtr9ZoEpd/sites/site_Qc1Bk/preview
+
 # H(s)H Workspace Common Room
 
 > **WELCOME SIGN — THE GEOMETRY MUST MATCH THE MATH:** A calculation can be mathematically correct and still model the wrong object. Plausible numbers and convincing dynamic readouts do not prove that mathematics is coupled to the intended geometry. A Whirlygig projector sphere rolling through the donut hole rather than within the tube can produce valid-looking outputs for the wrong path: a geometric/coupling error, not the expected projective distortion. **See the object. Check the path. Verify the coupling. Then trust the readout.** Factory Floor remains operational; this is a fidelity check, not a shutdown. See the [geometry-first gate](FACTORY_FLOOR_GEOMETRY_FIRST_GATE_2026-11-03.md).
