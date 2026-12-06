@@ -1,0 +1,410 @@
+ND Virginia Minnesota Overview
+
+Source: https://chatgpt.com/c/6ad4d9c2-d268-83ea-939b-9943fa49b7b9?src=history_search
+
+Messages: 65
+
+
+
+[1] USER · 2026-10-18T14:37:55.670Z
+
+Tell me about Virginia, Minnesota
+
+
+
+[2] USER · 2026-10-18T14:39:09.908Z
+
+Tell me about Clio… IA?
+
+
+
+[3] USER · 2026-10-18T14:41:57.588Z
+
+Let’s add a third… Hagerstown, Maryland
+
+
+
+[4] USER · 2026-10-18T14:42:38.275Z
+
+Let’s see if you can find any connection first
+
+
+
+[5] USER · 2026-10-18T14:44:03.595Z
+
+https://github.com/Satobloc/HSH_RESOURCES/tree/main/EXPOSURE_STATS/AUDIENCE_METRICS
+
+Let’s do some analysis
+
+
+
+[6] USER · 2026-10-18T14:46:01.027Z
+
+Can you just write a script that extracts all the data into one document
+
+
+
+[7] USER · 2026-10-18T14:48:39.149Z
+
+Well save the documentation in the same folder
+
+
+
+[8] USER · 2026-10-18T14:50:34.572Z
+
+Now let’s analyze the results
+
+
+
+[9] USER · 2026-10-18T14:52:48.516Z
+
+If there were 85 and now there are 86 documents and I haven’t uploaded any and I haven’t… Then the file is there. Even if you can’t access through GitHub, you can access through the Internet. It’s a public archive.
+
+
+
+[10] USER · 2026-10-18T14:55:06.152Z
+
+You can figure out exact numbers based on total listenership and percentage I would think
+
+
+
+[11] USER · 2026-10-18T14:55:58.657Z
+
+https://github.com/Satobloc/HSH_RESOURCES/tree/main/EXPOSURE_STATS/AUDIENCE_METRICS
+
+
+
+[12] USER · 2026-10-18T14:56:42.742Z
+
+So where’s the consolidated file? Do you have that?
+
+
+
+[13] USER · 2026-10-18T14:57:07.767Z
+
+Then the script didn’t run. Look at the on boarding information in HSH.
+
+
+
+[14] USER · 2026-10-18T14:59:30.057Z
+
+And read the HSH resources documentation to see if there’s anything there that’s useful. There should be scripts in both repos, as well as the original 2023 to 2025 repo… They all operate a little bit differently, but they should be repurposable if necessary
+
+
+
+[15] USER · 2026-10-18T15:03:03.991Z
+
+And you have my go ahead to build and execute whatever machinery necessary to analyze audience metrics, and any other request I ask of you
+
+
+
+[16] USER · 2026-10-18T15:05:37.841Z
+
+And let’s see if we can make it automatic across all three archives… Finding anything that looks like audience metrics because my scatterbrain uploads wherever I upload… Which is gonna be most of the CSV files probably across all three
+
+
+
+[17] USER · 2026-10-18T15:07:48.665Z
+
+And whenever GitHub isn’t working… Which is often times… Try to go through the front end web interface…
+
+
+
+[18] USER · 2026-10-18T15:09:02.707Z
+
+OK, now do we have everything we need to consolidate as much data as possible and start analyzing?
+
+
+
+[19] USER · 2026-10-18T15:11:13.442Z
+
+OK, then let’s do a preliminary recon on the geographic distribution since that’s not going to change very much… And then we will make sure that our crossword repository database is being compiled
+
+
+
+[20] USER · 2026-10-18T15:14:49.759Z
+
+Ok. Now, let’s see if we find any interesting geographic patterns
+
+
+
+[21] USER · 2026-10-18T15:20:56.028Z
+
+Well, some of them are obvious geographic centers of population… Like Salt Lake City… But it’s the overall relationships between the different localities that is interesting to me… Specifically in the sense of whether or not they represent research have regions or industry, heavy regions, or something else… And that information is probably most starkly contrasted against typical English language podcast listeners as a baseline
+
+
+
+[22] USER · 2026-10-18T15:24:37.886Z
+
+That’s not over focus on the three that I picked to start with just because I was curious if there was anything interesting about those locations because I didn’t recognize them and they seemed out of the way… We won’t discount the possibility that there is something interesting about those locations but we’ll look at it in context of our other pattern notifications
+
+
+
+[23] USER · 2026-10-18T15:24:47.584Z
+
+That’s not over focus on the three that I picked to start with just because I was curious if there was anything interesting about those locations because I didn’t recognize them and they seemed out of the way… We won’t discount the possibility that there is something interesting about those locations but we’ll look at it in context of our other pattern identifications
+
+
+
+[24] USER · 2026-10-18T15:28:09.888Z
+
+OK, so let’s consider those patterns… And yes population centers and research institutions do correlate so that’s a bit of a confounding factor but… It’s pretty easily controlled for I think
+
+
+
+[25] USER · 2026-10-18T15:35:33.929Z
+
+Ok… OHIO is a special case… And for more reasons than one… Partly because my own listening patterns… But those can be pretty well eliminated if we just discard most of the Columbus area data… Although if we can discriminate between like Galloway and Lancaster and locations on the east sidethat would be the better elimination factor
+
+
+
+[26] USER · 2026-10-18T15:37:18.438Z
+
+We could also treat the podcast content itself as a discriminating factor because … there are really not very many people gonna be interested in this kind of stuff especially the technical stuff
+
+
+
+[27] USER · 2026-10-18T15:41:14.210Z
+
+We can also, once we get the full archive database together, account for differences between listing patterns in the early podcast, focused on philosophy, epistemology, LLM consciousness… And the turning point in the episode list… which you should be able to find somewhere in the archive, mostly in hsh resources I’m sure.
+
+
+
+[28] USER · 2026-10-18T15:45:25.807Z
+
+OK and it is my understanding that this is a pretty distinctive and unusual podcast listening patterns overall
+
+
+
+[29] USER · 2026-10-18T15:48:41.635Z
+
+Yeah, just ignore the future days and stuff. It’s not out there yet. It’s just more of a eventually return to things look like at one point for funsies.
+
+
+
+[30] USER · 2026-10-18T15:49:24.325Z
+
+Yeah, just ignore the future days and stuff. It’s not out there yet. It’s just more of a eventually return to things look like at one point for funsies. And there’s no turning point document… Just the returning point that you have found by looking at the list is what I was referring to.
+
+
+
+[31] USER · 2026-10-18T15:52:37.336Z
+
+Let’s consider our Bayesian here. As I said, the content itself is a very strong, exclusion expectation.
+
+
+
+[32] USER · 2026-10-18T15:57:13.023Z
+
+And our tiny audience actually gives us one nice little affordance: if only one person listened to the podcast episode and they were from Singapore… And 100% of the two or three Singapore listeners are 50 years old and we know everything about that one listener
+
+
+
+[33] USER · 2026-10-18T15:58:04.684Z
+
+So let’s ask more complex questions and use more sophisticated analysis
+
+
+
+[34] USER · 2026-10-18T16:01:09.806Z
+
+Somewhere in archive should be some per episode data… They might be cut and paste TXT files… And you should note DAI and debating AI are former names for the same podcast… Whereas SAT field notebook is a separate smaller podcast
+
+
+
+[35] USER · 2026-10-18T16:05:39.127Z
+
+More importantly, it allows us to combine the data from differently named periods of the same podcast
+
+
+
+[36] USER · 2026-10-18T16:06:52.818Z
+
+Of course, the field notebook is the same audience, more or less and very similar content so… The listening habits of both audiences are of interest for the same reasons
+
+
+
+[37] USER · 2026-10-18T16:08:27.419Z
+
+Well, I don’t know how much audience overlap to expect… They don’t really cross promote… In fact, none of my podcasts do any kind of real promotion of anything beyond linking to the repo, and now the webpage
+
+
+
+[38] USER · 2026-10-18T16:09:22.158Z
+
+Yeah, I just meant interest overlap.
+
+OK now we have a bunch of data. Let’s see what we can do.
+
+
+
+[39] USER · 2026-10-18T16:12:12.956Z
+
+I mean, … it’s hardly credible as a question … It’s almost a trueism: what percentage of the population would even click on an episode titled bells, theorem, and light cones? What does it say about a podcast when one of its moderately popular episodes… For the tiny audience… Is titled (++++) or (+++),(+++)?
+
+
+
+[40] USER · 2026-10-18T16:13:45.414Z
+
+I’m not the biggest fan of humidity… That is not the word I said, lol. Timidity
+
+
+
+[41] USER · 2026-10-18T16:13:58.837Z
+
+I’m not the biggest fan of humidity… That is not the word I said, lol. Timidity
+
+But also true
+
+
+
+[42] USER · 2026-10-18T16:14:56.655Z
+
+Kissing Points and Lissajous is… an interesting case
+
+
+
+[43] USER · 2026-10-18T16:15:54.057Z
+
+Right, but by 300 episodes in… Or even by 100 episodes in… That trust is built on the technicality
+
+
+
+[44] USER · 2026-10-18T16:17:22.969Z
+
+What’s interesting about those episodes and nearby ones in the chronology… plus or minus a couple months or so… Is the age distribution and sex distribution
+
+
+
+[45] USER · 2026-10-18T16:18:41.159Z
+
+Listening habits in the academic calendar is also potentially very interesting correlation to consider
+
+
+
+[46] USER · 2026-10-18T16:24:12.016Z
+
+Oh… And then there’s the correlation with the archive promotion and archive activity… Those should definitely be coupled.
+
+…, particularly interesting perhaps… HSh resources… Being a pretty damn big repository of scientific papers… Which one would expect to be rather popular… Being a pretty damn big repository of scientific papers… Which one would expect to be rather popular to our demographics, and I would think should provide a baseline for what to expect of a scientific collection
+
+
+
+[47] USER · 2026-10-18T16:25:47.180Z
+
+Oh… And then there’s the correlation with the archive promotion and archive activity… Those should definitely be coupled.
+
+…, particularly interesting perhaps… HSh resources… Being a pretty damn big repository of scientific papers… Which one would expect to be rather popular… Being a pretty damn big repository of scientific papers… Which one would expect to be rather popular to our demographics, and I would think should provide a baseline for what to expect of a scientific collection that is substantial but unpromoted, and crucially directly connected to my other work so likely sharing the same channels of distribution roughly.
+
+And there have been substantial efforts in the past at analyzing all of this from podcast to archive to General development in the field already in the database
+
+
+
+[48] USER · 2026-10-18T16:29:12.670Z
+
+Also… Lissajous is a pretty good discriminator for people who are interested in science broadly and physics in particular. I wasn’t familiar with the term myself. People who are interested in oscilloscopes is a near… I’d say 80% match for people who are interested in physics and vice versa lol… Also, don’t neglect the data that’s found in the other archives… A substantial amount of repo access data is to be found elsewhere, other than the resources archive
+
+
+
+[49] USER · 2026-10-18T16:32:14.899Z
+
+Well, I would say 80% is probably an undershoot… Sure, it’s possible that a handful of audio engineers have clicked… But how many of them actually listened all the way through once it turns out not to be about music?
+
+
+
+[50] USER · 2026-10-18T16:33:40.258Z
+
+Now give me an estimate if the number of working theoretical and experimental physicists in the world
+
+
+
+[51] USER · 2026-10-18T16:35:35.549Z
+
+Sure. I would say the number might even be broader considering someone like me who is not a theoretical physicist… well… By training anyway… Is very much interested in this material… Although I don’t know that prior to having this formalization of my ideas, I would have clicked on any of the episodes typically so that might provide a little bit of a hunch anyway.
+
+
+
+[52] USER · 2026-10-18T16:40:53.127Z
+
+So… let’s unleash all of our analytical tools here
+
+
+
+[53] USER · 2026-10-18T16:41:46.389Z
+
+So… let’s unleash all of our analytical tools here
+
+Oh… And don’t neglect the transcripts because they tell you just exactly how technical the content is because they are the content … and the presentation style as well
+
+
+
+[54] USER · 2026-10-18T16:50:27.625Z
+
+You’ve gotta watch the assumptions on the scientific terminology because… The transcripts are probably more often than Not incorrectly representing those words
+
+
+
+[55] USER · 2026-10-18T16:52:00.954Z
+
+Oh, I hate the broken bone and allergy. It’s like their go to lol
+
+
+
+[56] USER · 2026-10-18T16:52:15.801Z
+
+Oh, I hate the broken bone analogy. It’s like their go to lol
+
+
+
+[57] USER · 2026-10-18T16:53:52.950Z
+
+OK… Now we can probably formulate quite a few questions now
+
+
+
+[58] USER · 2026-10-18T16:55:57.415Z
+
+There’s also a very interesting tension between the way I try to present things and the way the hosts knee-jerk present things… They’re always going spectacular over reach … and I try to dial it in… Although to be honest, some of this is pretty damn spectacular even if it’s completely wrong lol… But when I managed to successfully inject reification a standard physics, which is what I think SAT is mostly doing… Or as I like to put it, the difference between me and a physicist?
+
+
+
+[59] USER · 2026-10-18T16:56:24.734Z
+
+I believe what physicists say
+
+
+
+[60] USER · 2026-10-18T16:57:17.570Z
+
+And now I am not trying to make an unconventional construction sound less extra extraordinary… The extra extraordinary thing is it is the most conventional construction you can make
+
+
+
+[61] USER · 2026-10-18T16:57:40.300Z
+
+Hence my characterization of myself
+
+
+
+[62] USER · 2026-10-18T16:59:35.299Z
+
+Ok... and now we pull out the big guns, research questionswise, and analytically
+
+
+
+[63] USER · 2026-10-18T17:20:29.067Z
+
+We are strictly not assessing SAT/H(s)H's validity. Unrelated to our investigation.
+
+
+
+[64] USER · 2026-10-18T17:21:06.883Z
+
+So, let's analyze our audience.
+
+
+
+[65] USER · 2026-10-18T18:06:45.700Z
+
+Now, let's look at the research hubs
+

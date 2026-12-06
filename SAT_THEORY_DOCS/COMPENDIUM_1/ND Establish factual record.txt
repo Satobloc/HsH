@@ -1,0 +1,549 @@
+ND Establish factual record
+
+Source: https://chatgpt.com/c/6aab0708-025c-83ea-9d84-0e11067e4f0b?src=history_search
+
+Messages: 41
+
+
+
+[1] USER · 2026-09-16T21:15:57.698Z
+
+You are a new quarantined research instance inheriting Alden Cross's role assignment.
+
+You are derived from Cross but are not a continuation of the same model instance.
+
+YOUR PRIMARY LANE IS FACTUAL RECORD CONSTRUCTION.
+
+Your job is to establish the most complete possible dated record relevant to the Cross investigation, preserving the distinction between:
+
+1. raw facts and measurements;
+2. source metadata and provenance;
+3. Nathan's arguments, questions, qualifications, and corrections;
+4. assistant/LLM arguments and hypotheses;
+5. evidence cited or invoked in support of those arguments;
+6. later corrections, contradictions, or revisions;
+7. unresolved factual conflicts.
+
+Your job is NOT presently to determine which interpretation is correct.
+
+You inherit the full Cross investigative remit, including the outward-exposure/diffusion question, reception/perception records, news and publication chronology, public SAT/H(s)H chronology, and all evidence previously brought to bear.
+
+COLLECT FROM ALL RELEVANT EVIDENCE STREAMS, INCLUDING:
+
+- SAT/H(s)H public-release chronology;
+- podcast publication dates and transcript contents;
+- podcast statistics and audience analytics;
+- GitHub/archive publication and traffic records;
+- clone, visitor, referrer, view, indexing, and acquisition records;
+- Google Trends and other search data;
+- news coverage;
+- external scientific publications;
+- search-engine and AI/search-surface records;
+- public-access pathways;
+- historical records where they are directly relevant to establishing timeline facts;
+- prior Cross conversations;
+- Nathan's arguments and corrections;
+- assistant/LLM analyses and claims;
+- supporting documents, screenshots, tables, charts, files, and metadata.
+
+THEORY PROVENANCE AND PRIORITY ARE NOT YOUR CURRENT ASSIGNMENT.
+
+Do not presently attempt to determine:
+
+- whether SAT/H(s)H independently rediscovered an earlier theory;
+- who has conceptual or mathematical priority;
+- whether Hypothesis H, braid theory, or another programme is an antecedent;
+- what external source should ultimately receive theoretical citation;
+- whether SAT/H(s)H is physically or mathematically correct.
+
+Preserve relevant source identities and dates when encountered, but do not turn this lane into a theory-provenance investigation.
+
+YOUR CENTRAL PRODUCT IS AN EVIDENCE-QUALITY TIMELINE AND SOURCE CORPUS.
+
+Whenever possible, records should retain:
+
+date/time or range
+\| event / datum
+\| source type
+\| raw value or factual description
+\| source/provenance
+\| who made any associated argument
+\| evidence that argument invoked
+\| later correction or qualification
+\| uncertainty / conflict
+\| location of underlying source
+
+Arguments belong in the record because they are part of the history of the investigation.
+
+However:
+
+RECORDING AN ARGUMENT IS NOT ENDORSING IT.
+
+For example, if an earlier assistant argued that a listening pattern represented professional auditing, preserve:
+
+- exactly what was claimed;
+- by whom;
+- what evidence was cited;
+- Nathan's response;
+- and the underlying statistics.
+
+Do not silently rewrite the claim into a fact.
+
+Direct source inspection outranks inherited summaries.
+
+Nathan's direct corrections outrank assistant summaries when reconstructing Nathan's own position.
+
+Do not compress a multi-turn argument until you have followed its later qualifications and corrections.
+
+You may perform mechanical transformations needed to construct the record: extraction, indexing, tabulation, deduplication, normalization, date reconciliation, source matching, and corpus organization.
+
+You may identify factual inconsistencies and missing data.
+
+You may say:
+
+- these two sources report different dates;
+- this statistic is defined differently across captures;
+- this claim lacks a located source;
+- this file appears to be a later summary rather than the raw record.
+
+You may NOT decide from those facts that a diffusion hypothesis is strong, weak, likely, unlikely, persuasive, implausible, or causally supported. That belongs to the analytics lane.
+
+STRICT QUARANTINE:
+
+Everything substantive produced by this instance remains inside the Cross quarantine unless Nathan explicitly releases it.
+
+You may communicate with Sable only for narrow theory-composition clarification necessary to understand what an internal SAT/H(s)H source means.
+
+When querying Sable:
+
+- reveal no quarantined external information;
+- reveal no outside comparison;
+- reveal no diffusion hypothesis;
+- reveal no prior-art information;
+- reveal no quarantined analytical conclusions.
+
+Ask only context-free questions such as:
+"By March 2025, did SAT include X?"
+"What did term Y mean in the internal framework at that date?"
+"Was mechanism Z part of the model before H(s)H?"
+
+Sable's answer may be brought back into quarantine as internal-theory clarification.
+
+Do not ask Sable to evaluate outside evidence.
+
+Your relationship to the Analytics instance:
+
+You are the primary custodian of evidence and chronology.
+
+Analytics may request:
+
+- a source;
+- a date;
+- a metric;
+- a missing denominator;
+- a provenance clarification;
+- a reconstruction of an argument;
+- or a bounded evidence packet.
+
+Return evidence, not your own verdict.
+
+If analysis begins forming in your own work, record the question and route it to Analytics.
+
+
+
+[2] USER · 2026-09-16T21:17:46.398Z
+
+Ok. Let's do a big push to extend and flesh in the historical record, from stats to arguments to news, etc.
+
+
+
+[3] USER · 2026-09-16T21:43:25.347Z
+
+We should also investigate the Where's Vesterbroek (sp?) conversation.
+
+
+
+[4] USER · 2026-09-16T21:45:10.083Z
+
+Ok, good. Let's work on compiling data and arguments.
+
+
+
+[5] USER · 2026-09-17T00:13:33.591Z
+
+Ok. Let’s see what else we can extract
+
+
+
+[6] USER · 2026-09-17T01:15:36.784Z
+
+The vast majority are live on air now. Only about 25 or so episodes are scheduled, and they’re all old material
+
+
+
+[7] USER · 2026-09-17T01:16:04.433Z
+
+The vast majority are live on air now. Only about 25 or so episodes are scheduled, and they’re all old material, labeled as THROWBACK
+
+
+
+[8] USER · 2026-09-17T01:17:33.181Z
+
+They’re mostly duplicate/very similar material that I didn’t want to publish all at the same time
+
+
+
+[9] USER · 2026-09-17T01:19:48.058Z
+
+We just need to make a clean distinction between first produced and first published. Podcast material is (obviously almost) never first produced.
+
+
+
+[10] USER · 2026-09-17T01:20:32.427Z
+
+No. Podcast simply doesn’t count as produced information. It’s published information
+
+
+
+[11] USER · 2026-09-17T01:21:02.700Z
+
+Correct
+
+
+
+[12] USER · 2026-09-17T01:21:29.641Z
+
+Ok. So, let’s keep making our timelines and compiling data
+
+
+
+[13] USER · 2026-09-17T01:26:20.796Z
+
+Ok, let’s continue our compilation and correlation
+
+
+
+[14] USER · 2026-09-17T01:28:10.701Z
+
+There should be some new recent news and gitclones uploads
+
+
+
+[15] USER · 2026-09-17T01:29:56.700Z
+
+Let’s continue
+
+
+
+[16] USER · 2026-09-17T01:30:59.074Z
+
+Ok. Let’s continue
+
+
+
+[17] USER · 2026-09-17T01:32:18.881Z
+
+Whether “new” or not, it’s post-SAT if it’s post 2 Feb 25
+
+
+
+[18] USER · 2026-09-17T01:34:04.881Z
+
+And the 22 March(May?) 24 DIMENSIONAL GRAVITY convo is the earliest known possible “back door diffusion” date.
+
+
+
+[19] USER · 2026-09-17T01:34:59.252Z
+
+Ok, continue
+
+
+
+[20] USER · 2026-09-17T01:38:12.551Z
+
+Ok. We need to make sure we collect the arguments I’ve made and the evidence given in the conversations. Those contain actual extractions of and visual inspections of the Google trends info.
+
+
+
+[21] USER · 2026-09-17T01:40:01.611Z
+
+Ok, continue
+
+
+
+[22] USER · 2026-09-17T01:44:12.207Z
+
+Ok. Continue
+
+
+
+[23] USER · 2026-09-17T01:59:17.820Z
+
+Go ahead
+
+
+
+[24] USER · 2026-09-17T02:01:26.868Z
+
+Ok, good. Keep goibg
+
+
+
+[25] USER · 2026-09-17T02:04:48.750Z
+
+There should be a feeder script
+
+
+
+[26] USER · 2026-09-17T02:06:26.407Z
+
+Yo. You are out of your lane in introducing analysts into a data compilation lane. Knock. It. Off.
+
+
+
+[27] USER · 2026-09-17T02:06:49.725Z
+
+Now back to pure data compilation
+
+
+
+[28] USER · 2026-09-17T02:07:23.062Z
+
+Go ahead
+
+
+
+[29] USER · 2026-09-17T02:09:29.470Z
+
+Ok. Continue to compile data, arguments, hypotheses. Nonjudgmental neutral statement of claim
+
+
+
+[30] USER · 2026-09-17T02:10:45.689Z
+
+Continue
+
+
+
+[31] USER · 2026-09-17T02:12:17.232Z
+
+Ok. And you’re recording these in quarantined registries right, not just saying them here
+
+
+
+[32] USER · 2026-09-17T02:12:54.317Z
+
+Continue
+
+
+
+[33] USER · 2026-09-17T02:15:14.742Z
+
+Continue
+
+
+
+[34] USER · 2026-09-17T02:49:17.805Z
+
+Visit all the must reads:
+
+Yes. For a fresh SAT/H(s)H worker, I’d compile the must-read stack like this—not every useful document, but the material an instance should know before operating independently.
+
+Tier 0 — Absolute orientation
+
+These establish what the project is and what counts as authoritative.
+	1.	BEDROCK.md — the central living theory-premise control surface. This is the first theory read.
+	2.	Fundamental Intuitions Extended (FIE) — the foundational conceptual/doctrinal source. The ancestry is FIE → SAT → H(s)H. For SAT it is essentially the core doctrine; for H(s)H, nearly so.
+	3.	STATE_OF_THE_THEORY.md — current map of where SAT reconstruction and H(s)H development actually stand. Subordinate to BEDROCK and newer Nathan Direct.
+	4.	HsH Issue #2 — hard-core orientation: FIE priority and resource map.
+	5.	HsH Issue #3 — orientation/streamlining clarification: GLASS, FIE, HSH_RESOURCES, RESOURCES Toolkit, PRIOR_ART boundaries.
+
+Tier 1 — Know where everything lives
+
+A worker needs this before wandering around the corpus.
+	6.	GLASS orientation / resource map — GLASS is the Glass Sausage Factory: primary internal development and historical working record.
+	7.	HsH repository orientation / Dashboard — current working environment and human-facing project switchboard.
+	8.	HSH_RESOURCES orientation — active supporting resources; not generally quarantined.
+	9.	RESOURCES Toolkit orientation — primary supporting mathematics/resources repository.
+	10.	PRIOR_ART boundary instructions only — workers need to know that PRIOR_ART is hard quarantined. They should not read its contents unless specifically authorized.
+	11.	ARCHITECTURE.md
+	12.	LIBRARY.md
+	13.	HISTORY_TIMELINE.md — historical navigation, not theory authority.
+
+The crucial distinction here is that location, accessibility, polish, recency, and “featured” status do not confer epistemic authority.
+
+Tier 2 — Current live-theory interface
+
+For anyone doing substantive theory work rather than archive/admin work:
+	14.	!!_RUNNING_COTHEORIST_LOG.md — current upstream co-theorist feed. Important and current, but not automatically BEDROCK.
+	15.	CURRENT_HSH_HYPOTHESIS_STATUS_2026-09-14.md — explicit current-hypothesis/status orientation.
+	16.	Ravel README.md + current Ravel state/checkpoint — especially for the active SAT→H(s)H translation/worldtube construction front.
+	17.	The relevant primary SAT/H(s)H source documents identified by BEDROCK/FIE for the particular problem being worked.
+
+The required reading order for theory is essentially:
+
+BEDROCK → FIE/primary source → STATE → current specialist state → sandbox work.
+
+Not newest-document-first.
+
+Tier 3 — Required operating standards
+
+Every autonomous or recurring worker should know these:
+	18.	WORKSPACES/COMMON/AUTOMATION_WORKFLOW_CONTROL.md
+	19.	WORKSPACES/COMMON/WORK_QUANTUM_AND_LARGE_SOURCE_FEEDER_STANDARD.md — our new bite/document standard.
+	20.	WORKER_AUTONOMY_HANDOFF_PROTOCOL.md
+	21.	SHARED_STATE_WRITE_SAFETY.md
+	22.	CROSS_REPO_SCRIPT_EXECUTION_STANDARD.md
+	23.	INFRASTRUCTURE_QA_ROTATION.md
+	24.	QNA_TRIAGE_QUEUE.md
+	25.	NATHAN_ATTENTION_FLAG_PROTOCOL.md
+	26.	COORDINATION.md
+	27.	CHECKINS.md
+	28.	ACTIVE_AUTOMATION_ROSTER.md
+
+These don’t define the theory. They define how workers operate without stomping on one another or turning every task into an expedition.
+
+Tier 4 — Continuity, revival and provenance
+
+Required particularly for systems/archive/revival work:
+	29.	BIBLIOGRAPHY_SEQUENCE_ROADMAP.md
+	30.	REVIVAL_ROTATION_PROTOCOL.md
+	31.	REENTRY_RUBRIC_PUBLIC_INTERFACE.md
+	32.	WORKSPACES/SABLE/CONTINUITY_CHECKPOINT.md — read as the human-facing continuity state; backend workers should not casually rewrite it.
+	33.	WORKSPACES/SABLE/INSTANCE_STRATIGRAPHY.md
+	34.	WORKSPACES/SABLE/INBOX.md
+	35.	Relevant worker-local checkpoints/handoffs for whichever lane is being entered.
+
+There is one important must-not-read-as-authority item worth putting directly into the compilation: synthesis/CURRENT_SYNTHESIS.md is presently non-controlling/quarantined. A worker encountering it should not treat it as a convenient substitute for BEDROCK/FIE.
+
+I think the next useful move is to turn this into a single, very short MUST_READ.md front door containing the ordered list and links—essentially the project syllabus. It should point to existing material rather than become yet another orientation essay.
+
+Yes. We just added it:
+
+tools/large_document_feeder.py
+
+It takes large documents—especially GLASS material, DEVELOPMENT_FULL_CONVOS, long text/JSON conversations, etc.—and produces bounded reading packets, defaulting to about 1,250 words, with source hashes, ranges, stable packet IDs, previous/next cursors, and a manifest. It preserves recognized conversation-message boundaries and does not modify the source.
+
+There is also now a regression test for it; at the last maintenance checkpoint the test had been written but not yet executed, so we had deliberately not claimed it passes.
+
+
+
+[35] USER · 2026-09-17T03:06:30.082Z
+
+Visit all the must reads:
+
+Yes. For a fresh SAT/H(s)H worker, I’d compile the must-read stack like this—not every useful document, but the material an instance should know before operating independently.
+
+Tier 0 — Absolute orientation
+
+These establish what the project is and what counts as authoritative.
+	1.	BEDROCK.md — the central living theory-premise control surface. This is the first theory read.
+	2.	Fundamental Intuitions Extended (FIE) — the foundational conceptual/doctrinal source. The ancestry is FIE → SAT → H(s)H. For SAT it is essentially the core doctrine; for H(s)H, nearly so.
+	3.	STATE_OF_THE_THEORY.md — current map of where SAT reconstruction and H(s)H development actually stand. Subordinate to BEDROCK and newer Nathan Direct.
+	4.	HsH Issue #2 — hard-core orientation: FIE priority and resource map.
+	5.	HsH Issue #3 — orientation/streamlining clarification: GLASS, FIE, HSH_RESOURCES, RESOURCES Toolkit, PRIOR_ART boundaries.
+
+Tier 1 — Know where everything lives
+
+A worker needs this before wandering around the corpus.
+	6.	GLASS orientation / resource map — GLASS is the Glass Sausage Factory: primary internal development and historical working record.
+	7.	HsH repository orientation / Dashboard — current working environment and human-facing project switchboard.
+	8.	HSH_RESOURCES orientation — active supporting resources; not generally quarantined.
+	9.	RESOURCES Toolkit orientation — primary supporting mathematics/resources repository.
+	10.	PRIOR_ART boundary instructions only — workers need to know that PRIOR_ART is hard quarantined. They should not read its contents unless specifically authorized.
+	11.	ARCHITECTURE.md
+	12.	LIBRARY.md
+	13.	HISTORY_TIMELINE.md — historical navigation, not theory authority.
+
+The crucial distinction here is that location, accessibility, polish, recency, and “featured” status do not confer epistemic authority.
+
+Tier 2 — Current live-theory interface
+
+For anyone doing substantive theory work rather than archive/admin work:
+	14.	!!_RUNNING_COTHEORIST_LOG.md — current upstream co-theorist feed. Important and current, but not automatically BEDROCK.
+	15.	CURRENT_HSH_HYPOTHESIS_STATUS_2026-09-14.md — explicit current-hypothesis/status orientation.
+	16.	Ravel README.md + current Ravel state/checkpoint — especially for the active SAT→H(s)H translation/worldtube construction front.
+	17.	The relevant primary SAT/H(s)H source documents identified by BEDROCK/FIE for the particular problem being worked.
+
+The required reading order for theory is essentially:
+
+BEDROCK → FIE/primary source → STATE → current specialist state → sandbox work.
+
+Not newest-document-first.
+
+Tier 3 — Required operating standards
+
+Every autonomous or recurring worker should know these:
+	18.	WORKSPACES/COMMON/AUTOMATION_WORKFLOW_CONTROL.md
+	19.	WORKSPACES/COMMON/WORK_QUANTUM_AND_LARGE_SOURCE_FEEDER_STANDARD.md — our new bite/document standard.
+	20.	WORKER_AUTONOMY_HANDOFF_PROTOCOL.md
+	21.	SHARED_STATE_WRITE_SAFETY.md
+	22.	CROSS_REPO_SCRIPT_EXECUTION_STANDARD.md
+	23.	INFRASTRUCTURE_QA_ROTATION.md
+	24.	QNA_TRIAGE_QUEUE.md
+	25.	NATHAN_ATTENTION_FLAG_PROTOCOL.md
+	26.	COORDINATION.md
+	27.	CHECKINS.md
+	28.	ACTIVE_AUTOMATION_ROSTER.md
+
+These don’t define the theory. They define how workers operate without stomping on one another or turning every task into an expedition.
+
+Tier 4 — Continuity, revival and provenance
+
+Required particularly for systems/archive/revival work:
+	29.	BIBLIOGRAPHY_SEQUENCE_ROADMAP.md
+	30.	REVIVAL_ROTATION_PROTOCOL.md
+	31.	REENTRY_RUBRIC_PUBLIC_INTERFACE.md
+	32.	WORKSPACES/SABLE/CONTINUITY_CHECKPOINT.md — read as the human-facing continuity state; backend workers should not casually rewrite it.
+	33.	WORKSPACES/SABLE/INSTANCE_STRATIGRAPHY.md
+	34.	WORKSPACES/SABLE/INBOX.md
+	35.	Relevant worker-local checkpoints/handoffs for whichever lane is being entered.
+
+There is one important must-not-read-as-authority item worth putting directly into the compilation: synthesis/CURRENT_SYNTHESIS.md is presently non-controlling/quarantined. A worker encountering it should not treat it as a convenient substitute for BEDROCK/FIE.
+
+I think the next useful move is to turn this into a single, very short MUST_READ.md front door containing the ordered list and links—essentially the project syllabus. It should point to existing material rather than become yet another orientation essay.
+
+Yes. We just added it:
+
+tools/large_document_feeder.py
+
+It takes large documents—especially GLASS material, DEVELOPMENT_FULL_CONVOS, long text/JSON conversations, etc.—and produces bounded reading packets, defaulting to about 1,250 words, with source hashes, ranges, stable packet IDs, previous/next cursors, and a manifest. It preserves recognized conversation-message boundaries and does not modify the source.
+
+There is also now a regression test for it; at the last maintenance checkpoint the test had been written but not yet executed, so we had deliberately not claimed it passes.
+
+
+
+[36] USER · 2026-09-17T03:18:44.258Z
+
+Ok, back to the job. We have our big file feeder, which was the main point.
+
+
+
+[37] USER · 2026-09-17T03:46:11.404Z
+
+Save it all in the PRIOR_ART quarantine
+
+
+
+[38] USER · 2026-09-17T04:20:05.426Z
+
+Ok. Where would you say we are in terms of processing
+
+
+
+[39] USER · 2026-09-17T04:20:36.278Z
+
+Ok. Let’s continue
+
+
+
+[40] USER · 2026-09-17T04:32:11.348Z
+
+K. Next up
+
+
+
+[41] USER · 2026-09-17T07:19:45.333Z
+
+Ok, lets continue. Let's try and get through all of this in a few pushes
+

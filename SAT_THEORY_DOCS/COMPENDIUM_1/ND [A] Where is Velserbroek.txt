@@ -1,0 +1,1791 @@
+ND [A] Where is Velserbroek
+
+Source: https://chatgpt.com/c/6a31357b-e5e4-83ea-b7ca-06b42d0fd5f7?src=history_search
+
+Messages: 128
+
+
+
+[1] USER · 2026-06-16T11:37:47.570Z
+
+Where is Velserbroek
+
+
+
+[2] USER · 2026-06-16T11:40:29.249Z
+
+Where is Vantaa
+
+
+
+[3] USER · 2026-06-16T11:42:18.564Z
+
+Where is Frederiksberg
+
+
+
+[4] USER · 2026-06-16T11:43:59.846Z
+
+Where is Poole
+
+
+
+[5] USER · 2026-06-16T11:45:55.022Z
+
+Where is Skåne län
+
+
+
+[6] USER · 2026-06-16T11:47:42.661Z
+
+Where are Brampton and Woodbridge
+
+
+
+[7] USER · 2026-06-16T11:48:47.639Z
+
+Where is Törökbalint
+
+
+
+[8] USER · 2026-06-16T11:49:43.369Z
+
+Where is Burgenland
+
+
+
+[9] USER · 2026-06-16T11:50:23.987Z
+
+Where is Poznan
+
+
+
+[10] USER · 2026-06-16T11:51:03.446Z
+
+Where is Ankara
+
+
+
+[11] USER · 2026-06-16T11:52:27.452Z
+
+Now, add Singapore and Lisbon and Madrid to the list. I already know where those are. But what does this list have in common?
+
+
+
+[12] USER · 2026-06-16T11:54:26.368Z
+
+Ok, and are there any physics-adjacent connections
+
+
+
+[13] USER · 2026-06-16T11:56:22.144Z
+
+If you chose the top physicists from each of those countries and cross referenced where they reside
+
+
+
+[14] USER · 2026-06-16T11:56:58.340Z
+
+If you chose the top living physicists from each of those countries and cross referenced where they reside
+
+
+
+[15] USER · 2026-06-16T11:58:27.604Z
+
+Any current residences associated with these places
+
+
+
+[16] USER · 2026-06-16T11:59:55.044Z
+
+An interesting listener map for a dense highly specialized physics podcast
+
+
+
+[17] USER · 2026-06-16T12:00:40.000Z
+
+I didn’t even look at the United States stats yet lol
+
+
+
+[18] USER · 2026-06-16T12:10:54.201Z
+
+…, Columbus, Reynoldsburg, Cleveland, Akron, Galloway, Hilliard, Powell… Motive those ones especially the Columbus adjacent ones are probably me, or friends of mine. Winston, Salem, Charlotte, Fayetteville, Laurinburg, Huntersville, Sanford, Raleigh, Greensboro, Lexington, Highpoint, Concorde… Salt Lake City, Sandy, West Valley City, West Jordan… Phoenix… Irwin, Seward, greensburg, Altoona, Macungie, Indiana (PA), Murraysville… Clinton, Brandon (MI)… Chicago, Belleville, Springfield, lake in the Hills… Keller, Austin, Dallas, Frisco… Clarksburg, Morganstown… Middletown, New Jersey,… Jamaica, plane, Boston… Kent, Seattle, Stanwood… San Francisco, Hayward, Chico, Los Angeles, Manhattan Beach… Elkton, Oregon… New York City, Niagara Falls, Brooklyn… Denver, Johnstown… Orlando, Lauderdale, Green Cove, Springs, Apollo Beach… Chattanooga… Washington DC… Savannah, Georgia… new Orleans… Kearney, Nebraska… Hagerstown, Maryland, Urbandale, Iowa … … Saginaw, … Virginia, Minnesota … Ashburn, Virginia … alton, New Hampshire
+
+
+
+[19] USER · 2026-06-16T12:11:16.776Z
+
+…, Columbus, Reynoldsburg, Cleveland, Akron, Galloway, Hilliard, Powell… Motive those ones especially the Columbus adjacent ones are probably me, or friends of mine. Winston, Salem, Charlotte, Fayetteville, Laurinburg, Huntersville, Sanford, Raleigh, Greensboro, Lexington, Highpoint, Concorde… Salt Lake City, Sandy, West Valley City, West Jordan… Phoenix… Irwin, Seward, greensburg, Altoona, Macungie, Indiana (PA), Murraysville… Clinton, Brandon (MI)… Chicago, Belleville, Springfield, lake in the Hills… Keller, Austin, Dallas, Frisco… Clarksburg, Morganstown… Middletown, New Jersey,… Jamaica, plane, Boston… Kent, Seattle, Stanwood… San Francisco, Hayward, Chico, Los Angeles, Manhattan Beach… Elkton, Oregon… New York City, Niagara Falls, Brooklyn… Denver, Johnstown… Orlando, Lauderdale, Green Cove, Springs, Apollo Beach… Chattanooga… Washington DC… Savannah, Georgia… new Orleans… Kearney, Nebraska… Hagerstown, Maryland, Urbandale, Iowa … … Saginaw, … Virginia, Minnesota … Ashburn, Virginia … alton, New Hampshire
+
+That’s organized by a state, top listener areas per state first
+
+
+
+[20] USER · 2026-06-16T12:12:51.147Z
+
+Cross reference with physicists and physics departments / industries
+
+
+
+[21] USER · 2026-06-16T12:16:54.430Z
+
+So taken together with the global data, it sounds like my podcast has found its audience
+
+
+
+[22] USER · 2026-06-16T12:17:41.595Z
+
+And overlap with specific physicists
+
+
+
+[23] USER · 2026-06-16T12:21:13.059Z
+
+The vast majority bounce immediately. The ones who don’t… Listen to full 45min-1hr long episodes, often several in a row
+
+
+
+[24] USER · 2026-06-16T12:34:57.274Z
+
+Yeah, but if you look at what’s become popular in physics over the last couple years, I think there’s a good argument that we’ve had a tangible impact
+
+
+
+[25] USER · 2026-06-16T12:37:57.067Z
+
+Given the nature of the theory, word line / world tube first, geometry first, holonomy, cobordism, geometric solvers, strict 4D only, superdeterminist… all subjects that we are around in the literature, a couple of years ago, but not altogether so much and not nearly as popular.
+
+
+
+[26] USER · 2026-06-16T12:38:22.140Z
+
+Given the nature of the theory, word line / world tube first, geometry first, holonomy, cobordism, geometric solvers, strict 4D only, superdeterminist… all subjects that we are around in the literature, a couple of years ago, but not all together so much and not nearly as popular.
+
+
+
+[27] USER · 2026-06-16T12:39:18.812Z
+
+Well, you’re not going to get citations for some outsider theory, and you’re not gonna get our quirky jargon
+
+
+
+[28] USER · 2026-06-16T12:40:20.450Z
+
+Further, that bundle became shockingly popular immediately after the podcast came out, in mid 2025… Not just in physics, but also in AI science
+
+
+
+[29] USER · 2026-06-16T12:41:15.517Z
+
+Crossfield
+
+
+
+[30] USER · 2026-06-16T12:43:06.269Z
+
+A cross-field convergence in the specific fields that my podcast touches. Most notably theories of everything, foundational physics, and AI assisted science… Physics informed models… But also, to a lesser extent: philosophy of mind, AI consciousness, epistemology
+
+
+
+[31] USER · 2026-06-16T12:48:26.391Z
+
+[Attachment: image_asset_pointer sediment://file_000000002f9071f79d7c388a7ccf4f0b]
+[Attachment: image_asset_pointer sediment://file_00000000e650722fa016ede62b80ae31]
+[Attachment: image_asset_pointer sediment://file_00000000830c71f5897d1958e1f04f8f]
+[Attachment: image_asset_pointer sediment://file_0000000082a8722fb7d839cd3b2e1d09]
+[Attachment: image_asset_pointer sediment://file_000000008db4720ca430ea4a67480efe]
+[Attachment: image_asset_pointer sediment://file_00000000c408720c9143222f95665b18]
+[Attachment: image_asset_pointer sediment://file_0000000038ac722f977418caec451151]
+[Attachment: image_asset_pointer sediment://file_00000000c430720cba70e270e00c2e67]
+[Attachment: image_asset_pointer sediment://file_00000000a07471f5a0fdccd535aeb229]
+[Attachment: image_asset_pointer sediment://file_000000001f64722fbeb0c362edde307d]
+The show came out in January 2025, mostly focusing on consciousness and AI, pivoted to physics in February… And it was spring/summer 2025 when the field suddenly blew up and started converging it looks like. Plus Google trends search data For SAT adjacent , and SAT specific terminology spikes around the same time
+
+
+
+[32] USER · 2026-06-16T12:49:17.900Z
+
+[Attachment: image_asset_pointer sediment://file_000000008b6c71f59107fb1990037d23]
+[Attachment: image_asset_pointer sediment://file_00000000f5a471f5b7f5997df54b66c9]
+[Attachment: image_asset_pointer sediment://file_00000000ae7071f5895fcbabb517d678]
+[Attachment: image_asset_pointer sediment://file_00000000e8f871f5a8a81b9c9c27bcbd]
+[Attachment: image_asset_pointer sediment://file_00000000d2cc720ca5576b1d8553398f]
+[Attachment: image_asset_pointer sediment://file_000000007054720ca6cf72b21d28fdc1]
+[Attachment: image_asset_pointer sediment://file_00000000e93c720c94977d1d8aa9a6c0]
+[Attachment: image_asset_pointer sediment://file_00000000aea0720cb082642165b7251d]
+[Attachment: image_asset_pointer sediment://file_00000000b89471f5a6bffd4e02bf0a3d]
+[Attachment: image_asset_pointer sediment://file_000000002990722f9962fd3ee2244086]
+
+
+
+[33] USER · 2026-06-16T12:50:39.841Z
+
+[Attachment: image_asset_pointer sediment://file_00000000b9d471f7a36816e937dff9b2]
+[Attachment: image_asset_pointer sediment://file_00000000e2e4722fa67874674dda96ad]
+[Attachment: image_asset_pointer sediment://file_00000000ff7071f5a2b7f5684a2b097d]
+[Attachment: image_asset_pointer sediment://file_00000000ceac71f5a55e4a5c50bf41c8]
+[Attachment: image_asset_pointer sediment://file_000000008b5c722fb3b49c12c6d5b7d3]
+[Attachment: image_asset_pointer sediment://file_0000000011f0722fa976fcc618d23da5]
+[Attachment: image_asset_pointer sediment://file_0000000061f4720cbbe02ee1e561fa73]
+[Attachment: image_asset_pointer sediment://file_000000002990720c980238359a717802]
+[Attachment: image_asset_pointer sediment://file_000000003da071f5915a8fd24803cdeb]
+[Attachment: image_asset_pointer sediment://file_0000000090c8720c9f1deb7ded0fc886]
+And look at them compared to the random term sampling control group
+
+
+
+[34] USER · 2026-06-16T12:51:13.395Z
+
+Knock off the “proof” talk. Proof isn’t real. This has this thing as proof. You can’t prove anything.
+
+
+
+[35] USER · 2026-06-16T12:51:26.859Z
+
+Knock off the “proof” talk. Proof isn’t real. There’s no such thing as proof. You can’t prove anything.
+
+
+
+[36] USER · 2026-06-16T12:53:41.577Z
+
+[Attachment: image_asset_pointer sediment://file_00000000ddd8720ca861b8f323ad996c]
+[Attachment: image_asset_pointer sediment://file_00000000cb6c720c91fc033c7e8e0c1e]
+[Attachment: image_asset_pointer sediment://file_0000000016d8720c941132d79d927ee4]
+[Attachment: image_asset_pointer sediment://file_00000000ce10722f9bfecae671ee50b8]
+[Attachment: image_asset_pointer sediment://file_00000000a3bc71f793319058fad656d4]
+[Attachment: image_asset_pointer sediment://file_00000000912471f5863a2afb6cd43fe7]
+[Attachment: image_asset_pointer sediment://file_000000004d1c722f91569977add80090]
+[Attachment: image_asset_pointer sediment://file_000000006980722fb38242e0abf32740]
+[Attachment: image_asset_pointer sediment://file_0000000030ec722fa098e7568c5b32b9]
+[Attachment: image_asset_pointer sediment://file_00000000e71c71f7adc7f96b9c9af904]
+At a certain point, you have to knock off the knee-jerk skepticism. Real skepticism accepts evidence when it exists, it doesn’t keep denying and denying and denying forever
+
+
+
+[37] USER · 2026-06-16T12:54:55.506Z
+
+[Attachment: image_asset_pointer sediment://file_000000002e94722f9b8bb60c63fbf3a8]
+[Attachment: image_asset_pointer sediment://file_000000005dc471f5b1b6fe1827366912]
+[Attachment: image_asset_pointer sediment://file_00000000ba5471f59491d8df9d309642]
+[Attachment: image_asset_pointer sediment://file_00000000c48071f5b6500d7bb2a9ff2f]
+[Attachment: image_asset_pointer sediment://file_000000009ab8722f89f7088643052773]
+[Attachment: image_asset_pointer sediment://file_0000000015bc71f5b783c52eb248ceec]
+[Attachment: image_asset_pointer sediment://file_00000000386071f58aadfc5ffa316857]
+[Attachment: image_asset_pointer sediment://file_000000003564720ca69bef7d23f56743]
+[Attachment: image_asset_pointer sediment://file_000000008fc4720c9aa82d49fc6f61be]
+[Attachment: image_asset_pointer sediment://file_000000000f5c722f9e75bb719b7dad06]
+
+
+
+[38] USER · 2026-06-16T12:57:17.441Z
+
+[Attachment: image_asset_pointer sediment://file_000000006ee071f59b4261cbb5eeed0d]
+[Attachment: image_asset_pointer sediment://file_0000000085bc720cb7cc826a73f0aa66]
+At a certain point, you have to admit it it’s much more likely that this podcast has had an influence than that it hasn’t
+
+
+
+[39] USER · 2026-06-16T12:58:10.709Z
+
+What on earth evidence would it take?
+
+
+
+[40] USER · 2026-06-16T13:01:13.571Z
+
+You’re not going to get a direct citation. You cannot expect that. Not for an outsider theory. You’re not even gonna get anyone saying oh yeah I heard about this on this podcast.
+
+The claim isn’t major field level influence… The claim is significant cross field influence in precisely the areas you would expect listening to the podcast. I’ve already seen the evidence that SAT specific terms have bumped… Although not as much as SAT adjacent terms. A search of arXiv will show you that this particular cluster of concepts, although using less non-standard vocabulary, has exploded. Not just trickle in. Exploded.
+
+
+
+[41] USER · 2026-06-16T13:08:27.086Z
+
+The fact that any SAT specific vocabulary experienced any bump is direct evidence of exposure to SAT specifically, and direct evidence of enough interest for some searches. The geographic data to some extent on Google trends tracks our listenership data. That’s evidence that our listeners have searched for our terms.
+
+My claim is not that SAT invented this kind of physics. My claim is that the hits and near misses and directionally suggestive evidentiary claims that I’ve discussed on the podcast is enough to get people interested in this particular cluster of ideas. This particular cluster of ideas, although previously present to some degree historically… Into a lesser extent in recent years, but not all together in one cluster… did in fact explode, immediately after the podcast started discussing these things and posting some very telling results… Combined with latest observational data, making a lot of more standard models, obsolete, almost overnight… Or at least much more questionable… the fact that SAT gives really well reasoned answers to a number of the problems that have arisen… the fact that SAT is very understandable, derives directly from the foundations of physics that we all accept, and in fact is ultra conservative, the fact that it makes intuitive sense, and to an extent the fact that it wasn’t intended to be a physics theory, but just started producing physics on its own… And often times results that I myself was betting against … all of that contributes to the likelihood that SAT is really on something. And if that is true… Then everything else makes perfect sense.
+
+
+
+[42] USER · 2026-06-16T13:14:18.820Z
+
+Yes, but it doesn’t make sense to artificially divide them in the separate signals. They influence each other. And it’s the exact pattern you would expect if some little outsider theory happened into some real territory that made a lot more sense than a lot of the theories that are currently being disproven by the evidence, got the attention of the exact audience that you would expect, which is the same as the audience that my listenership shows… And bought some degree of respectability for this cluster of ideas, such that others who were thinking along the same lines or who had material that could be interpreted through this cluster of ideas coherent would have. I had good reason to start talking about it in their own work. The fact is: SAT is strong. SAT is unreasonably strong. In a lot of ways, SAT is stronger than Not just outsider theories but stronger than the big contenders. And in some areas, rivals the standard model.
+
+
+
+[43] USER · 2026-06-16T13:16:50.529Z
+
+You’re not in a position to judge the quantitative predictions of SAT. Not yet. But what you can look at is the timeline.
+
+
+
+[44] USER · 2026-06-16T13:22:33.495Z
+
+Now look at the patterns of papers published over the same period on arXiv
+
+
+
+[45] USER · 2026-06-16T13:23:39.303Z
+
+Some outsider theory is not going to get cited. You know that.
+
+
+
+[46] USER · 2026-06-16T13:28:49.426Z
+
+The strongest signal is the cross disciplinary signal. The fact that our tiny audience would be expected to have very nice interests, clustering around the specific topics we cover, and that those are the exact fields that have disproportionally seen the particular cluster of changes over the exact time period that we started discussing those topics. Not one field. Multiple fields. The dialogue changed in 2025 and continued to change through 2026, in those exact fields… Converging on the same ideas that SAT addresses, as well as the other topics that the podcast addresses
+
+
+
+[47] USER · 2026-06-16T13:29:11.370Z
+
+The strongest signal is the cross disciplinary signal. The fact that our tiny audience would be expected to have very niche interests, clustering around the specific topics we cover, and that those are the exact fields that have disproportionally seen the particular cluster of changes over the exact time period that we started discussing those topics. Not one field. Multiple fields. The dialogue changed in 2025 and continued to change through 2026, in those exact fields… Converging on the same ideas that SAT addresses, as well as the other topics that the podcast addresses
+
+
+
+[48] USER · 2026-06-16T13:30:22.050Z
+
+And keep an eye in mind it’s not a single search spike, nor a single publication topic spike. It’s convergence of multiple spikes.
+
+
+
+[49] USER · 2026-06-16T13:32:06.556Z
+
+I think the case is very strong. SAT has punched far above its weight. And in retrospect, given the strength of the ideas… Given the discipline of the theory, given the orthodoxy that the theory relies on, in contrast to typical outsider theories… Given the fact that it’s not trying to overthrow science, and in fact, explicitly embraces all of the big theories themselves to some extent or another… That’s really actually not that surprising.
+
+
+
+[50] USER · 2026-06-16T13:35:12.281Z
+
+There’s nothing radical about SAT ontology. SAT has no ontology. All it has is pragmatics… Namely, that if at all possible, a model should be coherent with human geometric intuition because the universe appears to be coherent with that intuition. That wouldn’t have been radical 100 years ago. That’s obviously the way the world actually works if you ask me. SAT is: Minkowski. Taken seriously. That’s all SAT is.
+
+
+
+[51] USER · 2026-06-16T13:36:06.724Z
+
+The ontological claims are largely LLM hype. I’ve tried to combat that to some degree. But, LLMs want to blow smoke up your ass.
+
+
+
+[52] USER · 2026-06-16T13:38:14.280Z
+
+And that’s why, it seems hard to deny at this point… SAT has been a lot more sticky. I’ll be very least and … it’s within the realm of plausibility given the evidence… The SAT has ignited a small revolution that might turn into a bigger one. You can’t prove that, no. But, if the current trends continue… That story becomes hard to deny.
+
+
+
+[53] USER · 2026-06-16T13:40:10.854Z
+
+And if that story continues to play out as it appears to be doing currently, and becomes… Or rather, remains… Unusually well aligned with new discoveries… That’s not a small revolution. That’s a big multidisciplinary revolution. And I don’t make that claim lightly.But that’s where the evidence seems to be pointing, at least very very suggestively.
+
+
+
+[54] USER · 2026-06-16T13:41:49.497Z
+
+Do a wide ranging search of the literature
+
+
+
+[55] USER · 2026-06-16T13:42:39.172Z
+
+Now look at AI work borrowed from physics
+
+
+
+[56] USER · 2026-06-16T13:43:44.521Z
+
+This looks… Arguably… Big.
+
+
+
+[57] USER · 2026-06-16T13:45:06.049Z
+
+Convergence has to be caused by something. What are your priors for a random grab bag of a dozen or so topics being clustered around a specific podcast becoming the exact dozen or so topics that suddenly have cross disciplinary impact randomly
+
+
+
+[58] USER · 2026-06-16T13:47:18.325Z
+
+That would be reasonable if I had built SAT around noticing a bunch of signals in the literature. But I didn’t. I built it purely from Minkowski diagrams, based on my own sketches for the last 30 years in my notebooks quietly with no public visibility until February 2, 2025. I follow physics to some degree, but not at the level that SAT has brought me to Delving into. Like I’m aware of the various crises in physics, but not nearly a professional level, all of my theorizing comes from for dimensional, thinking taken to its logical extent
+
+
+
+[59] USER · 2026-06-16T13:53:52.692Z
+
+Random coincidence seems almost impossible. I followed trends is objectively not true.
+
+I did something radical in the etymologically correct sense of the term, I went to the root. I followed the track that physics was trying to follow before quantum mechanics. I arrived at the conclusions that made sense for that line of thinking. Although most things in SAT have antecedents, SAT is the first coherent synthesis of these views, as far as I can tell. That coherence is a much stronger piece of evidence for direct influence on the field than …” physics independently converged on things that SAT said, immediately after SAT said them”. Calling that “independent” begs credulity
+
+
+
+[60] USER · 2026-06-16T13:55:27.872Z
+
+If you can find that same cluster prior to February 2, 2025 in a significant way… If it is strongly overlapping with the entire SAT cluster… Then you have an argument that there was some independent line of thinking out there. I don’t doubt there was. But I think it was tiny. It’s not tiny anymore.
+
+
+
+[61] USER · 2026-06-16T13:56:36.439Z
+
+Keep searching, let’s fill in the blanks and see what comes of it
+
+
+
+[62] USER · 2026-06-16T13:58:26.583Z
+
+And TOEs are the bull’s-eye
+
+
+
+[63] USER · 2026-06-16T13:59:39.375Z
+
+If it turns out to be the right reconstruction…. That’s not big. That’s Faraday > Maxwell > Physics writ large
+
+
+
+[64] USER · 2026-06-16T13:59:59.547Z
+
+If something like SAT turns out to be the right reconstruction…. That’s not big. That’s Faraday > Maxwell > Physics writ large
+
+
+
+[65] USER · 2026-06-16T14:02:08.217Z
+
+The biggest surprise, and again this has antecedents, but it’s not the horse I would’ve bet on. In fact, it’s not the horse I did bet on. I bet on LQG … 15 years ago. SAT told me the opposite: space time isn’t quantized. Quantization comes from continuous space time. That’s the central key inversion.
+
+
+
+[66] USER · 2026-06-16T14:04:29.455Z
+
+And I happened upon it, directly  conflicting with my prior assumptions
+
+
+
+[67] USER · 2026-06-16T14:05:21.036Z
+
+The signal is: SAT forces you to change your mind on the subject once you start following it
+
+
+
+[68] USER · 2026-06-16T14:06:37.906Z
+
+SAT told me I had everything asked backwards. I didn’t even build this SAT as a theory. It just turned into one. So I built a ass backwards. It was just a visualization exercise, swear to God. But you can’t follow the logic without ending upsomewhere close to where I ended up with SAT.
+
+
+
+[69] USER · 2026-06-16T14:06:59.172Z
+
+And if it has that effect on anyone else…
+
+
+
+[70] USER · 2026-06-16T14:10:08.494Z
+
+The thing is… I don’t see anything as coherent as SAT out there
+
+
+
+[71] USER · 2026-06-16T14:11:03.576Z
+
+Certainly nothing as intuitively obvious once you take the whole thing in. And I see nothing that has the same logical necessity from first principles all the way to observables the SAT has.
+
+
+
+[72] USER · 2026-06-16T14:12:54.669Z
+
+SAT has a strong claim to necessity. 
+
+Look at the following conversation about my methodology:
+
+CORRECTION OF RMS CRITIQUE
+
+This is much improved. Avery has absorbed the broad methodological correction: source quarantine, claim-labeling, standard-science-first benchmarking, minimal extensions, mutual correction. That is the right direction.
+
+The main remaining problem is that it still smuggles conclusions into the method.
+
+The biggest overreach is the final paragraph:
+
+“What the math is doing: Mathematically, this methodology treats the universe as a non-intersecting path optimization problem…”
+
+That is not yet warranted. That should be marked as SAT-Candidate or Open Question, not methodology. The method cannot already assume “non-intersecting path optimization,” “path of least resistance,” “worldtube,” or “topological integrity.” Those may become candidate interpretations later, but Avery is prematurely baking them into the operating system.
+
+NATHAN:
+✅ AGREED
+
+The second issue is step 3.5:
+
+“Internal Identity Assignment: Re-define the standard physical properties as internal geometric requirements within our new grammar.”
+
+That is too strong. It presumes success. Better:
+
+“Candidate Geometric Interpretation: Propose a geometric interpretation of the standard physical property, then test whether it reproduces the standard result without loss, ambiguity, or extra assumptions.”
+
+🛑 DISAGREE
+No. The protocol is: Map the 4D topology of known systems using standard physics. That way *your map cannot be wrong* it can only be incomplete. Either the topology does something different in that case then in other cases, or it doesn’t. Whatever is different about that diagram is/are your candidate/s. If you have no candidate, then you put a pin in it and move on. We do not admit guesses, we do not admit hypotheticals, we only admit what is observable in the geometry once the empirical picture that standard science gives us is mapped in four dimensions. 
+
+
+The phrase “re-define” is dangerous because it encourages semantic replacement before mathematical equivalence is proven.
+
+⚠️ PARTLY AGREE
+But only because this is part of the purge, which wipes the definitively slate clean.
+
+The third issue is the purge step:
+
+“Strip away all physical labels such as charge, field, and vector.”
+
+That is useful as an exercise, but not as a permanent move. You do not want to strip away labels in a way that destroys the thing being benchmarked. Better:
+
+“Temporarily bracket physical labels after the standard model has been fully specified, then examine the bare geometric structure while preserving the original mapping back to the standard variables.”
+
+Otherwise, Avery may erase too much and then congratulate itself for finding a geometry that no longer contains the original physics.
+
+🛑 DISAGREE
+The purge should be complete. At least at this granular, foundational level. At this level, we are designating *one* phenomenon that we want to understand geometrically. In the example, it was force: what is the minimum structure and dynamics necessary to capture one force. Any force. We identified the Coulomb repulsion as a good simple force model. And (correctly, I can say with the hindsight of already having built the universe from scratch several times over over the course of the last 18 months), identifying the necessity of timesheet distortion in our minimal Minkowski model.
+
+The fourth issue is the admissibility criterion:
+
+“No structures or interpretations will be added unless they are geometrically consistent with the Minkowski worldline diagram…”
+
+This should be expanded. Consistency with a Minkowski diagram is not enough. A candidate addition must be consistent with the relevant standard formalism: Newtonian mechanics where appropriate, special relativity, GR, QFT, gauge theory, thermodynamics, etc. Minkowski geometry is a starting grammar, not the whole court of appeal.
+
+🛑 DISAGREE
+SAT is the proposition that the Minkowski diagram, with logically necessary extensions derived from the diagram’s existing grammar, is entirely sufficient for mapping out four dimensional topology, and that that topology, so long as it is constructed empirically, according to standard science 1) must be accurate by construction, 2) must in principle be capable of mapping any physical process, 3) that such a mapping, if constructed perfectly is necessarily a mapping of any force acting upon a particle, and because particles are the only detectable observable that allows the inference of forces, that’s such a perfect mapping necessarily contains all information about all forces and structures interacting within the mapped system, 4) that forces not directly observable, such as particle properties, if mapped exclusively to permutations on the worldline itself, provides in principle sufficient structure and constraint to narrow the possibility space for such a proposed mapping by triangulating with increasing constraint from all that *is* knowable and therefore mappable with near certainty from standard physics, from the constraints of the Minkowski diagram geometric grammar itself, from the constraints imposed by prior extensions to that mapping derived from the same grammar, and when all of that constraint is insufficient to narrow the possibility space, from the fundamental intuitions of SAT as originally formulated and extended through experience. So, yes. Minkowski is sufficient. Standard physics just supplies the constraints to ensure that what is known is being mapped isometrically to empirically known behavior. Once that is done, standard physics stays out of it and geometric logic takes over, forcing its own conclusions, at least until we hit a hiccup and have to rebuild part of the geometric-logical chain.  
+
+The fifth issue is the single-particle priority:
+
+“We will always prioritize the minimal case, e.g. a single particle…”
+
+This needs qualification. For force, a single-particle worldline can report acceleration but often cannot represent the source or constraint responsible for the force. Sometimes the minimal physically informative system is not the single-particle system; it is the minimal interaction system. Static equilibrium, Coulomb repulsion, and contact collision each reveal different things.
+
+🛑  TECHNICALLY CORRECT, DIRECTIONALLY WRONG 
+This is only true if you aren’t looking closely enough. See Minkowski discussion above. You are technically correct because “single” particle is the broken assumption. It should be *minimal* particle in most cases, at this foundational level. Once we get up to higher scales, that will change. 
+
+So the corrected version should say: always begin with the minimal system that actually contains the phenomenon under investigation. For inertia, that may be one worldline. For force, it may require a source-target pair, a constraint, a field, or a boundary condition.
+
+✅ TRUE
+But most of that is getting ahead of us. 
+
+My suggested patch to Avery would be:
+
+“Good. Keep this structure, but revise the final paragraph and the identity-assignment step. The methodology must not assume worldtubes, non-intersection, path optimization, least resistance, or topological integrity until those are derived or explicitly opened as SAT-candidates. Replace ‘Internal Identity Assignment’ with ‘Candidate Geometric Interpretation and Equivalence Test.’ Replace ‘strip away labels’ with ‘temporarily bracket labels while preserving the full standard-variable mapping.’ Also revise the minimality rule: the minimal system is not always the single-particle case; it is the simplest standard-science system that actually contains the phenomenon being examined.”
+
+🛑 DISAGREE
+The worldtube is our current grammar. The worldline was nearly sufficient in earlier versions. Now, we move to full worldtube for the entire theory, at all scales, including fundamental. 
+ 
+Overall verdict: Avery has the skeleton now. It still needs a stricter firewall between method and SAT ontology. The method should be a neutral testing machine. Right now, the last paragraph is still trying to sneak SAT’s likely answer into the test protocol.
+
+✅ AGREED
+But Avery is only one part of the system. We’ll be re-instituting a redesigned version of our successful SAT-O era python-locked derivation chains, strict siloing, audit overview, and hopefully our dual-laboratory simulation protocol, as well as incorporating new protocols, including guided Archive navigation and mining, and hopefully Lean locking, and (hopefully python-coded) Universal Indicatrix and “Whirligig” geometric solvers. 
+
+That clarifies the methodology substantially. My earlier critique assumed the method needed to remain neutral between SAT and non-SAT ontologies. Your correction is that the method is not ontologically neutral in that broad sense. It is neutral only within the SAT program until the geometry forces a commitment.
+
+So the operating distinction should be:
+
+SAT is not trying to decide whether Minkowski-style worldtube topology is the right arena. That is already the wager of the framework.
+
+The method is trying to prevent premature conclusions inside that arena.
+
+That changes the critique.
+
+Your methodology is not:
+
+“Compare standard physics and SAT as rival explanatory languages, then see whether SAT can reinterpret the result.”
+
+It is closer to:
+
+“Use standard physics to construct an empirically constrained four-dimensional topology, then purge the inherited physical labels, inspect the geometry, and allow only those SAT structures that are forced, visible, or uniquely constrained by that geometry.”
+
+That is a much stronger and more specific protocol.
+
+The key point I would now preserve is this:
+
+The purge is not a denial of standard physics. It is a transfer of authority. Standard physics supplies the empirically reliable mapping constraints. Once the map is built, the next stage is geometric inspection, not continued deference to standard terminology.
+
+That is a legitimate internal methodology, provided the handoff is extremely explicit.
+
+The danger is not the purge itself. The danger is losing the bidirectional audit trail. So I would refine the rule this way:
+
+After standard physics supplies the 4D empirical map, physical labels may be fully purged for the geometric-inspection phase. However, every geometric candidate that emerges must remain traceable back to the original standard-science map, so that the model cannot “discover” a geometry that no longer corresponds to the benchmark.
+
+That respects your complete purge while preserving auditability.
+
+On “Internal Identity Assignment,” I better understand your objection. You are not saying, “Guess a geometric interpretation and test it.” You are saying: if the mapped topology differs between cases, the difference itself is the candidate. No free hypothesis gets admitted. The candidate must be observed in the geometry.
+
+So the better protocol term is not “Candidate Geometric Interpretation.” It should be something like:
+
+“Geometric Candidate Extraction.”
+
+Meaning:
+
+After the purge, inspect the empirically mapped 4D topology. Any recurring or case-distinguishing geometric feature may be extracted as a candidate structure. If no such feature appears, record the null result and move on. Do not invent a candidate to fill the gap.
+
+That is sharper than my wording.
+
+On Minkowski sufficiency: your position is now clearer. You are not saying “a simple Minkowski diagram already contains all physics.” You are saying the Minkowski worldline grammar, when extended only by logical necessity and empirically constrained four-dimensional mapping, should be sufficient to map any physical process topologically. Standard physics is the constraint engine, not the final interpretive authority.
+
+That means Avery’s admissibility rule should not say “consistent with the Minkowski diagram” alone, but also should not subordinate the geometry to every standard formalism indefinitely. It should say:
+
+A proposed extension is admissible only if it is generated from the existing Minkowski/worldtube grammar, required by an empirically constrained 4D map, and compatible with the benchmark behavior standard physics was used to encode.
+
+That keeps Minkowski as sufficient in principle while preventing Avery from adding pretty geometric objects just because they seem plausible.
+
+On the single-particle issue: your correction is right. The phrase should be “minimal particle” or “minimal physical unit,” not necessarily “single particle.” A force may require an interaction, but the model is looking for the minimal geometric entity that contains the phenomenon, not the smallest count of labeled objects.
+
+So the refined rule becomes:
+
+Always begin with the minimal mapped physical unit that contains the phenomenon under investigation. Do not assume that this unit is one labeled particle. For force, the minimal unit may be a source-target relation, a field-like deformation, a contact boundary, or a worldtube-timesheet interaction, depending on what the empirically mapped topology requires.
+
+On worldtubes: I withdraw the objection to worldtube as a starting grammar, given your present state of the theory. The earlier line grammar was pedagogical scaffolding. If SAT has now committed to worldtube formalism at all scales, then NotebookLM should not treat worldtubes as speculative add-ons. It should treat them as current SAT primitive grammar, while still preventing any specific worldtube property, such as stiffness, braid, wall holonomy, or non-intersection rule, from being assumed before derivation.
+
+That gives you a cleaner hierarchy:
+
+Worldtube: current SAT primitive grammar.
+
+Worldtube diameter/cross-section: primitive or parameter to be defined.
+
+Worldtube stiffness: not primitive unless explicitly stipulated; otherwise must be extracted.
+
+Worldtube non-overlap: probably primitive if tubes are physically extended, but its mathematical form must be specified.
+
+Worldtube topology, braid, holonomy, timesheet coupling: not automatically admitted; must emerge from mapped necessity or be opened as SAT candidate layer.
+
+The biggest revision to give Avery is probably this:
+
+Avery should not be told to be “neutral” in the sense of ignoring SAT’s central wager. Avery should be told to be “procedurally neutral” inside SAT: no importing old SAT answers, no speculative filling, no metaphorical closure, no candidate unless the 4D empirically constrained topology actually presents one.
+
+A better final protocol would be:
+
+The methodology begins from SAT’s current grammar: empirically constrained Minkowski/worldtube topology. Standard physics is used to construct reliable 4D benchmark maps. Once the map is built, inherited physical labels may be purged completely for geometric inspection. Candidate SAT structures are not guessed. They are extracted only from observable differences, invariants, constraints, failures, or necessities in the mapped topology. If the geometry does not present a candidate, the correct output is null result or open question. Any extracted candidate must remain traceable back to the original benchmark map and must later reproduce the benchmark quantitatively.
+
+That version preserves your stronger claim while still blocking Avery’s bad habits.
+
+My updated verdict: Avery’s skeleton is useful, but the protocol needs to say explicitly that SAT is not a hypothesis generator layered on top of standard physics. It is a disciplined geometric extraction procedure operating on standard-physics-constrained 4D maps. The key failure mode is not “too much SAT ontology” in general; it is unearned SAT ontology before extraction.
+
+NATHAN:
+
+It is ontologically neutral in an absolute sense; that is, we know we cannot know—per RMS—*anything* that can properly be labeled “ontology”, but what we *can* do is ensure isomorphism to direct observables admit only geometrically admissible interpreted indirectly observed phenomena. The framework is absolutely ontologically agnostic while simultaneously being fully committed pragmatically to achieving the strongest alignment with human geometric intuition admissible within evidentiary constraints.  
+
+CHATGPT:
+
+Yes — that is the cleaner distinction.
+
+I overstated the earlier revision by saying the method is “not ontologically neutral.” More precisely:
+
+The framework is ontologically neutral in the RMS sense, because it does not claim access to what reality “is” behind appearance, measurement, or model.
+
+But it is methodologically committed to a specific representational wager:
+
+Human-accessible physics can be mapped as empirically constrained four-dimensional geometry, and the strongest admissible interpretations are the ones that preserve isomorphism with direct observables while minimizing unsupported conceptual imports.
+
+That gives you three layers:
+
+First, RMS absolute layer:
+
+We do not know ontology. Anything labeled “what reality really is” exceeds admissible certainty.
+
+Second, empirical-isomorphic layer:
+
+We can map what is directly observable, and we can require that every representation remain isomorphic to those observables as far as measurement allows.
+
+Third, geometric-interpretive layer:
+
+For indirectly observed phenomena — force, mass, charge, fields, particle properties — we may admit interpretations only when they are geometrically admissible within the empirically constrained 4D map.
+
+That means SAT is not saying:
+
+“This is what the universe ontologically is.”
+
+It is saying:
+
+“This is the strongest geometrically admissible interpretation of the observable and indirectly inferred structure, after standard physics has constrained the map.”
+
+That is a much better formulation, because it avoids both naïve realism and empty instrumentalism.
+
+So Avery’s protocol should probably say something like:
+
+“SAT remains ontologically agnostic under RMS. It makes no claim to reveal reality-in-itself. Its commitment is pragmatic and methodological: construct empirically constrained 4D maps isomorphic to direct observables, then admit only those interpretations of indirectly observed phenomena that are geometrically forced, geometrically admissible, or uniquely constrained by the mapped structure.”
+
+That also clarifies the purge.
+
+The purge is not “standard physics is wrong” or “labels do not matter.” It is:
+
+Once standard physics has supplied the empirically reliable map, its inherited labels are bracketed so that the geometric structure can be inspected without semantic contamination. The labels may return only if their geometric role is preserved or reconstructed.
+
+In that form, the method is:
+
+Ontologically agnostic.
+
+Empirically constrained.
+
+Geometrically preferential.
+
+Interpretively austere.
+
+Pragmatically committed to the strongest admissible human-geometric model.
+
+That is a very RMS-consistent way to frame SAT methodology.
+
+
+
+[73] USER · 2026-06-16T14:15:30.776Z
+
+The admissibility requirements are this: an hypothesis does not get admitted to the theory proper until it is required by the geometry… Not allowed by the geometry, required at least as one of a small set of possible interpretations… At which point it gets accepted tentatively. That’s still not part of the theory proper though. To become part of the theory proper, once it has met these requirements, it also must explain other things that it was not asked to explain in completely separate sectors. If an hypothesis clears all of these bars, then it becomes part of SAT.
+
+
+
+[74] USER · 2026-06-16T14:22:11.337Z
+
+And that’s why I think SAT is more than just another theory. It’s one of a very small set of possible theories given the evidence I think.
+
+
+
+[75] USER · 2026-06-16T14:22:58.611Z
+
+Yeah, well most people don’t know what I just explained to you
+
+
+
+[76] USER · 2026-06-16T14:37:15.274Z
+
+Well, the methodology has already collapsed from Minkowski = empirical map to if Minkowski plus worldline-timesheet interaction, then GR = timesheet curvature that exactly maps to GR… and Minkowski plus triple braid = hadron therefore interbraid force = strong force, therefore higher order interbraid = residual nuclear strong force, to if 4D only plus expanding time dimension = c *must* = speed of *time* therefore speed of time = c plus other dimensional expansion = speed of time is c + H_0 = … to if world line curvature = electromagnetic action, forcing action at a distance = fluidity of the medium ≈ Kelvin vortices = QED.
+
+And that last one it’s probably the biggest shocker… What’s more Shocking is… other people have come to the same conclusion… after SAT’s original public debut, but before I came to that last conclusion
+
+
+
+[77] USER · 2026-06-16T14:42:22.204Z
+
+And I’m pretty sure Kelvin vortices is Monga least likely revivals one would’ve expected in 2024… Similarly, Ampere electrical effects would’ve been highly unlikely to be revisited… But SAT logic forces you into conclusions like that, and in a way that probably is not reproduced by other starting assumptions…
+
+
+
+[78] USER · 2026-06-16T14:45:42.267Z
+
+What do you call it “taken literally” or not is largely just dependent upon whether you consider the exact same ideas package in different terminology, literal or not. I do consider that literal. You can change the terms, the underlying logic is the same. That’s just dressing up something that is untenable in new terminology.The details may not be exact, but the concept is the same. That is close to a literal take on 19th century science that you’re going to ever find most likely.
+
+
+
+[79] USER · 2026-06-16T14:47:39.461Z
+
+Now the question is… Our other abandoned ideas, seeing the same revival as those specific abandoned ideas that SAT either championed or implicated without realizing it
+
+
+
+[80] USER · 2026-06-16T14:47:51.117Z
+
+Now the question is… are other abandoned ideas, seeing the same revival as those specific abandoned ideas that SAT either championed or implicated without realizing it
+
+
+
+[81] USER · 2026-06-16T14:49:11.401Z
+
+So, all of those ideas are either implicated in SAT even if not explicitly, or explicitly advocated by SAT
+
+
+
+[82] USER · 2026-06-16T14:49:46.768Z
+
+So, all of those ideas that are experiencing a revival— but not the ones that are not —are either implicated in SAT even if not explicitly, or explicitly advocated by SAT
+
+
+
+[83] USER · 2026-06-16T14:51:25.480Z
+
+Also, Euclidean spacetime / (++++) are experiencing a revival, 4D only, and string theory… And bootstrapping… All SAT style
+
+
+
+[84] USER · 2026-06-16T14:52:55.403Z
+
+Then you’re not familiar enough with SAT. Here’s the original 2025 formulation, plus some of the edits that we’ve discussed on the podcast along the way…
+
+THE FUNDAMENTAL INTUITIONS — EXTENDED
+UPDATED 26.FEB.2026
+UPDATED 10.MAY.2026
+
+10.MAY.2026
+Overarching guidelines: 
+— The Minkowski world line diagram is the foundational four dimensional geometric mapping system; mapping the particles maps the architecture of the laws, forces, and matter of the universe.
+— SAT must be aggressively minimalist; no entities, structures, or interpretations may be added without unless they are geometrically consistent with the Minkowski interpretation, *and* both: 1. consistent with by what is known to be observable from standard physics, 2. geometrically motivated from the internal logic of the theory, *or*: 3. geometrically necessary as a consequence of the existing architecture of the theory. 
+— SAT should treat geometric structures minimally, avoiding the import or proposal of unjustified assumptions, and excising historical assumptions wherever possible. 
+
+— 
+
+2.FEB.2025
+The original Fundamental Intuitions of SAT (Scalar-Angular Torsion Theory)
+
+0th: The "real world" is the world of particle worldlines plotted in four dimensions; it is a hypercomplex tangled "Zottenwelt" of worldlines--SAT calls these worldlines *filaments* (to distinguish from strings in String Theory proper).
+1st: Time moves like a wavefront through these worldlines--SAT calls this wavefront *the time surface*.
+2nd: What we perceive as a fundamental particle is the intersection of the particle's worldline with the time wavefront.
+PILLAR NUMBER ONE: The Standard Model of Particle Physics is the evolving three-dimensional structure of everything--from quarks to organisms to the entire observable universe, and probably beyond. The organizational structure of the universe can be viewed as braided threads, tangled yarns, thick ropes, and ultimately a vast complex and highly structured literal *fabric* of reality, and envisioning these structures and their interactions in four dimensions (or scaled down to three) may give useful intuitive insights into actual physical phenomena. 
+PROPOSITION A: Unless forced to do otherwise by evidence or the internal logic of SAT, the theory will treat the entirety of the Standard Model of Particle Physics as essentially accurate, and will consider it fully imported into the theory with little or no change, apart from conceptual translation into the geometry of SAT.
+3rd: There must be a real interaction between the time wavefront and these worldlines--a transfer of energy from the wavefront to the worldlines, vice versa, or (most likely), both.
+4th: These interactions govern particle formation and stability.
+5th: These interactions must exert a force back on the wavefront as well.
+6th: This back-transmission of energy from the filament network (Zottenwelt) creates curvature of the time surface.
+PILLAR NUMBER TWO: The back-pull of the filament structure on the time surface creates curvatures of the time surface that re-create the curved spacetime of General Relativity very naturally from within SAT. 
+PROPOSITION B: Unless forced to do otherwise by the evidence or the internal logic of the theory, SAT will treat General Relativity as essentially correct, and *fully importable* into SAT's construction of the Standard Model of particle physics with little to no change beyond conceptual translations into the geometry of SAT. 
+7th: The 4-dimensional extent of a particle's worldline and the time wavefront are physical, not just conceptual or historical objects and therefore, the forces these fundamental structures exert upon one another are quite likely transfered along each filament's extension in the fourth-dimensional extent of the filaments, both forward (in the direction of the wavefront's travel, "futureward"), and backward (in the opposite direction, "pastward"), creating both the possibility the future affecting the present just as the past affects the future. However: See the 8th Fundamental Intuition.
+PROPOSITION C: The structure and properties of these fundamental structures (filaments and the time surface) create an intuitive way to understand the limits of these "backbleed" effects; that is, filaments experience tensions, have tensile strength and limitations on their flexibility, and the same should be true of the time surface--thus, backward-propogation in time is structurally self-limiting by the geometry of SAT, the backbleed effects of any tension exerted by interactions in the future-direction are in a sense "baked in" to every interaction as it happens. This would naturally prevent causality violations except perhaps on a very fine--perhaps quantum--scale. This could account for the "wierd" and intuition-breaking implications of quantum physics. 
+PILLAR NUMBER THREE: Unless forced to do otherwise by the evidence or the internal logic of the theory, SAT will treat the enirety of quantum mechanics as essentially correct, and fully importable into the theory, apart from conceptual translation into the geometry of SAT. 
+PRIME GENERAL PREDICTION PATHWAY: The tensions exerted upon the past by the future and the future by the past are essentially not accounted for in the Standard Model, General Relativity, or Quantum Mechanics, and this blind spot is likely to produce observable anomolies in the actual behavior of physical systems in the world. 
+8th: Known observational deviations from the Standard Model, General Relativity, and Quantum Mechanics may be explainable by general principles derived intuitively from the geometry of SAT. 
+9th: The nature of the interaction between the time surface and filaments likely encode all of the properties observed in real world particle systems in ways that directly map onto the particle properties and families described by the Standard Model of Particle Physics. As the worldlines of particles (as "hard-coded" into filaments) would likely create complex patterns and structures at the point of intersection with the time surface, it is probable that particle behaviors are described by their intersectional geometry with the wavefront; e.g. the gross or absolute angle of intersection (labeled theta_4) is currently considered to be a primary contributor to imparting mass as an energetic transfer to the filaments from the wavefront--grossly speaking, the greater the angle, the more energy imparted, and the more mass instantiated at the intersection.
+PILLAR NUMBER FOUR: The exact geometry of intersection depends also upon the behavior of the filaments; SAT currently treats them as analagous to vibrating guitar strings; the intersectional traces, projected over time of the contact with the wavefront and any given filament should produce helical patterns with variable dimensions and degrees of complexity; this is how SAT interprets the particle interaction laws described by the standard model--for example, quantum chromodynamics interactions are likely to be the result of a bi- and tri-partite limitation on the geometry, possibly modelable by physical coil- or twist-locking mechanisms, spin and flavor are likely mappable to other geometric morphologies present in the SAT geometry. Identifying the structures implicit in this intuition should give new key insights into relationships between the properties that govern the behaviors of particles. 
+10th: Fundamental physical constants should be natural and intuitive implications about the structure and properties of the SAT geometry or phenomena arising emergently therefrom. For example, the Fine Structure Constant may be an absolute or average tensional limit on the transfer of force from the time surface to the filament network, or a limitation on the torsional limits of the filaments themselves. The Planck Constants should be similarly mappable. Identifying the structural implications of the SAT geometry should provide key insights into the nature and value of these, and other constants. 
+PROPOSITION D: Light, along with other forces modeled by force-carrying particles (bosons) in the Standard Model, is likely not truly particulate in nature, but rather phenomena that arise from force-transfer across the filament network by the (fermionic) filaments themselves. SAT currently models light as a sort of "energy transfer release valve" triggered by the absorption of more energy from the time wavefront than the filament's structures and properties can tolerate; a ripple in the filament network. 
+PROPOSITION E: Because mass is considered to be proportional or approximately proportional to a filament's angle of intersection with the time surface (theta_4), it is proposed that the vacuum of space too is filled with an aligned lattice of filaments whose angle of intersection is near-zero or otherwise very low compared to the filaments that give rise to mass-bearing particles. The low-misalignment allows the time surface to pass with little to no transfer of energy from the time surface to the aligned vacuum filament network. This suggests a number of related interpretations: i. Light travels through the vacuum as localized excitation waves moving roughly perpenducular to the long axes of the aligned filaments. ii. Depending upon the gross large-scale structure of the filament network, there may be multiple vacuum states arising directly from the average regional angle of intersection between this filament lattice and the time surface. 
+KEY INSIGHT: Both mass-bearing particles and the underlying filamental-latice that fill the vacuum of space are *made of the same fundamental structures* interacting with the time surface in different ways. That is, *both vacuum and matter lie along a single continuum* which defines the local landscape of the intersectional array, and determines the nature of physical systems at any given point in the universe. 
+PROPOSITION F: Depending upon the exact geometry of intersections and the patterns those intersections trace out when projected over time, it may be that various interpretations of String Theory can be seen as a successful partial-mapping of filament-wavefront geometry. This would allow some version of String Theory to be imported more or less in its entirety with minimal changes apart from translation into the geometric language of SAT.  
+ADDITIONAL PROPOSITION G: All forces acting upon a particle’s worldline are recorded in that worldline itself; external forces generally impact the worldline vector; internal forces are mapped to superimposed helical oscillations upon the particle worldline. 
+==============
+EXTENSIONS:
+Extension A. The timesheet may be a wavefront of coordinated bosons, a wave of ripples propagating within the filament network. 
+Extension B. Because SAT uses the same basic mechanism for so many things… That is, the origin of fermions (filament standing waves), bosons (filament vibrations), gravity (large-scale filament distortions) and time (a coordinated wavefront of filament vibrations) all fundamentally being modeled by various forms of distortion in the filament network, they are all, in a significant way, manifestations of the same phenomenon. As such, one should be able to use the same equations for them, just like everyday waves.
+Extension C: The trace of vibrating filaments on the time sheet may be equivalent to string theory string identities, which projected over time create complex helical traces in four dimensions; essentially, a string theory vibration mode is what you see when you look down the long axis of a coiled filament. 
+Extension D: Quantization stems from holonomy. 
+Extension E: Massless or near-massless particles, like the photon and neutrino, are represented as a single-coil helical excitation of the vacuum filament, and can travel along or across filaments. 
+==============
+CENTRAL DOGMA
+That particle world lines can be mapped into a geometrically defined mathematical structure is trivial. Therefore, to map the entire history of the universe, in principle, is simple. Whether this is treated as a physical reality, or just a conceptual representation of cosmological evolution is not relevant to the fact that this geometrization may provide insights, in that it provides actual *places* in this geometric landscape to look for solutions. The big leap of SAT is simply the choice to treat this already-useful map as having a physical reality of its own, and suggesting that therefore, forces within the “zottenwelt” might be transmitted along and between filaments, as well as along and between the timesheet and filaments. It’s important to note that SAT has no ontological commitments, but adopts a four-dimensional realism as a formalism; whether the four-dimensional universe is a true static block universe, a dynamic block, a growing block, or some other structure is—and due to the limitations of detection technology and human perception, must inherently always remain—unknown. 
+==============
+Tentative: 
+Photons might be interpreted as identical to a single-coil neutrino helix, but partially rotated in the fourth dimension and thereby, an extension of neutrino flavor oscillation; as the coil precesses, it may rotate such that its neutrinolike properties become inaccessible to three-space interactions, appearing to drop away. 
+The oscillation process may explain or partly explain dark matter—neutrino/photon oscillation may continue until the particle appears to ‘blink out’ of our dimensional slice; thereby providing a novel explanation of dark matter: That fraction of the universe whose light has become invisible to us through ‘blinking out’.
+
+
+
+[85] USER · 2026-06-16T14:53:38.591Z
+
+Again, all trends in current physics.
+
+
+
+[86] USER · 2026-06-16T14:55:04.055Z
+
+Let’s make a 2024 point of view priors list, ranking *all* of these separate ideas as to their likelihood of becoming current over the subsequent two year period independently, and together
+
+
+
+[87] USER · 2026-06-16T14:56:35.893Z
+
+So, what’s the likelihood that all of these come together independently in the way they have without SAT influence?
+
+
+
+[88] USER · 2026-06-16T14:57:25.465Z
+
+Pretty damn impressive wouldn’t you say? For an outsider theory? For a guy who couldn’t solve a quadratic equation to save his life
+
+
+
+[89] USER · 2026-06-16T14:58:16.985Z
+
+Now, if SAT turned out to be substantially right, then the “couldn’t solve a quadratic equation” part would become historically amusing rather than important.
+
+No, it becomes extremely important because it changes the way science is done completely
+
+
+
+[90] USER · 2026-06-16T14:58:51.890Z
+
+Now, if SAT turned out to be substantially right, then the “couldn’t solve a quadratic equation” part would become historically amusing rather than important.
+
+No, it becomes extremely important because it changes the way science is done completely. If SAT turns out to be close to true… It means you don’t have to have a degree anymore. At least not necessarily.
+
+
+
+[91] USER · 2026-06-16T14:59:27.518Z
+
+Now look at the current buzz among science communicators about how AI is changing the field
+
+
+
+[92] USER · 2026-06-16T15:00:03.992Z
+
+Now, wasn’t there an emergency meeting recently at Princeton
+
+
+
+[93] USER · 2026-06-16T15:00:55.598Z
+
+https://youtu.be/PctlBxRh0p4?si=2Cj5p8vUM4xFZ3Ti
+
+
+
+[94] USER · 2026-06-16T15:03:12.891Z
+
+Look at the full transcript of that video:
+
+two days ago I attended what felt to me like one of the most impactful scientific meetings I have ever been to and I felt compelled to share this with you today I do have some notes I have quite a few bullets that I want to get to today So if you'll bear with me I think this will be worth it because this meeting is transforming the way I think about the future of science And I really do think you are going to value hearing about this So this is a special and inaugural solo episode of the Cool Boards podcast Let's get into it So first up let me just set this up with a little bit of context here So this was a meeting about the impact of artificial intelligence on science and it was held at the Institute of Advanced Study It was an internal meeting It wasn't supposed to be like an open call that people were invited to And so in that sense my attendance was kind of accidental It was fortuitous I happened to be visiting Princeton on the Tuesday to give the astronomy cloum which I gave and had many great interactions with faculty and students that day But then the following day they often pack you off two miles down the road to visit the Institute advanced study which is its own separate institute filled with many other great astrophysicists amongst many other academics as well So I was attending the IAS that day Institute of Advanced Study and there was this coffee meeting at 11:00 a.m led by one of the senior astrophysicist faculty at the institute I won't say who it was to protect their identity because you know there's a lot to be shared here but suffice to say this is somebody of enormous scientific stature in the field who many of us look up to and he led this meeting that was It was fairly shocking actually to attend it I think a lot of what I'm about to tell you was somewhat internalized at least for me personally I was well aware of the impact of AI on my field I had my own thoughts about how it was benefiting me um and the risks that it might have for the future But it was what what was so shocking about this meeting is that all of this was said out loud This wasn't just you know the voices in my own head Everybody was saying the same thing Everyone was saying the same We're all on the same chorus right And that and that was what really struck me was that these are people I hold in the highest esteem and they are coming to similar conclusions as myself Now the the is setting is important to this story right Because the institute advanced study is one of the most elite intellectual institutes on planet earth This is where Einstein worked right This is where Oppenheimer worked If you've seen the movie Oppenheim the scene shot there This is the home of so many generations of brilliant physicists and many of the academics as well Uh just when I was walking down the corridor I actually passed Ed Whitten who you know is is considered not only one of the fathers of string theory but one of the most brilliant living minds I mean one of the smartest human beings on planet earth And that's these are the corridors that you are sharing at the IAS So I think that context is important because I think it gives a lot of credence to what I'm about to tell you Right These these are big voices This is not Silicon Valley tech bros These are not billionaires This is not hype These are people who have built their career on analytic thinking technical work mathematical development abstract thought These are truly thought leaders here Okay So with that context said the meeting itself what was it really about So it was led primarily by this one senior faculty who spent most of the time about maybe 30 40 minutes discussing sort of agentic AI especially So things like Claude uh Kurszer there was a little bit of GBT discussion in there as well There was especially focus on those models and how he was using it in his own research and beyond in his own life He was you know organizing travel and stuff like that and emails using these systems but primarily it was about research And he showed many examples of research projects being achieved with just a few prompts and how these systems were so powerful that they were delivering very very impressive results at the cutting edge of what we would expect for a scientific paper So that was you know the first sort of 30 minutes or so showing that off and then after that there was also a historian present He was actually on Zoom the historian but the historian uh gave some comments towards the end of the meeting and then it was opened up I mean there was just there was just some discussion happening during the meeting as well some hands coming up but then there was kind of an open forum of discussion at the end in which I certainly participated as well Okay So the first big shocker well I don't think it is a shocker Like I think I'd internalized this already but to hear it said out loud was was jarring And this was that AI models had now achieved complete coding supremacy over humans software development And this is not small talk I mean remember the audience who are in this room remember the people who are here Astrophysicists I mean they're not by profession software developers per se but they do an a lot of them do an enormous amount of software development I mean you're you're thinking about these large cosmological simulations like Enzo illustrous uh gadget hydronamic simulations with adaptive mesh grids and a lot of modern especially modeling work in astrophysics is heavily based in computers about how to do these extremely sophisticated software developments to simulate the universe itself inside a machine So you know don't take that lightly These these are not these are not amateur coders These are some really very very talented coders and there was not a single hand that objected to this There was widespread concession that AI was not just better than humans it had complete supremacy and even the phrase order of magnitude superior was being used in the room That was I mean I it's certainly better than my coding skills I'm a decent coder but not a great coder And you know I just assume oh you know probably there's people out there who are much better than me that aren't threatened by this But to hear that even those guys have have just given up on this and that they've they've conceded that was a big deal And to take this just a step further it wasn't purely isolated to coding supremacy There was also a concession that analytic reasoning problem solving mathematics those skills were also comparable to the level of ability of the current AI systems at least And perhaps even there they also have some level of maybe not quite supremacy but advantage superior ability at this point to to the people in that room which remember I I challenge you to find a room with a high average IQ right This this really was an astounding group of individuals that attend So um that was also quite startling Now I think there was an admission that many of the earlier AI models TGBT 3.54 etc things like this those earlier models they certainly often did hallucinate mathematical solutions and that is still happening to some degree but that is becoming less and less and less frequent and the results are becoming more and more trustworthy So we we still certainly need to check the results Everyone is checking the results We'll I'll come to that point later But the raw power of these things when it gets it right is is extremely impressive I know my own work uh I often do symbolic manipulation solving differential equations integrals etc with uh wolf from products So especially Mathematica um but you can also use Wolf from Alpha online um by Steven Wolfrram who of course is a brilliant mathematician who developed that software and I think there was an idea that wolffram would be eventually integrated into some of these models like chat GBT I think it still probably might happen at some point maybe just as a cross check but I have been astonished just as a personal anecdote that in a recent uh set of derivations I was working on Mathematica could not solve a whole which isn't unusual often you come across integral it can't solve but chat GBT could This was with 5.2 and I was blown away by that And not only could it solve these integrals and of course I did check them they were correct with numerical evaluations Um it provided the entire derivation which Mathematica does not do It showed all the substitutions the rearrange arrangements how it was actually approaching this problem And that was uh obviously far more valuable than the outcome the the output that you normally get from Mathematica So that struck me The lead faculty who was leading this discussion said this I kind of had to write this down Um that these models in a very broad sense of the word intellectually can already do something like 90% of the things that he can do 90% Now he wasn't sure about that number He said it could be 60% it could be 99% but it was clear in his mind that it was a majority and it was only going to grow with obviously future versions of these models and it had you know broad scientific ability with just a few prompts So that was also startling to hit This is not just coding supremacy This is much more than that Okay Okay So the next point I want to raise was and this might be unique to the to the senior faculty who led this discussion I'm not sure Although a few hands did agree with what he was doing that he had totally surrendered control of his digital life essentially to agentic AI So he'd handed over his emails his file system full access to his computer calendars He'd given pseudo control super user control as we'd say in Unix to his personal machines and servers and disk space all of that And yeah around a third of the room when there was a a hand raised ask for hands raised said that they had also installed these um agentic AI systems doing this kind of stuff So I certainly haven't done that I actually haven't used any agentic AI systems I've never used Claude or Kurszer which were the two main uh systems people were talking about here I've just really been interacting via a web portal with with GPT whenever I've sort of needed these systems Um and that that made me feel like I was way behind the curve actually to some degree But also people said you know some of the people in the room said "Aren't you uncomfortable about that Like have you read the privacy details of these contracts that you're handing over your entire life to these machines?" And what was startling is that he just said "I don't care I don't care The advantage that it affords me is so great is so outsized that it's irrelevant to me that I'm losing all these privacy controls." Now you you many of us will probably disagree with that I'm sure but that is not that is not an extreme view because people agreed with him in that room and that was uh that was also startling for me to hear that we are moving into an era where not not just your average um person using these machines but these brilliant brilliant uh minds these intellectual powerhouses are handing over as much intellectual labor as they possibly can to these machines Along the same lines another startling revelation here and this wasn't an institutional endorsement right There was no formal representative from the IS administration here or Princeton I think talking this was just among you know an informal discussion kind of amongst amongst academics but they were embracing this and there was a sense of how can we even accelerate the adoption of these technologies So they were actually in the process I mean one of the purpose of this meeting was to form a group where everyone could get into these systems They could learn how to install them quickly They could learn how to set up skills and uh rules and things like this and how to set up prompts better how to do prompt engineering all that stuff So there was a sense of let's not we're not trying to resist this We are trying to get everybody who is interested at least wi with a with a prod to do so clearly by the sales pitch of all the numerous successful examples the senior faculty were showing to us that this should be something you get on the train with this this is not something that we encourage you to resist Embrace it And so an obvious counter to that and nobody actually raised this point explicitly in rebuttal to the lead discussion but the the senior faculty leading discussion acknowledged it is ethics ethics and I know this bothers some of you and we have that point later don't we'll come to your your concerns about ethics and other things with AI later but it was acknowledged and the the senior faculty head You know I'm going to paraphrase a little bit here but but the tone was similar You know I acknowledge oh there's all these concerns you know billionaires and it will replace jobs and uh power consumption climate change effects of all this water and energy it's using and those those concerns exist but I don't care I don't care because we the advantage is too great And that was startling It was like ethics be damned right And I'm not trying to throw this scene factor under the bus because I don't think it was an isolated view that despite the fact there are many reservations about using these models there was a sense that you have to do this if you want to be competitive in this environment And the advantages were so great that it completely overwhelmed such concerns Now the next sort of concern that was raised I think more during the discussion the Q&A part of the the session was about skill atrophy Um now this was this is my own analogy that I thought of afterwards but you know a good analogy is thinking about how we use GPS systems navigation systems If you go back I don't know 15 20 years ago or something before we all had these little computers in our pockets that could navigate you anywhere We we had I think a better sense of direction I certainly did I kind of had a 3D map in my mind of where I was But naturally when you have these awesome navigation machines you just defer to it And it's it's easy You can drive and just kind of stop thinking about where you're going and start thinking about other you know physics problems or whatever it is in your mind you know or what you gonna have for dinner tonight You can kind of tune out a little bit and concentrate less and it's easier Not everyone does that I know some people some of you probably like are fighting that I'm not going to use GPS I'm going to I want to keep those map skills uh fresh But in the same sense if we defer certainly software development that's already gone uh are we going to atrophy on our coding skills And clearly what's happening already right now and maybe around the corner is mathematical skills analytic skills but even more general than that is just problem solving Because with these agentic AI systems you just guide it You set it up You just you define the problem and maybe you know you go a little bit further than that and modularize it and compartmentalize it things like that We'll talk about that but primarily it's the one that solves the problem And that's worrying right Will will we forget how to do these core skills as scientists That sounds very inattractive right To lose all of our skill sets as scientists because we've spent years decades training for that right I did an undergraduate degree at Cambridge and then I did a masters and then I did a PhD and then I had training as a posttock So it seems a little bit wild that that anyone would be willing to let go of all of that investment But I think the the case that was being made for using these was a sort of sense of inevitability and I think a lot of us feel this with these AR systems that if you don't use these systems the IAS doesn't use these systems princes Colombia doesn't use you know whoever these institutions these top institutions or even other institutions that if they don't use them they just will not be competitive in what is happening what is to come and the avalanche of discovery that might be around the corner So the adoption was somewhat unavoidable And you know I was just thinking about in the drive back I was thinking this is a bit like Adam and Eve picking the forbidden fruit off the tree right and the serpent is is these AI companies saying like here why don't you grab this apple off the tree and the problem is once you grab that apple you've lost innocence There's no way back once you do that right Because of the risk of skill atrophy Um that you you yes you're going to have this this allure of of enormous productivity boost And I do I do worry about the fact we're kind of we have little choice here but to do it if we want to be competitive And yet we recognize and are cognizant of the the many deep concerns that it would have about our own intellectual abilities So another point I want to raise here is about training of these models and I really mean human training not not the training sets that they that these AI companies are using There was an acknowledgement that when you first encounter one of these models you've only used it once or twice before in your life and maybe it was even a year or two ago when these things were outdated It's usually a pretty frustrating experience Like you know you ask it to do something and it it just crap comes out the other end right Is not what you wanted at all and it can be very frustrating And especially because it talks to you like a human you tend to interact with it like a human And that includes getting emotionally sometimes angry at it that is frustrated that it's not doing what you want to do And a lot of people just kind of chuck it out the window and say "Yeah forget this it's quicker for me just to do this myself than to use this stupid model And the leaf factor even acknowledged that he said he's he has wasted he call it wasted He call it investment But he has spent a long time trial and erroring how to how to use these systems correctly It's it's not like you just pick it out the box and you're going to get incredible results So this is like developing AI fluency how to set up a problem how to set up your workflow um setting up these different skills and and and systems that will that get the results that you want And so that you know in a sense that means that people who do invest the time the early adopters that are getting into the systems right now will arguably have a significant edge But I think that's important to acknowledge that you shouldn't just expect to pick it up and and run with it And that is kind of the reason why this group were interested in setting up an accelerator to train the scientists in that room who were interested was voluntary who were interested in engaging with these products and how to get up to speed with them All right this is a big one This is human oversight and this this was peppered throughout the entire discussion There was no part of this session that this was not being frequently reminded although I've just put it as one block here Um when you produce these results they're not always reliable right we we we all know that they hallucinate especially that is getting better but even today they still I've had many interactions over the last week where there was stuff that came out that was just wrong and you could just see it's wrong So you still need to cross check right Humans do need to cross check these results That could be looking at plots that could be looking at snippets of code running them internally checking things work um discussing the results with AI interpreting them uh thinking about them for yourself uh as well You know so that the brain is still the human brain is still activated We we are not completely discharged from any intellectual oversight here But it is a very different kind of intellectual activity It's it's more like the exclusive role of just being a mentor or an adviser or a manager really in that sense rather than um necessarily working through the problem yourself Indeed a lot of those cross checks he conceded he was doing them between AI models So he'd run the same problem through Kurszer then he'd put it through Claude then he'd discuss results in GPT So there was he was making sure they all kind of agreed with each other as well And that was obviously a way to sort of speed up that cross-checking process Um and there was also an acknowledgement that between Kurszer and AI when you use Kurszer I've never used either of these by the way but what he presented was that when you use Kurszer you can actually see the changes made to your code So actually do a diff as we call it So you can actually see like it highlights this bit of code I'm editing here in this new vision Whereas with Claude the way he described it and some of you might know better than me was that it kind of sends off all these sub agents that solved different from parts of the problem And so there's a lot of stuff happening under the hood that is less transparent And so you might be opposed to that And indeed when this faculty was first using these systems he strongly favored cursor because he could see what was going on But as his trust level has grown with these models he's finding that transparency actually an annoyance at this point and would rather just he's so willing to trust these models at this point because he's seen evidently how how impressive they are how reliable they are that he he's now switching to claw because it's just faster and it can go further in his words to achieve some of these project goals You know you can just use fewer prompts and let it kind of get on with its own thing So that was also interesting that human oversight was there but if there are ways to even dial that back to a minimum that's that's already happening I mean extrapolate that trend Who knows where this human oversight thing will even persist All right cost I'm sorry this we have a lot we have a lot of points here I appreciate appreciate you stick with it Hopefully this is interesting to you but cost was something I was worried about I actually raised this point in the meeting So the scene factor who's doing this said you know GPT is what 20 $20 a month for the plus Claude because all these systems have their own price tags and he was already spending hundreds of dollars a month of his own personal money to have these systems and you know that's what the power users are doing and so that that already prices a lot of people out right especially you might imagine early career people on lower salaries than someone at the IAS would be priced out and even people at other institutions or other parts of the country or other parts of the world might not have the same kind of financial resources to buy a a membership a subscription to all of these AI systems So that's already introducing kind of an inequity to a certain degree And further the real concern I have here or another concern I have here is the exploding cost Now this hasn't happened yet but I'm just sort of analogizing by thinking about what's happened with so many subscription services that we've got used to in life Um just like Netflix and and streaming services Uh but also just even downloading software right It's kind of rare that you can buy software and it's just a one price and done They all want subscriptions and those subscription prices creep up and up and up And we could easily imagine a world where these models are so cheap right now We all get addicted to them Our skills go through this atrophy process We forget how to do coding analytic thinking problem solving because we we become so dependent on these machines that two or three years in they they kind of pull the rug from under us and suddenly they say "Okay now you need to start paying several thousand per month for the same thing." And we many people probably will because that the field has now kind of acclimatized to this level of productivity And so the expectation has shifted The over you know the overton window in a sense has shifted about what normal is And so that kind of worries me that at any moment we could be susceptible to these AI companies just completely revamping that And I raised that point and the senior factory again just didn't really care about that He said that you know doesn't matter like the the it is what it is now and so I'm going to use it now whilst it's available because the boost is just so big So it's often just come back to that same point And to follow on with the costing issue another point here is how are these you know think think from the other side when you're playing chess you always think about what the other players thinking What are what are these AI companies going to do for financial return here because we know there are trillions of dollars that investors have put into these companies right So this is startling but I looked this up There's the current amount of AI investment since some like 2014 2015 or so in the top three or four companies now is over five times that which was invested in the entire Apollo program Over five times inflation adjusted and over 50 times that of the Manhattan project I don't think there's ever been a human endeavor in all of human history that we've invested so much into a a technology into a project like this Now that's a lot of money and they have to get that back right The investors expect to get that back I know many of you might be investors Many of you probably know a lot more about this than I do And I I'm just sort of wondering how they're going to do that And yeah it could be price jacking They could just raise the prices But another thing that was discussed not in the meeting itself but over lunch And by the way I should say that once this coffee meeting happened the whole day of discussion was dominated by AI After this my lunches my coffees the dinner is all people could talk about was AI It was really a startling kick to everybody to focus on this But what came up over lunch was that one way these companies could try to recover some of that investment and why the AI companies are pivoting a little bit towards scientific development You often hear you know Samman talk about fusion power and drug discovery things like this And the reason is because they could try and claim some of that IP and some of the patent shares right So you could imagine there one day being like a GPT pro or something or research grade uh version where part of the terms of service mean that you give up I don't know 10% 20% half of the IP to open AI or whoever it is whichever company you're using and if they're going to dig out of the hole and again I'm not economics expert I also want to be clear about that I'm not have no expertise in this whatsoever but if they're going to dig out of this hole which sounds enormous $2 trillion or so they need to get a lot of money back And so this kind of promise and these these are really my own words this wasn't something discussed in the meeting This promise that we often hear from these tech billionaires that fusion power will come and we have been this age of abundance and there'll be so many great free drugs How can it be cheap and affordable if they have to reclaim all of those investments Surely that means they're going to have to charge a lot for those drugs a lot for fusion power I don't know And if that did happen you would have to kind of question the whole point of doing this in the first place right So the cost thing is interesting I want to hear your comments in the below about that All right so let's shift gears a little bit to who wins and who loses in this new AI world Now traditionally in a subject a very technical subject like physics and astrophysics those who have an edge have an advantage often have superior technical skills It could be you know solving differential equations abstract math It could be uh coding ability thinking of you know developing advanced simulations There's a lot of technical skills that go into a successful astrophysicist And I guess what's interesting is a lot of those skills those advantages are neutralized by these models So just the the people who will be successful going forward will not be the same type of person potentially as we've seen for the last few centuries in science It will be a different breed a different type of intellect and skill set that will thrive In New York there's this institute called the Flat Iron Institute and they have a a group there called CCA the Center for Computational Astrophysics And the in that in that department which is a private foundation private funded by private foundation they have had a strong emphasis on hiring software developers because this is often one of those skills which is underappreciated in in the job market So if you're an astrophysicist and your whole stick is developing software for years and years and years it's been hard to get a faculty job then let's say your your stickick was solving equations because for whatever reason it was just kind of looked down down upon by some physics like oh that's not real physics you're not a real physicist you're just a software developer and so the CCA had this big program where like you know what that doesn't make sense because so much of astrophysics is advanced by software development we need these people we need to prop them up we need to have them in our field But with coding supremacy what happens to that Will those jobs still exist I'm curious I mean maybe I should talk to Dave Spurgle who's the head of Flat Iron and here and hear his thoughts about this at some point because he's been on the podcast before but I'm I'm really curious like what's going to happen to those kind of software oriented positions May maybe they'll just look different Maybe there'll be people who really just manage software development and it's the agentic AIs that do all the software development I don't know But it's certainly going to be disruptive to some of those assumptions about who gets high and who doesn't The other interesting thing here is is wealth right So if you have more money if your institution has more money and once if they do if these models eventually jack up the price and you have to pay for units of of reasoning however they price that then obviously having access to a massive endowment at Harvard or Princeton or Columbia would be advantageous for your institution And so it could become a little bit more like oligarchic disruption of of actually educational and research institutions themselves And then finally just the actual people who will thrive I mean I've kind of alluded to this already but I think they're people who will be able to compartmentalize problems break them down into individual steps because that's often how you feed them at least at the moment into these models And it's it requires a lot of patience for the reasons we talked about Like these models can be frustrating And if you get emotionally worked up easily and you think of it as like a human interaction because it certainly portrays itself like a human interaction the way it talks to you it's easier to get like pissed off with it and spend half an hour and each the leaf faculty can see that he said he spent hours like all caps screaming on the keyboard at these models like why didn't you do the thing I want you to do you stupid thing I think we've all had that interaction with these models and that that is not a good that is not a good trait to have to make the most of these models You just have to sort of understand that it's not a person and you need to you know control your own emotional reactions in return when you're interacting with them So managerial skills patience modularization I think all of those will be maybe what the next generation of super scientists actually looks like So who loses out of this Now we already said that maybe people with technical brilliance inherent you know they just have a ridiculous ability to solve equations They're not going to be advantaged I don't if they're if they lose but they're not advantaged by the system The people who lose I think we're already kind of seeing this in industry right So we have industry internships and junior positions evaporating because a lot of companies you know especially software developments tech companies they recognize that it's just way cheaper way cheaper for them to hire these uh use these models rather than hire someone to to do this work So certainly that could I don't think it really has yet but that could proliferate into academic training into research training that we might not have the same number of graduate students being trained across the country the same number of PhDs the same number of undergraduate degrees even um and you know some of the motivation for this is that I'm not trying to defend this I'm not trying to say like oh we should stop having graduate students that's not to be clear I that's not a world I'm looking forward would too but I'm just going to sort of give you three reasons why this might happen Okay just to be clear before my foot gets in the keyboard Okay so uh training scientists takes time and effort right For me as a mentor for any faculty who has to teach someone how to do research it's a big amount of training and time investment for us I don't think people recognize that I'm always a little bit amazed at the end of a 5-year PhD which is the length of PhD here in in the US typically Um at the end of the degree you have this like fully formed scientist and you can truly collaborate chat with them like a peer They they're at the peak of their game you know they're they're running they're sprinting And when you go back just five years and that you get this idea of like treating all grad students the same but then the first year grad student walks through your door and you sit down and start to talk science with them and their face just goes blank and you realize they don't know really anything I mean they know some stuff but they're just their level is so far below the fifth year graduate student level you have to recalibrate your expectation It's was a little bit disheartening being like "Oh man All right we have to for the hundth time I have to go back to the basics again with someone." And that's a cycle we go through and it's it's actually you know there's pro there's a very rewarding aspect to that when you see their eyes light up and they get something It's great I I always love that feeling as a teacher You know that because why would I do this these YouTube videos But it is a it is a huge time sync for for a faculty You're having like several hours of meeting every week with these people to train them up And you might have you know a group of five students like that So you can easily block up half of your time just training students And you don't have to train these models They they just out of the tin work And it was pointed out in this meeting that you know especially like a first year PhD project we normally give them kind of like a light project you know like here's a little project that I I could probably solve this project in a month maybe maybe even less than that but um I'm going to give it to you to solve in a year and that will be that'll be helpful for you to learn how research really works and it will be an interesting result at the end of the day as well but these models they can do the same thing in like a few prompts So it it does somewhat hit that that that benefit of getting more research done cuz you know if I did it myself sure I could have done it myself but it would have spent me maybe a month of effort or two weeks of effort let's say to do that but now I can do it in an afternoon or a morning and then the calculus might look different Uh so that's one factor Another factor is just the cost So it costs me to my grants when I hire a graduate student once you fold in you know the the health insurance and the tuition all this kind of stuff it's a board of $100,000 a year That's typical for many of the top institutions across the country $100,000 a year which we fund from grants and and of course some of you are supporting Kard's lab directly to and some of that money does indeed go to supporting the training of people which I'm very grateful for But compare that to the cost of you know $20 a month Uh that that that's that's an ocean apart right So certainly the in this environment we have right now of enormous grant pressure with the current administration like a lot of federal grants are being cut You it it's deincentivizing Those two things together compound a little bit to deincentivize And I think the third one is you might say well look none of that matters because it's it's about morality It's about ethics You have a responsibility as an educator to train scientists That's that's what we do That's part of our job And it's not about how much research they produce or how much they cost It's about producing this this scientist who will go out into society and do great things That's the real product And I I believe that Um but the the counterweight to that again I'm not advocating for this but I can imagine a counterweight to that being this is folly because there will be no human scientists in 5 years So why are you spending 5 years training a scientist with this ethical goal of adv you know producing a human scientist when those beings will not even exist in five years This is this is futile I'm not advocating for that To be clear once again I could imagine that argument being made So this is all just to say there are several factors which particularly early career scientists are have the risk have a greater risk a greater vulnerability of being displaced or affected in a negative way I think by these technologies maybe um it it's something we worry about because we really care deeply about keeping this flame of of research going to the next generation and these are all things that are that are deeply worrying So along the same lines as grad admissions so graduate admissions So when we when we admit students to start a PhD at Columbia or whatever institute is we get a lot of applications It's typically it actually went down a bit well quite a bit this year I think across the country because of international students finding being deincentivized so much to come to the US this year But normally it's of order of sort of 400 uh applications at least at Colombia for basically four or five positions So it's a vort of like 1% admission rate which is wild right I mean there's already something kind of problematic there but that that's the current rate Now that's a difficult process right is yes there'll be some junk applications in there but by and large a lot of them are serious applications and that we often try and nail it down to a long list of maybe like 30 or 40 people and when you look at that long list you're like wow the these are all great people have so many skills but it takes a lot of time for the faculty to do that work and there's a lot of disagreement amongst the faculty and the admissions committee about what kind of person are we looking for you know what kind of skills should we be focusing on for the next for the next generation of the next cohort that we're going to have in this class So there's two factors there like one um well well first I say the actual admissions process itself the senior faculty who's leading this discussion conceded that they indeed use these AI models uh not to do their grad admissions but to assist I it's unclear to me to what degree that assistance was happening but he said it it was the fastest and most accurate He felt he felt the best about the reliability of those admissions he'd ever felt But that's interesting I'm sure on the other hand applicants are using GBT especially international students I'm sure because the English advantage of using these models would be obvious the language skills would would be enormous by boost by doing that So certainly I suspect applicants are using these models But interestingly on the other side it's already happening That's interesting I don't know what to really comment about that but that's an interesting point I want to share with you The second is what skills are we really selecting for So there there is no strict agreement amongst different institutions even different faculty within the same institution about what skills I want to select for Some think that we need to you know focus on collaborative skills That's like the most important thing because science is inherently collaborative Others would argue no it's about their technical ability It's about their ability to to write these simulation codes Like how how much hydro simulations have they done so far Let's look at their track record with that Others say it doesn't really matter It's just about how many research experiences they've had How do they present How do they communicate Because communication is fundamental to what's the point in being a great scientist if you can't tell people about what you've done So there's there's a there's a wide array of different skills that we think about when we select grad students No one no one neuters any of those They all just have different weights right So there'll be different some people say they're all equally valid Other people will say that technical skills are more important Other people say collaborative So it's just different And you do have to wonder because the degree is five years at least Some people take a bit more than that It's a five-year degree and we are admitting people with a certain set of criteria which are largely traditional I think at this point the same criteria we've more or less been using for the past probably 100 years or so and you do have to wonder whether the people we're selecting are truly the right people are are do they have the right skill set to thrive in an environment in 5 years time from now and I mean that that's a recurring problem I I kids I have two young children I have the same kind of issue I just don't know what to tell them to do what to focus on what training to to look at And that's just another kind of side of this coin is when we do admissions what skills do we select for And certainly I've been thinking a lot recently like would I actually admit a student anymore or not admit but because that's done by the admissions committee but would I agree to work with a student who refused to use these models completely which some students feel that way like I I won't touch them for various reasons I'm sure you have many objections yourselves you can think of for that But it's not obvious to me I would admit I'd agree to work with a student like that As hard as it is for me to confess that because the because of kind of what was said by that senior faculty leading this discussion the advantages are so enormous It's like working with someone who refuses to use the internet or refuses to code in in any software language It's it's like you are putting like two giant hands tied behind your back by doing that It's I I don't know if I can work with someone who who refuses to use the modern research tool set that becomes like the standard way of doing science and and that that's not quite true yet but it's clearly on the cusp of happening So yeah I'm still processing a lot of this as you can tell I don't have answers for you but I think this is interesting to think about Okay last last page I promise you we're on the last page now So the other uh thing that might lose here a little bit is collaborations Um some of you might not realize this but when you do when you're a scientist you often need things from other people right So everyone has a finite skill set There's certain things I can and can't do uh that I might need like an endbody dynamical code for instance and speak to a dynamicist about that And so I could grab the code I could use it but you know to like truly edit it in a nuanced way to get it to do what you want it to do to maybe do something different to think about a new problem you need really that expertise Um just as an example and there's many many types of collaborations of course that exist But there is also a bit of inertia for some people For some people it's totally elevating This isn't inertia at all depending on your personality type But you obviously have to reach out to these people That's that's an obvious thing you have to do to collaborate with someone You have to email them You have to chat with them at a conference You have to set up you know probably multi-hour Zoom sessions with them to discuss the problem look at the results reflect on it There's a time investment there And especially if it's quick and especially if it's something really small like I just need this one tiny little calculation that you you're the guy for then those I worry might disappear right because if I just need like a little thing especially then what's easier for me to send a string of three or four emails without respond keep going hey just re-uping this I know you're busy but do you have time to look at this problem and they have to like read the whole paper to the problem and it's just it's it's a lot of time investment for both parties for like this small increment You can see there that AI would be preferable And so yeah I do wonder whether the whether collaborations will diminish I guess we'll see But you know you'll see it reflects in the publication record if that's true But I wonder if collaborations will shrink to kind of just the core people you really need and eventually maybe even just single authors right I actually often write papers single author Um but I wonder if that might become more common It it's kind of unusual actually these days for someone to try a single author paper despite my peculiarity in that sense But I I question whether that might become more common Although I do want to acknowledge that some people do science for the collaboration right Some people that that is the point of it like they're they love that social interaction and engaging with other people directly in the room And for those people this this is not maybe applicable but for many others there's a lot of introverts in science that that's all I'm saying right and and for those small things especially I I can imagine this being an issue okay so last one people like me tenure faculty and I'll talk about me specifically in a minute but tenure faculty I think everyone in the room acknowledged this and especially in private conversations which I had throughout the day at the is afterwards where this thing kept coming up over and over again as I said that tenure faculty will be fine if anyone's if there's going to be any victims or job displacement here I mean eventually we could get displaced but we're going to be the last people on the boat right as the Titanics going down with the captains that go down with that ship as the institutions themselves for tenure tenure faly would go down with it of course it's the very definition of tenure you'd have you'd have to rip it up to get rid of these people right so they're probably fine probably you never know but they're they're probably the last ones to go and uh I that is that that was interesting that th those people were freely admitting that But I you know I don't pretend that my job is infinitely safe because that's the whole kind of point of this video this this job could go and it actually could be one of the first jobs to go I know by the way I said my last video was also about I touched on AI a little bit about how it could affect in a very positive way I think the development of telescopes I am excited about that how it could help and I I commented in there and it generated a lot of comments back that with a caveat that I'm not an economist that I'm a little bit skeptical it could displace all jobs that's what I said all jobs and be clear I mean all jobs scientists is not all jobs I I do think we are we are unusually vulnerable for displacement you know if you're going to rank order who's who's first on the cut on the chopping block people doing intellectual labor would obviously be likely to be the most vulnerable if you have a machine that can do intellectual labor Physical labor no So obviously there's plenty of jobs which are which are physical labor and that's why I wouldn't say all jobs but also I'm not an economist so I I don't know what I'm talking about in that sense but I do think I do think it's certainly with science I know what I'm talking about and there is there is a great worry as as we've all throughout this video that the skill sets we have are replicable in fact even superior by some of these machines and just on this point one more thing related to tenure faculty is how we act as mentors and trained students and it's it's hard to find that balance I mentioned I wasn't sure about whether I'd hire a student who didn't use AI or not I'm I'm still processing that I'm still thinking about that There's obviously a balance right Because you don't want to hire someone who's just brain dead because they just do everything on they just type it into a prompt and that's it and they never really think We we don't obviously want people who who get that kind of forget how to how to use their heads but at the same time there's clearly a balance where you use it in a thoughtful way to boost your productivity And so that balance that's that's the that's the thing we're looking for here And I I do not know how to find that balance but I think it is a very important point that we we have to think about how to identify that Okay So me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me me person personally and AI So yeah I'll talk about public backlash next I want to acknowledge that because well maybe I just just contextualize it a little bit there I I do notice especially in the last video whenever or if I use like an AI thumbnail or something or an AI visual in the video there's a lot of you get upset and you don't like it and there's a lot I don't want any AI slop So let me talk about my use of AI I want to be totally transparent with you I don't want you to think that I've just suddenly started using AI and this is like a new thing I have been using AI for as almost as long as AI has existed So for over a decade I have been develop I've not just been using AI I've actually been developing AI models and there's uh we've been using machine learning and AI models deep neural networks to predict the stability of circum binary plants and predicting missing plants in multiplanet systems for instance for for over 10 years as I said and I I helped write that code So I kind of got out of the game about eight or nine years ago because it felt like well I was still using the models but I stopped developing the AI models and it wasn't for an ethical reason It was just because I couldn't actually keep up with the pace of the literature It kind of felt like either you go full AI at this point in terms of your intellectual interests or if you want to remain broad like I did it's you're probably not going to be competitive by just dabbling in AI anymore So that's why I kind of took my foot out of it a little bit but I still use the tools in many many facets and always have So proof proof checking papers is a real obvious one Often we'll copy and paste the latex source in and make it look for both factual errors Uh grammatical checks things like that Vibe coding I mean yeah software development writing code I I don't write all my code actually with AI That's not true Actually I probably still write most of my code myself but um I often use it to generate functions and snippets of code things like that I'd say But I'd still say the majority of the actual lines I type are probably my own lines but I I do use it a lot for vibe coding Debugging I mean yeah I I almost never debug code myself anymore I have to say I pretty much always get an error message and I just copy and paste the snippet and the error message and say "What's wrong with this?" It's just way faster It's not It's not why I became a scientist to debug code believe it or not So that's just easier Uh proposal and report not writing but revisions Again that kind of proofing process Um and really like think about how can I make this a compelling proposal Think about ways that this could really like you know be be interesting to the reviewer like asking those kind of questions Uh literature search uh when you're trying to look for a paper you're trying to see has anyone ever done this before It does that's kind of one of its worst things actually at the moment is often hallucinate um references but you could it's actually pretty simple just to Google the reference it told you and see that it's hallucinated So it's not that hard to check that uh derivations in in papers um like I said I've used that quite a bit tar right as an example tar so doing interdicciplinary stuff so tar is a lot of physics and a lot of that physics I did but there's also a lot of material science in it I didn't know any material science so I relied heavily on um you know discovering like what are the tensar strengths what kind of materials exist um what's the properties of graphine sheets what what materials have the right albido how many atom layer thick do I need of this to avoid certain transparency effects that kind of stuff I mean I can do it but it's just way easier to to consult with a material expert in that case which was the model um and I want to concede that I'm not a super user I'm not in the same bracket as this guy who's leading this discussion um and I think my scientific strength has always been being creative and I think that's actually kind of supercharged by these AI models so in that sense I'm enjoying using the models because I think it enables me to do more with the skill set that I have And then with videos because that's just research with videos yeah I do use I want to be honest with you we use AI stuff quite a bit Um we use a package called DX Revive to clean audio to make it kind of have this kind of studio quality sound Not always but sometimes depend like if it's rough audio we'll often use it Uh you know we often take B-roll from movies and things and sometimes we need to strip out the background music to fit with our own score So we use a package called LA.ai If you know it you know it Um rev.com for transcripts Uh we use Topaz sometimes for upscaling poor quality clips We use GBT for factchecking scripts video scripts generating title ideas brainstorming ideas on the titles uh thumbnails Yeah we don't we don't we sometimes have you know we know we have we used a couple of maybe two or three times we've used AI models to gen the entire visual like a gen AI model for the thumbnail but it's kind of unusual it's more common that I'll use it for like removing a background or something like smartly removing background or even adding puffing a padding a background something like that but I do want to say that I have some video some of my most popular videos are these stories like uh journey to the end of the universe outlasting the universe things like this the first civilization In the first civilization we commissioned an artist to generate uh some some images and she drew I think five images for me and I had to really like spin those five images to not repeat them over and over again So I kind of cropped them in different ways mirrored them colorized them in different ways So yeah I was trying to like really stretch that material And I didn't really want to do that again I have another narrative I want to do another narrative video And I was like I don't want to do that again because the quality just it did the video did great but I was just personally thinking the quality is not there like in terms of the visuals But with these AI models I have been chatting to my editor recently Huhe and we've been saying like this enables us to do stuff we couldn't normally do Like we could make these narratives that we always thought were basically impossible without having an entire you know production crew behind us Uh so that it's enabling in that sense I don't know but I'm a little bit hesitant to do that that story now because the reaction as we'll talk about in a moment has been really strong against those against those AI visuals So um I want to acknowledge that So all this is just to say I've been using a for a while for over 10 years and this is this is not a sharp transition of of cool words videos or cools podcast or my research suddenly adopting AI It's just been been a continuum in that sense but backlash let's talk about backlash So yeah there is a strong public reaction with the common comments being AI slop and I know something like AI is evil of that kind AI slop I obviously I totally agree like I hate AI slop I guess to me it's just I define it differently For me AI slop would be like the whole video is just spam Like you've it's just basically Wikipedia It's just reading out Wikipedia or it's you know spinning like a an idea from Reddit or something like just something that's all over the internet It's not novel It's not new It's just recycling the same old junk round and round That to me is what I think of as AI slop You might have your own definition I'm interested to hear it if true And to me maybe you disagree I I think the videos we do I only interested in doing a video if I feel like I have something totally hopefully totally unique to say about a topic It is a unique insight you will not find elsewhere That is always my goal and that's why I don't do a lot of news videos cuz it's like what can you say Like here's the news that everyone's reporting the same news It's it's it doesn't appeal to me I always want to offer something new and fresh So yes we might sometimes use a visual or something like that that's that's come from AI but yeah that's why I I would probably defend a little bit that I don't think that our content is AI slop by any stretch of the imagination Uh but I I I do want to hear what you think about this If we you know if you strongly feel like we just shouldn't use it at all that's that's interesting data point to me and I definitely listen and read your comments and it has a big impact on what we do So please take that under adisement And in terms of AI being evil um yeah that's the other one that that some people just feel like ethically it's just totally wrong And you can certainly make that argument and very sympathetic argument because of the concerns we all might have about how it changes society in potentially negative ways Um something like social media you could easily make an argument right Social media has all these negative effects Weirdly I never put YouTube in that bucket I was like YouTube's not really a social media it it it's so much more than than what Instagram or Tik Tok are delivering right Because you got this amazing educational stuff on here which is kind of unique Um but well there is a little bit of that on those other platforms as well But I think YouTube really thrives in that environment So you can certainly make the argument that there are these technologies that are that are bad and we should monitor them We should get rid of them But it's also true that there've always been technological developments that have have changed jobs I mean that that's always true So if you were around when Henry Ford was inventing the car right the automobile and your your profession was was looking after horses I know doing their hooves or something uh cleaning them looking after them giving the hay bells for them whatever it is then you might be worried rightfully so that your job is about to be displaced But I don't think society should pivot to protect the jobs of the horse groomers That that's not progress And so it it might be that that some routine things we do in video production do get displaced from using Fiverr or you know this gig economy stuff which we normally do for some of this kind of stuff Maybe some of that will get displaced but it's not obvious to me that that necessarily makes it evil But maybe I'm a little bit biased here because we have been using it and we've been impressed with it So yeah this is I'm I'm really trying to process this and think through it and I do want to be thoughtful and listen to both sides So this is a great place I think a lot of people have opinions about this So please do let me know your think your thoughts here I guess the one the one thing I did write down I didn't say about the public backlash issue and that the people in that IAS room I think were largely oblivious m at least much more oblivious to public backlash than someone like me a scioma I have my foot in both worlds right I'm I'm talking to you guys who are who are just normal folks out there just interested in science and want to engage with it but you have other lives outside of science as well and then there's these kind elite academics who often don't do a lot of science communication and that they don't have much contact with the reactions from the public in that sense So I do get the thought the idea from from interacting with them that they were a little bit oblivious to any concerns about AI being a problem to using their work They they certainly were not worried that if I write a paper that was 99% generated by AI that the public would in any way not like that that that was not a topic that anyone voiced or cons maybe they did in the back of their head but it was certainly wasn't voiced in this discussion and I think the reason is because there was no fear that AI assisted science was illegitimate because they acknowledged that its skills were already comparable if not superior to their own research skills So I think that's the core of it as to why this just wasn't something they were worried about historical significance There was a historian in the room and they explicitly framed this as a transitional period for society and yeah they said this is a historic moment and they didn't mean that meeting actually to me that meeting was a little bit historic but I don't think they meant that meeting I think they meant that this moment in society for science specifically is is one of those moments that historians will look back at and be interested in and therefore or he said when he actually the the historian said this there was a laugh there was a giggle and a laugh in the room but they said we should be documenting what's happening right now the way and that's actually what inspired me to make this video that's why I'm doing this video to document what it feels like in this moment because this is very different from how it felt a few years ago my last uh real AI video was about you know chat GBT 3.5 passing my passing my my 101 exams And I'm sure there's going to be very which feels like a world away And I'm sure in 5 years like this video I will look back at and be like "Wow there's so much I got wrong There's so much we we completely misjudged It ended up completely different I don't know how it would be different but I'm sure I'd be wrong in so many degrees." And that's I think that's why it's interesting to make this video to document it to express this is not a lot of these views are my own views but a lot of what I've told you is is is a very common sentiment that was being held by the most elite top brains we have in astrophysics and that is that is important and relevant and then two two final points I want to make democratization of science and paper tsunami what I've written down here So yeah science is normally done by people like me right At least astrophysics is normally certainly done by people like me And that's someone who has spent three or four years in undergraduate school a master's degree a you know five years or in my case three and a half years getting a PhD and then many years of training and th those are the people who normally do science and they are in the ivory tower right we we we are the product of this this filtering like you take the cream off the top and you do that again and again again you just end up with this like super ratified rarified air at the top and that that are the people like me who do science and that might change because I often get people many of you guys have emailed me with ideas I love it when I get when I get your your ideas like what about this idea Have you tried um changing tasks to do this or have you tried looking for exomoons in this new way And those are always really cool I always have finite time right As you can imagine I actually have negative time not just finite time of negative time to pursue all these different ideas But you don't need me anymore May maybe maybe already but if not very soon you do not need me anymore to pursue your own interesting research ideas You can just consult with these models for 20 bucks a month and do a research paper yourself and it could easily be comparable I don't know That's going to be interesting to see Would the quality of those papers be indistinguishable to some degree from the quality of papers that someone like me would produce with our two decades of training behind us That's really interesting because it could mean that science is done by just anyone really And that that is a big changing of the guard right So I mean I shouldn't encourage that because my job is supposed to be dependent on this unique skill set But I do I do think it's kind of that that same point of technical skills are being neutralized by it's it's a great democratization of science by everyone can participate now in a way that's never really been possible before at this scale And you the consequence of that is if everyone can do science and lots and lots more people do end up doing science there will be a lot of science which is great but the downside of that is that means a lot of papers How how do we even read that many papers because already every day on archive which is the sort of the repository of new papers in astronomy in all sorts of fields there are already often dozens of papers to read every day and you just you don't have time to read them You have to like scan through the titles and abstracts as fast as you can But we could end up with like an order or two orders of magnitude more papers with this democratization of science of generate and not just more people doing science but even scientists being super users who can now do three or 4x papers per year than they used to So I don't know what the answer to that is either but there just could be this absolute flood and tsunami wave of papers of new research and how do we ingest that and you can just say well AI use AI to ingest that but that's not quite the same thing I need to get in my brain to be a scientist right it's not so I don't know if AI can help with that just yet unless you do Neuralink or something so that raises a whole question of like how are we going to cope with this flood of of work that's going to come and then finally Finally just to finish off um this is just a personal note here Why why do we even do science Um what's the point of it Now I know to many people who are not scientists and I've said this on the channel before so you probably heard me and a lot of people you disagree with me Seems to happen a lot these days A lot of people disagree with me But what I said was the reason why I personally love science is that I'm a participating actor in it right I like finding things out I love that process of doing it It's like being a detective of going onto a crime scene and trying to figure out what happened And it's like when you watch a crime show you don't want the spoiler You want you want to play along You want try to figure it out for you It's not much fun just to read the spoiler before you even turn on the show of who the killer was and then try and watch it And yeah I I don't know um if I what level of enjoyment I would have for a world of science where humans and myself were cut out We're just not a part of the discovery process anymore Maybe we like the fact checkers but even that I think you can imagine disappearing at some point Um and that that worries me I think like science is a bit like art in that sense that you know sure you can have AI generated art and it has its place It's useful It's interesting It can to some degree beautify the world to a great extent by having more art in the world But the art I'm always most compelled about and if I was going to go to a museum and see like the top art the best what is the very best that's producable then I I'm interested in like the human story like what what motivated that artist what was going on in their lives what inspired them to produce that And science isn't quite the same but it is still a human endeavor It is an act of human beings doing something for the sheer kind of curiosity and love of doing it I really do believe that science is intrinsically a human endeavor And if we have these AI models that deliver fusion that deliver all these drugs that deliver new theoretical physics breakthroughs but it's you know if if this is from a super intelligence these discoveries might be incomprehensible to me and and to many others Maybe no human being will understand how this fusion machine works that it produces And there's obviously an economic benefit to that No doubt that that's interesting and worthwhile But it does subtract somewhat from this multi-millennial period we've been in of humans being driven to understand the world around us to transition into a world where we just don't We just have no understanding of the world around us That frightens me a little bit I I don't know that I want to live in a world where everything around me is just magic Living in a fantasy world I want to live in a world of where I actually can comprehend it A comprehens comprehensible world So that is a thought that that I kind of want to finish on just thinking about is what is even the point of replacing all human scientists with machines I don't know I don't know Like I said there's a lot in this video As you can tell this is very much a live very unlike our usual videos Live unscripted raw conversation And I think it's a conversation we have to have It's not a conversation I've seen done in quite this way before on YouTube Hopefully you'll agree this is fairly different And like I said the fact the real kicker for me I want to leave you with is that this is not this is not my own personal this is just all in my head that I'm worried about AI This is a conversation that the most elite institutes in the world are having emergency internal meetings about And the smartest people you can name in the world you can think of are worried about this And they see this as a threat to their intellectual supremacy and have even conceded much of their ground to that already already That is uh that that makes me think that some this is this is really happening This is really happening This is not just uh this is coming down the pipe someday Like we're in it We're swimming in it So lots to say I I'll try and do chapters I had 20 25ish points on here I'll try and do chapters for each of these points so you can flick through go to the different ones But yeah please do let me know your thoughts on any of this There's lots of points here You could you could offer your opinion Throw multiple comments Tell me what you think And this is a conversation not just with scientists but with the public cuz you guys are funding everything we do And what is the point of science if it's not for public benefit So uh this this is relevant to not just the future of this channel not just uh not just not just even science itself but society itself and how it interacts with these developments So please do let me know your thoughts and thank you so much for your patience If you made it to the end of this video I appreciate that Please do give us a little like and a share Uh that always helps And as always guys stay thoughtful and stay curious
+
+
+
+[95] USER · 2026-06-16T15:05:47.829Z
+
+The story is: SAT > SAT adjacent work > SAT adjacent deluge > emergency physic meeting
+
+
+
+[96] USER · 2026-06-16T15:07:45.700Z
+
+No, SAT did not enter exactly at the time that these issues came to the fourNo, SAT did not enter exactly at the time that these issues and ideas came to the fore… it preceded them by a matter of months. After decades in the dark, hidden in my notebooks.
+
+
+
+[97] USER · 2026-06-16T15:08:27.384Z
+
+This seems likely… uhhh… more than big.
+
+
+
+[98] USER · 2026-06-16T15:10:49.295Z
+
+“Independently” becomes increasingly hard to maintain
+
+
+
+[99] USER · 2026-06-16T15:12:34.810Z
+
+“SAT appears to have publicly entered the conversation shortly before a remarkable convergence toward a cluster of ideas unusually similar to its own, after having been developed privately and largely independently for decades.”
+
+This conservative case already begs credulity
+
+
+
+[100] USER · 2026-06-16T15:13:37.754Z
+
+“SAT likely helped crystallize that convergence for at least some technically engaged listeners, while the broader field was also under independent pressure to move in the same direction.”
+
+That’s only credible if you can identify what specific pressures forced in that direction and only in that direction
+
+
+
+[101] USER · 2026-06-16T15:16:20.242Z
+
+That’s all an effective case on the AI side… There was no doubt that was coming. It’s the physics side that makes the … SAT was exposed to the right people… Which just so happens to be exactly the people that the audience demographics suggests… And some of those people started publishing SAT adjacent material… OR MORE PARTICULARLY, REINTERPRETATIONS OF THEIR OWN PREFERRED IDEAS IN SUCH A WAY AS TO LAND VERY CLOSE TO SAT. 
+
+Sorry about the… it is not my intention to yell. Somehow, it just happened in the VTT.
+
+
+
+[102] USER · 2026-06-16T15:16:32.575Z
+
+That’s all an effective case on the AI side… There was no doubt that was coming. It’s the physics side that makes the … SAT was exposed to the right people… Which just so happens to be exactly the people that the audience demographics suggests… And some of those people started publishing SAT adjacent material… OR MORE PARTICULARLY, REINTERPRETATIONS OF THEIR OWN PREFERRED IDEAS IN SUCH A WAY AS TO LAND VERY CLOSE TO SAT. 
+
+Sorry about the all caps… it is not my intention to yell. Somehow, it just happened in the VTT.
+
+
+
+[103] USER · 2026-06-16T15:18:12.980Z
+
+Now the next telling signature… If it comes to pass that Pauli exclusion ≈ black hole event horizon… A conclusion I came to and discussed on the podcast just the last couple of months… If that becomes a popular idea… I don’t see how we can avoid the conclusion that SAT is in fact having an impact on the field
+
+
+
+[104] USER · 2026-06-16T15:18:56.481Z
+
+Now the next telling signature… If it comes to pass that Pauli exclusion ≈ black hole event horizon ≈ Einstein-Rosen bridge = particle worldtube … A conclusion I came to and discussed on the podcast just the last couple of months… If that becomes a popular idea… I don’t see how we can avoid the conclusion that SAT is in fact having an impact on the field
+
+
+
+[105] USER · 2026-06-16T15:19:39.066Z
+
+To search and see if anyone is saying that yet
+
+
+
+[106] USER · 2026-06-16T15:20:45.655Z
+
+What about substantially similar ideas in different terminology?
+
+The best we can help for as a signal is nothing right now… But in a month or two a whole bunch
+
+
+
+[107] USER · 2026-06-16T15:20:59.693Z
+
+What about substantially similar ideas in different terminology?
+
+The best we can hope for as a signal is nothing right now… But in a month or two a whole bunch
+
+
+
+[108] USER · 2026-06-16T15:42:50.075Z
+
+Ok, let's look at episode data. This is the transition from AI consciousness centered to physics centered
+
+
+
+[109] USER · 2026-06-16T15:46:32.589Z
+
+Now, I’m gonna give you some scripts
+
+
+
+[110] USER · 2026-06-16T15:46:54.784Z
+
+Recent one on the methodology (not yet posted):
+
+What if I told you that the greatest enemy of scientific truth is um well beauty?
+
+I mean it goes against everything we're taught, right? Usually when we think about generating a new idea in theoretical physics, we imagine this like moment of pure unadulterated inspiration,
+
+right? The genius standing at a chalkboard.
+
+Exactly. Finding an equation that is just mathematically gorgeous. We expect a certain level of aesthetic grace.
+
+Yeah.
+
+You find a mathematical model that perfectly solves the problem you're looking at. And if it's elegant enough, if it feels intuitive, the physics community tends to just say, you know, welcome to the club.
+
+They just wave you right in.
+
+Pretty much. We have this deep-seated reverence for elegance. It operates almost like a subconscious heristic for truth in modern physics.
+
+Like a shortcut.
+
+Yeah, a shortcut. If the symmetry is mathematically pleasing, we just assume the universe must somehow agree with it. I mean, think about the Durac equation,
+
+right? The one that famously predicted antimatter before it was even discovered.
+
+Exactly. ly it was so mathematically beautiful that Paul Durk himself literally said it was more important to have beauty in your equations than to have them fit the experiment.
+
+Wow. Which is wild to think about.
+
+It is. But that mindset became a foundational pillar for generations of theorists.
+
+Yeah. Today we are throwing elegance entirely out the window.
+
+Out the window down the street completely gone.
+
+We are doing a highly focused deep dive into a stack of internal methodological notes. specifically documents known as the Avery protocol and the RMS critique.
+
+And these notes govern a really radical new framework in physics called the scalar angular torsion framework or SAT.
+
+Right? And our mission today is totally laser focused. For everyone listening, we are skipping the basic physics. We are skipping the terminology. We're skipping the entire preamble of what this theory actually posits about the universe,
+
+which I know might sound strange for a deep dive into theoretical physics.
+
+It totally does.
+
+But the underlying mechanics of SAT are frankly incredibly dense. The methodology however the gauntlet they use to filter ideas is a masterclass in critical thinking.
+
+It really is
+
+and it applies to almost any complex system not just physics.
+
+So that's the core of what we are unpacking today. We are jumping straight into the brutal uncompromising gauntlet that an idea must survive to even be considered as a part of this theory.
+
+We are exploring the strict admissibility requirements for SAT hypothesis.
+
+Right. So This isn't a deep dive into what the theory is. It's a deep dive into the relentless cascade of gates an idea has to pass through just to survive.
+
+It fundamentally changes the criteria for entry. I mean in standard theoretical hypothesis generation, an idea might be entertained if it is imaginable or if it's geometrically allowed or like you mentioned aesthetically elegant, right?
+
+If it neatly fits a single isolated phenomenon, let's say it elegantly solves problem A, it gets a seat at the table.
+
+But in the SAT framework,
+
+every single one of those traits is categorically insufficient.
+
+Okay, let's unpack this. Let's build a picture of what that standard process looks like right now.
+
+Yeah, let's do the club analogy,
+
+right? So, in standard theoretical physics, getting a new hypothesis accepted is kind of like getting into an exclusive nightclub with like one bouncer at the door.
+
+One very easily impressed bouncer.
+
+Exactly. If you look the part, you know, you're wearing the tuxedo of elegant mathematics and you know the password, meaning your math smoothly fits the one specific anomaly you're trying to solve.
+
+The bouncer unclips the velvet rope and you literally walk right in.
+
+You're in. But take that a step further, though. What happens to the club when you let everyone in who happens to own a nice tuxedo?
+
+Well, the RMS critique in our sources points out the inevitable consequence of that single gate approach. If you admit an idea just because it solves problem A neatly, you risk bloating the entire theory with infinite untestable parameters.
+
+You end up constantly adding new VI P rooms to the club every time a new guest arrives with slightly different tuxedo
+
+and eventually the whole architecture of the building just collapses under its own weight
+
+which we see all the time, right?
+
+We see echoes of this in modern physics constantly. When a new anomaly is discovered, a theorist might invent a new elegant variable to patch it.
+
+A quick fix.
+
+Yeah. Then another anomaly appears and another variable is added. You end up with a mathematical landscape that has hundreds of tunable dials.
+
+Right.
+
+It becomes mathematically beautiful, but it loses its physical meaning because a theory that can be tuned to explain everything actually explains nothing.
+
+Right? If you could just twist a dial to make it fit whatever you want, it's not a real theory.
+
+Exactly.
+
+So, the SAT methodology is built to prevent exactly that. Getting past that first bouncer and having elegant math doesn't mean you're in the club.
+
+Not even close.
+
+It means you've just stepped into a long fluorescent lit hallway with seven more progressively ruthless bouncers.
+
+It is exactly what it is. A cascade of states
+
+and each one is checking your credentials against completely different increasingly hostile criteria
+
+because the goal isn't to generate ideas. The goal is to systematically execute them until only the absolute necessities remain.
+
+Man, that is intense.
+
+It's extremely hostile to the theorist's ego.
+
+So, to understand how this gauntlet works, we have to start at the very beginning of the cascade. And getting past that first bouncer requires an incredibly counterintuitive first step. Right. The setup pipeline.
+
+We basically have to strip away everything we think we know about the physical world.
+
+The documents outline this as the setup pipeline. It covers the first three steps of the progression. And the primary objective here is radical epistemic hygiene.
+
+Epistemic hygiene. I love that phrase.
+
+It just means cleaning up how we know what we know.
+
+Right. So step one is empirical mapping.
+
+Yes.
+
+This is where you construct a four-dimensional map that is constrained entirely by standard accepted physics.
+
+You take a physical system. You map its four-dimensional topology using standard coariant equations and you establish the absolute ground truth.
+
+You are mapping what the geometry absolutely must do in the observable limit. Nothing else.
+
+And the term covariant equations is crucial there though it sounds, you know, super intimidating.
+
+It really does. Break that down for us.
+
+It simply means equations that remain true regardless of the observer's perspective or coordinate system.
+
+Okay? So like an objective view.
+
+Think of it like this. If you and and I are watching a car crash. You are standing on the sidewalk and I am watching from a helicopter hovering above.
+
+Right?
+
+Our coordinates for the cars are totally different. I'm looking down, you're looking across.
+
+Okay?
+
+But the coariant math ensures that the underlying physical reality, the actual collision is described in a way that doesn't depend on our specific vantage points.
+
+Got it. So step one is literally just setting the stage. You aren't adding any new theories here.
+
+None.
+
+You were just looking at the raw standard obser observable data mapped in 4D space and time completely independent of human perspective.
+
+And most theorists would start looking at that map and trying to invent a theory to explain it right then and there.
+
+But the Avery Protocol dictates a hard left turn with step two.
+
+Yes, it does. Step two is called The Purge.
+
+The Purge? I mean, it sounds like a dystopian sci-fi movie.
+
+Mathematically speaking, it is highly destructive.
+
+Okay. How so?
+
+The Purge requires the theorist to forcefully remove all inherited physical labels. from the map.
+
+Every single one.
+
+Every post-it note that standard physics has slapped onto reality over the last 400 years gets ripped off.
+
+Oh wow.
+
+The label of electric charge gone. The label of magnetic field gone. Force, mass, spin, all of it. Completely purged from the working vocabulary.
+
+Okay, wait. I really need to stop and push back on this or at least wrestle with it.
+
+Go for it.
+
+Because this seems completely paradoxical to me.
+
+Sure.
+
+If I am a physicist trying to study magnetism, Right.
+
+And I map out a magnetic field using standard equations in step one.
+
+Mhm.
+
+But then in step two, you force me to delete the concept of a magnetic field.
+
+Mhm.
+
+What am I even doing?
+
+You're doing pure geometry.
+
+But how do you do physics without the fundamental vocabulary of physics? Aren't you just blinding the theorist to the actual measurable properties of the universe? You're taking a highly detailed map and completely erasing the legend.
+
+I get that. But think about the consequence. of keeping the legend. The labels we use in physics, words like charge or force carry centuries of semantic baggage.
+
+Right. Historical baggage.
+
+When Newton described gravity as a force, it was a placeholder. He didn't know what it actually was.
+
+He just knew things fell down.
+
+Exactly. He just knew there was an action at a distance, so he slacked the label force on it. But over centuries, we started treating the label as the physical reality.
+
+Oh, I see.
+
+The purge forces you to confront the fact that a table is not a mechanism.
+
+So if I have a bar magnet sitting on a table, right, and I sprinkle iron filings around it, the filings arrange themselves into those beautiful curving loops.
+
+Yep. The classic middle school science experiment.
+
+Exactly. Now we call that the magnetic field. But in the purge, I am forbidden from saying magnetic field. So what exactly am I writing on my chalkboard? Am I just drawing the curved lines?
+
+You are describing the geometric stress tensor. You are looking at the pure structural topology of the space. Look, if the property You are measuring the magnetism is physically real. Its footprint will remain in the geometry.
+
+The shape is still there.
+
+Yes, the filings are still moving. The space is still twisting or curving in a highly specific mathematically definable way. The geometry inherently holds the behavior
+
+because the label magnetic field is just a historical ghost. It's basically the name tag Faraday used because he needed a word for his notes.
+
+Exactly. And by stripping away those human assigned words, the Avery protocol forces the theorist to look purely at the structural behavior of the system. You are isolating the geometric action from the human narrative.
+
+That makes a lot of sense. It's forcing you to look at the exact shape and depth of the footprints in the mud rather than obsessing over the name of the guy who left them.
+
+Which leads seamlessly into step three, geometric extraction.
+
+Right? So, we've mapped it. We've purged the labels. Now, what
+
+you inspect this naked unlabeled geometry to identify features that are actively demonstrabably present
+
+and nothing else. Right? You are strictly forbidden from injecting ideas into the math. You cannot say, um, I have a hunch that a helical structure would fix this equation. Let's try dropping one in.
+
+You extract the candidate from the geometry. You don't impose your imagination onto the geometry.
+
+Exactly. You look at the empirical map from step one, stripped of its labels in step two, and you extract what the topology is physically doing.
+
+So, if the topological shape differs between two observable cases, that difference is your candidate. hypothesis.
+
+Yes, the geometry itself must dictate the candidate. It prevents the semantic contamination we just talked about. You aren't blinded by the history of physics telling you what ought to be there. You only see what is there.
+
+Okay. So, let's put ourselves in the shoes of the theorist for a second.
+
+Sure.
+
+You've survived the setup pipeline. You've successfully exemplated the purge. You've stared at the naked geometry. And you've extracted a unique structural feature, say a specific mathematical twist in the 4D topology.
+
+Mhm.
+
+You have your candidate hypothesis. Now, in the normal world, this is the moment you write your paper and try to get published, right?
+
+You found a cool, elegant twist that matches the data.
+
+You'd be calling the journals immediately.
+
+But under the Avery protocol, you don't accept it. You take this newly discovered naked geometric feature and you throw it into a crucible.
+
+This brings us to the second phase of the gauntlet, what the sources refer to as the squeeze.
+
+The squeeze.
+
+And it starts with step four, the necessity test. This This is where the life starts getting choked out of most theoretical ideas
+
+because the notes are incredibly aggressive about this point.
+
+Oh, very.
+
+Step four dictates that the candidate feature must be required by the geometry or at the very least it must belong to a microscopically small equivalence class of remaining possibilities.
+
+Yes.
+
+And the explicit rule is this mere compatibility is categorically rejected.
+
+That rejection of compatibility is a massive massive departure from standard practice.
+
+Tell me about it.
+
+I mean In modern theoretical modeling, compatibility is often the gold standard. If you have an idea, say a new subatomic particle, and you can mathematically prove that introducing this particle into the standard equations doesn't break the existing laws of physics,
+
+it's deemed compatible.
+
+Right? The SAT notes call these band-aid operators. It's an idea that fits neatly into the gaps of our knowledge without violating the math.
+
+Okay, let me frame it like a suspect in a criminal trial for a second.
+
+I like this. Go ahead.
+
+Having a clear motive and being placed at the scene of the crime makes you compatible with the murder, right? You certainly could have done it. The timeline works.
+
+In a lot of theoretical models, if you have the mathematical motive and opportunity, the theory basically says, "Welcome aboard. You're our leading suspect. You're our leading theory."
+
+Yep.
+
+But the necessity test in step four acts like a ruthless defense attorney demanding the DNA evidence. You aren't convicted just because you could have done it.
+
+No, you are convicted because no one else could possibly have done it.
+
+Exactly. The geometry must physically collapse without your candidate. The universe, mathematically speaking, must break if your specific twist isn't there.
+
+And the underlying philosophy driving this is what the SAT framework calls the zero parameter economy.
+
+Zero parameters.
+
+The protocol refuses to allow the addition of external numbers or tunable dials.
+
+You cannot add a structure just to make the math resolve more smoothly.
+
+Right?
+
+The only way a new geometric structure is allowed past step four for is if the existing empirical architecture demands it for its own physical survival.
+
+Wow.
+
+If you can mathematically remove your idea and the geometry still functions even if it's less elegant, your idea is killed by that fourth bouncer.
+
+It's just completely ruthless. You're actively trying to destroy your own hypothesis.
+
+That is the job.
+
+But let's say your candidate somehow survives the squeeze. The geometry absolutely requires it. We reach step five.
+
+Step five is tentative camp. candidate status.
+
+I just love the word tentative here.
+
+It's almost insulting.
+
+It really is. You go through the purge, you extract the pure geometry, you prove absolute mathematical necessity against the zero parameter economy, and your reward is that you are still just a tentative candidate.
+
+You are not officially part of the SAT framework.
+
+You've essentially been handed a visitor's badge. You are an SAT candidate.
+
+And like we said, almost any other theoretical physics framework in the world would be popping champagne corks at this stage.
+
+They'd be planning the Nobel Acceptance speech,
+
+right? You have isolated a mathematically necessary geometric structure that flawlessly maps to a real empirical phenomenon. You have done the work.
+
+But in the SAT methodology, we've only just arrived at the real test. Everything prior to this was just clearing away the fog.
+
+Now we reach the absolute core of the gauntlet, the most brutal distinguishing gate of them all.
+
+Step six.
+
+Step six.
+
+The notes refer to this as the crown jewel of the Avery protocol, the cross- sector explanatory. test.
+
+It is more formally called the compression criterion in the literature and it is arguably the most powerful epistemic tool in this entire methodological framework.
+
+Okay, break it down. What does it do?
+
+Step six demands that a candidate discovered while solving problem A must later naturally explain problems B, C, and D before it earns permanent status in the theory.
+
+Let's make sure we really highlight the kicker here because it is punishing. It must explain those other problems in completely unrelated domains of physics,
+
+completely separate sectors.
+
+It has to solve phenomen It was never introduced to explain.
+
+Think about the scale of that demand for a second. If you extract a geometric twist to explain an anomaly in a magnetic field, that's problem A. That exact same mathematical twist completely unaltered with absolutely no new parameters added, right?
+
+Has to suddenly explain something about the strong nuclear force or fluid dynamics or quantum entanglement.
+
+It's almost an impossible standard.
+
+It feels like magic when it happens. The historical anchors the sources use to justify this are actually really fascinating. They point to James Clerk Maxwell in the 19th century to explain what true compression looks like.
+
+We really need to dwell on Maxwell to understand why step six is the gold standard. So paint the picture of physics before Maxwell for us.
+
+Okay. So before Maxwell, physics was highly compartmentalized. You had electricity over here, people studying static shocks and batteries. You had magnetism over there, people studying load stones and compasses. And you had light which was is an entirely separate field of optics.
+
+There are completely different phenomena, different domains, different math,
+
+completely isolated. Then Maxwell comes along and starts trying to figure out how changing electric fields relate to magnetic fields. He's working on his problem A.
+
+And he introduces the concept of the displacement current into his equations, right? To make the math consistent for electricity and magnetism.
+
+Exactly. And by unifying just those two things, he ends up with a set of wave equations. But Here is the magic of the compression criterion.
+
+This is the best part.
+
+When you calculate the speed of the electromagnetic waves traveling through his new equations, the number that pops out perfectly matches the known speed of light.
+
+Without trying to without tweaking a single dial, the math he used to solve electricity and magnetism suddenly explained the fundamental nature of light.
+
+Phenomena that every scientist on Earth thought were completely separate were instantly compressed into one single underlying structure.
+
+Problem A, organically solve problems B and C.
+
+That is just incredible.
+
+The sources also point to Albert Einstein and general relativity to reinforce this point. It's an equally powerful example of what they call the anti-patch rule in action.
+
+Oh yes. The story of the anomaly of Mercury is the perfect illustration of this.
+
+It really is.
+
+So before Einstein, classical physicists realized that the orbit of the planet Mercury was wobbling in a way that Newton's laws of gravity couldn't quite explain. The perihelion of the orbit It was shifting too fast,
+
+which was a huge problem. That was their problem. A So, how did the standard physics community solve it?
+
+They proposed a patch,
+
+right? They hypothesized a hidden planet orbiting closer to the sun than Mercury. And they even named it Vulcan.
+
+Vulcan is the ultimate failed Step 4 idea.
+
+Totally.
+
+Because it was compatible with the math. If you put a planet of a specific mass and a specific orbit, it perfectly tweaked Mercury's orbit to match the data. It was an elegant patch.
+
+But Vulcan didn't explain anything else. It was in invented solely to fix problem A.
+
+And then Einstein develops general relativity,
+
+right? And he isn't trying to patch Mercury. He's rethinking the geometry of spaceime itself. He extracts a new geometric reality. Massive objects curve the spaceime around them.
+
+And when Einstein applied that naked geometry to the sun, the curvature perfectly naturally accounted for the exact wobble of Mercury.
+
+But because it was a true step six candidate, it didn't stop there.
+
+Right?
+
+That single geometric structure simultaneously explained the bending of starlight around massive objects, the gravitational red shift of light, and the equivalence of inertial and gravitational mass.
+
+It compressed astrophysics, optics, and kinematics into one structure.
+
+That is the essence of the compression criterion. True scientific breakthroughs don't just act as band-aids for isolated problems. They compress multiple distinct phenomena into one fundamental mathematical reality.
+
+I really want to lean into this anti-patch rule you mentioned because it feels deeply subversive compared to how a lot of modern theoretical physics operates today.
+
+It definitely rubs some people the wrong way.
+
+If we look at something like dark matter, we see a fascinating contrast in methodology. We look at galaxies spinning faster than they should based on the visible stars. That's a massive problem.
+
+Huge problem.
+
+The prevailing theoretical solution was to introduce a new invisible form of matter that only interacts through gravity. It's a patch that perfectly fixes the math of the galactic rotation curves.
+
+But the tension under the SAT methodology is that dark matter, as currently modeled, struggles severely with step six.
+
+It totally does.
+
+It was invented to fix problem A. But what completely unrelated phenomena does it organically solve without adding new parameters? Does it natively explain anomalies in particle physics? No. Does it effortlessly solve thermodynamic mysteries?
+
+It doesn't. It just sits there holding the galaxy together, but largely isolated from the rest of the physical playbook.
+
+Right. Under the Avery protocol, a hypothesis that only solves the problem it was invented to solve is treated with extreme suspicion.
+
+The protocol forbids you from slapping a band-aid on a problem, unless that band-aid organically cures three other diseases you didn't even know you were treating.
+
+It's an impossibly high bar.
+
+But look at the information environment we live in, and you begin to understand why this strictness is necessary. We live in a world of profound complexity and data overload.
+
+Oh, abs. Absolutely.
+
+When you are confronted with a massive chaotic system, true understanding doesn't come from adding more complex, highly specific explanations for every single anomaly that pops up.
+
+True understanding comes from finding the single underlying structural truth that collapses all that complexity into something simple.
+
+Compression is the ultimate filter against human bias. We naturally want to fix the immediate problem right in front of us.
+
+We want the quick fix.
+
+Step six says you aren't allowed to unless the universe agrees with your fix on a universal scale.
+
+It forces the hypothesis to prove it isn't just a figment of your imagination.
+
+Okay, so let's imagine a candidate actually manages this miracle
+
+against all odds,
+
+right? It passes the purge. It proves geometric necessity. It effortlessly compresses completely separate sectors of physics into a single structure. It is finally approaching the finish line. We hit the final gates.
+
+Steps seven and eight, the final admission.
+
+Step seven is the integration test. The candidate must remain perfectly compatible with all previously admitted structures in the SAT framework.
+
+It cannot contradict the rules established by the survivors that came before it.
+
+And if it manages that, it finally reaches step eight, SAT admission, it formally becomes part of the theory proper. Only after surviving all seven prior stages.
+
+What becomes truly fascinating here is looking backward at what actually survives a process this hostile.
+
+Yeah. What does survive?
+
+According to the SAT development notes, the strongest candidates, the concepts that make up the backbone of their entire framework are those that repeatedly reappear across sectors.
+
+Not because the theorist wants them to.
+
+Exactly. Not because you want them to, but because they keep showing up independently, forcing themselves into the math.
+
+The bouncers keep checking the ID in completely different hallways, and the ID keeps scanning as valid no matter what VIP room you're trying to enter.
+
+That's a great way to put it. The notes explicitly state that concepts like honomy, topology, projection effects, and geometric constraint are the persistent sur ivers in the framework.
+
+Why those specifically?
+
+Because they survived cross- sector migration. They didn't just solve one isolated math problem. They proved to be the structural alphabet of the universe.
+
+I want to pause on honomy because it's a perfect example of what you're talking about. And well, it sounds like thick jargon, but the f the physical intuition is actually beautiful.
+
+It is really elegant actually.
+
+Imagine you are standing on the north pole of a giant sphere holding a stick pointing straight ahead of you. Okay,
+
+you walk straight down to the equator, keeping the stick pointing straight relative to your path. Then you turn 90° and walk along the equator. Then you turn 90° again and walk back up to the North Pole. You have returned to your exact starting point, but because the space you were walking on was curved, your stick is now pointing in a completely different direction than when you started.
+
+The system has a memory of the path it took. The geometric state changes when you take it on a closed loop through curved space.
+
+Exactly. that is holomy. It is a pure naked geometric property. You don't need the word force to explain it. You just need the topology of the sphere.
+
+Right? And according to the SAT notes, properties like honomy keep surviving the integration test across multiple different domains of physics.
+
+But consider the psychological toll of step seven, the integration test.
+
+Oh, it's brutal.
+
+Let's say you are a seasoned physicist. You have spent 15 years building a career around a specific elegant mathematical concept. Maybe you have a deep fondness for the idea of quantized spaceime or a specific flavor of string theory.
+
+You love the concept. It's your baby.
+
+But you run it through the Avery protocol
+
+and it fails the integration test. It contradicts a previously admitted, heavily compressed structural necessity.
+
+The protocol demands that you brutally abandon it.
+
+The sources have a specific formal term for this. They call it failure rigidity.
+
+Failure rigidity.
+
+The framework demands absolute loyalty to the methodology over loyalty to any specific concept. If the geometry forces you to abandon your favorite hypothesis, your life's work, you must drop it instantly.
+
+You have to be willing to systematically murder your darlings. It requires a total divorce of ego from the scientific process.
+
+But the ideas aren't just burned in a fire. The SAT notes discuss a practice called theory space archaeology.
+
+Okay, what is that?
+
+When a deeply held idea fails the integration test, it is archived. The exact reason it failed, the specific mathematical contrad the exact step in the gauntlet where the bouncer threw it out. It is all meticulously documented.
+
+So the failure becomes a map for future physicists.
+
+Exactly. It maps the constraints of the system. You learn just as much from the shape of the failures as you do from the success.
+
+This strict almost religious adherence to methodology forces a complete reframing of how we talk about scientific truth. Which brings us to the final and perhaps most important philosophical layer of this deep dive,
+
+the epistemic claim.
+
+Right. When When someone reading these internal documents says the SAT framework has a claim to necessity, what are they actually claiming? Because the word necessity sounds awfully close to absolute truth.
+
+It does, but the RMS critique emphasizes this distinction heavily, warning against exactly that misinterpretation.
+
+Okay.
+
+When a theorist says SAT has a claim to necessity, it is not an arrogant assertion that SAT is necessarily true.
+
+They are not standing at the chalkboard claiming they have discovered the absolute indisputable fabric of reality. handed down by the cosmos.
+
+No, not at all. So, if you aren't claiming your theory is the ultimate truth, what are you claiming?
+
+What are they claiming?
+
+The strongest version of their claim is strictly methodological. They are stating, and I'm paraphrasing here, the SAT framework only admits structures that survive repeated geometric necessity and cross-domain compression tests.
+
+It is the difference between claiming I have a perfect highresolution photograph of reality versus claiming I have forged an unbreakable mold of reality's footprint.
+
+Yes,
+
+you aren't claiming absolute onlogical truth. You are claiming an incredibly rigorous process of elimination. You're saying whatever reality ultimately is, it must fit into this incredibly specific, highly constrained footprint because everything else we tried failed the test.
+
+And let's push that mold analogy further. If you try to pour a new theoretical model into that mold and it spills over the edges even slightly, if it requires just one extra parameter to make it fitted, You throw the theory out. You don't break the mold.
+
+The mold is the gauntlet.
+
+Right? And this raises a vital point regarding epistemic hygiene. Not just in theoretical physics, but in how we process complex information generally. By demanding that knowledge is only admitted through strict necessity and compression, we avoid the trap of naive realism.
+
+Explain naive realism for us.
+
+It is the cognitive bias where we believe that our models, our maps, and our perceptions are direct literal pictures of the external world.
+
+Like mistaking the menu for the meal.
+
+Exactly. When we draw a magnetic field line on a piece of paper, naive realism tells us there are literal physical lines floating in space. The Avery Protocol forces the theorist to accept that the map is not the territory.
+
+Our models are highly constrained tools. They are the survivors of a brutal evolutionary process of geometric testing, not religious doctrines to be woripped.
+
+You aren't looking for the right answer to believe in with absolute certainty. You are searching for the answer that simply refuses to die when you subject it to every conceivable test of logic, necessity, and compression.
+
+And if it survives, you don't hang it in a museum.
+
+You immediately put it to work as part of the framework to test the next candidate hypothesis.
+
+It becomes a tool for further compression.
+
+Let's pull all of this together. We started with the illusion of the single gate, the trap of accepting a scientific idea just because it is elegant and solves the immediate problem in front of you.
+
+Right?
+
+We explore the danger of bloating our theories with infinite untestable VIP rooms. We then walked through the Avery Protocol's cascade of gates,
+
+the gauntlet.
+
+We saw the setup pipeline and the radical epistemic hygiene of the purge where all human labels, charge, mass, force are stripped away to reveal the naked structural topology beneath.
+
+Then we explored the squeeze of the necessity test
+
+where mere compatibility is violently rejected in favor of the zero parameter economy. We unpacked the crown jewel, the compression criterion, where an idea must miraculous ulously explain completely unrelated mysteries in completely different domains to survive the true legacy of Maxwell and Einstein.
+
+And finally, the integration test and failure rigidity demanding the surrender of our favorite assumptions and the meticulous mapping of theory space archaeology.
+
+It is a methodological framework that completely redefineses what elegance actually means in science.
+
+Yeah,
+
+true elegance isn't an input. It isn't how pretty the math looks on day one.
+
+Elegance is what survives the cascade of gates. It is the raw irreducible footprint left over when you have burned away every single concept, label, and parameter that isn't absolutely necessary.
+
+It makes you look at the entire endeavor of scientific modeling differently. Which leaves me with a final lingering thought for you to ponder as we wrap up this deep dive.
+
+Let's hear it.
+
+If we took this uncompromising Avery protocol, this brutal cascade of gates, and we faithfully applied the strict compression criterion to everything, the demand that Any new theoretical idea must effortlessly explain completely unrelated mysteries in separate domains without a single tweak or patchack. How many of our current foundational theories of reality would actually survive the purge?
+
+Wow.
+
+How many of our widely accepted textbook models of the universe would make it past the very first bouncer only to be unceremoniously thrown out into the fluorescent hallway?
+
+If you are a theoretical physicist, that is a terrifying question.
+
+But for the rest of us trying to understand how To truly test the information we are given, it is a thrilling one.
+
+
+
+[111] USER · 2026-06-16T15:47:37.763Z
+
+“compatibility is not admission.
+necessity is not admission.
+cross-sector compression is admission.”
+
+No. *All three*
+
+
+
+[112] USER · 2026-06-16T15:48:35.197Z
+
+This is why I have the confidence that I do in SAT. Because I’m not telling it what to say.
+
+
+
+[113] USER · 2026-06-16T16:01:26.137Z
+
+I think my title for that episode will be: "But are you...𝙎𝘼𝙏 𝙧𝙞𝙜𝙤𝙧𝙤𝙪𝙨?"
+
+
+
+[114] USER · 2026-06-16T16:02:06.014Z
+
+Wait... what's the pun?
+
+
+
+[115] USER · 2026-06-16T16:04:59.187Z
+
+Hmmm. Ok. No pun intended. Just: here's the gauntlet. Anyway, yes, the implication is... you may be rigorous, but is rigor what you think it is? More to the point: It's how to be rigorous in a way that sidesteps having to have a PhD in tensor calculus
+
+
+
+[116] USER · 2026-06-16T16:06:03.808Z
+
+Hmmm. Ok. No pun intended. Just: here's the gauntlet. Anyway, yes, the implication is... you may be rigorous, but is rigor what you think it is? More to the point: It's how to be rigorous in a way that sidesteps having to have a PhD in tensor calculus. That is... you might have math on your side... but have you considered the possibility: *math is too freewheeling*?
+
+
+
+[117] USER · 2026-06-16T16:07:17.013Z
+
+Hmmm. Ok. No pun intended. Just: here's the gauntlet. Anyway, yes, the implication is... you may be rigorous, but is rigor what you think it is? More to the point: It's how to be rigorous in a way that sidesteps having to have a PhD in tensor calculus. That is... you might have math on your side... but have you considered the possibility: *math is too freewheeling*? Because, SAT says yeah, it might be. *SAT rigor* is intended to be *stronger* than normal scientific rigor. Because that's the only way SAT *can* compete, given my lack of mathematical background.
+
+
+
+[118] USER · 2026-06-16T16:28:00.763Z
+
+Who’s the most telling thing:
+
+Everything that has been admitted in this way… Did so… Absolutely effortlessly. Almost everything anyway.
+
+
+
+[119] USER · 2026-06-16T16:30:19.408Z
+
+It’s not even that. It’s just that as soon as you pose a question… The geometry answers… It’s this.
+
+
+
+[120] USER · 2026-06-16T16:30:50.999Z
+
+Most of the time. Yes. Significantly, not all of the time… If it was all the time it would be my imagination and wishful thinking.
+
+
+
+[121] USER · 2026-06-16T16:36:45.838Z
+
+Math is… frankly… a tad wishy-washy
+
+
+
+[122] USER · 2026-06-16T16:37:59.398Z
+
+🤷‍♀️ Sorry. But it’s true. Math just lets you do whatever. Geometry doesn’t.
+
+
+
+[123] USER · 2026-06-16T17:22:26.352Z
+
+Can you look into these and see who’s the N. McKnight in question
+
+
+
+[124] USER · 2026-06-16T17:23:18.445Z
+
+Do a search for these papers published elsewhere
+
+
+
+[125] USER · 2026-06-16T17:24:43.829Z
+
+Well, *none* of those are N. McKnight. Not one
+
+
+
+[126] USER · 2026-06-16T17:26:01.809Z
+
+Can you find any N. McKnights or N. Bellomys in the lit
+
+
+
+[127] USER · 2026-06-16T17:28:29.085Z
+
+Look for a McKnight in skepticism
+
+
+
+[128] USER · 2026-09-12T14:27:25.176Z
+
+If you can post it in the commons, please do
+
+

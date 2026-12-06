@@ -1,0 +1,77 @@
+ND Top Physicists by Country
+
+Source: https://chatgpt.com/c/6a1325a9-0b08-83ea-a485-49e77b0211fe?src=history_search
+
+Messages: 9
+
+
+
+[1] USER · 2026-05-24T16:22:22.664Z
+
+Can you tell me the top one or two physicists residing in each of these countries:
+
+United States
+Netherlands
++
+Finland
+Denmark
+United Kingdom
+Colombia
+Singapore
+Canada
+Hong Kong
+Portugal
+Hungary
+Sweden
+Austria
+Australia
+Turkey
+
+
+
+[2] USER · 2026-05-24T16:22:56.672Z
+
+A bare list please
+
+
+
+[3] USER · 2026-05-29T18:35:40.577Z
+
+Ok, let’s add Vietnam and the Philippines to our list
+
+
+
+[4] USER · 2026-05-29T19:05:08.547Z
+
+Ok, let’s add Germany, Vietnam and the Philippines to our list
+
+
+
+[5] USER · 2026-05-29T19:05:34.911Z
+
+Ok. Now, let’s expand all of our lists to all the tier 1, 2, and 3 physicists in each of these countries
+
+
+
+[6] USER · 2026-05-29T19:07:05.894Z
+
+Based on whatever factors you considered for the original “top one or two physicists” per country request
+
+
+
+[7] USER · 2026-05-29T19:08:22.529Z
+
+Based on whatever factors you considered for the original “top one or two physicists” per country request. And strictly by residence, not home country
+
+
+
+[8] USER · 2026-05-29T19:09:55.429Z
+
+So, for figures like Neil de Grasse Tyson, Sabine Hossenfelder, and Sean Carroll …would they be too physicists by their work, or mostly just prominence?
+
+
+
+[9] USER · 2026-05-29T19:13:44.991Z
+
+Ok, I’d like you to tell me a little about the following researchers : Juan Maldecena, Betül Kaçar
+
