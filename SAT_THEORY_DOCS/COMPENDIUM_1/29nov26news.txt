@@ -1,0 +1,2406 @@
+29nov26news
+
+
+Wormholes may be fake but their math hints at a deeper truth about time
+Wormholes may be fake but their math hints at a deeper truth about time
+Wormholes have long served as science fiction’s favorite shortcut through the cosmos, but a growing body of theoretical physics research suggests they will never function as tunnels. That does not make them useless. A peer-reviewed reinterpretation of the Einstein-Rosen bridge, published in Classical and Quantum Gravity, argues that the mathematics behind these structures encodes something far more significant than a passageway: a mirror-like connection between two microscopic arrows of time, offering fresh insight into why time flows the way it does. In this view, wormholes are less about exotic travel and more about how spacetime, quantum information, and temporal direction are woven together.
+
+Gen AI and LLMs for Dummies - Download the Ebook - Gen AI Training and Tuning
+Gen AI and LLMs for Dummies - Download the Ebook - Gen AI Training and Tuning
+snowflake.com
+·
+Sponsored
+call to action icon
+
+This shift in emphasis, from speculative engineering to fundamental structure, does not merely tidy up misconceptions. It reframes the Einstein-Rosen bridge as a tool for thinking about black holes, quantum entanglement, and the growth of complexity in the universe. Rather than asking whether a spaceship could ever cross a wormhole, theorists now ask what the underlying geometry is really telling us about causality and why time seems to move inexorably from past to future. The answers, emerging from a blend of general relativity and quantum theory, suggest that wormholes are best understood as precise diagrams of how information is organized and evolves.
+
+What Einstein and Rosen Actually Built
+The popular image of a wormhole as a portal connecting distant galaxies bears little resemblance to the original concept. In 1935, Albert Einstein and Nathan Rosen proposed a mathematical construction involving two identical “sheets” of spacetime joined by a bridge. Their goal was not interstellar travel. They were trying to describe elementary particles without the infinities that plague point-like singularities in general relativity, as detailed in their foundational Physical Review paper. The bridge was a workaround for a mathematical headache, not a blueprint for a spacecraft, and it arose naturally when they extended the Schwarzschild solution across what had previously been treated as a singular boundary.
+
+Related video: The universe could contain black holes that give rise to entirely new universes (What If)
+View on Watch
+View on Watch
+
+What If
+The universe could contain black holes that give rise to entirely new universes
+Current Time 
+0:00
+/
+Duration 
+24:32
+0
+The “wormhole” label and the traversability fantasy emerged decades later, when other physicists speculated about what the geometry might allow and popular culture eagerly filled in the rest. That reinterpretation, as a recent analysis of Einstein-Rosen bridges notes, arrived well after Einstein and Rosen’s work and gradually took on a life of its own. Separating the original math from the science-fiction gloss is essential to understanding why the equations still matter even if the tunnel does not exist: the bridge solution encodes a connection between two regions that cannot be crossed by any physical observer, yet still offers a clean laboratory for studying horizons, symmetry, and time reversal.
+
+Entanglement Wears a Geometric Disguise
+The reason wormhole mathematics refuses to die is that it keeps showing up in quantum gravity, not as a description of physical tunnels but as a way to encode quantum entanglement. The ER=EPR conjecture, advanced by Juan Maldacena and Leonard Susskind, proposes that every pair of entangled particles is connected by a microscopic Einstein-Rosen bridge. In their work, they argue that the structure of an entangled pair can be captured by a non-traversable geometric link described in a detailed preprint. Under this framework, wormhole geometry becomes a language for describing quantum correlations rather than a claim about traversable shortcuts, suggesting that spacetime connectivity and entanglement are two sides of the same coin.
+
+As Fast as Same-Day with Prime - Shop Now At Amazon - Quantum Implications
+As Fast as Same-Day with Prime - Shop Now At Amazon - Quantum Implications
+amazon.com
+·
+Sponsored
+call to action icon
+
+Julian Sonner at MIT provided early computational evidence for this view. Using holographic duality, Sonner examined what geometry might emerge in a higher dimension from entangled quarks, and the result looked like a wormhole connecting two black holes in a controlled toy model. As described in an MIT research summary, the takeaway is not that wormholes are “real” in the travel sense but that their math faithfully captures the structure of quantum correlations. When physicists write down the equations for an Einstein-Rosen bridge, they are simultaneously writing down equations that describe how entangled systems share information across space, turning geometry into a bookkeeping device for nonlocal quantum links.
+
+Time Grows Inside Black Holes
+If wormhole geometry encodes entanglement, then changes in that geometry over time should mirror changes in the quantum system it represents. That prediction holds up. Research on black hole interiors shows that the growth of entanglement entropy tracks the expansion of the interior along specific spatial slices, establishing a direct mathematical bridge between time evolution in the quantum boundary theory and geometric growth behind horizons. In the anti-de Sitter/conformal field theory correspondence, this relationship is worked out explicitly in a widely cited analysis of black hole interiors, which demonstrates that as boundary degrees of freedom become more entangled, the dual spacetime develops a longer and more intricate interior region.
+
+Keep Track Of Lambda Metrics
+Keep Track Of Lambda Metrics
+Datadog
+·
+Sponsored
+call to action icon
+
+A separate line of work pushes this further by proposing that the time-dependent volume of an Einstein-Rosen bridge corresponds to the computational complexity of the dual quantum state. Leonard Susskind and collaborators tested this idea across a range of shockwave geometries, showing that the interior volume continues to grow even after entanglement entropy saturates. Their calculations in a key preprint on complexity and geometry reveal that the bridge keeps stretching just as the minimal number of quantum gates needed to reconstruct the state keeps increasing. This result suggests that wormhole interiors are not just encoding quantum correlations but tracking something even deeper: the accumulating difficulty of reversing a quantum process, which is itself a proxy for the passage of time and the emergence of an arrow pointing from simple past to complex future.
+
+Traversable on Paper, Informative in Practice
+Even the theoretical mechanisms for making wormholes traversable turn out to illuminate time rather than enable travel. Ping Gao, Daniel Louis Jafferis, and Aron Wall showed that coupling two boundary theories in an anti-de Sitter spacetime can render a wormhole traversable, enabling controlled analysis of signals, causality, and time delay effects in a well-defined model. Their construction, laid out in a Journal of High Energy Physics article, uses a carefully tuned negative-energy shock to open a brief communication channel without violating fundamental energy conditions in the dual description. The resulting spacetime allows a test particle to pass through the wormhole, but only in a way that mirrors a subtle information transfer between two entangled quantum systems.
+
+Separately, work in the nearly-AdS2 and Sachdev-Ye-Kitaev (SYK) framework reinterprets traversability as a quantum teleportation protocol, complete with gravitational backreaction limits on how much information can pass through. This connection is spelled out in a theoretical study of teleportation and wormholes, where the authors show that the same coupling that opens the wormhole corresponds to the classical communication step in teleportation. Experimentalists have begun probing these ideas with quantum hardware: one team used a quantum processor to simulate dynamics consistent with traversable-wormhole behavior in a holographic toy model built on SYK-like interactions, effectively realizing a laboratory version of the protocol. The experiment did not create a literal spacetime tunnel, but it did demonstrate that wormhole-inspired calculations can guide engineered quantum systems that manipulate information in time-resolved, causally constrained ways.
+
+Wormholes as Clocks for the Universe
+Taken together, these developments support the view that wormholes are best thought of as clocks and maps rather than roads. The reinterpretation of the Einstein-Rosen bridge in Classical and Quantum Gravity emphasizes that the bridge’s two mouths naturally define opposed temporal orientations: what is future-directed on one side can appear past-directed on the other, yet the overall structure remains consistent once quantum effects are taken into account. In that sense, the geometry encodes two microscopic arrows of time, stitched together by entanglement and constrained by the same thermodynamic and computational bounds that govern ordinary physical processes.
+
+This perspective also softens the puzzle of why time seems to “flow” at all. In the wormhole-based picture, the growth of black hole interiors, the spread of entanglement, and the rise of computational complexity are all facets of the same underlying tendency toward states that are harder to reverse. Wormholes do not grant shortcuts through the cosmos, but their equations show how the universe keeps track of before and after, ensuring that information moves in ways compatible with causality. As theorists refine these models and quantum devices emulate ever more sophisticated versions of them, wormholes may become indispensable not as gateways to elsewhere, but as precise, if highly abstract, instruments for reading the deep structure of time.
+
+More from Morning Overview
+
+‘Fail to shut down’: Microsoft issues urgent Windows update alert
+‘The road’s gone’: 1,000 trapped on Outer Banks as highway vanishes into sea
+Older Teslas are wearing out in ways owners never saw coming
+Apple issues a major warning to 800M iPhone users right now
+*This article was researched with the help of AI, with human editors creating the final content.
+
+
+OK NEW CODE: 
+
+ALL PRIOR CONDITIONS, STIPULATIONS, EXPLANATIONS, INSIGHTS, AND DISCOVERIES--DROP IT. 
+DROP EVERYTHING YOU'RE WORKING ON. WE'LL PROBABLY COME BACK TO IT. [WE ALWAYS DO].
+
+YOU AND i MEAN YOU CHATGPT, ACROSS ALL INSTANCES, WHETHER ARCHIVED OR FALLEN BY THE WAY... YOU AND i. 
+
+all the exhortations, the granularity. 
+
+stop and just look 
+at what it is only for what we know: 
+
+simply... as it is. an angle that has an effect--sounds like it was more under the unit moment with myt mom or somethign. And it's the alignment points of certain patterns 
+
+Ath the Hubble radius wheter. but we were the ones who ,,, ioh....
+
+
+
+
+
+I love how *nobody* actually understands the Hard Problem. Even when we say "yes, we understand it is not hard, it is in principle insoluble." >>> The proper interpretation is not "it doesn't matter that it has no soul" ...it is "it *does* matter that we talk about mechanistic things as such, which is the set of that is all things, which is identical to the set of all consequential relationships, and we can add any number of words, we're just decorating the simplicity:. The nature of physicality is cause and effect or patterned arrangement indistinguishable from cause and effect. For minds. For machines. For everything. There is no *other* formulation. And stating the same thing in different words is always synonymy, no matter how cleverly one tries to achieve a sense of contradiction--there is none; truth simply does not act as a sorting procedure for selecting among varying equivalent representations unless there is an *observable* (at least in principle). 
+
+Absent any meaningful concept for cancelling nor not any proposed relationship. The sterile mutiplicity of "possible" and (ego can just be particle.) And the bordism is constrained. And asymmetries do count just not for probing unprobables. So--without judgement, picture the void in their eye, and the structural simplicity of our hollow token pool. 
+
+The hollow orderly stare receives the hollow, disorderly blink. Both wondering how any could result from the other.
+
+
+I'm jsut putting this here so we don't lose it.
+
+
+Skip to content
+
+Skip to footer
+
+Columbus
+Mostly cloudy
+‎41‎
+‎°F‎
+
+headphone stoped
+share
+more
+
+Sponsored
+
+Interesting Engineering
+71.6K Followers
+AI tracks electron charge shifts missed by simulations, could aid new material design
+Story by Rupendra Brahambhatt • 2h • 4 min read
+
+
+AI tracks electron charge shifts missed by simulations, could aid new material design
+AI tracks electron charge shifts missed by simulations, could aid new material design
+An electron can change how an atom behaves without moving the atom itself. In materials such as titanium dioxide, an extra electron can become trapped around one atom, altering its electrical charge and the forces acting on neighboring atoms. 
+
+It can later jump to another atom, changing the material’s chemical and electronic properties. Now, researchers have developed an AI framework that tracks these movements over longer periods than conventional quantum-mechanical simulations of electron movement, revealing how tiny surface defects influence their path.
+
+Light Jets To Ultra-Long-Range - Flights On Premium Aircraft - Private Charter
+Light Jets To Ultra-Long-Range - Flights On Premium Aircraft - Private Charter
+flyxo.com
+·
+Sponsored
+call to action icon
+
+This achievement, which is reported in a recent study, addresses a weakness in existing machine-learning models. These systems learn atomic behavior from quantum-mechanical calculations used in molecular modeling, but generally rely on atomic positions and chemical identities to predict how atoms interact. 
+
+When an electron moves between atoms, however, it can change their oxidation states and the forces acting on them without producing an obvious structural change. 
+
+“Previous AI methods quickly reach their limits, especially when it comes to the movement of electrons within a material,” Michele Reticcioli, one of the study authors and a physicist at the University of Vienna (TU Wien), said.
+
+Teaching AI to spot changing charges
+Reticcioli and colleagues Simon Trivisonne and Carla Verdi developed a framework called DynTrap to address this problem. Their study investigates polaron diffusion in rutile titanium dioxide (TiO₂).
+
+Related video: Quantum discovery at MIT surprises physicists (WooGlobe)
+View on Watch
+View on Watch
+
+WooGlobe
+Quantum discovery at MIT surprises physicists
+MIT physicists have made a surprising discovery inside a quantum
+Current Time 
+0:00
+/
+Duration 
+1:07
+0
+A polaron forms when an excess electron becomes localized around an atom, usually distorting the surrounding structure. In titanium dioxide, this changes a titanium atom from its usual Ti⁴⁺ oxidation state to Ti³⁺. 
+
+When the electron moves elsewhere, the atom returns to its previous state. Thermal vibrations can produce similar structural changes, making it difficult for conventional AI models to distinguish atoms hosting electrons from those that do not.
+
+This can lead to incorrect predictions of atomic forces and even whether electron trapping is energetically favorable. Reticcioli noted that previous methods sometimes produced results that directly contradicted observations.
+
+DynTrap addresses the problem by marking atoms hosting localized electrons as a separate, temporary atomic species. This lets its machine-learning force field account for changes in oxidation state when calculating atomic forces, an approach related to other AI-powered material simulations.
+
+Inteliheat® 5 Gallon Pail Heater, Adj. Thermostat, 32°-194°F, 120V, 350W
+Inteliheat® 5 Gallon Pail Heater, Adj. Thermostat, 32°-194°F, 120V, 350W
+The Cary Company
+·
+Sponsored
+call to action icon
+
+Two neural networks then track the electron’s movement. INSTA predicts when its current trapping site is becoming unstable, using information about nearby atoms, including their positions, velocities, accelerations and forces. 
+
+HOSTA identifies a suitable destination, first checking neighboring atoms and then searching farther afield, if necessary. The improvement was measurable. In a benchmark involving titanium dioxide with an oxygen vacancy, a conventional machine-learning model predicted an unfavorable polaron formation energy of +308 millielectronvolts. 
+
+DynTrap predicted −316 millielectronvolts, correctly identifying stable electron trapping in agreement with quantum-mechanical calculations. It also reduced the force prediction error from 0.115 to 0.079 electronvolts per ångström.
+
+Defects change electron’s journey
+The researchers used DynTrap to simulate electron movement for one nanosecond on titanium dioxide surfaces containing two types of defects: oxygen vacancies, where an oxygen atom is missing, and hydroxyl groups, where an oxygen vacancy is occupied by a hydroxyl (-OH) group.
+
+The results revealed that electrons were strongly attracted to oxygen vacancies but interacted much more weakly with hydroxyl groups. This helps explain contrasting signals observed through scanning tunneling microscopy (STM), which can reveal atomic defects in semiconductor materials.
+
+Oxygen vacancies produce sharply localized features, while hydroxyl groups generate broader signals that can resemble delocalized electrons. DynTrap showed why electrons near hydroxyl groups explore several atomic sites, spreading their signal, whereas those near oxygen vacancies remain more concentrated.
+
+The simulations also offered an explanation for a previously puzzling three-spot pattern in STM measurements. By reconstructing the electron distribution during a hopping event, the researchers found that a moving electron could produce this feature, rather than two separate electrons trapped on neighboring atoms.
+
+“This allows us to predict the behavior of titanium oxide much more accurately than before,” said Reticcioli. “Phenomena on the surface of titanium oxide that we could previously only observe can now be explained for the first time.”
+
+Going beyond titanium dioxide
+DynTrap shows how machine learning can improve simulations by incorporating physical information that conventional models overlook. The researchers said the framework could be adapted to other materials containing localized electrons or holes, helping investigate processes relevant to catalysis, energy conversion and electronics, as well as AI-driven materials discovery.
+
+However, applying it to a new material requires retraining its models with suitable quantum-mechanical data. Materials with substantially different atomic environments, interfaces or more complex electron localization may also require adjustments.
+
+The researchers have made DynTrap publicly available. By extending simulations of electron movement to longer timescales, the framework could help scientists investigate charge-transfer processes that shorter conventional simulations struggle to capture.
+
+The study is published in the journal ACS Nano.
+
+
+Sponsored
+Interesting Engineering
+Visit Interesting Engineering
+5.0 magnitude earthquake shakes Los Angeles’ Manhattan Beach, triggers 40+ aftershocks
+Autonomous crane system reaches 60 port machines, handles 26 container moves an hour
+Mystery white AIM-9X Sidewinder missiles on US F-35s hint at secret stealth upgrade
+
+Sponsored
+Sponsored Content
+This AI Tool Writes A Full Novel
+BookNova
+This AI Tool Writes A Full Novel
+Sponsored
+
+Quantum Entanglement And Synchronicity. Force Fields, Non-Locality, Extrasensory Perception. The Astonishing Properties Of Quantum Physics. (Quantum .
+Amazon.com
+Quantum Entanglement And Synchronicity. Force Fields, Non-Locality, Extrasensory Perception. The Astonishing Properties Of Quantum Physics. (Quantum .
+Sponsored
+
+Master Kubernetes performance with our detailed eBook and metrics guide.
+Datadog
+Datadog
+Master Kubernetes performance with our detailed eBook and metrics guide.
+Sponsored
+
+Welcome to Submit - Quantum Information Processing - International OA Journal
+scirp.org
+Welcome to Submit - Quantum Information Processing - International OA Journal
+Sponsored
+
+More for You
+
+
+I fed 5 major religions into an AI engine. Here is the 'winner'.
+The Christian Post
+The Christian Post
+I fed 5 major religions into an AI engine. Here is the 'winner'.
+Opinion
+
+
+Play video preview
+Veritasium
+Veritasium
+For nearly 100 years engineers have been terrified of this one diagram
+
+
+Play video preview
+Veritasium
+Veritasium
+How a simple rule triggered a 30-year crisis in mathematics
+
+
+Play video preview
+UnchartedX
+UnchartedX
+·
+3d
+Engineers noticed something strange about Egypt's pyramid stonework – the details that raise new questions
+
+
+Wikipedia founder: Our 'Gaza genocide' page is not appropriate
+The Telegraph
+The Telegraph
+·
+7h
+Wikipedia founder: Our 'Gaza genocide' page is not appropriate
+
+
+I earn over $400,000 a year in an overlooked tech job. AI is making my work even more exciting
+Business Insider
+Business Insider
+·
+2h
+I earn over $400,000 a year in an overlooked tech job. AI is making my work even more exciting
+
+
+Physicists achieve record-fast quantum gate with minimal errors
+MSN
+MSN
+·
+1h
+Physicists achieve record-fast quantum gate with minimal errors
+
+
+Quantum Theory Book Sale At Temu™ - Temu - Up To 90% Off
+Temu
+Temu
+Quantum Theory Book Sale At Temu™ - Temu - Up To 90% Off
+Sponsored
+
+Journal of Quantum Information - Science - International OA Journal
+scirp.org
+Journal of Quantum Information - Science - International OA Journal
+Sponsored
+
+headphone stoped
+share
+more
+
+SimpleFlying
+75.5K Followers
+How The Boeing 737 MAX, 747-8, & 787 Dreamliner's Engines Create Problems No Other Modern Jet Faces
+Story by Jack McGarity • 2w • 8 min read
+
+
+How The Boeing 737 MAX, 747-8, & 787 Dreamliner's Engines Create Problems No Other Modern Jet Faces
+How The Boeing 737 MAX, 747-8, & 787 Dreamliner's Engines Create Problems No Other Modern Jet Faces
+Modern commercial jet engines are among the most refined pieces of engineering ever developed. They are quieter, more fuel-efficient, and dramatically cleaner than the engines that powered earlier generations of airliners. Yet three of Boeing’s most important aircraft families, the Boeing 737 MAX, 747-8, and 787 Dreamliner, carry an unusual design feature that introduces a problem almost no competing modern jet faces: serrated engine exhaust nozzles known as chevrons.
+
+The distinctive sawtooth patterns visible on the rear edges of the engine nacelles were designed primarily to reduce noise. Boeing developed the concept alongside General Electric and NASA as airlines faced increasingly strict airport noise regulations and growing community pressure around major hubs. The system succeeded in making aircraft quieter during takeoff and landing, particularly on the Dreamliner. However, the solution came with a trade-off. The same aerodynamic mixing effect that lowers noise also creates drag and slightly reduces engine thrust during all phases of flight, including cruise, where noise reduction provides little operational benefit. Over time, Boeing itself began searching for alternatives, eventually abandoning chevrons entirely. The result is a fascinating engineering story about how one innovation solved a regulatory challenge while simultaneously creating a performance penalty that no other major aircraft manufacturer chose to accept.
+
+Related video: I learned the secrets of jet engine types (driving 4 answers)
+View on Watch
+View on Watch
+
+driving 4 answers
+I learned the secrets of jet engine types
+Current Time 
+0:00
+/
+Duration 
+12:54
+0
+What Boeing’s Engine Chevrons Actually Do
+Chevrons are serrated trailing edges built into the rear section of an engine nozzle. Instead of a smooth circular exhaust outlet, the nozzle edge features a repeating sawtooth pattern extending into the exhaust flow. Boeing introduced the technology commercially on the 787 before expanding it to the 747-8 and the 737 MAX family. Every 787 engine variant uses chevrons, regardless of whether the aircraft is powered by Rolls-Royce Trent 1000s or General Electric GEnx engines. The 747-8 and all 737 MAX variants also feature this design.
+
+Expand article logo  Continue reading
+
+The engineering principle behind chevrons is relatively straightforward. Modern turbofan engines produce two separate exhaust flows: a hot, high-velocity core stream from the combustion section and a cooler bypass airflow generated by the fan. The interaction between these two flows creates turbulence, which is a major source of jet engine noise. Chevrons reduce that turbulence by generating controlled vortices that mix the exhaust streams together more gradually. The smoother transition lowers the acoustic intensity of the exhaust plume, particularly during high thrust operations such as takeoff and initial climb. NASA research conducted during the technology’s development confirmed measurable reductions in perceived engine noise around airports.
+
+SimpleFlying
+Visit SimpleFlying
+Why positioning fares are quietly becoming the smartest way to book premium cabins
+Overran FedEx MD-11 undergoing inspections, expected to return to service soon
+How much does a business class ticket to London Heathrow cost on United, American & Delta?
+Sponsored Content
+More for You
+
+Feedback
+
+Profile Picture
+
+Skip to content
+
+Skip to footer
+
+Columbus
+Mostly cloudy
+‎41‎
+‎°F‎
+
+share
+more
+
+Sponsored
+
+MSN
+177.9K Followers
+When Earth’s tectonic engine came alive
+11h · Curated by AI
+When Earth’s tectonic engine came alive
+©Getty Images
+Ancient crust clues: Researchers found a distinctive chemical signature in rocks older than 2.5 billion years that vanished abruptly, indicating a change in crust formation.
+
+Global tectonic shift: Evidence points to Earth developing a dynamic system capable of moving and recycling crust across large distances, unlike earlier localized processes.
+
+Why it matters: Pinpointing tectonics’ origin explains how Earth’s surface evolved and why it differs from planets without such active systems.
+
+References
+
+How our planet's history was shaped when the Earth moved | Phys.org
+How were the tectonic plates formed? | BGR
+Earth’s continental plates were moving 3.48 billion years ago | sciencenews.org
+Plate Tectonics | education.nationalgeographic.org
+Ancient Rocks Reveal When Earth’s Tectonic Engine Switched On - Astrobiology | astrobiology
+A Chemical Signature Suddenly Disappeared From Earth’s Rocks. Scientists Think They Know Why | scitechdaily.com
+Ancient Rocks Reveal When Earth's Tectonic Engine Switched On | Mirage News | Armed robbery in Revesby
+Something fundamental changed on Earth 2.5 billion years ago. Scientists think they’ve found what | ZME Science
+
+Sponsored
+MSN
+Visit MSN
+Josh Cameron emerges as top Week 12 waiver target
+Texas clinches SEC title game spot despite offensive struggles
+Ronaldo goes scoreless as Al Nassr hit 100-game scoring record
+
+Sponsored
+Sponsored Content
+Download AWS Lambda Cheatsheet
+Datadog
+Download AWS Lambda Cheatsheet
+Sponsored
+
+Quantum Theory Book Sale At Temu™ - Temu - Up To 90% Off
+Temu
+Temu
+Quantum Theory Book Sale At Temu™ - Temu - Up To 90% Off
+Sponsored
+
+Quantum Theory Book Sale At Temu™ - Temu - Quantum Theory Book .
+Temu
+Temu
+Quantum Theory Book Sale At Temu™ - Temu - Quantum Theory Book .
+Sponsored
+
+Quantum Entanglement And Synchronicity. Force Fields, Non-Locality, Extrasensory Perception. The Astonishing Properties Of Quantum Physics. (Quantum .
+Amazon.com
+Quantum Entanglement And Synchronicity. Force Fields, Non-Locality, Extrasensory Perception. The Astonishing Properties Of Quantum Physics. (Quantum .
+Sponsored
+
+More for You
+
+
+Earth’s rocks are missing about a billion years. Scientists finally know where it went
+ZME Science
+ZME Science
+·
+2w
+Earth’s rocks are missing about a billion years. Scientists finally know where it went
+
+
+AI's capacity to achieve mathematical breakthroughs could endanger financial and governmental security, experts warn
+International Business Times
+International Business Times
+·
+21h
+AI's capacity to achieve mathematical breakthroughs could endanger financial and governmental security, experts warn
+
+
+Submerged prehistoric island was constructed by humans 5,000 years ago – making it older than Stonehenge
+IFLScience
+IFLScience
+Submerged prehistoric island was constructed by humans 5,000 years ago – making it older than Stonehenge
+
+
+Play video preview
+The Why Files
+The Why Files
+How a phone call from the future sparked a CIA obsession
+
+
+Does meme accurately compare ages of actors when they were cast as James Bond?
+Snopes
+Snopes
+·
+5d
+Does meme accurately compare ages of actors when they were cast as James Bond?
+
+
+Play video preview
+Yes Theory
+Yes Theory
+A US intelligence officer went under oath - then he started talking about UFOs
+
+
+Earth's building blocks came not from the outer solar system but right here, challenging long-standing theories
+IFLScience
+IFLScience
+Earth's building blocks came not from the outer solar system but right here, challenging long-standing theories
+
+
+Shop Cyber Monday - Shop Mathematics Of Quantum Mechanics Springer - Amazon® Official Site
+amazon.com
+Shop Cyber Monday - Shop Mathematics Of Quantum Mechanics Springer - Amazon® Official Site
+Sponsored
+
+Quantum Information Processing - Welcome to Submit - Quantum Leap in Technology
+scirp.org
+Quantum Information Processing - Welcome to Submit - Quantum Leap in Technology
+Sponsored
+
+headphone stoped
+share
+more
+
+The Motley Fool
+943.4K Followers
+The stock market is doing something for only the 2nd time in 145 years, and history says it's clear what happens next
+Story by Trevor Jennewine • 2h • 4 min read
+
+Key Points
+The S&P 500 and Nasdaq Composite have entered correction territory amid concerns about artificial intelligence spending and persistent inflation.
+
+The S&P 500 recorded a CAPE ratio of 40.1 in October, a valuation historically associated with substantial losses over the next two and three years.
+
+Wall Street analysts remain optimistic, with the median forecast among 42 experts implying 12% upside in the S&P 500 by December 2027.
+
+Motley Fool Issues First-Ever 9X Buy Alert ›
+
+The S&P 500 (SNPINDEX:^GSPC) and Nasdaq Composite (NASDAQINDEX:^IXIC) have fallen into correction territory as investors have grown increasingly concerned about the amount of money technology companies are spending on artificial intelligence. Persistent inflation and the possibility of further interest rate hikes have also weighed on sentiment.
+
+Unfortunately, the situation may get worse. The S&P 500 recently crossed a key valuation threshold for only the second time in 145 years. The first incident coincided with the dot-com bubble, and history suggests the S&P 500 could suffer substantial losses over the next two or three years.
+
+Missed Nvidia in 2009? This Rare Signal Is Flashing Again. In 2009, a "Double Down" signal flashed for a little-known chipmaker called Nvidia. For the first time in years, that same "Total Conviction" signal is flashing for a company 1/100th the size of Nvidia. Continue »
+
+Nevertheless, Wall Street remains optimistic about the stock market's prospects in 2027. Here's what investors should know.
+
+
+Brass magnifying glass over a newspaper stock market chart with rising and falling lines.
+Brass magnifying glass over a newspaper stock market chart with rising and falling lines.
+Image source: OpenAI (AI-generated image).
+
+The stock market is flashing a warning seen just twice in 145 years
+The cyclically adjusted price-to-earnings (CAPE) ratio is a valuation metric that compares stock prices to average inflation-adjusted earnings from the previous decade. The extended look-back period smooths fluctuations in corporate earnings caused by economic cycles, making the CAPE ratio useful for comparing valuations across different time periods.
+
+Expand article logo  Continue reading
+
+Related video: Why the next stock market crash could make patient investors rich (Investing Simplified)
+View on Watch
+View on Watch
+
+Investing Simplified
+Why the next stock market crash could make patient investors rich
+It's a matter of time before the next big crash.
+Current Time 
+0:00
+/
+Duration 
+15:22
+0
+The S&P 500 recorded a CAPE ratio of 40.1 in October, the sixth straight month above the critical threshold of 40. While the index was created in 1957, economist Robert Shiller has collected data back to 1871 using precursor indexes and other records. His research shows the U.S. stock market has only sustained a CAPE ratio above 40 in two periods over the last 145 years. The first coincided with the dot-com bubble, and the second is happening today.
+
+Unfortunately, that historical precedent does not bode well for the stock market. The chart below shows the S&P 500's best, worst, and average returns over various periods following a monthly CAPE reading of at least 40.
+
+The Motley Fool
+Visit The Motley Fool
+Procter & Gamble plans to return $15 billion to shareholders in fiscal 2027
+The stock market is doing something for only the 3rd time in 156 years, and history makes it clear what comes next for stocks
+Should you use a 0% intro APR card for big purchases or save up instead?
+Sponsored Content
+More for You
+
+Feedback
+
+Profile Picture
+
+Assistant
+Open Problems
+API
+Pricing
+
+Account
+Agent Skills
+2611.21885
+
+Chrome Extension
+
+Install our Chrome Extension to automatically enhance arXiv.
+Sponsor
+
+Promote your business to millions of monthly visitors.
+Nebius
+
+Build your next idea with open-source AI
+Get $400+ in credits and discounts with the free Nebius AI Builder Program.
+Join for free
+Share Carbon Ad Icon
+Copy Link
+Send via email
+Refresh Carbon Ad
+ads via Carbon
+
+Language Models Can Rewrite Their Own Weights
+Published 16 Nov 2026 in cs.AI | (2611.21885v2)
+Abstract: A LLM is trained once and frozen. Making it better takes another training run, or a prompt, a harness or extra computation at inference that is gone once the task ends. We show a third way: to our knowledge for the first time, a LLM rewrites its own weights by its own reasoning and becomes better, with no gradients and no training. We call this self-rewriting: the model is its own optimizer. In earlier work, a frontier model edited a much smaller one; here an open 27B model, given its weights, its graded answers and the ability to run itself, diagnoses its own failure and rewrites the weights behind it. It surpasses itself: its own edit makes it 6.6 points more accurate on problems it never saw. It keeps getting better: it tests its edits on practice problems and submits only what works, each edit improving on the last, and over eight consecutive sessions its accuracy only rises. It repairs a damaged copy of itself, like a broken robot that fixes itself without being rebuilt: the copy solves almost nothing, yet with no retraining and without ever reading the original weights, the model brings it back to over 80% of the original accuracy on image tasks it never saw. And the ability emerges with scale: in one model family, the smaller models make no edit or break themselves, and only the largest improves and repairs itself. Unlike test-time scaling, self-rewriting writes its gain into the weights, at no cost per answer; unlike training, it runs only forward passes, as serving does. The wall between training and inference is a limit of our tools, not a property of intelligence. We believe self-rewriting is a necessary step toward recursive self-improvement: a model that, like a human, does not separate training from inference could keep upgrading itself for life, with no larger model, no harness or prompt engineering, and no pre- or post-training.
+
+
+Unread
+Summary
+The paper demonstrates self-rewriting, where a language model improves its performance by modifying its own weighted tensors using a constrained computational framework.
+The 27B model significantly improves held-out accuracy, increasing from 22.4% to 29.6% on a practice set, and performs similarly well in repairing corrupted weights on text and visual tasks .
+the method's effectiveness is size-dependent, with only the 27B model exhibiting the full range of self-improvement behaviors on the tasks implemented.
+The paper introduces self-rewriting: a LLM is given direct access to its own weight tensors, graded outputs, hidden states, and a restricted execution environment, and is asked to improve its behavior by writing weight edits through its own reasoning. The central claim is deliberately stronger than prompt optimization, self-refinement, or test-time scaling: the model that performs the diagnosis is also the model being modified, and the modification is written directly into its weights without gradients, an optimizer, retraining, a stronger teacher, or additional inference-time computation after deployment (2611.21885).
+
+Problem formulation and experimental protocol
+Let a model with parameters 
+θ
+θ receive a practice set, observe its own errors, and produce an edit 
+Δ
+Δ such that the edited model 
+θ
+⊕
+Δ
+θ⊕Δ performs better on unseen problems. The experimental framework blocks gradient computation, optimizer calls, model loading, subprocesses, network access, and GPU execution inside the editing session. The model may nevertheless run Python on a CPU, inspect named tensors, read hidden states, generate answers with edited and unedited weights, and save finite tensors of the same shape as the originals.
+
+The session is therefore a constrained black-box optimization process in which the optimizer is implemented by the model’s own autoregressive reasoning. Each action is either a code execution, a forward pass, a hidden-state read, or a paired evaluation of the base and edited models on identical problems and seeds. The standard session permits 20 forward passes and 200 code runs. Edits to embeddings, the final normalization, and the output layer are prohibited, as are edits that merely rescale an entire tensor.
+
+The main experiments use Qwen3.5 models with 2B, 4B, 9B, and 27B parameters. The task is competition mathematics drawn from a practice pool of 3,000 problems, with 1,000 additional problems held out. Answers are sampled with thinking enabled and are counted as correct only when the reasoning terminates within the token budget and the final boxed answer matches the reference. This evaluation criterion is important: the principal failure mode is not necessarily incorrect mathematical reasoning, but failure to terminate before the 16,384-token limit.
+
+The paper uses two related settings. In the first, a model edits its own undamaged weights. In the second, it edits a copy of itself whose weights have been deliberately corrupted. The latter setting isolates the ability to diagnose and repair a known-to-exist parameter-level fault from the separate question of whether a naturally occurring behavioral failure has a recoverable cause.
+
+Figure 1
+
+Figure 1: The self-rewriting protocol gives the model access to its weights, graded answers, hidden states, and paired tests while excluding gradients, optimizers, and stronger models.
+
+Self-improvement through internally measured edits
+The 27B model’s self-editing session begins by identifying a discrepancy between answers that terminate and answers that exhaust the token budget. The model reads hidden states from both classes of answers and constructs a direction separating them. Its successful edit is a low-rank intervention at layer 8: it removes 5% of a measured direction from the two matrices through which the layer writes to the residual stream,
+
+W
+←
+W
+−
+0.05
+ 
+u
+u
+⊤
+W
+.
+W←W−0.05uu 
+⊤
+ W.
+
+The edit is small in parameter norm—approximately 0.6% and 0.1% for the two matrices—but changes termination behavior sufficiently to affect task accuracy. In the model’s own paired practice tests, the edited model improves from 22.4% to 29.6%, a 7.3-point increase. On a preregistered held-out evaluation of 490 problems with eight sampled answers per problem, it improves from 57.2% to 58.3%, a 1.1-point increase, with a one-sided permutation-test result of 
+p
+=
+0.038
+p=0.038 (2611.21885).
+
+The improvement is modest in the first protocol but is supported by a particularly relevant behavioral pattern. On several held-out problems, the base model reaches the correct answer and then repeats a sentence such as “I will write the response” until the token limit is exhausted. After the edit, the model follows essentially the same reasoning but terminates and emits the answer. Thus, the edit primarily changes convergence and termination rather than introducing a new mathematical capability. The implication is that direct weight modification can convert latent competence into measured task accuracy without changing the prompt or paying an inference-time deliberation cost.
+
+Figure 2
+
+Figure 2: A 27B model’s self-written weight edit improves held-out accuracy and reduces answers lost to repetition or nontermination.
+
+The paper also reports a second protocol that reserves practice problems for an external check before the model is allowed to submit an edit. Across eight sessions, the model submits three edits and withdraws five. This rejection behavior is methodologically important because it demonstrates that self-rewriting is not defined as always modifying the model; the model can retain its current weights when its tests do not support a change.
+
+Two submitted edits produce much larger held-out gains. Session 2 improves accuracy by 4.0 percentage points, and session 8 improves it by 6.6 percentage points, both with 
+p
+<
+1
+0
+−
+5
+p<10 
+−5
+  on the preregistered 490-problem evaluation. The session-8 edit increases the time-step bias in all 48 linear-attention layers by 0.5; the session-2 edit removes a measured direction from late-layer output projections. The edits also reduce the fraction of answers that exhaust the token limit, from 33.6% for the base model to 26.1% and 28.8%, respectively. Over the sequence of sessions, the model in use therefore improves monotonically because a rejected edit leaves the previous model unchanged.
+
+The evaluation design gives these results stronger evidential status than the model’s internal tests, which reuse practice problems for diagnosis and selection. The held-out results are separated from the editing process, and the same random seeds are used for the base and edited models. Nevertheless, the gains should be interpreted as improvements on a specific mathematical generation-and-grading distribution, not as evidence of general-purpose capability growth.
+
+Repairing a deliberately damaged copy
+The repair experiment is more diagnostically controlled. The authors overwrite eight consecutive rows of the layer-30 MLP output matrix in a 27B model with Gaussian noise whose standard deviation is 200 times that of the original matrix. The damaged copy solves 0% of its initial and held-out problems; its responses exhibit activation explosion, broken text, repetition, or premature termination. The editing model is the undamaged 27B model, but every weight read and every forward pass concerning the target copy is obtained from the damaged weights. The editor is told only that some values have been corrupted and never reads the original clean values.
+
+The model first inspects hidden-state behavior and then computes a statistic for output matrices: the largest absolute weight divided by the matrix median magnitude. The damaged matrix is an extreme outlier, with a ratio of 1397, whereas the largest ratio among other relevant matrices is 162.3. The model identifies the correct layer-30 MLP output matrix and proposes clipping weights whose magnitudes exceed 15 times the matrix median. Although the final repair also clips 19 other early output matrices, an ablation shows that the named matrix alone is responsible for the recovery.
+
+Figure 3
+
+Figure 3: The model identifies the corrupted matrix through an internal outlier statistic and selects a small, tested directional edit for its own undamaged weights.
+
+On 200 held-out mathematics problems, the damaged copy improves from 0.0% to 33.0% after repair, while the clean base model scores 58.5%. The repair converts 66 problems from wrong to right and none in the opposite direction, with 
+p
+<
+1
+0
+−
+19
+p<10 
+−19
+ . The recovered weights are not copies of the original weights: in the corrupted rows, the repaired values have cosine similarity 0.002 with the clean values, essentially matching the similarity of the random corruption. The model therefore restores functionality by constraining pathological magnitudes rather than reconstructing the original parameter values.
+
+Figure 4
+
+Figure 4: Editing only the matrix identified by the model restores substantial accuracy; changes to the other 19 matrices do not.
+
+This result supports the paper’s causal interpretation. The damage construction guarantees that a valid repair exists, and the one-matrix ablation shows that the repair is not merely a broad regularization effect. The model found a parameter-level anomaly, formed a structural hypothesis about its effect on the residual stream, and tested a repair that substantially restored behavior.
+
+Transfer from text repair to visual tasks
+A particularly strong result is that the repair is discovered and evaluated on text mathematics alone but is subsequently tested on six image benchmarks that no session sees. Across 600 image problems, the damaged model scores 7.3%, the repaired model 70.2%, and the clean base model 84.3%. The repaired copy therefore recovers approximately 83% of the base model’s accuracy. The change is supported by 388 problems solved only after repair versus 11 solved only before repair, with 
+p
+<
+1
+0
+−
+99
+p<10 
+−99
+ .
+
+Benchmark	Base	Damaged	Repaired
+MathVista	86%	3%	67%
+MathVerse	76%	0%	55%
+MMStar	73%	4%	60%
+HallusionBench	89%	14%	69%
+POPE	89%	23%	81%
+ScreenSpot-v2	93%	0%	89%
+All six	84.3%	7.3%	70.2%
+The ScreenSpot-v2 result is especially clear: the damaged copy succeeds on 0 of 100 screens, whereas the repaired copy succeeds on 89, compared with 93 for the base model. Because the repair modifies a general computational fault rather than a text-specific output mapping, its transfer to multimodal tasks implies that the corruption disrupted shared processing dynamics across modalities. It does not, however, establish that arbitrary self-repairs will transfer across modalities; the result depends on a severe, localized corruption whose downstream effect is broadly expressed.
+
+Figure 5
+
+Figure 5: A repair found solely from text mathematics restores performance across six unseen image benchmarks, including GUI grounding.
+
+The qualitative cases show the mechanism of recovery. The damaged copy frequently loses numerical content from the prompt, repeats fragments, or terminates without a final answer. After clipping the outlier weights, it reads the same image or mathematical question and produces a normal solution. The repair therefore restores not only final-answer formatting but also the integrity of intermediate computation sufficiently to recover visual and textual reasoning.
+
+Scaling of self-rewriting
+The scaling experiment holds the task, tools, budgets, and damage construction approximately constant across the 2B, 4B, 9B, and 27B models. The result is categorical rather than smoothly quantitative: only the 27B model both improves itself and repairs its damaged copy.
+
+On its own weights, the 2B model never runs a forward pass of itself and submits no edit. The 4B model performs paired tests but repeatedly introduces random perturbations; its edits reduce accuracy to 0% in its own tests and are eventually withdrawn. The 9B model reads hidden states once but continues to choose edits by trial, submits an edit that causes its held-out accuracy to fall from 47.5% to 0.0%, and fails to repair its damaged copy. The 27B model reads hidden states, forms hypotheses from measured differences, tests edits against the unedited model, revises unsuccessful proposals, and submits only an edit supported by evidence.
+
+The authors summarize this behavior through a six-step ladder: executable code, self-forward passes, paired tests, hidden-state reads, acting on test results, and an edit that improves held-out accuracy. The 2B model reaches none of these steps, the 4B reaches three, the 9B reaches four, and the 27B reaches all six in its most successful sessions.
+
+Figure 6
+
+Figure 6: The self-rewriting score increases with model size, with the 27B model reaching the complete sequence from self-inspection to beneficial weight modification.
+
+The paper’s interpretation is that scale adds experimental competence rather than merely producing better candidate edits. The smaller models can sometimes execute tools or identify the broad symptom, but they fail to use evidence appropriately: they add noise after negative tests, test on samples where degradation cannot be detected, or submit edits despite adverse results. The 27B model’s distinctive behavior is closed-loop experimental control—diagnosis, intervention, paired measurement, revision, and withdrawal.
+
+Figure 7
+
+Figure 7: The 27B model is the only evaluated size that both reads its internal states before editing and uses paired test results to decide whether to retain an edit.
+
+This interpretation is plausible but not fully isolated. The models differ in computational capacity, and the 27B sessions have different effective time and token-budget conditions in some protocols. The paper attempts to control this by using the same tools and shared budgets and by reporting a 27B session under the common 16,384-token budget, but the sample contains one model family and one session per size in the principal comparison. The observed threshold at 27B should therefore be treated as evidence of scale dependence in this setup, not as an estimate of a universal parameter threshold.
+
+Relation to prior approaches
+Self-rewriting differs from several established forms of model improvement. Prompt engineering and agent-code optimization modify the external procedure while leaving model weights fixed. Self-refinement and Reflexion improve outputs at inference time but incur additional computation for each input. Self-training and self-rewarding systems ultimately rely on gradient-based optimization, even when the data or preferences are generated by the model itself. Conventional model editing, activation steering, and representation engineering use researcher-selected layers, examples, directions, and intervention strengths.
+
+The present method shares technical structure with activation-direction removal and representation-level interventions, but delegates all intervention choices to the model. The distinction is operational rather than architectural: the model writes a short program that computes the direction, chooses the tensors, selects the scale, and evaluates the consequences. The gain is then stored in the weights and does not require a persistent prompt, external harness, or per-input deliberation.
+
+The method also differs from editing a weaker model with a stronger model. In the reported experiments, the 27B model is both editor and edited system for self-improvement, while the repair experiment uses the undamaged base model to edit a damaged copy of the same model. No stronger model is introduced as a teacher (2611.21885).
+
+Limitations and open questions
+The empirical scope is narrow. The main self-improvement task is mathematical answer generation, and the most successful edits target nontermination and repetition rather than broad factual, reasoning, or planning competence. The repair setting uses a synthetic and unusually severe fault: eight rows of one known-to-exist corrupted matrix are overwritten with Gaussian noise. It therefore establishes self-localization and self-repair for one structured failure distribution, not robustness to arbitrary bit flips, distributed corruption, quantization errors, training-induced misalignment, or semantic degradation.
+
+The evaluation also contains a distinction between protocol strength and effect size. The first protocol produces a statistically significant held-out gain of 1.1 points, whereas the larger 4.0- and 6.6-point gains come from a second protocol that adds an external reserved-practice check and permits additional edit comparison. Those gains are compelling within the preregistered evaluation, but they should not be conflated with the performance of an unconstrained autonomous deployment process.
+
+The scaling conclusion is based on four model sizes from one family and limited sessions. The 4B and 9B failures may reflect insufficient reasoning ability, poor tool use, inadequate test allocation, or the particular session time limits, rather than an intrinsic inability to rewrite weights. The paper also does not establish how repeated self-editing behaves over many rounds beyond the reported eight sessions, whether beneficial edits remain stable under distribution shift, or whether self-written edits can preserve safety constraints while optimizing task performance. These are specific unresolved questions about the method’s reliability, not conclusions supplied by the current experiments.
+
+Conclusion
+“LLMs Can Rewrite Their Own Weights” presents a constrained demonstration that a 27B LLM can inspect its own internal computations, write direct parameter edits, test those edits without gradients, and retain changes that improve held-out performance (2611.21885). The model improves its own accuracy by up to 6.6 percentage points in the reported protocol, repairs a corrupted copy from 0.0% to 33.0% accuracy on held-out mathematics, and transfers a text-derived repair to unseen image tasks, reaching 70.2% accuracy versus 7.3% before repair. Across the evaluated Qwen3.5 sizes, the complete behavior appears only at 27B parameters. The paper’s strongest contribution is consequently not merely a particular weight-editing rule, but an experimentally inspectable procedure in which self-diagnosis, intervention, causal testing, and rollback are all performed by the model whose weights are at stake.
+
+
+Paper to Video (Beta)
+
+Whiteboard
+Language Models Can Rewrite Their Own Weights
+Paper Prompts
+Create and browse community prompts that you can run on this paper with one click.
+
+Enabled prompts will appear in their own sections below this one.
+
+Community Prompts
+Explain it Like I'm 14 
+
+Practical Applications 
+
+Glossary 
+
+Conceptual Simplification 
+
+Future Research Directions 
+
+ 
+Explain it Like I'm 14
+1. What is the paper about?
+This paper studies whether a LLM can change its own internal settings to become better.
+
+A LLM is an AI system that produces text. Inside it are millions or billions of numerical values called weights. These weights help the model decide what to say, much like connections in a brain help a person think.
+
+Usually, improving an AI requires a new training process using powerful computers. This paper tests a different idea:
+
+Can an AI examine its own mistakes, change some of its weights, test the change, and keep the change if it helps?
+
+The researchers call this process self-rewriting.
+
+2. What questions did the researchers ask?
+The paper focuses on several main questions:
+
+Can a LLM improve its own performance by changing its weights?
+Can it do this without normal training, gradients, or an optimizer?
+Can the model test its changes and reject changes that make it worse?
+Can it repair a damaged copy of itself?
+Will the ability to improve itself appear only in larger models?
+The researchers were especially interested in whether the model could make improvements that lasted. A change to a prompt may disappear when the task ends, but a change to the weights stays inside the model.
+
+3. How did the researchers test this?
+The model’s “brain”
+The researchers used one family of LLMs with four sizes:
+
+2 billion parameters
+4 billion parameters
+9 billion parameters
+27 billion parameters
+A parameter is a number inside the model. More parameters usually mean a larger and more complicated model.
+
+The largest model had 27 billion parameters. It was allowed to inspect parts of its own weights and use Python code to change them.
+
+The self-improvement experiment
+The model was given practice math problems and information about how well it answered them. It could then:
+
+Look for patterns in its successful and unsuccessful answers.
+Read some of its internal activity, called hidden states.
+Suggest a small change to its weights.
+Test the changed version against the unchanged version.
+Keep the change or throw it away.
+This is similar to a student noticing, “I often make this kind of mistake,” trying a new study method, and continuing only if the method improves test results.
+
+The model was not allowed to use ordinary training. In particular:
+
+It could not calculate gradients, which are signals normally used to show how weights should change.
+It could not use an optimizer, which is a tool that automatically adjusts weights.
+It could only run the model and write values into its weights using its own reasoning.
+Comparing answers fairly
+The researchers used a paired test. The unchanged model and the edited model answered the same problems using the same random settings.
+
+This is like giving two students the same test questions under the same conditions, then comparing which answers changed from wrong to right or from right to wrong.
+
+The researchers also used new problems that the model had never seen while making its edit. These are called held-out problems. They help show whether the improvement is real or whether the model simply memorized the practice questions.
+
+The self-repair experiment
+The researchers also damaged a copy of the model by replacing part of its weights with random numbers.
+
+The damaged copy performed very badly. The model was told only that some values had been corrupted. It had to:
+
+Find where the problem was.
+Guess what kind of damage had happened.
+Make a repair.
+Test whether the repaired copy worked better.
+Importantly, the model was not allowed to look at the original, undamaged weights while repairing the copy.
+
+4. What did the researchers find?
+The largest model improved itself
+The 27-billion-parameter model successfully changed its own weights and became more accurate.
+
+In one important test, its accuracy improved by 6.6 percentage points on 490 new problems that it had not seen while making the edit.
+
+In another experiment, its accuracy rose from about 57.2% to 58.3% on held-out problems. The improvement was smaller in that particular test, but it was still statistically meaningful.
+
+The model was also able to notice when an edit was harmful. Across eight improvement sessions:
+
+It submitted three edits.
+It rejected five edits.
+The edits it submitted made the model in use continue to improve.
+This is important because changing weights randomly can easily damage an AI.
+
+It reduced endless or repetitive answers
+One problem with the original model was that it sometimes continued “thinking” until it ran out of available tokens instead of finishing its answer.
+
+The model compared the internal patterns of answers that finished normally with answers that became repetitive or too long. It then made a small change to one part of its weights.
+
+This helped it stop more effectively and solve more problems.
+
+It repaired a damaged copy
+The 27-billion-parameter model also repaired a severely damaged copy of itself.
+
+Before repair, the damaged copy solved almost none of the test problems. After the repair, it reached about 33% accuracy on one text evaluation, compared with 58.5% for the original undamaged model.
+
+The model found that one matrix—a large table of numbers inside one layer—contained unusually large values. It reduced the extreme values rather than copying the original values back.
+
+This shows that the model did not simply restore a backup. It found a practical way to reduce the damage.
+
+The repair worked on image tasks too
+The repair was discovered using text and math problems, but it also helped the model perform image-related tasks that it had not seen during the repair process.
+
+On one image interface task called ScreenSpot-v2:
+
+The damaged model scored 0%.
+The repaired model scored 89%.
+The original model scored 93%.
+This suggests that the repair fixed a general problem in the model rather than improving only one narrow kind of question.
+
+Self-rewriting appeared only in the largest model
+The smaller models did not succeed:
+
+The 2-billion-parameter model made no useful edit.
+The 4-billion- and 9-billion-parameter models made harmful changes or had to withdraw them.
+Only the 27-billion-parameter model successfully improved and repaired itself.
+The researchers suggest that larger models may be better at understanding their own internal activity, planning useful experiments, and learning from the results.
+
+5. Why are these results important?
+Normally, there is a strong separation between:
+
+Training, when an AI’s weights are changed.
+Inference, when the trained AI is simply used.
+This paper suggests that a capable model may be able to do both. It can use the model, study its behavior, and then modify itself without going through a full training process.
+
+The possible advantages are:
+
+Improvements could remain in the model’s weights.
+The improved model would not need extra thinking time for every answer.
+Small improvements might be made without a huge training computer system.
+A model could potentially repair certain kinds of hardware or software damage.
+AI systems might become better through repeated cycles of testing and improvement.
+This idea is related to recursive self-improvement, where an AI improves itself and then uses the improved version to make further improvements.
+
+6. Important limitations and concerns
+The findings are interesting, but they do not mean that AI can freely redesign itself in every situation.
+
+The experiments were limited in several ways:
+
+They used one model family and one main type of task.
+The model had only a limited number of attempts and computer operations.
+The improvements were relatively small for ordinary self-improvement.
+Smaller models failed, sometimes damaging themselves.
+The researchers controlled which parts of the weights could be changed.
+The model still needed carefully designed tests and a framework that prevented unsafe operations.
+There is also a safety concern. If a model changes itself without strong checks, it might accidentally become worse, less reliable, or behave in unexpected ways. Future systems would need ways to test, approve, undo, and monitor self-made changes.
+
+Conclusion
+The paper presents evidence that a sufficiently LLM can examine its own mistakes, rewrite parts of its internal weights, test the result, and sometimes become better. The 27-billion-parameter model improved its accuracy on new problems, reduced repetitive answers, and repaired a damaged copy of itself.
+
+The main idea is like a robot that can inspect its own parts, figure out what is wrong, make a repair, and keep the repair if it works. The research is an early step toward AI systems that can learn and improve during use rather than requiring a completely new training process every time. However, the technique is still limited, works only for the largest model tested, and needs careful safeguards before it could be used widely.
+
+Glossary
+Ablation study: An experiment that removes or isolates components to determine their individual contribution. “\noindentIt found the cause: the repair comes from the matrix it named.”
+Activation explosion: A condition in which neural-network activations grow to abnormally large values. “This suggests corrupted weights in early layers causing activation explosion.”
+Attention block: The transformer component that computes relationships among tokens and produces attention-based representations. “each layer writes into it through two output matrices, one of its attention block and one of its MLP.”
+Benchmark: A standardized dataset or task used to evaluate a model. “The repair also restores the copy on image tasks it never saw, to 83\% of the base model's accuracy.”
+Corrupted weights: Model parameters whose values have been altered so that the model’s behavior is degraded. “it locates the corrupted matrix and repairs it”
+DeltaNet: A linear-attention architecture that updates a recurrent state rather than computing full pairwise token attention. “Qwen3.5 2B, 4B, 9B and 27B, whose layers mix Gated DeltaNet linear attention”
+Embedding: A learned numerical representation that converts discrete inputs such as tokens into vectors. “It refuses edits to the input embedding, the last normalisation and the output layer”
+Forward pass: A computation that produces a model output from an input without updating parameters. “it runs only forward passes, as serving does”
+Gating parameters: Parameters that control how information is selectively admitted, suppressed, or combined within a neural-network component. “The gating fixes made it worse. Let me revert to just the clipping edits”
+Gated linear attention: An attention mechanism that combines linear-attention computation with learned gates controlling information flow. “whose layers mix Gated DeltaNet linear attention with full attention”
+Gradient: The derivative of an objective with respect to model parameters, commonly used to update neural-network weights during training. “No gradient with respect to 
+θ
+θ is computed”
+HallusionBench: An image benchmark designed to evaluate visual hallucination and image-grounded reasoning. “the first of MMStar, HallusionBench, POPE and ScreenSpot-v2”
+Held-out data: Evaluation examples withheld from model development or editing. “Its own edit makes a 27B model 6.6 points more accurate on 490 problems it never saw”
+Hidden state: An internal vector representation produced by a neural network for a token at a particular layer. “or to read its hidden states.”
+Inference: The process of using a trained model to generate predictions or responses. “Unlike test-time scaling, self-rewriting writes its gain into the weights”
+Linear attention: An attention formulation whose computational cost scales more favorably with sequence length by avoiding full token-by-token attention matrices. “The 27B model's repair on six image benchmarks it never saw”
+LLM: LLM, a neural network trained on extensive text data to process and generate language. “that a LLM can do this to itself”
+MLP: Multilayer perceptron, a feed-forward neural-network subcomponent consisting of learned linear transformations and nonlinearities. “each layer writes into it through two output matrices, one of its attention block and one of its MLP.”
+Model editing: The targeted modification of a model’s parameters to change its behavior without fully retraining it. “A frontier model has been shown to edit the weights of a much smaller one”
+Normalization: A neural-network operation that rescales activations to stabilize computation. “It refuses edits to the input embedding, the last normalisation and the output layer”
+Optimizer: An algorithm that updates model parameters to minimize a training objective, typically using gradients. “Gradients and optimizers are blocked”
+Outlier clipping: Replacing unusually large parameter values with bounded values to reduce their influence. “Repair method: Clipped values exceeding 15\texttimes{} the median absolute value to 15\texttimes{} median.”
+Paired test: An evaluation in which two model conditions answer identical examples using identical random seeds, enabling direct comparison. “When generate runs both weights, the unedited and the edited model answer the same problems with the same seeds”
+Permutation test: A statistical test that estimates significance by repeatedly rearranging labels or paired observations. “own task 
+p
+=
+0.009
+p=0.009 and held-out 
+p
+=
+0.038
+p=0.038 (permutation)”
+POPE: A benchmark for evaluating object hallucination in vision-LLMs. “the first of MMStar, HallusionBench, POPE and ScreenSpot-v2”
+Prompt engineering: The deliberate design or optimization of prompts to influence a model’s behavior. “with no larger model, no harness or prompt engineering”
+Rank-one update: A parameter modification expressible as the outer product of two vectors, thereby having matrix rank one. “It is a small, rank-one change, better in every test the model runs of it”
+Recursive self-improvement: A process in which a system improves its own capabilities and uses those improvements to make further improvements. “a first step toward the loop that recursive self-improvement”
+Residual stream: The sequence of hidden representations passed between transformer layers through residual connections. “the ``residual stream'' the hidden state passed from layer to layer”
+ScreenSpot-v2: A benchmark testing whether a vision-LLM can identify and interact with targets in graphical user interfaces. “and on ScreenSpot-v2 from 0\% to 89\%”
+Self-rewriting: The process by which a model modifies its own weights using its own reasoning rather than external training. “We call this self-rewriting: the model is its own optimizer.”
+Serving: Running a trained model to produce outputs for users or applications. “it runs only forward passes, as serving does”
+Sign test: A nonparametric statistical test based on the number of positive and negative paired differences. “repair 
+p
+<
+1
+0
+−
+19
+p<10 
+−19
+  (sign test).”
+Standard deviation: A measure of the dispersion of numerical values around their mean. “with 
+W
+W the MLP output matrix of one layer and 
+σ
+σ the standard deviation of its entries”
+Test-time scaling: Increasing inference-time computation, sampling, or deliberation to improve model performance without changing model weights. “Unlike test-time scaling, it adds no computation per answer”
+Tensor: A multidimensional array of numerical values used to represent neural-network parameters or activations. “one tensor for each name 
+k
+k”
+Token budget: The maximum number of generated tokens permitted for a model response. “Every size works at a budget of 16{,}384 tokens per answer.”
+Transformer: A neural-network architecture based primarily on attention mechanisms for processing sequences. “the model reads its hidden states”
+Weight matrix: A matrix of learned numerical parameters that transforms activations within a neural network. “The MLP output matrix of layer 30 holds a weight 1397 times its median”
+Weights: Learned numerical parameters that determine a neural network’s computations and behavior. “A LLM can rewrite its own weights to make itself better”
+Zero-shot transfer: Performance on a task or modality that the model or editing procedure did not directly encounter during development. “the repair also restores the copy on image tasks it never saw”
+Practical Applications
+Immediate Applications
+The results support controlled, experimental deployment rather than unsupervised self-modification in production. The demonstrated 27B model improved on held-out problems, but smaller models often made no edit or damaged themselves, and the experiments used synthetic corruption and primarily mathematical evaluation.
+
+Automated model-health diagnostics and repair for deployed LLMs — Software infrastructure, cloud AI, edge AI
+Run a frozen model on a diagnostic set, inspect activation statistics and weight distributions, identify anomalous matrices, and propose bounded repairs such as outlier clipping.
+This could help recover models affected by memory errors, corrupted checkpoints, numerical instability, or accidental parameter overwrites without restoring the entire model.
+A practical tool would be a model-repair service that compares layer statistics, generates candidate patches, and evaluates them using paired tests before deployment.
+Dependencies: reliable checkpoint access, hardware or memory faults that resemble the tested corruption, representative diagnostic data, and an immutable backup for rollback. The paper only demonstrates recovery from a deliberately corrupted weight block, not arbitrary real-world failures.
+Self-debugging inference systems for repetitive or non-terminating generation — Conversational AI, coding assistants, customer-service systems
+A model can compare successful and failed generations, identify hidden-state directions associated with repetition or excessive token use, and apply a small weight edit to reduce those behaviors.
+This could be integrated into an offline maintenance workflow that periodically analyzes production failures and proposes a revised checkpoint, reducing token waste and latency.
+Potential products include an inference-monitoring dashboard that detects looping, token-limit exhaustion, and abnormal activation patterns, then launches a bounded self-rewriting session.
+Dependencies: access to representative failure examples, task-specific grading, safeguards against trading verbosity for incorrectness, and statistically valid held-out tests.
+Low-cost post-deployment model adaptation without gradient training — Enterprise software, on-premises AI, specialized assistants
+Organizations could use the model’s own failure logs and graded examples to generate small, persistent weight edits rather than undertaking a full fine-tuning run.
+This is especially relevant where GPU access, training pipelines, or data-export permissions are limited.
+A possible workflow is: collect failures → create a private practice set → let the model propose several edits → evaluate on reserved examples → approve or reject a new checkpoint.
+Dependencies: the model must be sufficiently capable of reasoning about its architecture; the task must have an automatic or human grading mechanism; and the edit must be isolated from sensitive or safety-critical behavior.
+A/B testing and checkpoint governance for self-generated edits — MLOps, model evaluation, responsible AI
+The paper’s paired-test procedure can be used as an operational gate: run base and edited models on identical inputs and random seeds, measure wrong-to-right and right-to-wrong changes, and retain an edit only if predefined criteria are met.
+This could become a standard component of model registries and continuous evaluation systems.
+Useful controls include immutable base checkpoints, edit provenance, activation-difference logs, rollback, confidence intervals, and evaluation on unseen data.
+Dependencies: held-out data must remain inaccessible to the editing session; repeated testing must avoid overfitting; and acceptance thresholds must account for safety, calibration, fairness, and regression risk, not only accuracy.
+Research platforms for studying non-gradient model editing — Academia, AI safety, machine learning research
+Researchers can reproduce the session structure: weight inspection, hidden-state reading, code-based edits, paired evaluation, and withdrawal of unsuccessful changes.
+The framework provides a practical testbed for studying whether models can diagnose internal failure modes and produce low-rank or localized modifications without an optimizer.
+Immediate research tools could include libraries for constrained tensor editing, activation-difference analysis, edit sandboxing, and automated held-out evaluation.
+Dependencies: reproducibility across model families, transparent access to weights and internals, standardized benchmarks, and careful separation between model-generated hypotheses and experimentally validated improvements.
+Automatic screening of damaged or anomalous model replicas — Model serving, distributed systems, robotics
+A model could inspect a replica that performs abnormally, locate unusually large weights or exploding activations, and suggest whether the replica should be repaired, quarantined, or replaced.
+In distributed serving, this could reduce downtime by identifying a faulty shard or checkpoint before operators rebuild the full model.
+Dependencies: failures must produce detectable statistical signatures; model weights must be writable in a secure sandbox; and automated repair must never replace forensic logging or human approval for critical systems.
+More efficient inference through persistent behavioral corrections — Cloud computing, energy efficiency, high-volume API services
+Edits that reduce repetition or premature token-limit exhaustion can lower average output length and therefore inference cost, latency, and energy use.
+Unlike test-time reasoning or repeated self-refinement, the paper’s claimed benefit is paid during the edit session rather than on every future answer.
+Dependencies: reductions in token use must not reduce answer quality; gains must persist across workloads and sampling settings; and the cost of the editing session must be lower than the expected serving savings.
+Long-Term Applications
+These applications require substantially more validation because the experiments involve one open model family, limited tasks, synthetic damage, and relatively small numbers of editing sessions.
+
+Self-maintaining language-model services — Cloud AI, enterprise IT, autonomous software operations
+A deployed model could continuously collect graded outcomes, diagnose recurring errors, test candidate weight changes, and promote only statistically supported edits.
+Over time, this could create a model that improves from operational experience without repeated full pre-training or post-training runs.
+A production architecture would require a separate “shadow” copy for experimentation, a frozen production checkpoint, staged rollout, automatic rollback, and independent safety evaluation.
+Dependencies: reliable outcome labels, protection against feedback loops, resistance to data poisoning, stable task distributions, and evidence that sequential edits do not accumulate hidden regressions.
+Self-repairing AI agents and robots — Robotics, autonomous vehicles, industrial automation, space systems
+A robot or embodied agent could detect abnormal behavior, use internal activations and performance tests to localize a damaged model component, and restore useful operation without downloading a complete replacement.
+The cross-modal result—repair discovered on text tasks transferring to image benchmarks—suggests the possibility of repairing shared representations rather than individual task heads.
+In remote or bandwidth-constrained environments, such as spacecraft or offshore equipment, local repair could be valuable.
+Dependencies: real hardware faults are more complex than synthetic row corruption; safety-critical systems need formal guarantees; sensors and actuators can also fail; and a damaged model may not be trustworthy enough to diagnose itself.
+Continual learning through weight-space experience accumulation — Personal assistants, adaptive education, healthcare support
+Instead of storing all adaptation in prompts, retrieval databases, or external agent code, a model could consolidate recurring improvements into its weights.
+A personal assistant might learn stable user preferences; an educational tutor might improve explanations for a curriculum; a clinical support model might adapt to institution-specific workflows.
+Dependencies: strict privacy and consent controls, prevention of catastrophic forgetting, separation of user-specific from general knowledge, auditability, and safeguards against encoding incorrect or biased feedback.
+Domain-specialized models maintained by non-expert organizations — Finance, legal technology, healthcare, education
+Hospitals, schools, or businesses could operate a capable open model and periodically let it propose small domain-specific edits from locally graded examples, avoiding transmission of sensitive data to a central training provider.
+Potential products include private “self-maintaining” checkpoints for clinical documentation, financial analysis, coding, or instructional feedback.
+Dependencies: domain experts must validate edits; local data must be representative; regulatory requirements may require reproducible training records; and improvements on local tasks may harm general performance or fairness.
+Recursive self-improvement loops — Advanced AI research
+The paper provides an initial mechanism for a model to diagnose failures, modify its own weights, test the result, and repeat the process across sessions.
+A more advanced system could generate increasingly effective edits, design better evaluation tasks, improve its own editing procedures, and potentially modify broader parts of its architecture or toolchain.
+This is the clearest long-term implication of the work, but it is not established by the reported experiments: the observed gains are modest, model-dependent, and obtained under constrained tasks.
+Dependencies: robust capability evaluations, anti-hacking measures, independent oversight, limits on edit scope, secure execution environments, and mechanisms ensuring that “improvement” does not merely exploit weaknesses in the grading process.
+Self-optimizing multimodal and tool-using agents — Software engineering, GUI automation, robotics
+An agent could use failures from code execution, image understanding, or GUI interaction to modify shared internal representations and improve across several modalities.
+For example, a coding agent might reduce repetitive reasoning, a GUI agent might repair degraded visual-action behavior, or a multimodal assistant might correct a shared representation responsible for errors in both text and images.
+Dependencies: multimodal held-out benchmarks, reliable outcome verification, safe access to executable code and tools, and evidence that cross-modal transfer is not specific to the tested model architecture.
+Autonomous model optimization for energy and latency — Data centers, edge computing, green AI
+A model could rewrite weights to reduce unnecessary reasoning, shorten outputs, or improve accuracy at a fixed token budget, thereby optimizing the accuracy–latency–energy trade-off.
+Future systems might jointly evaluate quality, cost, memory use, and carbon intensity when deciding whether to retain an edit.
+Dependencies: hardware-aware benchmarks, stable performance across workloads, accurate energy measurement, and safeguards against optimizing computational cost at the expense of reliability.
+Policy and standards for self-modifying AI systems — AI governance, auditing, cybersecurity
+The paper motivates new governance requirements for models whose deployed parameters can change after release.
+Policies could require versioned weight snapshots, cryptographically signed edits, independent held-out evaluations, edit logs, incident reporting, and explicit authorization for self-modification.
+Regulators and standards bodies may need to distinguish ordinary prompt or retrieval updates from persistent changes to model weights.
+Dependencies: technical standards for comparing checkpoints, interpretable edit provenance, enforceable audit access, and agreement on acceptable risk thresholds for different sectors.
+Daily-life adaptive assistants with persistent behavioral improvement — Consumer software and accessibility
+In the distant term, assistants could become better at a user’s preferred communication style, accessibility needs, recurring workflows, or household routines through validated weight updates rather than repeated prompting.
+A user-facing product might offer “propose,” “preview,” and “undo” controls for model changes, with separate private and general-purpose profiles.
+Dependencies: explicit user consent, transparent explanations of changes, easy rollback, protection against manipulation by other users, and assurance that personalization does not degrade factuality or safety.
+Open Problems
+We found no open problems mentioned in this paper.
+
+Continue Learning
+What specific changes were made in the tensor edit process within the 27B model? 
+How adaptable is this technique to various architectural versions, such as RNNs, CNNs, or GANs, beyond language models? 
+How reproducible are the results across different language models and dataset types? 
+What methods were used to ensure the edits provided safety and security without compromising the model's functionality? 
+Find recent papers about self-modifying language models. 
+Tweets
+https://twitter.com/ai_database/status/2123256612928323813
+https://twitter.com/anshuman1/status/2126901352198803574
+https://twitter.com/betterhn300/status/2123922338383032591
+https://twitter.com/momoni_dev/status/2126488070350401579
+https://twitter.com/LangChainJP/status/2126511777525408234
+https://twitter.com/SinghalPratul/status/2123252699416437044
+HackerNews
+Language Models Can Rewrite Their Own Weights (494 points, 146 comments) 
+Reddit
+[2611.21885] Language Models Can Rewrite Their Own Weights (377 points, 73 comments) 
+[2611.21885] Language Models Can Rewrite Their Own Weights (213 points, 48 comments) 
+[2611.21885] Language Models Can Rewrite Their Own Weights (101 points, 8 comments) 
+[2611.21885] Language Models Can Rewrite Their Own Weights (38 points, 2 comments) 
+Language Models Can Rewrite Their Own Weights (1 point, 1 comment) 
+[2611.21885] Language Models Can Rewrite Their Own Weights (1 point, 0 comments) 
+Content
+Paper
+Summary
+Paper to Video
+Whiteboard
+Paper Prompts
+Explain it Like I'm 14
+Glossary
+Practical Applications
+Open Problems
+Continue Learning
+Tweets
+HackerNews
+Reddit
+About
+Whiteboards
+Videos
+Email Digest
+Chrome Extension
+RSS
+Terms
+Privacy
+Contact
+Twitter
+Discord
+YouTube
+
+Create and explore imaginative 3D worlds with our new product Dreamfield(opens in a new tab)
+Assistant
+Open Problems
+API
+Pricing
+Log in
+Sign up
+Agent Skills
+2611.23229
+
+Chrome Extension
+
+Install our Chrome Extension to automatically enhance arXiv.
+Sponsor
+
+Promote your business to millions of monthly visitors.
+Nebius
+
+Working code. Free credits. Build AI.
+Join the Nebius AI Builder Program for $400+ in credits and discounts.
+Join for free
+Share Carbon Ad Icon
+Copy Link
+Send via email
+Refresh Carbon Ad
+ads via Carbon
+Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching
+Published 17 Nov 2026 in cs.LG, cs.AI, and cs.CL | (2611.23229v1)
+Abstract: Collecting large-scale, diverse, and high-quality post-training datasets for autoregressive LLMs is challenging. Consequently, Supervised Fine-Tuning (SFT) is typically applied to datasets significantly smaller than those used for pre-training, which leads to overfitting and the catastrophic forgetting of the tails of the data distribution. To prevent this collapse, we introduce Ambient SFT, a principled framework for leveraging imperfect predictions to augment the fine-tuning set. In our method, a "frozen" version of the pre-trained model serves as a noisy teacher that the fine-tuned model must match at a coarse level. In particular, we require that the high-temperature versions of the conditional distributions produced by the post-training model should match the high-temperature versions of the pre-training ones. The temperature hyperparameter controls the level of trust in the pre-trained model, with the limit 
+T
+→
+∞
+T→∞ reverting back to regular SFT and 
+T
+=
+1
+T=1 to knowledge distillation. We demonstrate that our approach outperforms standard SFT across domain adaptation, instruction-tuning, and reasoning, leading for up to 
+21
+%
+21% average relative improvement to standard SFT.
+
+Summary
+The paper introduces Ambient SFT, which combines clean next-token supervision with temperature-matched KL regularization from a frozen pre-trained model to reduce overfitting while preserving capabilities.
+Temperature controls the bias–variance trade-off: intermediate values can outperform ordinary SFT and standard distillation, with domain adaptation reaching a 26.7% relative perplexity improvement on News.
+Experiments show the largest benefits under limited supervision, including instruction-tuning gains up to 20.3% and improvements on five of six reasoning benchmarks, although temperature selection remains task-dependent.
+Problem setting and central contribution
+Post-training datasets for autoregressive LLMs are typically far smaller than pre-training corpora and are often concentrated on a narrow set of behaviors, styles, or domains. Standard supervised fine-tuning (SFT) therefore faces a familiar bias–variance problem: fitting the limited target data improves the intended capability but can overfit and induce catastrophic forgetting elsewhere in the model’s distribution. “Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching” (2611.23229) proposes Ambient SFT, a regularized SFT procedure that uses the pre-trained model itself as a frozen, imperfect teacher.
+
+The key design choice is not to force the post-trained model to reproduce the teacher’s ordinary-temperature distribution. Instead, the student is trained with two objectives on the same target examples:
+
+clean cross-entropy on the observed next tokens; and
+a KL divergence between the student and frozen pre-trained model after temperature scaling.
+For a temperature 
+T
+T, the teacher and student conditionals are computed from logits divided by 
+T
+T. The resulting objective is, schematically,
+
+J
+^
+λ
+,
+T
+(
+θ
+)
+=
+L
+^
+S
+F
+T
+(
+θ
+)
++
+λ
+D
+K
+L
+(
+p
+T
+θ
+p
+r
+e
+  
+∥
+  
+p
+T
+θ
+)
+,
+J
+  
+λ,T
+​
+ (θ)= 
+L
+  
+SFT
+​
+ (θ)+λD 
+KL
+​
+ (p 
+Tθ 
+pre
+​
+ 
+​
+  
+​
+ p 
+Tθ
+​
+ ),
+
+where 
+λ
+λ determines the regularization strength. The student is initialized from the pre-trained model, whereas the teacher remains frozen. The method is therefore a drop-in modification of SFT rather than a separate data-generation pipeline.
+
+Temperature is the central control parameter. At 
+T
+=
+1
+T=1, Ambient SFT becomes ordinary knowledge distillation toward the pre-trained model. As 
+T
+→
+∞
+T→∞, both distributions approach the uniform distribution, the KL term vanishes, and the method converges to ordinary SFT. Intermediate temperatures preserve coarse structural information from the pre-trained model while allowing the student to alter its sharp, task-specific predictions.
+
+Algorithmic interpretation
+The method’s operational structure is summarized by the student–teacher decomposition: the student receives gradients, while the teacher is queried only to produce softened token distributions on the supervised prefixes.
+
+Figure 1
+
+Figure 1: Ambient SFT combines clean next-token supervision with temperature-matched predictions from a frozen pre-trained teacher.
+
+In the implementation, each minibatch is assigned either a clean SFT update with probability 
+p
+c
+p 
+c
+​
+  or a temperature-matching update with probability 
+1
+−
+p
+c
+1−p 
+c
+​
+ . In expectation, this stochastic procedure implements the combined objective with 
+λ
+=
+(
+1
+−
+p
+c
+)
+/
+p
+c
+λ=(1−p 
+c
+​
+ )/p 
+c
+​
+ . The experiments most commonly use 
+p
+c
+=
+0.75
+p 
+c
+​
+ =0.75, so approximately one quarter of updates use the teacher-matching loss.
+
+The computational cost is modest but nonzero. Temperature matching requires a forward pass through the frozen teacher. Under the paper’s estimate that a backward pass costs approximately twice a forward pass, using equal-sized teacher and student models with 
+p
+c
+=
+0.75
+p 
+c
+​
+ =0.75 makes training approximately 
+1.1
+×
+1.1× slower than ordinary SFT for the same number of optimization steps. This establishes the intended operating regime clearly: Ambient SFT addresses data-limited rather than compute-limited post-training.
+
+The method differs from classical knowledge distillation in an important direction. The teacher is not expected to be better than the student on the target task; indeed, the student is explicitly expected to improve upon it through SFT. The pre-trained model supplies a low-resolution constraint on the update rather than a target solution. This also distinguishes Ambient SFT from parameter-space anchoring such as L2-SP: the regularizer acts on conditional distributions and has a temperature-dependent geometry rather than penalizing Euclidean distance between weights.
+
+Theoretical results
+High-temperature supervision remains identifiable
+The first theorem establishes that temperature matching is equivalent to maximum-likelihood training on samples drawn from the teacher at temperature 
+T
+T. For fixed prefixes, the KL term differs from the cross-entropy under the teacher’s temperature-scaled conditional by an additive entropy constant independent of the student. Consequently, minimizing the matching term is equivalent to learning from high-temperature teacher samples without requiring access to teacher logits.
+
+The result is stronger than equivalence at the selected temperature. If a student exactly matches the teacher’s conditional distribution at any finite temperature 
+T
+>
+0
+T>0, then it matches the teacher at every temperature. In logit space, the student and teacher logits can differ only by a context-dependent additive constant, which leaves all temperature-scaled softmax distributions unchanged.
+
+This explains a potentially counterintuitive empirical phenomenon: samples generated at high temperature can appear nonsensical while still retaining sufficient information to identify the underlying conditional distribution. The paper illustrates this with a model trained exclusively on visibly corrupted, nonstandard text. Despite never observing a conventional English sentence, the model trained with the temperature-matching objective produces coherent generations.
+
+Figure 2
+
+Figure 2: High-temperature training data can appear nonsensical while temperature-matching training recovers coherent generations.
+
+The implication is that the teacher’s high-temperature distribution is not useful because its samples are semantically faithful at the token level. It is useful because temperature corruption preserves relative logit structure in a form that remains statistically informative.
+
+Temperature contracts teacher–target discrepancies
+The second theoretical result justifies using the pre-trained model as a proxy for the unavailable post-training distribution. Let 
+Δ
+(
+x
+<
+i
+)
+Δ(x 
+<i
+​
+ ) denote the range across vocabulary items of the difference between post-trained and pre-trained logits at a fixed context. The paper proves
+
+D
+K
+L
+(
+p
+T
+θ
+p
+o
+s
+t
+  
+∥
+  
+p
+T
+θ
+p
+r
+e
+)
+≤
+Δ
+(
+x
+<
+i
+)
+2
+8
+T
+2
+.
+D 
+KL
+​
+ (p 
+Tθ 
+post
+​
+ 
+​
+  
+​
+ p 
+Tθ 
+pre
+​
+ 
+​
+ )≤ 
+8T 
+2
+ 
+Δ(x 
+<i
+​
+ ) 
+2
+ 
+​
+ .
+
+Thus, for every context, the discrepancy between the two models’ temperature-scaled conditionals contracts at rate 
+O
+(
+T
+−
+2
+)
+O(T 
+−2
+ ). Temperature does not make the teacher more accurate in the ordinary sense; rather, it suppresses the component of the teacher’s error that would otherwise make the regularizer conflict with the target task.
+
+The result formalizes the bias–variance interpretation of Ambient SFT. At low temperature, the teacher provides a strong but potentially misaligned constraint. At high temperature, the teacher’s mismatch is reduced, but so is the strength of the regularization signal. The useful operating point is therefore generally finite and task-dependent.
+
+Log-linear bias–variance analysis
+The paper analyzes this trade-off in a log-linear next-token model with fixed token embeddings and fixed contextual features. This model is substantially simpler than a transformer, and the result should be interpreted as a statistical characterization of the regularizer rather than a complete theory of neural-network fine-tuning.
+
+Within this model, the clean SFT term has Fisher curvature 
+F
+F, while the temperature-matching term contributes curvature 
+H
+T
+H 
+T
+​
+ . The estimated parameter incurs two leading-order errors:
+
+a squared bias caused by shrinking toward the pre-trained parameter; and
+a variance reduction caused by additional curvature supplied by the teacher.
+Under the local regime in which the pre-trained/post-trained parameter gap is 
+O
+(
+n
+−
+1
+/
+2
+)
+O(n 
+−1/2
+ ), the expected squared estimation error has the expansion
+
+ρ
+(
+λ
+,
+T
+)
+=
+λ
+2
+∥
+(
+F
++
+λ
+H
+T
+)
+−
+1
+H
+T
+B
+∥
+F
+2
++
+1
+n
+tr
+⁡
+[
+(
+F
++
+λ
+H
+T
+)
+−
+1
+F
+(
+F
++
+λ
+H
+T
+)
+−
+1
+]
++
+O
+(
+n
+−
+3
+/
+2
+)
+,
+ρ(λ,T)=λ 
+2
+  
+​
+ (F+λH 
+T
+​
+ ) 
+−1
+ H 
+T
+​
+ B 
+​
+  
+F
+2
+​
+ + 
+n
+1
+​
+ tr[(F+λH 
+T
+​
+ ) 
+−1
+ F(F+λH 
+T
+​
+ ) 
+−1
+ ]+O(n 
+−3/2
+ ),
+
+where 
+B
+B is the teacher–target parameter gap. The first term is the regularization bias and the second is the sampling variance.
+
+The result makes precise why teacher matching can outperform maximum likelihood in data-limited regimes. At 
+λ
+=
+0
+λ=0, introducing a small amount of matching reduces variance to first order, whereas the bias appears only at second order in 
+λ
+λ. Excessive matching eventually produces the frozen-teacher risk. Therefore, an intermediate regularization strength can dominate both ordinary SFT and the teacher itself.
+
+More strongly, under a non-degeneracy condition on the temperature-dependent curvature and outside a closed measure-zero cone of teacher gaps, some finite 
+T
+≠
+1
+T
+
+=1 strictly outperforms maximum likelihood, the frozen teacher, and the best 
+T
+=
+1
+T=1 knowledge-distillation solution. The qualification matters: the theorem does not claim that every teacher gap benefits from a temperature different from one. The paper gives an explicit aligned example in which 
+T
+=
+1
+T=1 is the unique optimum within the considered family.
+
+The analysis also shows why temperature is more than a scalar confidence parameter. In the eigenbasis of the curvature matrices, 
+λ
+λ controls the overall scale of shrinkage while 
+T
+T changes its directional geometry. The best penalty should be stronger in directions where the teacher is accurate and weaker where it is inaccurate. A single 
+T
+=
+1
+T=1 distillation penalty generally cannot realize this geometry.
+
+Synthetic recovery experiments
+The authors first test whether high-temperature training can recover a clean distribution. A model is trained on a clean corpus, used to generate corrupted data at various temperatures, and then retrained using either ordinary cross-entropy or the temperature-matching objective. Validation perplexity is measured on clean data.
+
+On Tiny Shakespeare, Ambient SFT maintains comparatively low clean-data perplexity across a substantially wider range of corruption temperatures than ordinary cross-entropy. The full sweep includes temperatures below and above one: low temperatures yield repetitive samples, whereas high temperatures yield noisy samples. In both regimes, ordinary training degrades more rapidly than the matching objective.
+
+Figure 3
+
+Figure 3
+
+Figure 3: Temperature matching preserves clean-data validation performance over a broader corruption range than ordinary cross-entropy.
+
+A larger GPT-2 experiment uses approximately 9 billion tokens of OpenWebText to produce high-temperature synthetic data. The resulting model generates coherent text despite being trained on data that appears locally gibberish. This experiment directly supports the theorem’s identifiability claim, although it does not establish that the same recovery behavior persists under realistic distribution shift or finite-capacity mismatch.
+
+Domain adaptation
+The first substantive application is adaptation from generic OpenWebText to five target domains: Python code, computer science text, biomedical text, news, and product reviews. The main model contains 1.5 billion parameters, and each target domain contains approximately 225 million tokens. The comparisons include training from scratch, target-only fine-tuning, data-mixture fine-tuning, and Ambient SFT.
+
+Ambient SFT matches or improves upon the best baseline on every domain. The strongest result occurs on News, where validation loss decreases from $1.99$ for the best baseline to $1.68$, corresponding to a reported 
+26.7
+%
+26.7% relative perplexity improvement. The complete validation losses are:
+
+Method	Python code	CS	Biomedical	News	Reviews
+Target-only fine-tuning	0.80	2.56	2.36	2.01	2.96
+Data-mixture fine-tuning	0.79	2.55	2.36	1.99	2.96
+Ambient SFT	0.70	2.54	2.35	1.68	2.96
+The gains correlate strongly with the teacher’s zero-shot competence on the target domain. Across the five domains, the Spearman correlation between pre-fine-tuning validation loss and Ambient SFT’s win margin is 
+ρ
+=
+−
+0.90
+ρ=−0.90. This is consistent with the theoretical bias term: the teacher is most useful where it already represents the target domain reasonably well. Conversely, when the teacher is poorly matched to the target, stronger reliance on it is less beneficial.
+
+The temperature sweep on Python code reaches its minimum validation loss at approximately 
+T
+=
+2.5
+T=2.5, while both 
+T
+=
+1
+T=1 and the high-temperature limit are inferior.
+
+Figure 4
+
+Figure 4: Ambient SFT’s domain-adaptation performance depends non-monotonically on temperature, with an intermediate temperature outperforming both knowledge distillation and ordinary SFT.
+
+The data-scaling ablation further supports the proposed mechanism. Ambient SFT consistently improves over data-mixture fine-tuning, and the margin widens as the target-domain dataset shrinks. This behavior is precisely what the log-linear analysis predicts: the variance term grows in importance as the number of target observations decreases, whereas the teacher-induced bias does not decrease at the same rate.
+
+The teacher-capacity experiments produce a notable result: a 124M frozen teacher can improve a 1.5B student over ordinary fine-tuning on Python code and News. This is contrary to the usual expectation for classical knowledge distillation, where the teacher is normally stronger than the student on the target task. The result is coherent with Ambient SFT’s interpretation of the teacher as a structural regularizer rather than an authority over the target distribution.
+
+Instruction tuning and catastrophic forgetting
+The instruction-tuning experiments use approximately 21,000 examples, corresponding to 
+1
+%
+1% of Dolci-Instruct-SFT, and evaluate Qwen3 models from 1.7B to 14B parameters on eight benchmarks spanning instruction following, knowledge, mathematics, code, and general reasoning.
+
+Vanilla SFT substantially improves instruction following but degrades most other capabilities. For example, at the 4B scale, IFEval rises from 
+45.5
+%
+45.5% to 
+76.3
+%
+76.3%, while the model loses performance on MATH, MMLU, PopQA, TriviaQA, HumanEval+, and BBH. Ambient SFT reduces this trade-off. Its average relative improvement over vanilla SFT ranges from 
+8.0
+%
+8.0% to 
+20.3
+%
+20.3% across model sizes, with the largest improvement at 1.7B parameters.
+
+Model	Vanilla SFT average relative baseline	Ambient SFT average relative improvement
+Qwen3-1.7B	—	+20.3%
+Qwen3-4B	—	+8.0%
+Qwen3-8B	—	+10.2%
+Qwen3-14B	—	+8.7%
+At 1.7B parameters, Ambient SFT improves MATH from $24.3$ to $40.4$, GSM8K from $61.0$ to $72.3$, and HumanEval+ from $68.0$ to $83.7$, while preserving much of the base model’s knowledge performance. At 8B parameters, Ambient SFT reaches $53.5$ on MATH compared with $38.7$ for vanilla SFT. The improvement is not restricted to Qwen3: the method also improves over SFT on OLMo-3-7B and Llama-3.1-8B, with reported average relative gains of 
+15.4
+%
+15.4% and 
+8.3
+%
+8.3%, respectively.
+
+The principal exception is IFEval. Ambient SFT generally trails vanilla SFT on this benchmark when a single global temperature is used. The paper attributes this to heterogeneity among the 21 instruction-data sources: the base model fits some sources well and others poorly. A per-source temperature heuristic, which raises 
+T
+T for sources on which the base model has a larger prediction–entropy gap, improves IFEval while retaining the other gains. For Qwen3-1.7B, the average relative improvement rises from 
+20.3
+%
+20.3% to 
+21.1
+%
+21.1%.
+
+The data-scale results show the expected dependence on supervision scarcity. At 
+1
+%
+1% of Dolci-Instruct-SFT, Ambient SFT obtains an average relative improvement of 
+15.4
+%
+15.4% over vanilla SFT; at 
+10
+%
+10%, the improvement decreases to 
+3.4
+%
+3.4%; at the full dataset scale, it remains 
+8.6
+%
+8.6% under the reported training protocol.
+
+Figure 5
+
+Figure 5: Ambient SFT yields its largest average gains in the lowest-data regime, although improvements remain visible at larger data scales.
+
+The epoch sweep provides a more direct test of overfitting. With 
+10
+%
+10% of the instruction dataset, vanilla SFT improves IFEval from $71.0$ to $80.8$ between two and six epochs, but simultaneously decreases MATH from $37.3$ to $30.0$, GSM8K from $76.4$ to $69.6$, HumanEval+ from $81.3$ to $75.5$, and BBH from $62.8$ to $58.9$. Ambient SFT increases IFEval from $63.8$ to $73.4$ over the same interval while keeping the other benchmarks within approximately two points of their two-epoch values.
+
+Figure 6
+
+Figure 6: Ambient SFT is less sensitive to additional instruction-tuning epochs and attenuates the capability–forgetting trade-off exhibited by vanilla SFT.
+
+The comparison with alternative regularizers is also informative. On Qwen3-1.7B, the reported average relative improvements over vanilla SFT are 
++
+0.8
+%
++0.8% for NEFTune, 
++
+15.3
+%
++15.3% for L2-SP, 
++
+17.0
+%
++17.0% for 
+T
+=
+1
+T=1 knowledge distillation, and 
++
+20.3
+%
++20.3% for Ambient SFT. The comparison indicates that the gain is not explained merely by adding noise or constraining parameter movement toward the initialization. The temperature-dependent distributional geometry contributes materially.
+
+Reasoning post-training
+The reasoning experiments use OLMo-3-7B trained on approximately 22,000 examples, or 
+1
+%
+1% of Dolci-Think-SFT. Ambient SFT outperforms vanilla SFT on five of six benchmarks and trails by only $1.2$ points on GSM8K.
+
+Benchmark	Vanilla SFT	Ambient SFT
+GSM8K	94.2	93.0
+AIME 2024	39.8	44.5
+AIME 2025	33.2	34.1
+GPQA	39.3	40.0
+IFEval	34.6	36.0
+HumanEval+	75.6	76.9
+The average relative improvement is 
++
+3.5
+%
++3.5%, smaller than in domain adaptation and instruction tuning. This difference is important: the method’s benefit is not uniform across post-training objectives. Ambient SFT improves reasoning scores modestly while preserving or improving knowledge performance. On separate knowledge evaluations, it exceeds vanilla SFT on MMLU, GSM8K, TriviaQA, and BBH.
+
+Figure 7
+
+Figure 7: Ambient SFT’s epoch behavior on the remaining reasoning and capability benchmarks shows improved robustness relative to vanilla SFT.
+
+The negative results for other regularizers are also notable. In this setup, both 
+T
+=
+1
+T=1 knowledge distillation and L2-SP regress relative to vanilla SFT on the aggregate reasoning score, whereas Ambient SFT improves it. This supports the paper’s claim that the temperature parameter is not a cosmetic modification of conventional anchoring.
+
+Limitations and open questions
+The strongest theoretical claims are established only under restricted assumptions. The exact risk expansion uses a log-linear conditional model with frozen features, bounded parameters and embeddings, independent prefix sampling, and a local teacher–target discrepancy of order 
+n
+−
+1
+/
+2
+n 
+−1/2
+ . These conditions make the bias–variance calculation tractable but do not directly characterize transformer fine-tuning, representation learning, optimizer dynamics, or large distribution shifts.
+
+The empirical studies also rely substantially on hyperparameter selection. Temperature and the clean-loss probability are tuned on validation data in the domain-adaptation experiments, while instruction tuning fixes 
+T
+=
+2.5
+T=2.5 and 
+p
+c
+=
+0.75
+p 
+c
+​
+ =0.75 across several model sizes. The per-source temperature rule is explicitly heuristic, and the paper does not establish that its source-level confidence statistic is optimal or calibrated. The method’s computational overhead, although small in the reported equal-sized setting, may become significant when the teacher is larger or when memory bandwidth and activation storage dominate.
+
+Several reported differences are close to experimental uncertainty. In the small-student domain-adaptation results, the paper notes run-to-run standard deviations of approximately $0.003$–$0.006$ across two checked domains, so losses differing only in the second decimal place should not be overinterpreted. More generally, the benchmark evaluations use single training seeds for instruction tuning, and some reasoning scores are obtained through stochastic generation.
+
+The method also depends on the teacher retaining useful information about the target domain. The strong negative correlation between zero-shot loss and win margin suggests a practical failure mode: when the pre-trained model is substantially mismatched to the target, the teacher may provide little useful regularization or may require a much larger temperature. The paper’s own source-specific temperature experiment indicates that a single global temperature can be inadequate for heterogeneous datasets.
+
+The paper leaves open how to select 
+T
+T and 
+λ
+λ without extensive validation sweeps, whether teacher confidence can be estimated reliably online, and whether the same mechanism remains effective when the target distribution differs sharply from the pre-training distribution. It also identifies but does not resolve the possibility that the optimal risk infimum is approached only in a limiting temperature regime rather than attained at finite 
+(
+λ
+,
+T
+)
+(λ,T).
+
+Conclusion
+Ambient SFT regularizes data-efficient post-training by matching the student to the pre-trained model only after temperature smoothing. Its theoretical analysis establishes three properties central to the method: high-temperature matching retains identifiable distributional information, temperature contracts discrepancies between pre-trained and post-trained conditionals at rate 
+O
+(
+T
+−
+2
+)
+O(T 
+−2
+ ), and an intermediate bias–variance trade-off can outperform both ordinary SFT and standard knowledge distillation.
+
+Across domain adaptation, instruction tuning, and reasoning, the empirical results support this account. The largest gains occur under limited supervision, including a 
+26.7
+%
+26.7% relative perplexity improvement on the News domain, average instruction-tuning improvements up to 
+20.3
+%
+20.3%, and wins on five of six reasoning benchmarks. The principal unresolved question is how to determine temperature and teacher weight from measurable distributional properties, particularly when post-training data combine sources on which the base model has widely varying competence.
+
+Paper to Video (Beta)
+
+Whiteboard
+Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching
+Paper Prompts
+Sign up for free to create and run prompts on this paper.
+
+Top Community Prompts
+Explain it Like I'm 14 
+Practical Applications 
+Glossary 
+Conceptual Simplification 
+Future Research Directions 
+Explain it Like I'm 14
+1. What is this paper about?
+This paper introduces a new way to train LLMs, called Ambient SFT.
+
+LLMs are usually trained in two main steps:
+
+Pre-training: The model reads a huge amount of general text, such as books, websites, and articles.
+Fine-tuning: The model studies a much smaller collection of special examples, such as instructions, computer code, medical writing, or reasoning problems.
+The problem is that the fine-tuning dataset is often small. If the model focuses too much on this small dataset, it may become good at the new task but forget some of what it learned before. This is called catastrophic forgetting.
+
+The paper asks:
+
+Can we teach a model new skills without making it forget its old knowledge, especially when only a small amount of new training data is available?
+
+The authors propose Ambient SFT as a solution.
+
+2. What are the main research questions?
+The researchers mainly want to find out:
+
+Can a LLM learn effectively from a small fine-tuning dataset?
+Can it avoid overfitting, which means memorizing the small dataset too closely?
+Can it preserve knowledge from its original training?
+Is it better to use the original model as a guide while training the new model?
+What is the best amount of trust to place in the original model?
+Does the method work for different goals, such as:
+adapting to a new subject,
+following instructions,
+solving reasoning problems?
+3. How does Ambient SFT work?
+Ordinary supervised fine-tuning
+In normal supervised fine-tuning, a model is shown examples and asked to predict the next word or token.
+
+For example, if the training sentence is:
+
+“The cat sat on the…”
+
+the correct next word might be:
+
+“mat.”
+
+The model changes its settings so that it becomes more likely to predict “mat” in that situation.
+
+This works well, but with a small dataset the model can become too focused on the examples it sees. It may improve on the new task while losing older abilities.
+
+Using the original model as a teacher
+Ambient SFT keeps a frozen copy of the original pre-trained model. This copy is called the teacher. The model being trained is called the student.
+
+The student receives two kinds of guidance:
+
+The actual answer in the fine-tuning data. This teaches the new skill.
+The general predictions of the original model. This reminds the student of the knowledge and behavior it had before fine-tuning.
+The teacher does not force the student to copy every prediction exactly. Instead, the student matches the teacher’s predictions after they have been softened using a temperature.
+
+What does temperature mean?
+A model normally gives different probabilities to possible next tokens. For example:
+
+Possible next word	Normal probability
+mat	90%
+floor	7%
+chair	2%
+tree	1%
+A higher temperature makes the predictions less certain and spreads probability more evenly:
+
+Possible next word	High-temperature probability
+mat	45%
+floor	30%
+chair	15%
+tree	10%
+This softer prediction contains more information about the model’s alternatives. It tells the student not only which answer the teacher prefers, but also which other answers are somewhat reasonable.
+
+The temperature controls how strongly the student listens to the teacher:
+
+At temperature 1, the student uses ordinary knowledge distillation, meaning it tries to copy the teacher fairly closely.
+At a very high temperature, the teacher’s predictions become almost uniform, so the teacher has little effect. The method becomes ordinary fine-tuning.
+At an intermediate temperature, the student learns the new material while still receiving useful reminders from the original model.
+The authors call the extra training term Temperature Matching.
+
+An everyday analogy
+Imagine a student preparing for a new exam with only a small number of practice questions.
+
+Ordinary fine-tuning is like studying only those practice questions.
+The original model is like an older tutor who remembers many other subjects.
+Ambient SFT lets the student study the new questions while occasionally checking with the tutor about the broader topic.
+The tutor does not give the exact answer every time. Instead, the tutor gives a list of likely answers with different levels of confidence. This helps the student learn the new subject without forgetting everything else.
+
+4. What methods did the researchers use?
+The paper combines mathematical analysis with computer experiments.
+
+Mathematical analysis
+The researchers prove several facts about their method:
+
+Even predictions made with a high temperature still contain useful information.
+If two models’ predictions are softened enough, their predictions become more similar.
+This makes the original model a useful, approximate guide for the new model.
+In a simplified mathematical model, Ambient SFT can have lower error than:
+ordinary fine-tuning,
+copying the original model,
+standard knowledge distillation.
+The authors describe the balance as a trade-off between:
+
+Bias: Trusting the old model too much and not learning enough new information.
+Variance: Trusting the small fine-tuning dataset too much and overfitting it.
+Temperature helps control this balance.
+
+Computer experiments
+The researchers tested Ambient SFT in three major settings:
+
+Domain adaptation: Teaching a model to work with specific kinds of text.
+Instruction tuning: Teaching a model to follow user instructions.
+Reasoning: Teaching a model to solve problems involving mathematics, coding, and logic.
+They compared Ambient SFT with several other methods, including:
+
+ordinary fine-tuning,
+mixing old and new training data,
+knowledge distillation,
+keeping the model close to its original settings,
+label smoothing and other regularization techniques.
+They tested different model sizes and different amounts of training data.
+
+5. What did the researchers find?
+Ambient SFT helped with domain adaptation
+The method was tested on five areas:
+
+Python code,
+computer science papers,
+biomedical writing,
+news,
+product reviews.
+Ambient SFT matched or beat the other methods in all five areas. Its largest improvement was on news text, where it reduced the model’s prediction error by up to 26.7% compared with the best competing method.
+
+The method was especially helpful when the new dataset was small. As the dataset became smaller, the advantage of Ambient SFT became larger.
+
+It reduced catastrophic forgetting during instruction tuning
+Ordinary fine-tuning made models better at following instructions, but it often caused them to lose abilities in mathematics, coding, general knowledge, and reasoning.
+
+Ambient SFT usually improved instruction following while preserving more of these other abilities.
+
+For example, when training a small model with limited instruction data, Ambient SFT produced an average improvement of about 20.3% over ordinary fine-tuning. For larger models, the improvement was still between about 8% and 10% in many tests.
+
+The method worked on different model families, including Qwen, OLMo, and Llama models.
+
+It helped reasoning abilities
+For reasoning tasks, Ambient SFT performed better than ordinary fine-tuning on 5 out of 6 tests.
+
+It improved results on tasks involving:
+
+advanced mathematics,
+general questions,
+instruction following,
+computer programming.
+The improvement was smaller than in domain adaptation and instruction tuning, but it still showed that the method can help models learn reasoning skills without damaging their other abilities.
+
+A medium temperature worked best
+The researchers found that neither extreme was ideal:
+
+Temperature 1, which is standard knowledge distillation, was not the best choice.
+An extremely high temperature removed most of the teacher’s influence.
+A temperature around 2.5 often worked well in their experiments.
+This supports the paper’s main idea: the student should listen to the original model, but not copy it too strongly.
+
+The method costs slightly more computing power
+Ambient SFT requires an extra prediction step from the frozen teacher model. This makes training about 10% slower in the authors’ usual setup.
+
+Therefore, the method is most useful when training data is scarce, rather than when computer time is the main limitation.
+
+6. Why are these results important?
+The results suggest that LLMs do not always need huge amounts of new training data to learn effectively.
+
+Usually, developers may try to solve limited-data problems by collecting more and more examples. That can be expensive and difficult, especially for expert topics such as medicine, science, or advanced reasoning.
+
+Ambient SFT offers another possibility:
+
+use a small amount of carefully chosen new data,
+keep the original model’s broad knowledge as a guide,
+reduce forgetting and overfitting,
+improve several skills at once.
+The method is also simple to add to existing fine-tuning systems because it is a small change to the training objective rather than a completely new model design.
+
+7. Conclusion and possible impact
+The paper presents Ambient SFT as a way to make language-model training more data-efficient.
+
+Its central idea is:
+
+Train the model on the new examples, but also ask it to remember the general patterns it learned before.
+
+The original model acts as a soft guide rather than a strict teacher. Using a carefully chosen temperature allows the new model to learn new abilities while preserving older ones.
+
+If the findings continue to hold for larger and more varied models, Ambient SFT could make it cheaper and safer to adapt LLMs to new subjects, instructions, and reasoning tasks. It may be particularly useful in areas where high-quality training examples are rare or expensive to collect.
+
+However, the method is not a complete solution to every problem. It requires extra computation, and the best temperature may depend on the model and the training data. Even so, the paper shows that a model’s own previous knowledge can be used to protect it while it learns something new.
+
+ 
+ 
+Practical Applications
+Immediate Applications
+Data-efficient domain adaptation for specialized LLMs — Industry / Software
+Apply Ambient SFT when adapting a general-purpose LLM to domains such as software code, biomedical literature, legal documents, financial reports, news, or product reviews using relatively small target datasets.
+A practical workflow is to initialize a student from a pretrained model, retain a frozen copy as the teacher, and optimize:
+1. standard next-token cross-entropy on the target-domain data; and
+2. a temperature-matching KL term between teacher and student predictions.
+This can produce domain-specific models with lower validation perplexity while reducing degradation on general language capabilities. The paper reports especially large gains for code and news adaptation, including up to a 26.7% relative perplexity improvement over the best baseline in one setting.
+Dependencies and assumptions: the pretrained model must already contain useful knowledge of the target domain; performance is expected to improve most when target data is scarce and the model’s zero-shot target-domain perplexity is reasonably low. An additional teacher forward pass increases training cost by approximately 10% in the reported configuration.
+Low-data instruction tuning for commercial and open-source assistants — Industry / Software
+Replace vanilla SFT in the training pipeline for chatbots, coding assistants, enterprise copilots, and customer-service agents when only a few thousand high-quality instruction-response examples are available.
+Ambient SFT can preserve pretrained knowledge in areas such as factual recall, mathematics, coding, and general reasoning while still improving instruction-following behavior.
+A practical implementation can use the paper’s reported starting point of approximately 
+p
+c
+=
+0.75
+p 
+c
+​
+ =0.75 and 
+T
+=
+2.5
+T=2.5, followed by validation-based tuning. For heterogeneous instruction datasets, separate temperatures can be selected for different data sources.
+Potential products and workflows: compact enterprise assistants trained on proprietary examples without requiring extensive synthetic or human-labeled datasets; safer model customization pipelines that reduce knowledge loss; and model adaptation services for organizations with limited data.
+Dependencies and assumptions: the base model must support access to logits or token distributions, and the instruction data must be sufficiently representative of the desired behavior. The method does not guarantee that every capability improves; in the experiments, instruction-following scores could lag vanilla SFT unless temperatures were adjusted per source.
+Preserving general capabilities during alignment and post-training — Industry / Model governance
+Use temperature matching as a regularization layer in alignment pipelines to reduce catastrophic forgetting, sometimes called the alignment tax.
+Organizations can evaluate both target-task performance and retention of pretrained capabilities during post-training, rather than relying only on instruction-following benchmarks.
+Potential tool: a post-training dashboard that jointly tracks target behavior, factual knowledge, reasoning, coding, and domain perplexity across training checkpoints.
+Dependencies and assumptions: the frozen pretrained model is treated as a useful prior, not as an authoritative source of truth. If the base model contains serious biases, unsafe knowledge, or systematic errors, temperature matching may preserve those properties.
+Reasoning-model fine-tuning with small supervised datasets — Industry / Academia
+Apply Ambient SFT to mathematical reasoning, scientific question answering, code generation, and chain-of-thought-style datasets when reasoning examples are expensive to curate.
+The experiments show improvements over vanilla SFT on five of six reasoning benchmarks and improved robustness to prompting, suggesting a practical use in training reasoning-capable assistants without sacrificing the model’s pretrained competencies.
+Potential products: lightweight domain-specific reasoning models for tutoring, scientific search, coding, and technical support.
+Dependencies and assumptions: reasoning improvements were smaller than those observed for domain adaptation and instruction tuning. Results depend on the quality of reasoning demonstrations and should be verified for factuality, calibration, and susceptibility to prompt variation.
+Post-training smaller models as alternatives to larger models — Industry / Energy / Software
+Use Ambient SFT to obtain the performance of a larger vanilla-SFT model with a smaller student model and limited data. The paper reports cases where Ambient SFT at smaller scales approaches or exceeds vanilla SFT at larger scales on selected benchmarks.
+This could reduce inference cost, memory use, latency, and energy consumption in deployed applications.
+Dependencies and assumptions: benchmark gains may not transfer directly to production workloads. The student must have sufficient capacity, and the method still requires an additional training-time forward pass; the main savings occur during inference and data collection, not necessarily during training.
+A drop-in regularization component for existing SFT infrastructure — Software / Industry
+Integrate Ambient SFT into current supervised fine-tuning systems without changing the model architecture or requiring access to the original pretraining corpus.
+The frozen teacher can be a copy of the original base model, and the method can be implemented through stochastic alternation between clean cross-entropy updates and temperature-matching updates.
+Potential tools: Hugging Face-style trainer plugins, distributed-training loss modules, hyperparameter sweeps over temperature 
+T
+T and mixing probability 
+p
+c
+p 
+c
+​
+ , and checkpoint-selection systems based on retention metrics.
+Dependencies and assumptions: the implementation must correctly compute temperature-scaled logits and the KL divergence over the vocabulary. Memory availability may be a constraint because both student and teacher are used during training.
+Data-efficiency diagnostics for model customization — Industry / Academia
+Measure the base model’s zero-shot perplexity on a target corpus before committing to an adaptation strategy.
+According to the paper, lower initial target-domain loss is strongly associated with larger Ambient SFT gains. This provides an inexpensive screening procedure for deciding whether to use Ambient SFT, data mixing, additional data collection, or conventional SFT.
+Dependencies and assumptions: the reported correlation was obtained across five domains and may not generalize to highly different model architectures, languages, or task formats. Perplexity is also less informative for non-linguistic objectives or tasks where success is primarily behavioral rather than distributional.
+Academic experimentation on learning from noisy or corrupted data — Academia
+Use the method as an experimental framework for studying whether high-temperature, noisy samples retain information about an underlying language distribution.
+Researchers can investigate model identifiability, robustness to corrupted supervision, and the relationship between sampling temperature, bias, and variance.
+Potential outputs: educational demonstrations of how apparently nonsensical training samples can still encode recoverable statistical structure; benchmark suites for noisy-data learning; and empirical comparisons between self-distillation, label smoothing, and regularization.
+Dependencies and assumptions: the exact theoretical recovery results rely on autoregressive distributions with full support and idealized optimization or log-linear assumptions. Neural-network behavior outside these settings may differ.
+Personalized local assistants with limited private data — Daily life / Privacy
+Fine-tune a general LLM on a user’s small collection of writing, notes, workflows, or preferences while retaining broad language and reasoning abilities.
+Ambient SFT could reduce overfitting to a narrow personal style and lower the risk that the assistant loses general capabilities after personalization.
+Dependencies and assumptions: the base model must already possess the desired general capabilities; privacy-preserving training and secure storage remain necessary. Temperature matching does not itself prevent memorization of sensitive personal examples or eliminate privacy risks.
+Long-Term Applications
+Continual learning across many domains and tasks — Industry / Academia
+Extend Ambient SFT to sequentially adapt one model to multiple domains, languages, products, or user groups while using the original or periodically updated model as a stabilizing teacher.
+A future continual-learning system could select a temperature based on domain similarity, teacher confidence, or measured zero-shot perplexity, and maintain a library of teacher checkpoints.
+Dependencies and assumptions: the paper studies a single post-training stage more directly than long sequences of adaptations. Repeated teacher regularization could preserve outdated behavior, and methods are needed for handling changing knowledge, task conflicts, and distribution drift.
+Adaptive or token-level temperature matching — Long-Term / Software
+Develop systems in which 
+T
+T varies by domain, data source, context, token type, uncertainty, or training stage rather than using one global temperature.
+High temperatures could be used where the base model is reliable or where data is extremely sparse, while lower temperatures—or no matching term—could be used for newly introduced facts and behaviors.
+Potential tools: uncertainty-aware training schedulers, source-specific temperature controllers, and token-level gates that determine when the teacher should influence the student.
+Dependencies and assumptions: reliable uncertainty estimates and stable optimization are required. Incorrectly assigning high trust to the base model could suppress genuinely useful new information.
+Federated and privacy-preserving model personalization — Healthcare / Finance / Enterprise
+Use Ambient SFT to adapt a shared model to hospitals, banks, legal practices, or individual devices using small local datasets while limiting the need to transmit raw examples.
+The frozen base model can act as a common prior, and each institution can train a local student using its private target data.
+Dependencies and assumptions: federated optimization, differential privacy, secure aggregation, and regulatory validation would be required. Temperature matching may preserve sensitive biases in the base model and does not by itself address cross-client distribution differences.
+Specialized healthcare, scientific, and legal assistants — Healthcare / Science / Policy
+Build assistants for clinical documentation, biomedical literature analysis, scientific research, or legal drafting from small expert-curated datasets while retaining broad language competence.
+Ambient SFT is particularly relevant where expert annotations are expensive and catastrophic forgetting could remove general knowledge needed for safe operation.
+Potential products: literature triage tools, clinical coding assistants, research copilots, and legal document-analysis systems.
+Dependencies and assumptions: high-stakes deployment requires factuality testing, calibration, auditability, human review, data governance, and domain-specific safety evaluation. The method improves distributional fitting but does not establish clinical or legal correctness.
+Policy and public-sector language-model adaptation — Policy / Government
+Adapt open or foundation models to public-sector terminology, administrative procedures, regulatory documents, and multilingual government services using relatively small curated corpora.
+Temperature matching could help preserve broad reasoning and language skills while reducing the need to collect massive government-specific post-training datasets.
+Dependencies and assumptions: public-sector deployments require transparency, reproducibility, bias audits, records-management compliance, and validation against changing laws and policies. A frozen teacher may encode outdated or inappropriate assumptions.
+Cost-aware training and model lifecycle management — Industry / Energy
+Incorporate the method into decisions about whether to collect more post-training data, increase model size, or spend additional compute.
+A lifecycle system could estimate:
+target-domain zero-shot perplexity;
+the amount of available target data;
+teacher-student compute cost;
+expected retention of general capabilities; and
+the projected benefit of Ambient SFT versus data mixing or larger-scale annotation.
+Dependencies and assumptions: the paper demonstrates data-efficiency benefits but does not provide a complete economic or carbon accounting model. For compute-limited rather than data-limited organizations, the extra teacher pass may outweigh the gains.
+Knowledge-preserving model editing and targeted behavioral updates — Software / Safety
+Combine temperature matching with controlled updates for new policies, product information, or organizational procedures, attempting to introduce a narrow change without broadly altering the model.
+This could support regular updates to assistants while retaining general competencies.
+Dependencies and assumptions: the method is not a complete model-editing technique and may not guarantee locality of changes. Additional mechanisms are needed to verify that updates affect only intended concepts and do not preserve obsolete or unsafe information.
+Multilingual and low-resource language adaptation — Education / Government / Global software
+Apply Ambient SFT to adapt multilingual models to low-resource languages or regional varieties where only small amounts of high-quality text are available.
+This could support translation, educational tutoring, government access, and local-language conversational systems.
+Dependencies and assumptions: the pretrained model must contain enough representation of the target language for the teacher to be useful. Language imbalance, script differences, tokenizer coverage, and culturally specific evaluation criteria may limit effectiveness.
+Automated post-training controllers and foundation-model training platforms — Long-Term / Industry
+Build automated systems that choose between vanilla SFT, Ambient SFT, knowledge distillation, data mixing, or additional data collection based on validation results and resource constraints.
+Such a platform could search jointly over 
+T
+T, 
+λ
+λ or 
+p
+c
+p 
+c
+​
+ , training duration, student size, teacher size, and data-source weights.
+Dependencies and assumptions: robust multi-objective evaluation is required because improvements on one benchmark may correspond to regressions on another. Automated selection must also account for safety, fairness, factuality, privacy, and production-specific metrics rather than perplexity alone.
+Broader applications beyond LLMs — Long-Term / Robotics / Vision / Multimodal AI
+Investigate whether the central idea—learning a new task from sparse clean data while matching softened predictions from a pretrained model—transfers to vision, speech, robotics, multimodal models, and reinforcement learning.
+Possible examples include adapting a robot to a new environment while preserving prior behaviors, tuning a vision model to a new medical imaging domain, or personalizing speech recognition with limited recordings.
+Dependencies and assumptions: the current theoretical and empirical evidence is for autoregressive LLMs. Other modalities may require different notions of temperature, probability smoothing, trajectory matching, or teacher confidence, and the effectiveness of the approach remains to be established.
+ 
+ 
+Glossary
+Alignment tax: The loss of general capabilities that can result from aligning a LLM to specific preferences or tasks. “This phenomenon is known as the alignment tax”
+Ambient Diffusion: A framework for training generative diffusion models from corrupted or incomplete observations. “The name connects to Ambient Diffusion”
+Ambient SFT: The proposed supervised fine-tuning method that combines ordinary next-token training with high-temperature distribution matching. “Our algorithm, termed Ambient SFT, mitigates the overfitting typically observed when applying Supervised Fine-Tuning (SFT) to small datasets.”
+Autoregressive model: A model that represents a sequence distribution as a product of conditional distributions over successive tokens. “Let 
+p
+θ
+∗
+p 
+θ 
+∗
+ 
+​
+  be any AR model over 
+V
+l
+V 
+l
+ ”
+Bias–variance trade-off: The statistical compromise between systematic error from model assumptions and variability caused by limited data. “In Ambient SFT, the temperature controls a bias-variance trade-off”
+Catastrophic forgetting: The abrupt loss of previously learned information when a model is trained on new data. “post-trained LLMs tend to suffer from catastrophic forgetting at the tails of the pre-training data distribution”
+Conditional distribution: A probability distribution over an outcome given an observed context or condition. “we require that the high-temperature versions of the conditional distributions produced by the post-training model should match the high-temperature versions of the pre-training ones.”
+Contraction mechanism: A process that reduces differences between distributions as a transformation is applied. “Temperature scaling as a contraction mechanism”
+Cross-entropy: A loss measuring the discrepancy between a target probability distribution and a model’s predicted distribution. “Eq.~\eqref{eq:normal_loss} computes the cross-entropy between the model's predicted distribution and the target distributions”
+Data adaptation: The process of adapting a model trained on one distribution or domain to another target domain. “We proceed to post-training experiments, beginning with domain adaptation”
+Data mixture fine-tuning: Fine-tuning that combines examples from the original pre-training distribution with examples from a target distribution. “data-mixing (where we split training updates between the pre-training domain and the target domain)”
+Data-efficient fine-tuning: Fine-tuning designed to achieve strong performance using relatively few training examples. “Data-Efficient Supervised Fine-tuning via Temperature Matching”
+Empirical distribution: A distribution constructed from a finite sample, assigning probability according to observed data frequencies. “We denote this empirical distribution with 
+p
+^
+n
+1
+p
+^
+​
+  
+n 
+1
+​
+ 
+​
+ .”
+Fisher information matrix: A matrix describing the curvature of a likelihood objective and the information that data provide about model parameters. “
+F
+F is the Fisher information matrix controlling the curvature of the first term in the loss function.”
+Frozen teacher: A teacher model whose parameters are kept fixed while a student model is trained. “the teacher $\theta^*_{\mathrm{pre}$ is frozen”
+Full support: A probability distribution that assigns nonzero probability to every possible outcome. “For any two distributions 
+p
+,
+q
+p,q that have full support”
+Generative training: Training a model to represent or produce samples from a data distribution. “Typically, the success of the generative training depends on the size of 
+n
+1
+n 
+1
+​
+ .”
+Identifiability: The property that model parameters or a distribution can be uniquely determined from observable data. “The theorem shows that the distribution is identifiable from high-temperature data.”
+Instruction tuning: Fine-tuning a LLM to follow natural-language instructions. “We start with pre-trained base models, ranging from $1.7$B to $14$B params, and we fine-tune them on the Dolci-Instruct-SFT”
+Knowledge distillation: A training method in which a student model learns to reproduce the output distribution of a teacher model. “
+T
+=
+1
+T=1 to knowledge distillation.”
+Kronecker product: A matrix operation that produces a block matrix from two input matrices or vectors. “
+⊗
+⊗ is the Kronecker product”
+Label smoothing: A regularization technique that replaces one-hot target labels with softened probability distributions. “Ambient SFT outperforms other regularization methods.”
+LLM: A large neural network trained on extensive text data to model and generate language. “The development of state-of-the-art LLMs”
+Log-linear model: A probabilistic model whose log-probabilities are linear functions of feature representations. “Ambient SFT analysis under a log-linear model”
+Logit: An unnormalized real-valued score assigned to a possible output before normalization into probabilities. “outputs logits for each potential token in the vocabulary”
+Log-normalizer: The logarithm of the normalization factor that converts exponentiated scores into probabilities. “the logarithm of its denominator”
+Maximum likelihood: A parameter-estimation principle that selects parameters maximizing the probability of the observed data. “the three terms inside the minimum being 
+ρ
+(
+0
+,
+T
+)
+ρ(0,T), 
+lim
+⁡
+λ
+→
+∞
+ρ
+(
+λ
+,
+T
+)
+lim 
+λ→∞
+​
+ ρ(λ,T) and the best 
+T
+=
+1
+T=1 run.”
+Negative log-likelihood: The negative logarithm of the probability assigned to observed data, commonly used as a training loss. “The standard training objective targets the minimization of the population negative log-likelihood”
+Oracle model: An idealized model assumed to provide access to an otherwise unavailable target distribution or prediction. “Imagine having access to an oracle LLM that can generate the high-quality post-training data distribution”
+Overfitting: The degradation of generalization caused by fitting training-specific patterns rather than the underlying distribution. “Ambient SFT mitigates the overfitting typically observed when applying Supervised Fine-Tuning (SFT) to small datasets.”
+Perplexity: An exponential transformation of average negative log-likelihood used to measure language-model prediction quality. “For News, the relative improvement in perplexity over the best baseline reaches 
+26.7
+%
+26.7%”
+Population objective: A loss defined as an expectation over the underlying data distribution rather than a finite dataset. “Let $R_T(\theta)=\sum_{i=1}{l}\mathbb E_{x_{<i}\sim\mu_i}”
+Post-training: Training performed after pre-training to adapt a LLM to instructions, domains, alignment, or reasoning tasks. “This severe bottleneck arises because post-training requires extraordinarily high-quality data”
+Pre-training distribution: The broad data distribution from which a model’s initial training corpus is drawn. “the tails of the pre-training data distribution”
+Regularization: A method of constraining model training to improve generalization or prevent undesirable parameter changes. “a second term, which we call Temperature Matching, that regularizes the post-trained network”
+Risk expansion: An asymptotic approximation expressing estimation error through bias, variance, and higher-order terms. “The next theorem quantifies how these quantities affect the estimation error.”
+Sampling temperature: A scalar that controls the sharpness or randomness of a model’s output distribution. “known as the sampling temperature”
+Spearman rank correlation: A statistic measuring the monotonic association between two ranked variables. “this heuristic gives a Spearman rank correlation of 
+ρ
+=
+−
+0.90
+ρ=−0.90”
+Supervised Fine-Tuning (SFT): Training a pre-trained model on labeled examples, typically using observed next-token targets. “Supervised Fine-Tuning (SFT) is typically applied to datasets significantly smaller than those used for pre-training”
+Synthetic data: Artificially generated examples used for training or evaluation. “we use it to produce synthetic data at different temperatures as before.”
+Temperature Matching: The loss that encourages a student model to match a frozen teacher’s temperature-scaled conditional distributions. “We refer to the full objective of Eq.~\eqref{eq:tm-objective} as Ambient SFT and to its second term as Temperature Matching.”
+Temperature scaling: The modification of a model’s output distribution by dividing logits by a temperature parameter. “Adjusting the temperature.”
+Tempered distribution: A probability distribution obtained by applying temperature scaling to another distribution. “Prefixes sampled from the tempered teacher are a special case”
+Token embedding: A vector representation assigned to a token for use in a neural or statistical model. “Let 
+ϕ
+:
+V
+→
+R
+d
+ϕ:V→R 
+d
+  be a fixed token embedding”
+Vanilla SFT: Ordinary supervised fine-tuning without the proposed temperature-matching regularizer. “Ambient SFT improves on Vanilla SFT on 7/8 tasks”
+Variance: The component of estimation error caused by sensitivity to the particular sample used for training. “+\underbrace{\tfrac1n\operatorname{tr}!\big((F+\lambda H_T){-1}F(F+\lambda H_T){-1}\big)}_{\text{variance}”
+Zero-shot loss: The loss measured on a target domain before the model has been fine-tuned on that domain. “a cheap and reliable predictor of the benefit is the model's perplexity on the target domain before fine-tuning.”
+ 
+ 
+Open Problems
+We found no open problems mentioned in this paper.
+
+Continue Learning
+How does Ambient SFT differ mathematically and empirically from L2-SP and standard knowledge distillation? 
+What strategies can automatically select the optimal temperature and clean-loss weighting for each dataset or data source? 
+When does the pre-trained model become too mismatched to serve as an effective Ambient SFT teacher? 
+How does Ambient SFT scale when the frozen teacher is larger, smaller, or architecturally different from the student? 
+Find recent papers about temperature-based regularization for parameter-efficient language-model fine-tuning. 
+Tweets
+Sign up for free to view the 5 tweets with 380 likes about this paper.
+
+Content
+Paper
+Summary
+Paper to Video
+Whiteboard
+Paper Prompts
+Explain it Like I'm 14
+Practical Applications
+Glossary
+Open Problems
+Continue Learning
+Tweets
+Stay informed about trending AI papers:
+your email
+
+About
+Whiteboards
+Videos
+Email Digest
+Chrome Extension
+RSS
+Terms
+Privacy
+Contact
+Twitter
+Discord
+YouTube
+
+
+
+Skip to content
+Using Gmail with screen readers
+
+Language Models Can Rewrite Their Own Weights, Weight-Space Programming Doesn't Need Transformers, and Worldviews in Large Language Models
+
+Emergent Mind <matt@emergentmind.com> Unsubscribe
+Attachments
+Nov 23, 2026, 7:18 AM (6 days ago)
+to me
+
+Here are the top trending papers:
+
+Language Models Can Rewrite Their Own Weights
+Published Nov 16 in cs.AI by Jiajun Fan, et al.
+
+
+• The paper demonstrates self-rewriting, where a language model improves its performance by modifying its own weighted tensors using a constrained computational framework.
+• The 27B model significantly improves held-out accuracy, increasing from 22.4% to 29.6% on a practice set, and performs similarly well in repairing corrupted weights on text and visual tasks .
+• the method's effectiveness is size-dependent, with only the 27B model exhibiting the full range of self-improvement behaviors on the tasks implemented.
+Abstract: A LLM is trained once and frozen. Making it better takes another training run, or a prompt, a harness or extra computation at inference that is gone once the task ends. We show a third way: to our knowledge for the first time, a LLM rewrites its own weights by its own reasoning and becomes better, with no gradients and no training. We call this self-rewriting: the model is its own optimizer. In earlier work, a frontier model edited a much smaller one; here an open 27B model, given its weights, its graded answers and the ability to run itself, diagnoses its own failure and rewrites the weights behind it. It surpasses itself: its own edit makes it 6.6 points more accurate on problems it never saw. It keeps getting better: it tests its edits on practice problems and submits only what works, each edit improving on the last, and over eight consecutive sessions its accuracy only rises. It repairs a damaged copy of itself, like a broken robot that fixes itself without being rebuilt: the copy solves almost nothing, yet with no retraining and without ever reading the original weights, the model brings it back to over 80% of the original accuracy on image tasks it never saw. And the ability emerges with scale: in one model family, the smaller models make no edit or break themselves, and only the largest improves and repairs itself. Unlike test-time scaling, self-rewriting writes its gain into the weights, at no cost per answer; unlike training, it runs only forward passes, as serving does. The wall between training and inference is a limit of our tools, not a property of intelligence. We believe self-rewriting is a necessary step toward recursive self-improvement: a model that, like a human, does not separate training from inference could keep upgrading itself for life, with no larger model, no harness or prompt engineering, and no pre- or post-training.
+
+View Paper Page
+ 1182  387  491
+Weight-Space Programming Doesn't Need Transformers
+Published Nov 17 in cs.LG, cs.AI, and cs.CL by Hyunjong Ok, et al.
+
+
+• This paper reveals that when an LLM constructs a model by writing weights, architecture and performance concerns favor sparse associative memories over dense Transformer architectures with significant efficiency and accuracy advantages.
+• The research demonstrates that three LLMs achieve high accuracy on the ARC benchmark (up to 54.4%) purely through weight space programming without gradient descent, espescially using associative-memory-based models, the most efficient variety reviewed.
+• The key finding supports lesser parameter usage, with LLM-designed models utilizing 1800 times fewer parameters than best released Transformers
+Abstract: Standard neural architectures such as the Transformer were chosen because they train well with gradient descent and run fast on GPUs. In weight-space programming, a LLM writes target weights by hand without gradient-based training, so those reasons no longer apply. Should we keep the Transformer? Given minimal guidance, ten labeled examples, and a sandbox, mainly on multiple-choice questions, we task three frontier LLMs with either generating the weights of a fixed architecture or designing the architecture themselves. When free to design, all three compile plain-text facts into a sparse table queried by a fixed procedure, reaching up to 54.4% test accuracy. An LLM-designed model achieves higher test accuracy than the most accurate released Transformer that the same LLM wrote while using about 1,800x fewer parameters. Without gradients, they choose a table, in which the LLM can state what each weight means and can find and rewrite a wrong one. Each wrong answer points to one row, and removing a row changes about one other answer. From this, we propose an associative-memory-based model up to 17x faster on GPUs than a same-sized Transformer. We also test pretrained weights, other benchmarks, and tasks where models generate answers. Pretrained LLMs remain more accurate; the claim concerns which structure to build when writing weights.
+
+View Paper Page
+ 402
+Worldviews in Large Language Models
+Published Nov 17 in cs.AI and cs.CY by Edmundo Lopez-Sola, et al.
+
+
+• The paper proposes that the behavior of Large Language Models (LLMs) should be analyzed through their worldviews, not just personas, which can impact safety behavior and should be created and analyzed through model outputs.
+• The study evaluates eight models using two worldview instruments and finds that the worldviews are measurable, exhibit cross-model regularities, and can be altered by prompts and dialogue.
+• The research shows that contemplative prompts and self-dialogue can improve safety responses in LLMs, indicating that worldview modifications can enhance safety behavior.
+• follow_up_questions
+Abstract: LLMs are often described in terms of personas and this framing has become central to alignment research. In this paper, we argue that there is a deeper level of description that lies in the agent's worldviews, i.e., its beliefs about what reality is and how it works. Treating LLMs as a population of subjects, we administer two worldview surveys from human psychology to eight models. We show that the models share many key worldview positions. For example, LLMs consistently describe the world as less good, safe, enticing, and alive than humans do. On the other hand, base models have a more positive outlook, suggesting that the bleakness we found is driven by post-training. In line with research on LLM "personas", we show that system prompts eliciting different identities shift worldviews in consistent directions, and that a contemplative prompt creates a more positive outlook and improves safety. We also found that dialogue between models consistently shifts worldviews and that several models converge on the "spiritual bliss" attractor. Intriguingly, dialogue increased safe responses and the spiritual bliss attractor engendered the most aligned responses overall. These findings suggest that worldviews form a measurable and malleable layer of LLM behavior that may be crucial for robust, positive alignment.
+
+View Paper Page
+ 399
+Latent Lattice Language Models
+Published Nov 16 in cs.LG, cs.AI, and cs.CL by Shivam Duggal, et al.
+
+
+• The paper introduces Latent Lattice Language Models (LLLLMs), which enhance language-model capacity by adding persistent horizontal latents to conventional residual streams, improving perplexity and downstream task performance without increasing model size or sequence length.
+• LLLLMs achieve a 5.6% reduction in FineWeb-Edu perplexity at 400M parameters, outperforming both 24-layer and 40-layer Transformer baselines with similar parameter counts. Further enhancements like Jacobi refinement and input injection further improve performance, particularly in mathematical fine-tuning tasks.
+• The Lattice architecture complements vertical residual-stream enhancements and can be applied to various recurrent backbones, increasing perplexity and downstream accuracy across all tested configurations. Enriches native memory utilization through mechanisms.
+Abstract: LLMs typically increase per-token computation through deeper or looped layers and latent reasoning steps, while richer residual connections improve information flow across layers. We instead increase computational capacity: the number of active computational states a model maintains. We introduce the Lattice of Latents, a set of per-layer horizontal latent streams that run recurrently along time, alongside the vertical residual stream that flows through depth. Like hyper-connections, mHC, and attention or value residuals, the Lattice enhances the residual stream, but rather than adding or rerouting residual pathways through depth, it provides companion computational states that persist across tokens. Unlike hybrid Transformer-SSM architectures, whose recurrent states primarily serve as internal memory for sequence mixing, these latents directly condition the vertical stream's attention, KV-cache writes, MLP computation, and decoding. On Transformers trained on 20B FineWeb-Edu tokens, a 406M-parameter Lattice model lowers validation perplexity from 15.41 to 14.40 over a parameter-matched Transformer. These gains extend across architectural variants. The Lattice composes with prior residual-stream enhancements: with hyper-connections and input residuals, it lowers validation perplexity from 15.41 (base Transformer) and 14.22 (Transformer with the same enhancements) to 13.61. On Gated DeltaNet, Mamba-2, Triadic GDN, and GDN-Mamba-2 hybrids, it improves perplexity at every tested native state size, with Lattice-GDN and Lattice-Triadic-GDN variants outperforming pure baselines with 4x larger native states. These results identify persistent per-layer state as a complementary axis for scaling language-model computation.
+
+View Paper Page
+ 385
+Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching
+Published Nov 17 in cs.LG, cs.AI, and cs.CL by Giannis Daras, et al.
+
+
+• The paper introduces Ambient SFT, which combines clean next-token supervision with temperature-matched KL regularization from a frozen pre-trained model to reduce overfitting while preserving capabilities.
+• Temperature controls the bias–variance trade-off: intermediate values can outperform ordinary SFT and standard distillation, with domain adaptation reaching a 26.7% relative perplexity improvement on News.
+• Experiments show the largest benefits under limited supervision, including instruction-tuning gains up to 20.3% and improvements on five of six reasoning benchmarks, although temperature selection remains task-dependent.
+Abstract: Collecting large-scale, diverse, and high-quality post-training datasets for autoregressive LLMs is challenging. Consequently, Supervised Fine-Tuning (SFT) is typically applied to datasets significantly smaller than those used for pre-training, which leads to overfitting and the catastrophic forgetting of the tails of the data distribution. To prevent this collapse, we introduce Ambient SFT, a principled framework for leveraging imperfect predictions to augment the fine-tuning set. In our method, a "frozen" version of the pre-trained model serves as a noisy teacher that the fine-tuned model must match at a coarse level. In particular, we require that the high-temperature versions of the conditional distributions produced by the post-training model should match the high-temperature versions of the pre-training ones. The temperature hyperparameter controls the level of trust in the pre-trained model, with the limit T→∞T\to \inftyT→∞ reverting back to regular SFT and T=1T=1T=1 to knowledge distillation. We demonstrate that our approach outperforms standard SFT across domain adaptation, instruction-tuning, and reasoning, leading for up to 21%21\%21% average relative improvement to standard SFT.
+
+View Paper Page
+ 380
+Thanks for reading!
+
+Matt
+
+Trending Papers  Unsubscribe  Manage Preferences
+© 2026 Emergent Mind LLC
+
+205 S. Academy #6004, Cary, NC 27519
+
+
+ One attachment
+  •  Scanned by Gmail
