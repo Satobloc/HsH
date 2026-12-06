@@ -1,0 +1,653 @@
+TY  - STD
+TI  - G. ’t Hooft and M.J.G. Veltman, Regularization and Renormalization of Gauge Fields, Nucl. Phys. B44 (1972) 189 [INSPIRE].
+UR  - https://inspirehep.net/literature/74886
+ID  - ref1
+ER  - 
+TY  - STD
+TI  - J.L. Bourjaily et al., Functions Beyond Multiple Polylogarithms for Precision Collider Physics, in the proceedings of the Snowmass 2021, Seattle, U.S.A., July 17–26 (2022) [arXiv:2203.07088] [INSPIRE].
+UR  - https://inspirehep.net/literature/2051224
+ID  - ref2
+ER  - 
+TY  - JOUR
+AU  - Henn, J. M.
+PY  - 2013
+DA  - 2013//
+TI  - Multiloop integrals in dimensional regularization made simple
+JO  - Phys. Rev. Lett.
+VL  - 110
+UR  - https://doi.org/10.1103/PhysRevLett.110.251601
+DO  - 10.1103/PhysRevLett.110.251601
+ID  - Henn2013
+ER  - 
+TY  - JOUR
+AU  - Mastrolia, P.
+AU  - Mizera, S.
+PY  - 2019
+DA  - 2019//
+TI  - Feynman Integrals and Intersection Theory
+JO  - JHEP
+VL  - 02
+UR  - https://doi.org/10.1007/JHEP02(2019)139
+DO  - 10.1007/JHEP02(2019)139
+ID  - Mastrolia2019
+ER  - 
+TY  - JOUR
+AU  - Mizera, S.
+PY  - 2018
+DA  - 2018//
+TI  - Scattering Amplitudes from Intersection Theory
+JO  - Phys. Rev. Lett.
+VL  - 120
+UR  - https://doi.org/10.1103/PhysRevLett.120.141602
+DO  - 10.1103/PhysRevLett.120.141602
+ID  - Mizera2018
+ER  - 
+TY  - STD
+TI  - S. Mizera, Aspects of Scattering Amplitudes and Moduli Space Localization, Ph.D. thesis, Princeton, Inst. Advanced Study, U.S.A. (2020) [arXiv:1906.02099] [INSPIRE].
+UR  - https://inspirehep.net/literature/1738525
+ID  - ref6
+ER  - 
+TY  - STD
+TI  - S. Mizera, Status of Intersection Theory and Feynman Integrals, PoSMA2019 (2019) 016 [arXiv:2002.10476] [INSPIRE].
+UR  - https://inspirehep.net/literature/1782297
+ID  - ref7
+ER  - 
+TY  - STD
+TI  - K. Matsumoto, Relative twisted homology and cohomology groups associated with Lauricella’s FD, arXiv:1804.00366 [INSPIRE].
+UR  - https://inspirehep.net/literature/2729718
+ID  - ref8
+ER  - 
+TY  - JOUR
+AU  - Abreu, S.
+PY  - 2020
+DA  - 2020//
+TI  - From positive geometries to a coaction on hypergeometric functions
+JO  - JHEP
+VL  - 02
+UR  - https://doi.org/10.1007/JHEP02(2020)122
+DO  - 10.1007/JHEP02(2020)122
+ID  - Abreu2020
+ER  - 
+TY  - JOUR
+AU  - Britto, R.
+AU  - Mizera, S.
+AU  - Rodriguez, C.
+AU  - Schlotterer, O.
+PY  - 2021
+DA  - 2021//
+TI  - Coaction and double-copy properties of configuration-space integrals at genus zero
+JO  - JHEP
+VL  - 05
+UR  - https://doi.org/10.1007/JHEP05(2021)053
+DO  - 10.1007/JHEP05(2021)053
+ID  - Britto2021
+ER  - 
+TY  - STD
+TI  - S. Caron-Huot and A. Pokraka, Duals of Feynman integrals. Part I. Differential equations, JHEP12 (2021) 045 [arXiv:2104.06898] [INSPIRE].
+UR  - https://inspirehep.net/literature/1858237
+ID  - ref11
+ER  - 
+TY  - STD
+TI  - S. Caron-Huot and A. Pokraka, Duals of Feynman Integrals. Part II. Generalized unitarity, JHEP04 (2022) 078 [arXiv:2112.00055] [INSPIRE].
+UR  - https://inspirehep.net/literature/1981962
+ID  - ref12
+ER  - 
+TY  - JOUR
+AU  - Chen, J.
+PY  - 2022
+DA  - 2022//
+TI  - Baikov representations, intersection theory, and canonical Feynman integrals
+JO  - JHEP
+VL  - 07
+UR  - https://doi.org/10.1007/JHEP07(2022)066
+DO  - 10.1007/JHEP07(2022)066
+ID  - Chen2022
+ER  - 
+TY  - JOUR
+AU  - Giroux, M.
+AU  - Pokraka, A.
+PY  - 2023
+DA  - 2023//
+TI  - Loop-by-loop differential equations for dual (elliptic) Feynman integrals
+JO  - JHEP
+VL  - 03
+UR  - https://doi.org/10.1007/JHEP03(2023)155
+DO  - 10.1007/JHEP03(2023)155
+ID  - Giroux2023
+ER  - 
+TY  - JOUR
+AU  - Gasparotto, F.
+AU  - Weinzierl, S.
+AU  - Xu, X.
+PY  - 2023
+DA  - 2023//
+TI  - Real time lattice correlation functions from differential equations
+JO  - JHEP
+VL  - 06
+UR  - https://doi.org/10.1007/JHEP06(2023)128
+DO  - 10.1007/JHEP06(2023)128
+ID  - Gasparotto2023
+ER  - 
+TY  - JOUR
+AU  - Fontana, G.
+AU  - Peraro, T.
+PY  - 2023
+DA  - 2023//
+TI  - Reduction to master integrals via intersection numbers and polynomial expansions
+JO  - JHEP
+VL  - 08
+UR  - https://doi.org/10.1007/JHEP08(2023)175
+DO  - 10.1007/JHEP08(2023)175
+ID  - Fontana2023
+ER  - 
+TY  - JOUR
+AU  - Bhardwaj, R.
+AU  - Pokraka, A.
+AU  - Ren, L.
+AU  - Rodriguez, C.
+PY  - 2024
+DA  - 2024//
+TI  - A double copy from twisted (co)homology at genus one
+JO  - JHEP
+VL  - 07
+UR  - https://doi.org/10.1007/JHEP07(2024)040
+DO  - 10.1007/JHEP07(2024)040
+ID  - Bhardwaj2024
+ER  - 
+TY  - JOUR
+AU  - De, S.
+AU  - Pokraka, A.
+PY  - 2024
+DA  - 2024//
+TI  - Cosmology meets cohomology
+JO  - JHEP
+VL  - 03
+UR  - https://doi.org/10.1007/JHEP03(2024)156
+DO  - 10.1007/JHEP03(2024)156
+ID  - De2024
+ER  - 
+TY  - JOUR
+AU  - Chen, J.
+AU  - Feng, B.
+AU  - Yang, L. L.
+PY  - 2024
+DA  - 2024//
+TI  - Intersection theory rules symbology
+JO  - Sci. China Phys. Mech. Astron.
+VL  - 67
+UR  - https://doi.org/10.1007/s11433-023-2239-8
+DO  - 10.1007/s11433-023-2239-8
+ID  - Chen2024
+ER  - 
+TY  - JOUR
+AU  - Duhr, C.
+AU  - Porkert, F.
+PY  - 2024
+DA  - 2024//
+TI  - Feynman integrals in two dimensions and single-valued hypergeometric functions
+JO  - JHEP
+VL  - 02
+UR  - https://doi.org/10.1007/JHEP02(2024)179
+DO  - 10.1007/JHEP02(2024)179
+ID  - Duhr2024
+ER  - 
+TY  - JOUR
+AU  - Brunello, G.
+PY  - 2024
+DA  - 2024//
+TI  - Intersection numbers, polynomial division and relative cohomology
+JO  - JHEP
+VL  - 09
+UR  - https://doi.org/10.1007/JHEP09(2024)015
+DO  - 10.1007/JHEP09(2024)015
+ID  - Brunello2024
+ER  - 
+TY  - JOUR
+AU  - Crisanti, G.
+AU  - Smith, S.
+PY  - 2024
+DA  - 2024//
+TI  - Feynman integral reductions by intersection theory with orthogonal bases and closed formulae
+JO  - JHEP
+VL  - 09
+UR  - https://doi.org/10.1007/JHEP09(2024)018
+DO  - 10.1007/JHEP09(2024)018
+ID  - Crisanti2024
+ER  - 
+TY  - STD
+TI  - C. Duhr, F. Porkert, C. Semper and S.F. Stawinski, Twisted Riemann bilinear relations and Feynman integrals, arXiv:2407.17175 [INSPIRE].
+UR  - https://inspirehep.net/literature/2810707
+ID  - ref23
+ER  - 
+TY  - JOUR
+AU  - Pögel, S.
+AU  - Wang, X.
+AU  - Weinzierl, S.
+PY  - 2023
+DA  - 2023//
+TI  - Taming Calabi-Yau Feynman Integrals: The Four-Loop Equal-Mass Banana Integral
+JO  - Phys. Rev. Lett.
+VL  - 130
+UR  - https://doi.org/10.1103/PhysRevLett.130.101601
+DO  - 10.1103/PhysRevLett.130.101601
+ID  - Pögel2023
+ER  - 
+TY  - JOUR
+AU  - Pögel, S.
+AU  - Wang, X.
+AU  - Weinzierl, S.
+PY  - 2023
+DA  - 2023//
+TI  - Bananas of equal mass: any loop, any order in the dimensional regularisation parameter
+JO  - JHEP
+VL  - 04
+UR  - https://doi.org/10.1007/JHEP04(2023)117
+DO  - 10.1007/JHEP04(2023)117
+ID  - Pögel2023
+ER  - 
+TY  - JOUR
+AU  - Pögel, S.
+AU  - Wang, X.
+AU  - Weinzierl, S.
+PY  - 2022
+DA  - 2022//
+TI  - The three-loop equal-mass banana integral in ε-factorised form with meromorphic modular forms
+JO  - JHEP
+VL  - 09
+UR  - https://doi.org/10.1007/JHEP09(2022)062
+DO  - 10.1007/JHEP09(2022)062
+ID  - Pögel2022
+ER  - 
+TY  - JOUR
+AU  - Pögel, S.
+PY  - 2024
+DA  - 2024//
+TI  - Self-dualities and Galois symmetries in Feynman integrals
+JO  - JHEP
+VL  - 09
+UR  - https://doi.org/10.1007/JHEP09(2024)084
+DO  - 10.1007/JHEP09(2024)084
+ID  - Pögel2024
+ER  - 
+TY  - STD
+TI  - F.V. Tkachov, A theorem on analytical calculability of 4-loop renormalization group functions, Phys. Lett. B100 (1981) 65 [INSPIRE].
+UR  - https://inspirehep.net/literature/167175
+ID  - ref28
+ER  - 
+TY  - STD
+TI  - K.G. Chetyrkin and F.V. Tkachov, Integration by parts: The algorithm to calculate β-functions in 4 loops, Nucl. Phys. B192 (1981) 159 [INSPIRE].
+UR  - https://inspirehep.net/literature/171845
+ID  - ref29
+ER  - 
+TY  - JOUR
+AU  - Smirnov, A. V.
+AU  - Petukhov, A. V.
+PY  - 2011
+DA  - 2011//
+TI  - The Number of Master Integrals is Finite
+JO  - Lett. Math. Phys.
+VL  - 97
+UR  - https://doi.org/10.1007/s11005-010-0450-0
+DO  - 10.1007/s11005-010-0450-0
+ID  - Smirnov2011
+ER  - 
+TY  - JOUR
+AU  - Bitoun, T.
+AU  - Bogner, C.
+AU  - Klausen, R. P.
+AU  - Panzer, E.
+PY  - 2019
+DA  - 2019//
+TI  - Feynman integral relations from parametric annihilators
+JO  - Lett. Math. Phys.
+VL  - 109
+UR  - https://doi.org/10.1007/s11005-018-1114-8
+DO  - 10.1007/s11005-018-1114-8
+ID  - Bitoun2019
+ER  - 
+TY  - STD
+TI  - A.V. Kotikov, Differential equations method: New technique for massive Feynman diagrams calculation, Phys. Lett. B254 (1991) 158 [INSPIRE].
+UR  - https://inspirehep.net/literature/300446
+ID  - ref32
+ER  - 
+TY  - STD
+TI  - A.V. Kotikov, Differential equations method: The calculation of vertex type Feynman diagrams, Phys. Lett. B259 (1991) 314 [INSPIRE].
+UR  - https://inspirehep.net/literature/320478
+ID  - ref33
+ER  - 
+TY  - STD
+TI  - A.V. Kotikov, Differential equation method: The calculation of N point Feynman diagrams, Phys. Lett. B267 (1991) 123 [INSPIRE].
+UR  - https://inspirehep.net/literature/323899
+ID  - ref34
+ER  - 
+TY  - STD
+TI  - T. Gehrmann and E. Remiddi, Differential equations for two-loop four-point functions, Nucl. Phys. B580 (2000) 485 [hep-ph/9912329] [INSPIRE].
+UR  - https://inspirehep.net/literature/511533
+ID  - ref35
+ER  - 
+TY  - STD
+TI  - K.-T. Chen, Iterated path integrals, Bull. Am. Math. Soc.83 (1977) 831 [INSPIRE].
+UR  - https://inspirehep.net/literature/1235976
+ID  - ref36
+ER  - 
+TY  - JOUR
+AU  - Adams, L.
+AU  - Weinzierl, S.
+PY  - 2018
+DA  - 2018//
+TI  - The ε-form of the differential equations for Feynman integrals in the elliptic case
+JO  - Phys. Lett. B
+VL  - 781
+UR  - https://doi.org/10.1016/j.physletb.2018.04.002
+DO  - 10.1016/j.physletb.2018.04.002
+ID  - Adams2018
+ER  - 
+TY  - STD
+TI  - J. Broedel et al., From modular forms to differential equations for Feynman integrals, in the proceedings of the KMPB Conference: Elliptic Integrals, Elliptic Functions and Modular Forms in Quantum Field Theory, Zeuthen, Germany, October 23–26 (2017) [https://doi.org/10.1007/978-3-030-04480-0_6] [arXiv:1807.00842] [INSPIRE].
+UR  - https://inspirehep.net/literature/1680657
+ID  - ref38
+ER  - 
+TY  - JOUR
+AU  - Adams, L.
+AU  - Chaubey, E.
+AU  - Weinzierl, S.
+PY  - 2018
+DA  - 2018//
+TI  - Planar Double Box Integral for Top Pair Production with a Closed Top Loop to all orders in the Dimensional Regularization Parameter
+JO  - Phys. Rev. Lett.
+VL  - 121
+UR  - https://doi.org/10.1103/PhysRevLett.121.142001
+DO  - 10.1103/PhysRevLett.121.142001
+ID  - Adams2018
+ER  - 
+TY  - JOUR
+AU  - Dlapa, C.
+AU  - Henn, J. M.
+AU  - Wagner, F. J.
+PY  - 2023
+DA  - 2023//
+TI  - An algorithmic approach to finding canonical differential equations for elliptic Feynman integrals
+JO  - JHEP
+VL  - 08
+UR  - https://doi.org/10.1007/JHEP08(2023)120
+DO  - 10.1007/JHEP08(2023)120
+ID  - Dlapa2023
+ER  - 
+TY  - JOUR
+AU  - Müller, H.
+AU  - Weinzierl, S.
+PY  - 2022
+DA  - 2022//
+TI  - A Feynman integral depending on two elliptic curves
+JO  - JHEP
+VL  - 07
+UR  - https://doi.org/10.1007/JHEP07(2022)101
+DO  - 10.1007/JHEP07(2022)101
+ID  - Müller2022
+ER  - 
+TY  - JOUR
+AU  - Klemm, A.
+AU  - Nega, C.
+AU  - Sauer, B.
+AU  - Plefka, J.
+PY  - 2024
+DA  - 2024//
+TI  - Calabi-Yau periods for black hole scattering in classical general relativity
+JO  - Phys. Rev. D
+VL  - 109
+UR  - https://doi.org/10.1103/PhysRevD.109.124046
+DO  - 10.1103/PhysRevD.109.124046
+ID  - Klemm2024
+ER  - 
+TY  - STD
+TI  - C. Bogner, S. Müller-Stach and S. Weinzierl, The unequal mass sunrise integral expressed through iterated integrals onM¯1,3$$ {\overline{\mathcal{M}}}_{1,3} $$, Nucl. Phys. B954 (2020) 114991 [arXiv:1907.01251] [INSPIRE].
+UR  - https://inspirehep.net/literature/1742327
+ID  - ref43
+ER  - 
+TY  - JOUR
+AU  - Görges, L.
+AU  - Nega, C.
+AU  - Tancredi, L.
+AU  - Wagner, F. J.
+PY  - 2023
+DA  - 2023//
+TI  - On a procedure to derive ϵ-factorised differential equations beyond polylogarithms
+JO  - JHEP
+VL  - 07
+UR  - https://doi.org/10.1007/JHEP07(2023)206
+DO  - 10.1007/JHEP07(2023)206
+ID  - Görges2023
+ER  - 
+TY  - JOUR
+AU  - Henn, J. M.
+PY  - 2015
+DA  - 2015//
+TI  - Lectures on differential equations for Feynman integrals
+JO  - J. Phys. A
+VL  - 48
+UR  - https://doi.org/10.1088/1751-8113/48/15/153001
+DO  - 10.1088/1751-8113/48/15/153001
+ID  - Henn2015
+ER  - 
+TY  - JOUR
+AU  - Lee, R. N.
+PY  - 2015
+DA  - 2015//
+TI  - Reducing differential equations for multiloop master integrals
+JO  - JHEP
+VL  - 04
+UR  - https://doi.org/10.1007/JHEP04(2015)108
+DO  - 10.1007/JHEP04(2015)108
+ID  - Lee2015
+ER  - 
+TY  - JOUR
+AU  - Gituliar, O.
+AU  - Magerya, V.
+PY  - 2017
+DA  - 2017//
+TI  - Fuchsia: a tool for reducing differential equations for Feynman master integrals to epsilon form
+JO  - Comput. Phys. Commun.
+VL  - 219
+UR  - https://doi.org/10.1016/j.cpc.2017.05.004
+DO  - 10.1016/j.cpc.2017.05.004
+ID  - Gituliar2017
+ER  - 
+TY  - JOUR
+AU  - Meyer, C.
+PY  - 2018
+DA  - 2018//
+TI  - Algorithmic transformation of multi-loop master integrals to a canonical basis with CANONICA
+JO  - Comput. Phys. Commun.
+VL  - 222
+UR  - https://doi.org/10.1016/j.cpc.2017.09.014
+DO  - 10.1016/j.cpc.2017.09.014
+ID  - Meyer2018
+ER  - 
+TY  - JOUR
+AU  - Lee, R. N.
+PY  - 2021
+DA  - 2021//
+TI  - Libra: A package for transformation of differential systems for multiloop integrals
+JO  - Comput. Phys. Commun.
+VL  - 267
+UR  - https://doi.org/10.1016/j.cpc.2021.108058
+DO  - 10.1016/j.cpc.2021.108058
+ID  - Lee2021
+ER  - 
+TY  - JOUR
+AU  - Henn, J.
+AU  - Mistlberger, B.
+AU  - Smirnov, V. A.
+AU  - Wasser, P.
+PY  - 2020
+DA  - 2020//
+TI  - Constructing d-log integrands and computing master integrals for three-loop four-particle scattering
+JO  - JHEP
+VL  - 04
+UR  - https://doi.org/10.1007/JHEP04(2020)167
+DO  - 10.1007/JHEP04(2020)167
+ID  - Henn2020
+ER  - 
+TY  - JOUR
+AU  - Dlapa, C.
+AU  - Henn, J.
+AU  - Yan, K.
+PY  - 2020
+DA  - 2020//
+TI  - Deriving canonical differential equations for Feynman integrals from a single uniform weight integral
+JO  - JHEP
+VL  - 05
+UR  - https://doi.org/10.1007/JHEP05(2020)025
+DO  - 10.1007/JHEP05(2020)025
+ID  - Dlapa2020
+ER  - 
+TY  - JOUR
+AU  - Ahmed, T.
+AU  - Chaubey, E.
+AU  - Kaur, M.
+AU  - Maggio, S.
+PY  - 2024
+DA  - 2024//
+TI  - Two-loop non-planar four-point topology with massive internal loop
+JO  - JHEP
+VL  - 05
+UR  - https://doi.org/10.1007/JHEP05(2024)064
+DO  - 10.1007/JHEP05(2024)064
+ID  - Ahmed2024
+ER  - 
+TY  - STD
+TI  - R. Britto, C. Duhr, H.S. Hannesdottir and S. Mizera, Cutting-Edge Tools for Cutting Edges, arXiv:2402.19415 [https://doi.org/10.1016/B978-0-323-95703-8.00097-5] [INSPIRE].
+UR  - https://inspirehep.net/literature/2763336
+ID  - ref53
+ER  - 
+TY  - STD
+TI  - C. Anastasiou and K. Melnikov, Higgs boson production at hadron colliders in NNLO QCD, Nucl. Phys. B646 (2002) 220 [hep-ph/0207004] [INSPIRE].
+UR  - https://inspirehep.net/literature/589593
+ID  - ref54
+ER  - 
+TY  - STD
+TI  - C. Anastasiou, L.J. Dixon, K. Melnikov and F. Petriello, Dilepton rapidity distribution in the Drell-Yan process at NNLO in QCD, Phys. Rev. Lett.91 (2003) 182002 [hep-ph/0306192] [INSPIRE].
+UR  - https://inspirehep.net/literature/621730
+ID  - ref55
+ER  - 
+TY  - STD
+TI  - P.A. Baikov, Explicit solutions of the multiloop integral recurrence relations and its application, Nucl. Instrum. Meth. A389 (1997) 347 [hep-ph/9611449] [INSPIRE].
+UR  - https://inspirehep.net/literature/426563
+ID  - ref56
+ER  - 
+TY  - JOUR
+AU  - Lee, R. N.
+PY  - 2010
+DA  - 2010//
+TI  - Space-time dimensionality D as complex variable: Calculating loop integrals using dimensional recurrence relation and analytical properties with respect to D
+JO  - Nucl. Phys. B
+VL  - 830
+UR  - https://doi.org/10.1016/j.nuclphysb.2009.12.025
+DO  - 10.1016/j.nuclphysb.2009.12.025
+ID  - Lee2010
+ER  - 
+TY  - STD
+TI  - M. Yoshida, Hypergeometric Functions, My Love, Vieweg+Teubner Verlag (1997) [https://doi.org/10.1007/978-3-322-90166-8].
+ID  - ref58
+ER  - 
+TY  - STD
+TI  - K. Aomoto and M. Kita, Theory of Hypergeometric Functions, Springer (2011) [https://doi.org/10.1007/978-4-431-53938-4] [INSPIRE].
+UR  - https://inspirehep.net/literature/2742665
+ID  - ref59
+ER  - 
+TY  - STD
+TI  - M. Kita and M. Yoshida, Intersection Theory for Twisted Cycles, Math. Nachr.166 (1994) 287.
+ID  - ref60
+ER  - 
+TY  - JOUR
+AU  - Chestnov, V.
+PY  - 2022
+DA  - 2022//
+TI  - Macaulay matrix for Feynman integrals: linear relations and intersection numbers
+JO  - JHEP
+VL  - 09
+UR  - https://doi.org/10.1007/JHEP09(2022)187
+DO  - 10.1007/JHEP09(2022)187
+ID  - Chestnov2022
+ER  - 
+TY  - STD
+TI  - V. Chestnov, Recent progress in intersection theory for Feynman integrals decomposition, PoSLL2022 (2022) 058 [arXiv:2209.01464] [INSPIRE].
+UR  - https://inspirehep.net/literature/2147492
+ID  - ref62
+ER  - 
+TY  - STD
+TI  - H.J. Munch, Feynman Integral Relations from GKZ Hypergeometric Systems, PoSLL2022 (2022) 042 [arXiv:2207.09780] [INSPIRE].
+UR  - https://inspirehep.net/literature/2119993
+ID  - ref63
+ER  - 
+TY  - STD
+TI  - K. Cho and K. Matsumoto, Intersection theory for twisted cohomologies and twisted Riemann’s period relations I, Nagoya Math. J.139 (2016) 67 [INSPIRE].
+UR  - https://inspirehep.net/literature/2743868
+ID  - ref64
+ER  - 
+TY  - STD
+TI  - D. Zagier, Elliptic Modular Forms and Their Applications, in The 1-2-3 of Modular Forms, K. Ranestad, ed., Springer Berlin Heidelberg (2008), p. 1–103 [https://doi.org/10.1007/978-3-540-74119-0_1].
+ID  - ref65
+ER  - 
+TY  - JOUR
+AU  - Giroux, M.
+AU  - Pokraka, A.
+AU  - Porkert, F.
+AU  - Sohnle, Y.
+PY  - 2024
+DA  - 2024//
+TI  - The soaring kite: a tale of two punctured tori
+JO  - JHEP
+VL  - 05
+UR  - https://doi.org/10.1007/JHEP05(2024)239
+DO  - 10.1007/JHEP05(2024)239
+ID  - Giroux2024
+ER  - 
+TY  - STD
+TI  - P. Lochak, N. Matthes and L. Schneps, Elliptic Multizetas and the Elliptic Double Shuffle Relations, Int. Math. Res. Not.2021 (2020) 695.
+ID  - ref67
+ER  - 
+TY  - STD
+TI  - N. Matthes, On the algebraic structure of iterated integrals of quasimodular forms, Alg. Numb. Theor.11 (2017) 2113.
+ID  - ref68
+ER  - 
+TY  - JOUR
+AU  - Broedel, J.
+PY  - 2018
+DA  - 2018//
+TI  - Elliptic symbol calculus: from elliptic polylogarithms to iterated integrals of Eisenstein series
+JO  - JHEP
+VL  - 08
+UR  - https://doi.org/10.1007/JHEP08(2018)014
+DO  - 10.1007/JHEP08(2018)014
+ID  - Broedel2018
+ER  - 
+TY  - STD
+TI  - J. Broedel, C. Duhr, F. Dulat and L. Tancredi, Elliptic polylogarithms and iterated integrals on elliptic curves. Part I: general formalism, JHEP05 (2018) 093 [arXiv:1712.07089] [INSPIRE].
+UR  - https://inspirehep.net/literature/1644129
+ID  - ref70
+ER  - 
+TY  - STD
+TI  - B. Enriquez and F. Zerbini, Elliptic hyperlogarithms, arXiv:2307.01833 [https://doi.org/10.4153/S0008414X24001068].
+UR  - https://doi.org/10.48550/arXiv.2307.01833
+ID  - ref71
+ER  - 
+TY  - STD
+TI  - M. Deneufchâtel, G.H.E. Duchamp, V.H.N. Minh and A.I. Solomon, Independence of hyperlogarithms over function fields via algebraic combinatorics, in Lecture Notes in Computer Science, Volume 6742, (2011), [arXiv:1101.4497] [INSPIRE].
+UR  - https://inspirehep.net/literature/2864603
+ID  - ref72
+ER  - 
+TY  - STD
+TI  - E. Remiddi and J.A.M. Vermaseren, Harmonic polylogarithms, Int. J. Mod. Phys. A15 (2000) 725 [hep-ph/9905237] [INSPIRE].
+UR  - https://inspirehep.net/literature/499300
+ID  - ref73
+ER  - 
+TY  - STD
+TI  - Y.I. Manin, Some remarks on Koszul algebras and quantum groups, Annales Inst. Fourier37 (1987) 191.
+ID  - ref74
+ER  - 
+TY  - STD
+TI  - A.V. Shepler and S. Witherspoon, Poincare-Birkhoff-Witt Theorems, arXiv:1404.6497.
+UR  - https://doi.org/10.48550/arXiv.1404.6497
+ID  - ref75
+ER  - 
