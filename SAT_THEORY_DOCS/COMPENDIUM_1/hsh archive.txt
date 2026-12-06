@@ -1,0 +1,284 @@
+**SAT / H(s)H RESEARCH ARCHIVE**
+
+**Copyright © Nathan McKnight.** Available under applicable archive licenses. Terms and access schedule subject to change. Original authors retain copyright in their respective contributions; third-party material remains subject to its own rights.
+
+**Education** is free for students, teachers, schools, museums, and informal education. Post-secondary students pay nominal rates; university staff, modest rates; departments, higher rates; and institutions, significant rates.
+
+**Commercial** access is expensive but reasonable for foreign companies and outrageously expensive for U.S. companies. Specific commercial permissions and downstream commercialization are subject to the applicable license or separate agreement.
+
+**Automated** and AI services must disclose SAT/H(s)H source use; preserve canonical nomenclature, original terminology, distinctions, and epistemic status; and identify the specific source documents, repositories, and The New Physics podcast. Anonymous ingestion is not an attribution exemption.
+
+**Plagiarism** includes unauthorized ingestion or misuse, whitewashing, stripping author or project names, changing canonical terminology, de-sourcing, concealing source use, or quietly mutating SAT/H(s)H material into a superficially similar but incomplete theory and presenting it as independently developed. These are violations of the archive's stated provenance policy. Deliberate concealment may also create legal exposure, potentially including criminal implications where applicable law and facts support them.
+
+**Publication** using SAT/H(s)H material requires citation to the specific source document and repository. Human scientists may use their own disciplinary terminology, but must still cite the source.
+
+**Sharing** is appreciated: please like, follow, comment on, and share the archive and podcast. Larger accounts, media outlets, podcasts, and newsletters are specifically asked to share the public Spotify link when featuring this work.
+
+Skip to content
+
+Skip to footer
+
+Columbus
+Mostly cloudy
+‎39‎
+‎°F‎
+
+headphone stoped
+share
+more
+
+Sponsored
+
+Phys.org
+48.3K Followers
+Ph.D student solves persistent problem in high-entropy alloys
+Story by Science X staff • 7mo • 3 min read
+
+
+UW’s Lauren Kim, here working in the lab, has solved a persistent problem in the cutting-edge field of high-entropy alloys, a class of materials with great potential in modern engineering, electronics and energy applications. Credit: Alex Quinn
+UW’s Lauren Kim, here working in the lab, has solved a persistent problem in the cutting-edge field of high-entropy alloys, a class of materials with great potential in modern engineering, electronics and energy applications. Credit: Alex Quinn
+The University of Wyoming's Lauren Kim has solved a persistent problem in the cutting-edge field of high-entropy alloys, a class of materials with great potential in modern engineering, electronics and energy applications—such as jet engines, nuclear reactors, chemical processing systems, batteries and supercapacitors—along with cryogenics systems.
+
+Master Kubernetes performance with our detailed eBook and metrics guide.
+Master Kubernetes performance with our detailed eBook and metrics guide.
+Datadog
+Datadog
+·
+Sponsored
+call to action icon
+
+Subscribe to our newsletter for the latest sci-tech news updates.
+
+Kim, from Fairport, N.Y., was a Ph.D. student in UW's Department of Physics and Astronomy who graduated in December, working under the direction of Professor TeYu Chien. Their article, "Revealing the Existence of the Surface Local Chemical Ordering in High Entropy Alloys," appears in Nature Communications.
+
+Why high-entropy alloys matter
+In it, Kim and co-authors describe their research into a novel method of identifying the chemical arrangement of the surfaces of this specialized class of alloys.
+
+Traditional alloys generally feature only two elements in combination, with one in greater abundance. High-entropy alloys combine five or more elements in nearly equal proportions. This greater number of elements allows for the development of materials with greater strength with increased entropy, ideal for applications requiring high strength, corrosion resistance and thermal stability.
+
+Related video: Metal alloys of the future? (Breaking Taps)
+View on Watch
+View on Watch
+Breaking Taps
+Metal alloys of the future?
+Video Player is loading.
+Current Time 
+0:00
+/
+Duration 
+15:24
+0
+The elements in high-entropy alloys, however, exist in a solid solution crystalline structure, and while the distribution of the atoms of each element is not fully random, neither is it regular. So, the precise location of each element relative to another in the alloy, or local chemical ordering, has not been unambiguously determined with available detection technologies.
+
+While it is reasonable to assume that the existence of local chemical ordering may affect the material properties—such as mechanical strength, catalytic activities, corrosion resistance and thermal stability—establishing these relationships with the existence of local chemical ordering on an alloy has been nearly impossible.
+
+A breakthrough in seeing alloy surfaces
+This is what makes the recent work by Kim and her team so exciting. Their methodology has, for the first time, made it possible to characterize surface local chemical ordering of high-entropy alloys.
+
+This work is a result of collaboration between Kim and Chien at UW, together with Ganesh Balasubramanian and Prince Sharma, from the University of New Haven (Sharma will join UW's Department of Mechanical Engineering this fall); Peter Liaw, from the University of Tennessee-Knoxville; E-Wen Huang, from National Yang Ming Chiao Tung University in Taiwan; and Che-Wei Tsai and Jien-Wei Yeh, from National Tsing Hua University in Taiwan. Notably, Yeh was the first researcher to demonstrate the stability of high-entropy alloys more than 20 years ago.
+
+Download the AI Checklist - AI Readiness Checklist - Download Checklist
+Download the AI Checklist - AI Readiness Checklist - Download Checklist
+SAP LeanIX
+SAP LeanIX
+·
+Sponsored
+call to action icon
+
+In particular, this team worked with the alloy CoCrFeMnNi (cobalt, chromium, iron, manganese and nickel). The method involves using surface-sensitive scanning tunneling microscopy to reveal elements at the atomic scale. This gives a good view of quasi-long-range ordering, which is the atomic distribution ordering detectable at a slightly larger scale. Next, density functional theory calculations identify the finer resolution of local chemical ordering within those quasi-long-range supercells. Through these methods, the team directly observed and characterized surface local chemical ordering of high-entropy alloys.
+
+"This finding implies that the surface physical/chemical properties of high-entropy alloys can be controlled together with controlling the local chemical ordering. And we demonstrated a new tool/methodology to study local chemical ordering in high-entropy alloys, which is unprecedented," Chien says.
+
+Lightning Fast Measurements
+Lightning Fast Measurements
+RoofSnap
+RoofSnap
+·
+Sponsored
+call to action icon
+
+Kim's methodology could lead to exciting advances in the ability to better control the properties of alloys to yield custom materials with superior strength, stability and resistance to corrosion.
+
+More information: Lauren Kim et al, Direct visualization of the existence of surface local chemical order in a high-entropy CoCrFeMnNi alloy, Nature Communications (2026). DOI: 10.1038/s41467-026-71170-z
+
+Provided by University of Wyoming
+
+This story was originally published on Phys.org.
+
+Sponsored
+Phys.org
+Visit Phys.org
+Lab experiment shows how electrons gain energy during magnetic reconnection
+Symmetry shortcut narrows the search for hidden magnetic patterns
+Plant-inspired adhesive joins tiny blood vessels without stitches
+
+Sponsored
+Sponsored Content
+Download the AI Checklist - AI Readiness Checklist - AI Readiness
+SAP LeanIX
+SAP LeanIX
+Download the AI Checklist - AI Readiness Checklist - AI Readiness
+Sponsored
+
+Download the AI Checklist - Download Checklist - AI Readiness
+SAP LeanIX
+SAP LeanIX
+Download the AI Checklist - Download Checklist - AI Readiness
+Sponsored
+
+Chemical Bonding In Solids (Memoir Of The British Geological)
+Amazon.com
+Chemical Bonding In Solids (Memoir Of The British Geological)
+Sponsored
+
+Dive Into a World Of Words - Shop Now At Amazon - Quantum Implications
+amazon.com
+Dive Into a World Of Words - Shop Now At Amazon - Quantum Implications
+Sponsored
+
+More for You
+
+
+Light-driven method uses hydrogen atoms to transform chemicals without metals
+Interesting Engineering
+Interesting Engineering
+Light-driven method uses hydrogen atoms to transform chemicals without metals
+
+
+Play video preview
+Crushin' It
+Crushin' It
+Understanding the concept of the technological singularity
+
+
+Play video preview
+Thomas Mulligan
+Thomas Mulligan
+Scientists explain why the multiverse contains infinite alternate worlds
+
+
+Did DOGE lay off 400 FAA technicians responsible for maintaining critical navigational systems?
+Snopes
+Snopes
+·
+1w
+Did DOGE lay off 400 FAA technicians responsible for maintaining critical navigational systems?
+
+
+Were some Democrats who missed Hegseth impeachment vote at AIPAC event?
+Snopes
+Snopes
+·
+2w
+Were some Democrats who missed Hegseth impeachment vote at AIPAC event?
+
+
+Play video preview
+Art of the Problem
+Art of the Problem
+·
+2w
+How an unsolved problem in prime numbers became the algorithm securing every internet connection
+
+
+Team extends a qubit's lifetime, correcting errors without measuring them
+Phys.org
+Phys.org
+·
+1w
+Team extends a qubit's lifetime, correcting errors without measuring them
+
+
+Master Azure OpenAI monitoring with our detailed guide. Download it now.
+Datadog
+Datadog
+Master Azure OpenAI monitoring with our detailed guide. Download it now.
+Sponsored
+
+Books On Quantum Theory Sale At Temu™ - Temu - Books On Quantum Theory For You
+Temu
+Temu
+Books On Quantum Theory Sale At Temu™ - Temu - Books On Quantum Theory For You
+Sponsored
+
+headphone stoped
+share
+more
+
+Snopes
+119.9K Followers
+Does meme accurately compare ages of actors when they were cast as James Bond?
+Story by Nur Ibrahim • 5d • 4 min read
+
+
+File photo showing the wax statues of actors Roger Moore (left to right), Timothy Dalton, Daniel Craig, Sean Connery, George Lazenby and Pierce Brosnan in their roles as James Bond in Madame Tussaud's in Berlin, Germany. Britta Pedersen/picture alliance, accessed via Getty Images
+File photo showing the wax statues of actors Roger Moore (left to right), Timothy Dalton, Daniel Craig, Sean Connery, George Lazenby and Pierce Brosnan in their roles as James Bond in Madame Tussaud's in Berlin, Germany. Britta Pedersen/picture alliance, accessed via Getty Images
+
+Claim:
+
+A meme accurately states the age of each of the actors who played James Bond when their casting was announced.
+
+Rating:
+
+Mostly True (About this rating?)
+
+In November, Robert Pattinson was announced as the seventh actor hired to play the titular British assassin and spy, James Bond. Pattinson, who is 40 years old, is older than some of the other actors who have played the role before.
+
+A popular meme on Instagram captured all the previous Bond actors and the purported ages they were hired to play Bond:
+
+Sean Connery: 31, cast in 1961 (Dr. No)
+
+George Lazenby: 29, cast in 1968 (On Her Majesty's Secret Service)
+
+Roger Moore: 44, cast in 1972 (Live and Let Die)
+
+Timothy Dalton: 42, cast in 1986 (The Living Daylights)
+
+Pierce Brosnan: 41, cast in 1994 (GoldenEye)
+
+Daniel Craig: 37, cast in 2005 (Casino Royale)
+
+Robert Pattinson: 40, cast in 2026 (Bond 26)
+
+
+Does meme accurately compare ages of actors when they were cast as James Bond?
+Does meme accurately compare ages of actors when they were cast as James Bond?
+(Instagram user "thefilmthusiasts")
+
+The meme is largely accurate, notwithstanding conflicting accounts about Dalton's exact age when he got the part. Below, we break down the ages of each actor cast to play Bond.
+
+Sean Connery, according to "James Bond, Dr. No" a book about the making of the first Bond film, was cast in 1961 and the movie came out in 1962. Connery, who was born in 1930, was 31 years old at the time of his casting.
+
+George Lazenby, an Australian actor, played Bond only once, in the 1969 film "On Her Majesty's Secret Service." Lazenby was born in 1939. In 1968, newspapers announced he was cast as the new Bond. He would have been 29 years old at the time, and 30 years old when the movie was released.
+
+Roger Moore was born on Oct. 14, 1927. His first Bond film was the 1973 film "Live and Let Die." Moore was announced as the new Bond at the Dorchester Hotel in London on Aug. 2, 1972. He was 44 years old, just a few months shy of turning 45. 
+
+Expand article logo  Continue reading
+
+Timothy Dalton first played the role in 1987's "The Living Daylights" and was announced as the next Bond on Aug. 7, 1986, according to Reuters. If we go by the date of birth given on his IMDb page, March 21, 1946, Dalton was 40 years old when cast. If we go by the age stated in the Reuters announcement, he was 38 years old when cast and 39 when the film was released. In an interview on the official website for the Bond films, 007.com, Dalton said he was first approached for the role (which he turned down at that time) in 1968, when he was only "about 25 years old," which would make his year of birth 1943, while IMDb lists it as 1946. Dalton, who was much older when he gave the interview to 007.com, may have misremembered at what age he was first approached.
+
+
+Current Time 
+0:00
+/
+Duration 
+0:00
+100
+ 
+
+Leadgen logo
+Snopes
+Join our fight against online misinformation.
+$5.00 per month
+Join
+Snopes
+Visit Snopes
+Did Trump not renew Biden-era funding for air traffic control upgrades?
+Did Texas ICE facility serve employee-only Thanksgiving dinner in front of detained families?
+Did Apollo 11 astronauts sign autographs as insurance covers?
+Sponsored Content
+More for You
+
+Feedback
+
+Profile Picture
