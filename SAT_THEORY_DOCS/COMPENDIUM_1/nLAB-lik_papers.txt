@@ -1,0 +1,357 @@
+
+Critical Phenomena in 𝒅 = 3 at Four-Loop Order
+Tom Steudtner𝑎,∗
+𝑎Technische Universität Dortmund,
+Otto-Hahn-Str. 4, 44227 Dortmund, Germany
+E-mail: tom2.steudtner@tu-dortmund.de
+In this work I will give an overview of recent developments in determining renormalisation
+group equations and perturbative fixed points in three-dimensional, renormalisable quantum field
+theories at four-loop order.
+Loops and Legs in Quantum Field Theory (LL2026)
+12-17, April, 2026
+Bayreuth, Germany
+∗Speaker
+© Copyright owned by the author(s) under the terms of the Creative Commons Attribution-NonCommercial-NoDerivatives
+4.0 International License (CC BY-NC-ND 4.0) All rights for text and data mining, AI training, and similar technologies for
+commercial purposes, are reserved. ISSN 1824-8039 . Published by SISSA Medialab.
+https://pos.sissa.it/
+PoS(LL2026)087
+Critical Phenomena in 𝑑 = 3 at Four-Loop Order
+Tom Steudtner
+1. Motivation
+The renormalisation group (RG) equations of three-dimensional quantum field theories (QFTs)
+play a role in several research areas. Infrared (IR) fixed-points of the RGflowdescribecriticalpoints
+in condensed matter physics, at which 2nd order phase transitions occur. At such points, correlation
+lengths diverge, and discrete lattice models become equivalent to three-dimensional continuum
+field theories. Examples include Ising-like universality classes model by scalar QFTs [1] or Dirac
+materials described by IR fixed points in scalar-fermionic theories [2, 3].
+Furthermore, the effective field theory approach to thermal QFT in the high-temperature
+limit also incorporates three-dimensional theories after integrating out all but the bosonic zero
+modes [4–7]. In this case, renormalisation group equations (RGEs) are a key ingredient for
+effective resummations, competitive with lattice methods [8, 9].
+However, the overall landscape of RGEs is much less explored than in four dimensions. In
+four dimensions, template RGEs are available [10–23] which determine the perturbative RG flow of
+any renormalisble QFT to at least three-loop order. In three dimensions, the catalogue of template
+RGEs is much less complete though the works [24, 25] and more recently [26] are improving the
+situation. One of the reasons for this lack of results is that RGEs only receive corrections at even
+loop orders, starting at two-loop and continuing at four loops. Thus, the computation of template
+RGEs is technically more challenging than in e.g. four dimensions.
+However, without a complete set of template expressions, a thorough understanding of all
+perturbative fixed points is hindered. Such fixed points are not found in dimensional continuation
+from above or below the dimension of interest [1], but arise directly in a fixed dimension within a
+perturbative regime. Identifying these fixed points can be a tricky business without template RGEs,
+as they may only occur in very special theories. Examples include UV gauge-Yukawa fixed points
+in four dimensions, first identified in the Litim-Sannino model [27] as well as the three-dimensional
+scalar-fermionic fixed point discussed here [26].
+In this work, we will first review the state of template RGEs for gaugeless and renormalisable
+QFTs in three spacetime dimensions in Sec. 2, and the reflect on perturbative fixed points in Sec. 3.
+We will end with a short conclusion.
+2. Template RGEs
+Ageneric renormalisable QFT in three dimensions without gauge interactions can be written
+as
+L = 1
+2𝜕𝜇𝜙𝑎𝜕𝜇𝜙𝑎 + 𝑖
+2𝜓𝑖𝛾𝜇𝜕𝜇𝜓𝑖 − 1
+4𝑌𝑎𝑏𝑖𝑗𝜙𝑎𝜙𝑏𝜓𝑖𝜓𝑗 − 1
+6! 𝜂𝑎𝑏𝑐𝑑𝑒𝑓𝜙𝑎𝜙𝑏𝜙𝑐𝜙𝑑𝜙𝑒𝜙𝑓 .
+(1)
+It contains the smallest lorentz-invariant modes of matter fields: 𝜙𝑎 are real scalars and 𝜓𝑖 are real,
+two-component Majorana fermions with suppressed spinor indices. Their marginal interactions
+are either of scalar-sextic ∝ 𝜙6, or quartic-Yukawa type ∝ 𝜙2𝜓2, and furnish the coupling tensors
+𝜂𝑎𝑏𝑐𝑑𝑒𝑓 and 𝑌𝑎𝑏𝑖𝑗 respectively. The indices 𝑎, 𝑏, 𝑐 . . . and 𝑖, 𝑗, 𝑘 . . . contain all possible mulit
+plicities due to gauge or global symmetries, enumerate different species of fields and count over
+real and imaginary modes of complex scalars or Dirac fermions. The tensor structure of couplings
+allows to embed any renormalisable QFT in (1).
+2
+PoS(LL2026)087
+Critical Phenomena in 𝑑 = 3 at Four-Loop Order
+Tom Steudtner
+Structurally, the RGEs can be decomposed into leg and vertex corrections
+𝛽𝑎𝑏𝑖𝑗
+𝑌
+𝛽𝑎𝑏𝑐𝑑𝑒𝑓
+𝜂
+= d𝑌𝑎𝑏𝑖𝑗
+dlog 𝜇 = 𝛾𝑖𝑘
+𝜓𝑌𝑎𝑏𝑘𝑗 +𝑌𝑎𝑏𝑖𝑘𝛾𝑗𝑘
+𝜓 +𝛾𝑎𝑐
+𝜙𝑌𝑏𝑐𝑖𝑗 + 𝛾𝑏𝑐
+= d𝜂𝑎𝑏𝑐𝑑𝑒𝑓
+𝜙 𝑌𝑎𝑐𝑖𝑗 + ˆ𝛽𝑎𝑏𝑖𝑗
+dlog 𝜇 = 𝛾𝑎𝑔
+𝜙 𝜂𝑔𝑏𝑐𝑑𝑒𝑓 +5 perm. + ˆ𝛽𝑎𝑏𝑐𝑑𝑒𝑓
+𝜂
+.
+𝑌 ,
+(2)
+(3)
+Here𝛾𝜙,𝜓 arescalarandfermionfieldanomalousdimensionsand ˆ𝛽𝑌,𝜂 arepropervertexcorrections
+to the quartic Yukawa and scalar sextic 𝛽-functions, respectively. The tensors 𝛾𝑎𝑏
+𝜙 , 𝛾𝑖𝑗
+𝜙, ˆ𝛽𝑎𝑏𝑖𝑗
+𝑌
+ˆ
+𝛽𝑎𝑏𝑐𝑑𝑒𝑓
+𝜂
+and
+contains a sum of all one-particle irreducible tensor contractions of the marginal couplings
+𝑌𝑎𝑏𝑖𝑗 and 𝜂𝑎𝑏𝑐𝑑𝑒𝑓. The tensor contaction in each term contains the complete model-dependence,
+which its coefficient is a model-independent number. Up to these coefficients, the structure of the
+tensors is thus predictable without loop calculation. The coefficient can be determined either by a
+direct calculation, or by comparison with literature results where available.
+The complete two- and four-loop RGEs is found in [26] by an explicit loop calculation. Direct
+cross-checks have been conducted against the literature [25, 28, 29]. Moreover, a consistency check
+is performed by studying the emergence of N = 1 and N = 2 supersymmetry. The former is
+implemented with a superpotential
+𝑊 = 1
+4!𝜆𝐴𝐵𝐶𝐷 Φ𝐴Φ𝐵Φ𝐶Φ𝐷
+(4)
+with real superfields Φ𝐴 containing Majorana fermions 𝜓𝐴, realscalarmodes 𝜙𝐴 aswellasauxiliary
+fields. Integrating out the auxiliaries and superspace coordinates in (4) and comparing to (1) reveals
+𝑌𝐴𝐵𝐶𝐷 =𝑌(𝐴𝐵𝐶𝐷) = 𝜆𝐴𝐵𝐶𝐷,
+𝜂𝐴𝐵𝐶𝐷𝐸𝐹 = 𝜆𝐴𝐵𝐶𝐺𝜆𝐷𝐸𝐹𝐺 +9 perm.,
+(5)
+where scalar and fermionic indices are both described by the superfield indices 𝐴, 𝐵, 𝐶 and so on.
+This identification of couplings (5) has to hold at all RG scales, meaning it should be valid for their
+respective RGEs. This leads to relations
+𝛾𝐴𝐵
+𝜙 =𝛾𝐴𝐵
+𝜓 ,
+ˆ
+𝛽𝐴𝐵𝐶𝐷𝐸𝐹
+𝜂
+ˆ
+𝛽𝐴𝐵𝐶𝐷
+𝑌
+= ˆ𝛽(𝐴𝐵𝐶𝐷)
+𝑌
+= 𝜆𝐴𝐵𝐶𝐺𝛽𝐷𝐸𝐹𝐺
+𝑌
+,
+and
++19 perms. + 𝜆𝐴𝐵𝐶𝐺𝛾𝐺𝐻
+𝜙 𝜆𝐷𝐸𝐹𝐻 +9 perms. .
+(6)
+which have to hold after explicit insertion of (5). As the emergence of N = 1 supersymmetry
+is not hindered by an anomaly, the relations (6) can be understood as an internal cross-check of
+the non-supersymmetric template RGEs, in particular on tensor coefficients contained in 𝛾𝜙,𝜓 and
+ˆ
+𝛽𝑌,𝜂. Note that this does not rely on any supersymmetric RGEs being available from the literature.
+The same procedure can be repeated for N = 2 supersymmetry, though the relations obtained are a
+subset of the ones from N = 1, see [26] for details.
+All template RGEs derived in [26] pass the supersymmetry constraints (6). It is worth noting
+that both N = 1 and N = 2 supersymmetry can be continued to four dimensions, where they
+correspond to N = 1
+2 and N = 1,respectively. Whilethelatteris conserved, N = 1
+2 supersymmetry
+is found to be violated starting at four-loop order, whichcanbetechnicallyattributedtothevanishing
+of odd traces of 𝛾-matrices in four dimensions [3, 23].
+3
+PoS(LL2026)087
+Critical Phenomena in 𝑑 = 3 at Four-Loop Order
+Tom Steudtner
+3. Perturbative Fixed Points
+Identifying interacting fixed points of a 𝛽 function that is only known perturbatively is noto
+riously difficult, as zeros found at a fixed loop order may be spoiled at higher orders. Perturbation
+theory is nevertheless a common approach to Wilson-Fisher-type fixed points [1], which are pertur
+bative in 𝑑 = 4−𝜀 dimensions for 𝜀 ≪ 1. They are then continued to three dimensions via 𝜀 → 1.
+This limit turns the fixed point strongly coupled in 𝑑 = 3, and is not guaranteed to work in a generic
+setting.
+In contrast, truly perturbative fixed points live directly in 𝑑 = 3 or 𝑑 = 4 dimensions, and are
+rare phenomena to encounter. Schematically, for a single couplings 𝛼, they require an RG flow of
+the shape
+𝛽𝛼 = −𝐵𝛼2+𝐶𝛼3+O(𝛼4) whichadmitsasolution 𝛼∗ = 𝐵/𝐶 +O(𝐵2).
+(7)
+In order to identify the coefficients 𝐵 and 𝐶 in three dimensions, at least two- and four-loop
+RGEs are required. Thus, a thorough search for such phenomena benefits from the template RGEs
+of [26]. However, a perturbative fixed point (7) can only emerge when the signs of the two- and
+four-loop coefficients align 𝐵𝐶 > 0. Moreover, the solution is only stable against higher loop
+orders if the leading coefficients is numerically small |𝐵| ≪ |𝐶|. This allows to expand fixed
+points and critical exponents as a power series in 𝐵, and establishes that only a finite amount of
+loop orders in the RGEs are required to compute these quantities to a fixed power of 𝐵. Known
+mechanism for this property are large-𝑁 supressions 𝐵 ∝ 𝑁−1 [28, 30–32] or Veneziano-type limits
+𝐵 ∝ (𝑁1/𝑁2 −const) [33, 34].
+In four spacetime dimensions, any weakly coupled fixed point requires a non-abelian gauge
+sector [35–37], which may give rise to asymptotic freedom [38, 39], interacting IR fixed points in
+the gauge sector [34, 40] or interacting gauge-Yukawa fixed points, which are usually IR but can
+also be UV for a few theories [27, 36].
+In contrast, three-dimensional QFTs mayexhibit aninteracting UVfixedpointalreadyinpurely
+scalar theories, such as 𝑂(𝑁) symmetric models at large-𝑁 [28, 30, 31]. Note that the validity
+of this fixed point has been called into question using saddle-point techniques [41, 42] and the
+functional renormalisation group [43, 44], which find an entire line of fixed points which terminates
+due to the Bardeen-Moshe-Bander phenomenon [41]. However, ref. [32] has shown that these are
+unphysical large-𝑁 artifacts, and no real obstruction to the UV fixed point is found [32]. The initial
+four-loop calculation of the scalar sextic 𝛽-function [28] has been extended to six-loops [45], which
+has recently received corrections [46, 47] as well as leading-𝑁 eight-loop results [47].
+Three-dimensional theories with scalars and fermions exhibit a more complicated RGE struc
+ture, which makes the emergence of a perturbative fixed point with 𝜂∗,𝑌∗ ≠ 0 highly non-trivial.
+Nevertheless, a family of IR fixed points has been identified in [26]. The simplest example is a
+theory with a 𝑆𝑈(2)×𝑆𝑈(𝑁) globalsymmetries featuring complex scalars 𝜙𝑖 transforming as 2×1
+and Dirac fermions 𝜓𝑖𝑎 in the representation 2 × 𝑁. The Lagrangian reads
+L =𝜕𝜇𝜙∗
+𝑖𝜕𝜇𝜙𝑖 +𝑖𝜓𝑖𝑎/𝜕𝜓𝑖𝑎 −𝑌 (𝜙∗
+𝑖𝜎𝐴
+𝑖𝑗𝜙𝑗)(𝜓𝑎𝑘𝜎𝐴
+𝑘𝑙𝜓𝑎𝑙) − 1
+36𝜂(𝜙∗
+𝑖𝜙𝑖)3 .
+In a large-𝑁 limit, the couplings can be rescaled to absorb leading-𝑁 contributions
+𝛼𝜂 ≡ 𝜂
+(4𝜋)2
+𝛼𝑌 ≡ 𝑁𝑌2
+(4𝜋)2
+4
+and
+𝜖 ≡ 1
+𝑁
+(8)
+(9)
+PoS(LL2026)087
+Critical Phenomena in 𝑑 = 3 at Four-Loop Order
+Tom Steudtner
+Figure 1: RGflowforthetheory (8) at 𝜖 = 10−1, featuring the infrared fixed point (10), and the purely scalar
+ultraviolet fixed point (𝛼∗
+𝑌 = 0) [28, 30–32], each connected to the free fixed point by a trajectory marked in
+red and violet, respectively.
+6 +𝜋2 
++O(𝜖2),
+acts as an expansion parameter that can be made arbitrarily small. The system exhibits an IR fixed
+point
+𝛼∗
+𝑌 = 𝜖
+𝛼∗
+𝜂 = 12(3 + 𝜋2)𝜖2
+(6 + 𝜋2)2 
++O(𝜖3),
+(10)
+to which higher loop orders only give contributions to higher powers in 𝜖 but not the ones printed
+here. Both this scalar-fermionic IR fixed point and the purely scalar UV fixed point are depicted
+together in the flow diagram of Fig. 1.
+4. Conclusion
+There has been significant progress in exploring the RGEs and landscape of perturbative
+fixed points in three spacetime dimensions. Old phenomena have been revisited and corrected
+in [32, 46, 47], and new ones where found in [26]. These perturbative fixed points flourish in
+gaugeless theories, which are believed to be barren in four-dimensions [35, 37]. It would be
+interesting to explore if these phenomena can be continued from three to four dimensions in future
+works. Moreover, an analysis of the perturbative gauge sector in three spacetime dimension is a
+natural extension of the studies presented here.
+5. Acknowledgements
+This contribution is based on the works [26, 32]. I am thankful to the organisers of the
+18th workshop “Loops and Legs in Quantum Field Theory” from April 12th- 17th 2026 in
+Bayreuth for the opportunity to present this work as a talk. I am also indebted to my colleagues
+5
+PoS(LL2026)087
+Critical Phenomena in 𝑑 = 3 at Four-Loop Order
+Tom Steudtner
+Sandra Kvedarait˙e, York Schröder, Emmanuel Stamou and Max Uetrecht for their collaboration
+and in particular to Max Uetrecht for comments on this manuscript.
+References
+[1] K. G. Wilson and M. E. Fisher, Critical exponents in 3.99 dimensions, Phys. Rev. Lett. 28
+(1972) 240–243.
+[2] I. F. Herbut, Interactions and phase transitions on graphene’s honeycomb lattice, Phys. Rev.
+Lett. 97 (2006) 146401, [cond-mat/0606195].
+[3] N. Zerf, L. N. Mihaila, P. Marquard, I. F. Herbut and M. M. Scherer, Four-loop critical
+exponents for the Gross-Neveu-Yukawa models, Phys. Rev. D 96 (2017) 096010,
+[1709.05057].
+[4] P. H. Ginsparg, First Order and Second Order Phase Transitions in Gauge Theories at Finite
+Temperature, Nucl. Phys. B 170 (1980) 388–408.
+[5] K. Farakos, K. Kajantie, K. Rummukainen and M. E. Shaposhnikov, 3-D physics and the
+electroweak phase transition: Perturbation theory, Nucl. Phys. B 425 (1994) 67–109,
+[hep-ph/9404201].
+[6] K. Kajantie, M. Laine, K. Rummukainen and M. E. Shaposhnikov, Generic rules for high
+temperature dimensional reduction and their application to the standard model, Nucl. Phys.
+B 458 (1996) 90–136, [hep-ph/9508379].
+[7] E. Braaten and A. Nieto, Effective field theory approach to high temperature
+thermodynamics, Phys. Rev. D 51 (1995) 6990–7006, [hep-ph/9501375].
+[8] A. Ekstedt, P. Schicho and T. V. I. Tenkanen, Cosmological phase transitions at three loops:
+The final verdict on perturbation theory, Phys. Rev. D 110 (2024) 096006, [2405.18349].
+[9] M. Chala, A. Dashko and G. Guedes, Running Couplings in High-Temperature Effective
+Field Theory, 2510.26878.
+[10] M. E. Machacek and M. T. Vaughn, Two-loop renormalization group equations in a general
+quantum field theory: (I). Wave function renormalization, Nucl. Phys. B222 (1983) 83–103.
+[11] M. E. Machacek and M. T. Vaughn, Two-loop renormalization group equations in a general
+quantum field theory (II). Yukawa couplings, Nucl. Phys. B236 (1984) 221–232.
+[12] M. E. Machacek and M. T. Vaughn, Two-loop renormalization group equations in a general
+quantum field theory: (III). Scalar quartic couplings, Nucl. Phys. B249 (1985) 70–92.
+[13] I. Jack and H. Osborn, General Background Field Calculations With Fermion Fields, Nucl.
+Phys. B 249 (1985) 472–506.
+[14] A. Pickering, J. Gracey and D. Jones, Three loop gauge 𝛽-function for the most general single
+gauge-coupling theory, Phys. Lett. B 510 (2001) 347–354, [hep-ph/0104247].
+6
+PoS(LL2026)087
+Critical Phenomena in 𝑑 = 3 at Four-Loop Order
+Tom Steudtner
+[15] M. Luo, H. Wang and Y. Xiao, Two-loop renormalization group equations in general gauge
+field theories, Phys. Rev. D 67 (2003) 065019, [hep-ph/0211440].
+[16] L. Mihaila, Three-loop gauge beta function in non-simple gauge groups, PoS RADCOR2013
+(2013) 060.
+[17] I. Schienbein, F. Staub, T. Steudtner and K. Svirina, Revisiting RGEs for general gauge
+theories, Nucl. Phys. B 939 (2019) 1–48, [1809.06797].
+[18] A. Bednyakov and A. Pikelner, Four-Loop Gauge and Three-Loop Yukawa Beta Functions in
+a General Renormalizable Theory, Phys. Rev. Lett. 127 (2021) 041801, [2105.09918].
+[19] J. Davies, F. Herren and A. E. Thomsen, General gauge-Yukawa-quartic 𝛽-functions at
+4-3-2-loop order, JHEP 01 (2022) 051, [2110.05496].
+[20] T. Steudtner, Towards general scalar-Yukawa renormalisation group equations at three-loop
+order, JHEP 05 (2021) 060, [2101.05823].
+[21] I. Jack, H. Osborn and T. Steudtner, Explorations in scalar fermion theories: 𝛽-functions,
+supersymmetry and fixed points, JHEP 02 (2024) 038, [2301.10903].
+[22] T. Steudtner and A. E. Thomsen, General quartic 𝛽-function at three loops, JHEP 10 (2024)
+163, [2408.05267].
+[23] T. Steudtner, Four loop renormalisation group equations in general Gross-Neveu-Yukawa
+theories, JHEP 10 (2025) 096, [2507.18710].
+[24] I. Jack and C. Poole, 𝛼-function in three dimensions: Beyond the leading order, Phys. Rev. D
+95 (2017) 025010, [1607.00236].
+[25] L. Fraser-Taliente and J. Wheater, Melonic limits of the quartic Yukawa model and general
+features of melonic CFTs, JHEP 01 (2025) 187, [2410.09152].
+[26] Y. Schröder, E. Stamou, T. Steudtner and M. Uetrecht, General Four-Loop Beta Function for
+Scalar-Fermion Theories in Three Dimensions, 2512.02123.
+[27] D. F. Litim and F. Sannino, Asymptotic safety guaranteed, JHEP 12 (2014) 178,
+[1406.2337].
+[28] R. D. Pisarski, Fixed point structure of (𝜙6) in three-dimensions at large N, Phys. Rev. Lett.
+48 (1982) 574–576.
+[29] I. Jack, D. R. T. Jones and C. Poole, Gradient flows in three dimensions, JHEP 09 (2015)
+061, [1505.05400].
+[30] P. K. Townsend, Consistency of the 1/n Expansion for Three-Dimensional 𝜙6 Theory, Nucl.
+Phys. B 118 (1977) 199–217.
+[31] T. Appelquist and U. W. Heinz, Three-dimensional O(N) theories at large distances, Phys.
+Rev. D 24 (1981) 2169.
+7
+PoS(LL2026)087
+Critical Phenomena in 𝑑 = 3 at Four-Loop Order
+Tom Steudtner
+[32] S. Kvedarait˙e, T. Steudtner and M. Uetrecht, Revisiting the 𝜙6 theory in three dimensions at
+large N, Phys. Rev. D 112 (2025) 056004, [2502.07880].
+[33] G. Veneziano, Some Aspects of a Unified Approach to Gauge, Dual and Gribov Theories,
+Nucl. Phys. B 117 (1976) 519–545.
+[34] T. Banks and A. Zaks, On the Phase Structure of Vector-Like Gauge Theories with Massless
+Fermions, Nucl. Phys. B 196 (1982) 189–204.
+[35] S. R. Coleman and D. J. Gross, Price of asymptotic freedom, Phys. Rev. Lett. 31 (1973)
+851–854.
+[36] A. D. Bond and D. F. Litim, Theorems for Asymptotic Safety of Gauge Theories, Eur. Phys. J.
+C 77(2017) 429, [1608.00519].
+[37] A. D. Bond and D. F. Litim, Price of Asymptotic Safety, Phys. Rev. Lett. 122 (2019) 211601,
+[1801.08527].
+[38] D. J. Gross and F. Wilczek, Ultraviolet Behavior of Nonabelian Gauge Theories, Phys. Rev.
+Lett. 30 (1973) 1343–1346.
+[39] H. D. Politzer, Reliable Perturbative Results for Strong Interactions?, Phys. Rev. Lett. 30
+(1973) 1346–1349.
+[40] W. E. Caswell, Asymptotic Behavior of Nonabelian Gauge Theories to Two Loop Order,
+Phys. Rev. Lett. 33 (1974) 244.
+[41] W. A. Bardeen, M. Moshe and M. Bander, Spontaneous Breaking of Scale Invariance and
+the Ultraviolet Fixed Point in O(𝑁) Symmetric ( ¯𝜙6
+3 in Three-Dimensions) Theory, Phys. Rev.
+Lett. 52 (1984) 1188.
+[42] F. David, D. A. Kessler and H. Neuberger, The Bardeen-moshe-bander Fixed Point and the
+Ultraviolet Triviality of 𝜙6 in Three-dimensions, Phys. Rev. Lett. 53 (1984) 2071.
+[43] D. F. Litim, E. Marchais and P. Mati, Fixed points and the spontaneous breaking of scale
+invariance, Phys. Rev. D 95 (2017) 125006, [1702.05749].
+[44] C. Fleming, B. Delamotte and S. Yabunaka, Finite 𝑁 origin of the Bardeen-Moshe-Bander
+phenomenon and its extension at 𝑁 = ∞ by singular fixed points, Phys. Rev. D 102 (2020)
+065008, [2001.07682].
+[45] J. S. Hager, Six-loop renormalization group functions of O(n)-symmetric 𝜙6-theory and
+epsilon-expansions of tricritical exponents up to 𝜖3, J. Phys. A 35 (2002) 2703–2711.
+[46] L. T. Adzhemyan, M. V. Kompaniets and A. V. Trenogin, Six-loop renormalization group
+analysis of the 𝜙4 + 𝜙6 model, 2601.21515.
+[47] I. Jack and H. Osborn, 𝜙6 at 6 (and some 8) loops in 3𝑑, 2605.19810.
+8
+PoS(LL2026)087

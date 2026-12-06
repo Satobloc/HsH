@@ -1,0 +1,1025 @@
+Gravity is gauge? A unification perspective
+Priidik Gallagher𝑎,∗
+𝑎Laboratory of Theoretical Physics, Institute of Physics, University of Tartu,
+Wilhelm Ostwaldi 1, 50411 Tartu, Estonia
+E-mail: priidik.gallagher@ut.ee
+The question of the extent to which gravity is a gauge theory can prove to be surprisingly
+complicated, considering constraint classes, internal and external symmetries, spacetime tangent
+structure, and connection versus metric variables. Furthermore, unifying gravity with the rest
+of the interactions provides even more conundrum, but also an arena for theory development.
+The premise for classical gravity unification in field theory is reviewed, with emphasis in form
+of a recently proposed Khronon Lorentz gauge theory of gravity, and with motivations in Cartan
+geometry, topological field theory, and pre(geo)metric ideas. Unification in particle physics has
+a well-motivated list of requirements, and rigorous limitations, e.g. by the Coleman-Mandula
+theorem among others. There are a multitude of ways to bypass this, but it will be argued that it
+seems also an inherently spacetime-geometric obstruction. Special attention will be brought to
+how to distinguish gravity and internal gauge theory, and how to approach a gravity-unified phase
+for theory development.
+Foundations of General-Relativistic Gauge Field Theory (FGRGFT2026)
+17-19 March, 2026
+Politecnico di Torino, Italy
+∗Speaker
+© Copyright owned by the author(s) under the terms of the Creative Commons Attribution-NonCommercial-NoDerivatives
+4.0 International License (CC BY-NC-ND 4.0) All rights for text and data mining, AI training, and similar technologies for
+commercial purposes, are reserved. ISSN 1824-8039 . Published by SISSA Medialab.
+https://pos.sissa.it/
+PoS(FGRGFT2026)012
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+1. Introduction
+Let us spoil the answer to the question in the title with the first sentence: it is in part very
+much a semantic issue. However, what is definitively not semantic is the different sectors that
+gravity and internal gauge theory operate upon, i.e. General Relativity (and associated formulations)
+contra Maxwell electromagnetism and Yang-Mills theory. Similarly, what is not semantic is the
+different mathematical methods and descriptions how to interpret the meaning of "gauge", and the
+different implications they can have when trying to extend physics into new sectors — in particular,
+unification. Due to the lack1 of observational data [4], we are primarily left with theoretical
+and philosophical arguments. This conference proceeding examines some of the (decades-long)
+discussion with some further development, comment and discussion on the geometric view.
+It should be emphasized that the presentation here is necessarily selective. It is possible to
+develop the notion of “gauge theory” to e.g. Lie algebroids [5, 6], or deform the meaning to a
+discussion about equivalence classes and choice of representatives, but this proceeding will explore
+only some of the more conventional interpretations, primarily in terms of principal bundles, where
+the conventional meaning of gauge theory is exhaustively developed [7–12]. Only a brief outline
+of some relevant definitions is provided, and the interested reader should refer to [7, 8] in particular
+for more detailed study.
+However, the other component of this proceeding, unification, requires more breadth on the
+choice of approach, as unification is still very much an incomplete aspiration, physically and
+arguably even in (new) mathematics. In particular, refer to the excellent overview of Krasnov
+& Percacci [13] for a recent (scarce to be found!) discussion on the unification of gravity with
+the remainder of the interactions. Reviews of Grand Unified theories (GUT-s) are much more
+varied [14–17] (and sec. 92 “Grand Unified Theories” of the Particle Data Group review [4]); the
+topic is classical in high-energy physics. An issue is that the notion of unification has theoretically
+followed from a very particle physics point of view, while lacking complementary observational
+support. A slightly critical reading is merited. A couple of more speculative points on what the
+unified phase might even appear like are provided, and contrasted with more traditional examples
+of gauge-gravity unified field theories. As a particular example, some recent developments in the
+theory of gravity viz. the “Cartan Khronon” formulation [18] are considered.
+We use natural units 𝑐 = ℏ = 1, and differential forms are combinatorially normalized 𝛼 =
+𝑘!𝛼𝜇1...𝜇𝑘
+d𝑥𝜇1 ∧ . . . ∧ d𝑥𝜇𝑘. For a Lie group 𝐺 its Lie algebra is in fraktur g. Greek indices
+are coordinate indices, generally latin indices are frame indices, but their specific meaning is
+model-dependent.
+1
+2. Gauge theory
+Principal bundles allow for a modern treatment for the notion of “gauge”, which we will follow.
+However, afewpreparatorycommentsareinorder, aswewilleventuallyconsiderunification, which
+1Let us also provide a stronger statement: many minimal realizations of Grand-Unified theories (GUT-s) have simply
+been ruled out, such as the minimal non-supersymmetric (Georgi–Glashow) 𝑆𝑈(5) [1], or heavily constrained like
+minimal supersymmetric 𝑆𝑈(5) [2] and minimal 𝑆𝑂(10) [3]. If unification with gravity is expected to be Planck
+scale, experimental and observational guidance would be weaker to the same orders of magnitude; however, this is
+model-dependent.
+2
+PoS(FGRGFT2026)012
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+is a sector leaning almost entirely onto philosophical and mathematical guidance — but either aspect
+can be somewhat relaxed. Only a short definition of principal bundle geometry is provided, with
+a few clarifying theorems. The notion of manifold up to fiber bundle will be taken for granted;
+this is not a trivial assumption, as presentations can significantly vary — we take Hamilton [7] and
+Fecko [8] as basis of the exposition.
+Definition 1. Consider the fiber bundle 𝐺 → 𝑃 𝜋 → 𝑀, with general fiber a Lie group G and a
+smooth right action 𝑃 × 𝐺 → 𝑃. Then, 𝑃 is a principal 𝐺-bundle if
+1. the action preserves the fibers, and is simply transitive on them,
+2. there exists a principal bundle atlas for 𝑃. That is, there is a fiber bundle atlas of 𝐺
+equivariant charts 𝜙𝑖 : 𝑃𝑈𝑖 
+→ 𝑈𝑖 × 𝐺 such that
+𝜙𝑖(𝑝 · 𝑔) = 𝜙𝑖(𝑝) · 𝑔,∀𝑝 ∈ 𝑃𝑈𝑖
+,𝑔 ∈ 𝐺.
+Although the definition is abstract, the geometry is much more straightforward. Consider
+that the fibers are isomorphic to the structure group by definition, and in particular, refer to the
+following theorem; the issue is that in the confines of standard observable physics, there is often
+little motivation to move beyond contractible manifolds2. Principal bundles introduce a possible
+global twist, but are still locally trivial, as bundles generally are.
+Theorem 1. If 𝑀 is a contractible manifold and 𝐺 is a Lie group, then every principal 𝐺-bundle
+over 𝑀 is trivial.
+Physics-wise, the conclusion of this construction is to introduce a connection onto 𝑃, and a
+gauge fixing through a (local or global) section 𝑠 : 𝑀 → 𝑃, so that the gauge fields are ultimately
+the connection 1-forms 𝐴 on 𝑃 pulled down to spacetime fields 𝑠∗(𝐴). There are a multitude of
+equivalent ways to introduce the notion of connection, but in terms of field theory, the notion of a
+connection 1-form is most useful as it lends toward an integration theory to define a Lagrangian.
+Definition 2. A connection 1-form on a principal 𝐺-bundle 𝑃 is a Lie-algebra g-valued 1-form
+𝐴 ∈ Ω1(𝑃,g), with the properties
+1. 𝑟∗ 𝑔𝐴 = Ad𝑔−1 ◦ 𝐴, ∀𝑔 ∈ 𝐺, where 𝑟𝑔 is the right translation 𝑟𝑔 : 𝑝 ↦→ 𝑝 · 𝑔, and Ad is the
+adjoint action,
+2. 𝐴( ˜𝑋) = 𝑋, ∀𝑋 ∈ g, where ˜𝑋 is the corresponding fundamental vector field.
+For the purposes of physics, there are two main examples that are relevant. The first is just
+an imposed principal 𝐺-bundle, where 𝐺 is whatever internal symmetry group of the gauge theory
+under study; most relevant are 𝑈(1), 𝑆𝑈(2) and 𝑆𝑈(3). Then, the trivial product 𝑀 × 𝐺 is also a
+principal bundle and entirely sufficient for gauge theory. A more nontrivial example, however, is
+the frame bundle 𝐹(𝑀) of ordered bases. The frame bundle is introduced intrinsically alongside an
+𝑛-manifold, it is naturally a 𝐺𝐿(𝑛) bundle. It is also intrinsically relevant for gravitational physics,
+as its (local — or global, topology permitting) sections are the vielbeins, relativity and spacetime
+orientation is introduced through an 𝑆𝑂+(1,3)-reduction, so the compatible connection being the
+the Lorentz connection 𝜔𝑎𝑏.
+2Thiscanbecontested,especiallyfortheoriesofgravity. Theglobalstructureofspacetimeisanontrivialtopic[19,20].
+3
+PoS(FGRGFT2026)012
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+Definition 3. Let 𝑓 : 𝐺 → 𝐺′ be a Lie group homomorphism, and let 𝐻 : 𝑃 → 𝑃′ be a bundle
+morphism, i.e. an 𝑓-equivariant smooth bundle map. If 𝑓 is also an embedding, then 𝐻 is called a
+𝐺-reduction of 𝑃′, and Im(𝐻) is a principal 𝐺-subbundle of 𝑃′.
+The traditional way to introduce relativistic causality to an otherwise barren 4-manifold is
+through a pseudo-Riemannian (Lorentzian) metric of signature (3,1),
+𝑔 =𝑔𝜇𝜈d𝑥𝜇 ⊗ d𝑥𝜈,
+(1)
+i.e. a nondegenerate fiberwise symmetric section of the tensor bundle Γ(𝑇∗𝑀 ⊗ 𝑇∗𝑀). The 𝑆𝑂
+reduction of the frame bundle is akin to a choice of orthogonal frames. In particular, we are now
+provided the musical isomorphisms ♯ and ♭ between the tangent and cotangent bundle, and the
+canonical Hodge duality between 𝑘 and (𝑛 − 𝑘) forms,
+√︁
+𝛼 ↦→
+∗ : Ω𝑘(𝑀) →Ω𝑛−𝑘(𝑀),
+| det 𝑔|
+𝑘!(𝑛 − 𝑘)! 𝛼𝜇1...𝜇𝑘
+𝑔𝜇1𝜈1 · · · 𝑔𝜇𝑘𝜈𝑘𝜖𝜈1...𝜈𝑘𝜈𝑘+1...𝜈𝑛
+d𝑥𝜈𝑘+1 ∧ . . . ∧ d𝑥𝜈𝑛
+(2)
+The Hodge star is a common operation to introduce relativistic causality, viz. the metric, into other
+(matter) Lagrangians.
+One of the most important objects immediately constructed from a connection is the curvature,
+consider the structure equation
+𝐹 =d𝐴+𝐴∧𝐴.
+(3)
+We are now mostly replete with the relevant dynamical quantities for physical gauge theory; matter
+couplings would consider associated bundles. But to define a gauge “theory”, the requirement is to
+actually introduce consistent dynamics, which is easiest to do through an action principle. Let us
+not stay on the point of theory definition for too long, as its sophistication can be taken to an e.g. jet
+bundle [21] or variational bicomplex [22] extreme, but only consider that an integration theory
+on the base manifold requires top-rank forms, and, contingent on dimensions, there is a limited
+collection of gauge-invariant objects that can be formed from the fields and natural operations
+∧,∗,d,D,⌟,. . . acting on them — here correspondingly the exterior (or wedge) product, the Hodge
+star, the exterior derivative and its covariant extension, and the interior product. To have actual
+causal dynamics, we are to dismiss topological theories such as
+∫
+𝑆BF[𝐴, 𝐵] = (const)
+𝑆FF[𝐴] = 𝜃
+16𝜋2
+∫
+Tr(𝐵 ∧ 𝐹),
+Tr(𝐹 ∧ 𝐹),
+(4a)
+(4b)
+the first being BF-theory introducing an extra (𝑛 − 2) form field 𝐵, and the second being the theta
+term (in 4 dimensions); instead, we are almost immediately led to the (Maxwell-)Yang-Mills action
+∫
+𝑆YM[𝐴, (𝑔)] = 1
+2𝑔2
+Tr𝐺(𝐹 ∧∗𝐹)
+(5)
+PoS(FGRGFT2026)012
+4
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+for a linear connection 𝐴 of an internal gauge group3 𝐺, and to the Einstein-Hilbert4
+∫
+𝑆GR[𝑒𝑎,𝜔𝑎𝑏] = 1
+2𝜅2
+𝑒𝑎 ∧𝑒𝑏 ∧∗𝑅𝑎𝑏
+(6)
+for gravity. Note the trace Tr for gaugeinvariance —slightlymoregenerally, it’s possible to consider
+invariant polynomials. The 𝑔-dependence in 𝑆YM was emphasized to the appearance of the metric
+through the Hodge star (2).
+It’s a simple exercise to derive equations of motion — and a much more substantive exercise
+to analyze all the possible solutions. On a superficial level, the Lagrangians are clearly different, in
+terms of field content as well as just formula appearance; on a more substantive level the theories
+are also notably different, from the different sectors of geometry up to the spin of bosonic modes.
+As will be considered, the notion of “gauge” applies to both classes quite intricately.
+2.1 Constraint classes
+How to then determine whether a theory under study is a “gauge theory”? The presence of
+gauge symmetries, thus redundant degrees of freedom versus total variable count, might be seen
+as a sufficient test. The traditional method to establish degrees of freedom is through the Dirac
+Bergmann algorithm, which ultimately classifies the constraint algebra and symmetry structure;
+traditional references are [26–29]. ConsidertheADM3+1split[30], particularlyclearindifferential
+forms [31]. The manifold is assumed to be topologically
+𝑀 =R(𝑡) ×Σ(𝑥1,𝑥2,𝑥3),
+with the “time” direction provided by a vector field 𝑛 adapted to the time coordinate,
+𝑛⌟d𝑡 = L𝑛𝑡 = 1,
+such that any differential form splits into a longitudinal and transverse component,
+𝛼 =⊥𝛼+𝛼.
+Then, the projections are
+⊥𝛼 =d𝑡 ∧𝛼⊥, 𝛼⊥ = 𝑛⌟𝛼,
+𝛼 = (1−⊥)𝛼.
+In particular, the time derivative of a spatial differential form is
+𝛼 =L𝑛𝛼.
+The Dirac-Bergmann procedure is now rather straightforward.
+(7)
+(8)
+(9)
+(10a)
+(10b)
+(11)
+3The Lie group cannot be entirely arbitrary. For example, non-compact Lie groups run into problems with unitarity,
+because the Killing form is indefinite; cf. [23–25] for further discussion.
+4Einstein-Cartan if torsion is permitted, or coframe-Palatini in terms of the variables included — translated to
+tensor-index and with connection variables resolved, the action reduces to the Ricci scalar, even though it is not the
+“Einstein-Hilbert” action per se.
+5
+PoS(FGRGFT2026)012
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+1. Derive the canonical Hamiltonian by means of a Legendre transform of the Lagrangian 𝐿⊥
+∫
+∫
+𝑆 =
+such that
+𝐻𝑐 =
+𝐿 =
+∑︁
+d𝑡 ∧ 𝐿⊥
+𝛼 ∧𝜋𝛼−𝐿⊥,
+𝛼
+with the canonical momentum
+𝜋𝛼 = 𝛿𝐿⊥
+𝛿𝛼 .
+In particular, it is possible to define Poisson brackets
+∫ ∑︁
+{𝐹,𝐺} =
+𝛼
+𝛿𝐹
+𝛿𝛼 ∧ 𝛿𝐺
+𝛿𝜋𝛼 
+− 𝛿𝐺
+𝛿𝛼 ∧ 𝛿𝐹
+(12)
+(13)
+(14)
+(15)
+𝛿𝜋𝛼
+.
+The primary Hamiltonian 𝐻𝑝 is obtained by appending the primary constraint integrals 𝐶.
+2. Studythetimeevolution {𝐻,𝐶} = 0ofconstraints,i.e.theconsistencyconditions. Consistent
+time evolution might necessitate the addition of further (secondary, tertiary, etc.) constraints,
+until either the system proves to be inconsistent or terminates to a total Hamiltonian 𝐻𝑇.
+3. Classify the constraint algebra, by studying Poisson brackets {𝐶𝑖,𝐶𝑗}. A constraint whose
+brackets vanish with all other constraints is first class 1𝐶𝑖, nonvanishing brackets define
+second class constraints 2𝐶𝑖.
+First class constraints 1𝐶𝑖 are related to gauge symmetries, consider they produce gauge transfor
+mations for a dynamical variable 𝐹 in the particle mechanics sense of 𝛿𝐹 = 𝛿𝜆𝑖{𝐹,1𝐶𝑖}, where
+𝜆𝑎 are arbitrary functions; field theory requires smearing. The Dirac conjecture [26] claims that
+all first class constraints (both primary and secondary) correspond to gauge symmetries; it is not
+difficult to construct counter-examples, e.g. consider 𝐿 = 1
+2𝑒𝑦 𝑥2 as in [29]. We will not encounter
+the need for such distinction.
+Instead, General Relativity (6) recovers the Hamiltonian and momentum constraints viz. the
+ADMHamiltonian, in various expressions (unnormalized)
+𝐻GR ∼ 𝑁𝐻+𝑁𝑖𝑃𝑖
+∼ −2𝑒⊥𝑖𝜖𝑖𝑎𝑏𝑐𝑒𝑎 ∧ (3)𝑅𝑏𝑐 + 𝜔⊥𝑎𝑏D𝜋𝑎𝑏
+𝜔 +(𝜋constr.)
+(16)
+The first line is in standard metric variables, introducing lapse 𝑁 and shift 𝑁𝑖, while the second
+is derived in the coframe Palatini formalism — as there are extra variables, there are additional
+constraints, essentially a Gauss constraint on the Lorentz connection; lapse and shift are recovered
+under a 𝑒0⊥ vs. 𝑒𝐼⊥ decomposition, while the (𝜋 constr.) enforce via Lagrange multipliers that 𝜋𝑎 𝑒 = 0
+and 𝜋𝑎𝑏
+𝜔 =𝜖𝑎𝑏𝑐𝑑𝑒𝑐∧𝑒𝑑. Notethatindifferentialformsthelongitudinalprojections 𝑒𝑎 ⊥ and𝜔⊥𝑎𝑏 are
+understood as Lagrange multipliers almost immediately. Nevertheless, the constraints induced by
+lapse and shift are first class, and respectively provide time evolution and spatial diffeomorphisms.
+So, because General Relativity includes first class constraints, and first class constraints are related
+to gauge transformations, the answer appears to be almost trivially that indeed, General Relativity
+is a “gauge theory”.
+6
+PoS(FGRGFT2026)012
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+2.2 Symmetries
+Let us consider the question of symmetries, as we will find that the sectors of geometry that
+Maxwell-Yang-Mills theory and gravity in terms of General Relativity operate upon are almost
+orthogonal. Symmetries really define the meaning of gauge redundancy, as they describe the
+extent of geometry that should be considered equivalent. In the sense of differential geometry,
+the most natural approach would be to adapt the notion of diffeomorphism to principal bundle
+geometry. Beware terminology: here, the general and vertical automorphisms must be separated —
+otherwise, the distinction between General Relativity and Maxwell-Yang-Mills theory obfuscates.
+In particular, see [32, 33] which are also the basis for this section. Hamilton [7] requires bundle
+automorphisms to be 𝐺-equivariant diffeomorphisms that also preserve fibers, 𝜋 ◦ 𝑓 = 𝜋, so they
+are already implicitly vertical and only cover the identity.
+Definition 4. A principal bundle automorphism is a 𝐺-equivariant (𝑓 (𝑝 · 𝑔) = 𝑓 (𝑝) · 𝑔) diffeo
+morphism if there is a diffeomorphism 𝑣 : 𝑀 → 𝑀 such that 𝜋 ◦ 𝑓 = 𝑣 ◦ 𝜋.
+A vertical (i.e. fiber-preserving) principal bundle automorphism requires 𝑣 = id𝑀.
+Following definitions, we ultimately obtain the transformation laws
+𝐴 →𝑔𝐴𝑔−1+𝑔d𝑔−1,
+𝐹 →𝑔𝐹𝑔−1
+(17a)
+(17b)
+and it becomes clear how the cyclic symmetry of Tr from earlier enforces the gauge-invariance
+of the Yang-Mills action. Physics-wise, the approach was historically somewhat opposite, as the
+symmetry transformations were found before the global geometry of the field variables themselves.
+The collection of all automorphisms of 𝑃 defines a (generally infinite-dimensional) group
+Aut(𝑃). Vertical automorphisms define a normal subgroup Aut0(𝑃) ⊂ Aut(𝑃) of it. Following
+Trautman [34], however, if there are absolute elements, i.e. non-dynamical geometric objects
+(without field equations), it is not sufficient to consider just Aut(𝑃) and Aut0(𝑃) as the gauge group
+and pure gauge group respectively. Instead, the gauge group G(𝑃) ⊂ Aut(𝑃) is defined as such to
+preserve the absolute elements. The pure gauge group is defined as G0(𝑃) = G(𝑃) ∩ Aut0(𝑃).
+These are calculable structures, see [32] for further details and references. The gauge group of
+Yang-Mills theory over Minkowski spacetime (i.e. the Minkowski metric 𝜂 is an absolute element)
+can be shown to be G = P ⋉ G0, where the Poincaré group P = 𝑆𝑂(3,1) ⋉ R3,1, while the pure
+gauge group is G0 = {𝑆 : R3,1 → 𝐺}. Asmentioned,gravitational theories utilize the frame bundle
+𝐹(𝑀) directly. The soldering5 1-form 𝜃 ∈ Ω1(𝐹(𝑀),R𝑛) can be seen as an absolute element, so
+the gauge group is found to be
+G ={𝑢 ∈Aut(𝐹(𝑀)) : 𝑢∗𝜃 = 𝜃} Diff(𝑀),
+(18)
+while the pure gauge group is trivially G0 = {id𝐹(𝑀)}. That is, the standard statement that the
+gauge group of General Relativity is the group of diffeomorphisms of spacetime is recovered.
+5Although the definition is not provided here, note that soldering introduces the notion of tangency to a particular
+fiber bundle, roughly by a particular isomorphism between the tangent bundle and the vertical bundle. The tangent
+bundle and the frame bundle are canonically tangent.
+7
+PoS(FGRGFT2026)012
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+Figure 1: The different sectors of internal versus external symmetries. A principal bundle is trivial under
+contractible manifolds, and fibers are isomorphic to the structure group — here, one fiber 𝑈(1) 𝑆𝑂(2) is
+emphasized. Thegaugetransformationdiffeomorphismsactonalmost“orthogonal”directions, sodespitethe
+presence of gauge redundancies and symmetry transformations, the notion of gauge is not trivially equivalent.
+Further, consider that a gauge-gravity unified theory aspires to reduce differences between either sector; the
+the geometric intent is not obvious. Rather than embedding gravitational groups (e.g. Lorentz, Poincaré,
+etc.) into unified groups, it is plausible to try diminish the difference between the base manifold and internal
+gauge space.
+The symmetry sectors of the gauge theories of Maxwell-Yang-Mills type are simply different
+from that of General Relativity — consider figure 1. This is a deeper issue than adherence to any
+particular definition of “gauge theory”. If Trautman [35] were to be taken literally6, gravity in
+terms of General Relativity would trivially not be a gauge theory, because it is a theory of just a
+pseudo-Riemannian metric. In frame bundle variables, the symmetry structure is still substantially
+different; in particular, consider the Atiyah exact sequence for a particularly sharp separation of
+internal and external symmetries,
+0 →𝑃×𝐺g→𝑇𝑃/𝐺 →𝑇𝑀 →0.
+(19)
+Here, the adjoint bundle Ad(𝑃) = 𝑃×𝐺gconstructsvertical(puregauge)infinitesimaldirections on
+𝑃 (essentially by definition, by virtue of identifying gauge and g), 𝑇𝑃/𝐺 includes all infinitesimal
+symmetries of 𝑃 (modulo gauge), andthetangentbundletothebasemanifold𝑇𝑀 isinpureexternal
+directions — and the sequence encodes their interdependence.
+So, we can argue that gravity is not a gauge theory, at least not in any simple (Maxwell-Yang
+Mills) meaning7, this despite the “gauge group” of spacetime diffeomorphisms, and we would still
+not be entirely false in such a belief.
+3. Unification
+We find two opposite answers to the question whether gravity is gauge. However, the issue is
+not just academic, and becomes rather fundamental when trying to unify internal gauge interactions
+6The quote would be that “A classical gauge theory is any physical theory which includes among its dynamical
+variables a connection on a principal 𝐺-bundle over spacetime”.
+7And at least in terms of General Relativity — there is a plurality of formulations of gravity, from Poincaré gauge to
+various teleparallel equivalents and beyond.
+8
+PoS(FGRGFT2026)012
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+with gravity. At the same time, unification of interactions is not a theoretically or observationally
+forced concern in contemporary physics — there are no urgent unexplained phenomena that would
+require or strongly suggest that all interactions come from a single origin. Comparatively, quantum
+gravity is a clear theoretical problem, as the Standard Model is a quantum field theory, while
+General Relativity is not; the resolution is still pending, but consider [36] for an overview of the
+premise. Problemswithclearobservationalbasisincludee.g.DarkMatter[37],Hubbletension[38].
+Unification is unclear in both, so the motivation requires greater explanation.
+3.1 Unified field theories
+Unification has a clear and technical meaning in terms of particle physics and (quantum) field
+theory (on Minkowski space). In particular, refer to Krasnov & Percacci [13], although the premise
+itself has been developed over decades for GUT-s [14–17]. Nevertheless, let us directly reference
+the technical list of requirements that [13] put forth. So, let 𝐺𝐴 and 𝐺𝐵 be two Lie groups that are
+to describe two types of gauge interactions, and the intent is to consider the corresponding gauge
+fields as part of a single unified field.
+1. The gauge groups 𝐺𝐴 and 𝐺𝐵 have to situate as commuting subgroups in a unifying group
+𝐺. There can be additional requirements, such as 𝐺 must be compact and simple, thus with
+a single coupling constant; or perhaps a direct product of such groups with an additional
+discrete symmetry.
+2. All known particles must be put into irreducible representations of the unifying group 𝐺,
+which is then decomposed as a direct sum, when restricted to the broken phase 𝐺𝐴 × 𝐺𝐵.
+Note that a representation restricted to an embedded Lie subgroup 𝐻 ⊂ 𝐺 might instead
+become reducible, even if the initial representation is irreducible; care must be taken that the
+decomposition results in all correct characteristics (e.g. quantum numbers). Often, this also
+results in new particle states.
+3. An order parameter (Higgs field) must be identified that would execute the decomposition.
+This can be a scalar with a linear representation of 𝐺 and an orbit diffeomorphic to 𝐺/(𝐺𝐴×
+𝐺𝐵), but also e.g. the soldering form or tetrad can serve as an order parameter.
+4. The dynamics of the field theory have to be written down, in practice a 𝐺-invariant action
+𝑆 must be supplied. Krasnov & Percacci provide two further sub-requirements, roughly (a)
+there must be a dynamical mechanism to obtain the broken phase, (b) the resulting theory
+must be conformant to reality. It can be added that theory must be consistent — e.g. quantum
+anomalies require separate analysis.
+In terms of quantum field theory and particle physics, this list is entirely natural, and conforms to
+ideas of bosonic gauge theory (especially Yang-Mills type), simplicity (in terms of free parameter
+count and group structure), separation of interactions (resp. order parameters to distinguish broken
+and unbroken symmetry phases). The possible list of grand-unified groups is a small exercise
+in [7] —orderedbyrank, i.e.themaximaldimensionofanembeddedtorussubgroup, wegetrank4:
+𝑆𝑈(3)2, 𝑆𝑈(5),rank5: 𝑆𝑈(6), 𝑆𝑝𝑖𝑛(10) (i.e. 𝑆𝑂(10)),rank6: 𝑆𝑈(3)3, 𝑆𝑈(4)2, 𝑆𝑈(7), 𝐸6,etc.
+All have been studied to comprehensive extent.
+9
+PoS(FGRGFT2026)012
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+However, this list of requirements is not entirely without critique, even in terms of particle
+physics but even more so when the aspiration is to also introduce gravity. The latter bears em
+phasis — in the confines of particle physics, and particularly Yang-Mills theory with the Higgs
+mechanism, the preceding list is quite dominating, and it is generally unclear why or how to change
+any of the expectations. However, as discussed in the preceding section, the geometry of gravity
+is substantively different, so interpretation can diverge — for example, whether to increase the
+similarity of gravity with particles, or particle theory with gravitation. Let us summarize some of
+the core issues.
+1. There is no example of an observationally verified unified theory that would satisfy the
+preceding list fully. The list of requirements of Krasnov & Percacci is primarily, almost
+exclusively even, relevant to Grand-Unified theories of some GUT group. However, particle
+physics is already mostly content in the confines of the Standard Model; the extensions that
+are strictly necessary (e.g. massive neutrinos) do not point toward unified phenomena. Even
+the Electroweak sector with its symmetry breaking pattern
+𝐺EW =𝑈(1)Y ×𝑆𝑈(2)L →𝑈(1)EM
+(20)
+fails the list because 𝑈(1)Y × 𝑆𝑈(2)L is not semi-simple, and, anecdotally, can be thought of
+more as an example of symmetry breaking or the Higgs mechanism rather than unification
+per se. The Standard Model symmetry group 𝑈(1)Y × 𝑆𝑈(2)L × 𝑆𝑈(3)C trivially appends
+the strong interaction sector.
+2. Anysuccessful unification in the history of physics has been of consistently different quality.
+The unification of electricity and magnetism is really contingent of the unification of space
+and time, ultimately into a 4-dimensional Lorentzian manifold. There is a geometric theory
+of Newton-Cartan, Galileian (and Carrollian) geometry [39], but to date no unification
+scheme concordant with the previous list has been put forward; it is not even clear what the
+corresponding order parameter should be (e.g. the speed of light, but in what sense exactly?).
+3. There is no observational support to any unified model. At the same time, unified theories
+often predict consistently different novel phenomenology. New particles are commonplace
+for grand unified models, but generally, they can also imply proton decay or fifth force inter
+actions; Lorentz violation and supersymmetry are model-dependent questions. Consider the
+review of particle physics [4] for an up-to-date recollection of particle phenomena; no support
+has been found for unification-implied particles. Generally, the GUT-scale is thought to be
+around 1015–1016 GeV, by means of renormalization group extrapolation, while unification
+with gravity might (possibly!) happen at Planck scale 1018–1019 GeV [13] — these energies
+are inaccessible for contemporary and near-future collider 104–105 GeV experiments, and
+will remain so for an extended period [40]; rather, observational hope is more linked to
+accessing additional channels and related phenomena.
+4. Whenitcomestogauge-gravityunificationspecifically,thereareseveretheoreticallimitations
+formalized into well-known theorems; in particular, reference is to the Coleman-Mandula
+theorem [41] and generalizations (e.g. Haag-Lopuszanski [42]).
+PoS(FGRGFT2026)012
+10
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+The original paper of Coleman & Mandula provides the theorem in detail, and it will not be
+reproduced in full here; let us only emphasize that the assumptions are entirely natural for
+Poincaré invariant 𝑆-matrix scattering theory: 1) Lorentz invariance, 2) particle-finiteness, 3)
+weak elastic scattering, 4)occurrenceofscattering, and5)anugly[sic!] technicalassumption.
+Then, 𝐺 is locally isomorphic to the direct product of an internal symmetry group and the
+Poincaré group. However, note that gauge-gravity unification can break various assumptions
+for this theorem to hold.
+5. By the preceding discussion of an internal contra a spacetime sector (“external”), it is not
+necessarily even clear what the unified phase should constitute. Formulating gravity as a
+spin-2 field theory to be put into some Yang-Mills-like Lagrangian is only one approach;
+it might be that instead the internal gauge symmetries have to be adapted to base manifold
+symmetry structure — depending on how seriously the relation of gravitation to spacetime
+differential geometry is taken. Or consider [43]: the Hamiltonian in the particle phase space
+is taken as the fundamental object from which physical fields and dynamics is derived; string
+theory considers extended objects in higher-dimensional spaces [44].
+So, we’re presented a difficult premise. On one hand, particle physics has a clear and natural list
+of criteria that is expected from a unified theory. On the other, physical purposefulness of such a
+procedure is unclear, in the phenomena as well as the theory itself.
+Consider a simple, slightly speculative argument to see that gauge-gravity unification might
+immediately run into issues, even before scattering theory is invoked. On grounds of spacetime
+relationalism [45], it is tempting to construct spacetime geometry from purely local notions —
+space and time should not exist by themselves in nothingness. The natural notion to introduce
+would be that of an observer — an observer obtains information through incoming signals, by
+which it constructs any notion of the outside spacetime. It is tempting to promote an observer to a
+(differential) geometric object in its own right, although the viability of such a procedure can ever
+only be determined by the possibility to ultimately reproduce spacetime geometry. Nevertheless,
+consider that in a linear, point-particle-like approximation, an observer could be seen to carry
+information about its state, which could be treated as a vector 𝑣 in some vector space 𝑉. A
+natural comparison is introduced by means of a representation 𝜌 of some group 𝐺. Now, if the
+representation 𝜌 never carries “external” spacetime information, i.e. there is no split 𝜌 = 𝜌ext ⊕ 𝜌int,
+there is no possibility to reconstruct a four-dimensional spacetime. Promoted to global terms, the
+argument would be that the unified phase might instead correspond to a unified group reduction
+of a higher-dimensional manifold. The core issue, however, is that it is extremely difficult to write
+down any Lagrangian theory which would facilitate such a phase transition.
+3.2 Specific examples
+Let us consider three specific examples of gauge-gravity unified theories. The interested reader
+should refer to [13] for further discussion on the plurality of unified models, as the examples are
+only intended to illustrate the many possible divergences of interpretations.
+Smolin [46] proposed a Plebanski-type [47, 48] gauge-gravity unified model, with the action
+𝑆Pl.G = 1
+𝐺 
+∫ 
+�
+�𝐴∧ 𝑅𝐴− 1
+2𝜙𝐴𝐵𝐵𝐴∧ 𝐵𝐵 + 𝑔
+2𝜙𝐴𝐵𝜙𝐴𝐵𝐵𝐶 ∧ 𝐵𝐶,
+(21)
+PoS(FGRGFT2026)012
+11
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+for a unifying group 𝐺 ⊃ 𝑆𝑂(4). Solving the equations of motion
+𝐹𝐴 = 𝜙𝐴𝐵𝐵𝐵 −𝑔𝜙𝐵𝐶𝜙𝐵𝐶𝐵𝐴,
+D𝐵𝐴 =0,
+𝐵(𝐴 ∧ 𝐵𝐵) = 2𝑔𝜙𝐴𝐵𝐵𝐶 ∧ 𝐵𝐶
+for the auxiliary fields eventually provides the semi-on-shell action
+𝑆Pl.G → 1
+𝐺𝑁
+∫ 
+�
+�𝑎 ∧𝑒𝑏∧∗𝐹𝑎𝑏+ 1
+𝛾 𝑒𝑎∧𝑒𝑏∧𝐹𝑎𝑏− Λ
+2 𝑒 − 1
+4 
+∫ 
+Tr 𝑒
+(22a)
+(22b)
+(22c)
+2𝑔2
+𝐹∧∗𝐹+𝜃𝐹∧𝐹 , (23)
+i.e. the theory recovers gravity in Palatini form with the Holst term, and Yang-Mills theory with a
+𝜃 angle. In particular, there are no global spacetime symmetries either, so the Coleman-Mandula
+theorem is avoided. This model is quite beneficial in that it is further easy to supplement modified
+simplicity constraints
+𝐵 = 𝐵(𝑒𝑎,𝜙) or 𝑒𝑎 ∧𝑒𝑏 = 𝑓𝑎𝑏(𝜙)
+(24)
+via Lagrange multipliers, to conform modified theories of gravity to a pre-existing unification
+scheme.
+Graviweak theory [49] is less ambitious than various graviGUT schemes, in that it only intends
+to unify gravity with the weak force in the graviweak symmetry group 𝑆𝑂C(3,1) 
+�
+�𝑂C(4) 
+�
+�𝐿C(2)+×𝑆𝐿C(2)−. Herethe𝑎,𝑏,...areinthevectorrepresentationofthereal 𝑆𝑂R(3,1), ¯𝑎, ¯ 𝑏, . . .
+in the imaginary, and 𝑚,𝑛, . . . and 𝑢,𝑣,. . . are for 𝑆𝐿C(2)+ and 𝑆𝐿C(2)−. The order parameter is a
+generalized soldering form 𝑒 ¯𝑎𝑎, and 𝐴𝑎𝑏 is the graviweak gauge field. With these objects in hand,
+it is straightforward to introduce torsion and curvature,
+𝑇 ¯𝑎𝑎 = d𝑒¯𝑎𝑎 + ¯𝐴¯𝑎 ¯𝑏 ∧ 𝑒 ¯𝑏𝑎 + 𝐴𝑎𝑏 ∧ 𝑒¯𝑎𝑏,
+𝑅¯𝑎𝑎 ¯𝑏𝑏 = 𝑅𝑎𝑏𝛿¯𝑎¯𝑏 + ¯𝑅 ¯𝑎¯𝑏𝛿𝑎𝑏,
+and various actions
+𝑆𝑅1 = 1
+2𝜅1 
+∫ 
+�
+�¯𝑎𝑎¯𝑏𝑏 ∧ 𝑒¯𝑐𝑐 ∧ 𝑒 ¯𝑑𝑑𝜖(¯𝑎𝑎)( ¯𝑏𝑏)(¯𝑐𝑐)( ¯𝑑𝑑),
+∫ 
+�
+�𝑇 = 𝑎1
+𝑡 ¯𝑎𝑎 ¯𝑏𝑏
+¯
+𝑒𝑒 𝑇¯𝑒𝑒 + (𝑡2)𝑒¯𝑎𝑎 ∧ 𝑒 ¯𝑏𝑏 ∧ 𝑒¯𝑐𝑐 ∧ 𝑒 ¯𝑑𝑑𝜖(¯𝑎𝑎)( ¯𝑏𝑏)(¯𝑐𝑐)( ¯𝑑𝑑),
+𝑆𝑅2 = 1
+𝑔2
+2 
+∫ 
+�
+�¯𝑎𝑎¯𝑏𝑏
+¯
+𝑒𝑒 ¯𝑓 𝑓 
+�
+�¯𝑒𝑒 ¯𝑓 𝑓 + (𝑟2)𝑒 ¯𝑎𝑎 ∧ 𝑒 ¯𝑏𝑏 ∧ 𝑒¯𝑐𝑐 ∧ 𝑒 ¯𝑑𝑑𝜖( ¯𝑎𝑎)( ¯𝑏𝑏)(¯𝑐𝑐)( ¯𝑑𝑑),
+with the auxiliary fields 𝑡 ¯𝑎𝑎¯𝑏𝑏
+¯
+𝑒𝑒
+and 𝑟 ¯𝑎𝑎¯𝑏𝑏
+¯
+(25a)
+(25b)
+(26a)
+(26b)
+(26c)
+𝑒𝑒 ¯𝑓 𝑓 
+and the 𝑆𝑂C(4) invariant 𝜖( ¯𝑎𝑎)( ¯𝑏𝑏)(¯𝑐𝑐)( ¯𝑑𝑑). It can be
+shown that the theory has topological ⟨𝑒⟩ = 0 and Minkowski space ⟨𝑒𝑚4𝜇⟩ = 𝑀𝛿𝑚𝜇 phases. There
+is a massive isospin triplet and a massless graviton, and the broken phase has global Lorentz and
+local weak isospin invariance. The Coleman-Mandula theorem is avoided because the unified phase
+with a vanishing order parameter tetrad trivially violates assumptions on the nature of (Minkowski)
+spacetime. This is quite severe, as the geometry becomes metrically degenerate.
+PoS(FGRGFT2026)012
+12
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+Finally, consider a more ambitious reinterpretation in face of the Kaluza-Klein model [50, 51].
+Then, General Relativity is introduced onto a five-dimensional manifold with a compact extra
+dimension, 𝑀5 = 𝑀 × 𝑆,
+𝑆KK = 
+¯𝑀3
+2
+If the metric assumes the form
+¯
+∫
+d5𝑥
+√︁
+−¯𝑔 ¯𝑅( ¯𝑔).
+𝑔𝐴𝐵 = 𝑔𝜇𝜈 +𝜙𝐴𝜇𝐴𝜈 𝜙𝐴𝜇
+𝜙𝐴𝜈
+𝜙 ,
+(27)
+(28)
+then integrating over the extra dimension produces General Relativity and Maxwell electromag
+netism alongside a dilaton multiplier,
+𝑆KK 
+∼ → 𝑀2
+2 
+∫ 
+d4𝑥√−𝑔
+√︁
+𝜙𝑅− 1
+4𝜙𝐹𝜇𝜈𝐹𝜇𝜈 .
+(29)
+This is obtained by dimensional reduction, as the extra dimension separates and the integral can
+be performed exactly. Although the original Kaluza-Klein approach provides a gauge-gravity
+unification, it is not exactly General Relativity with Maxwell gravity, but introduces an inescapable
+dilaton scalar coupling and phenomenological deviations (e.g. fifth forces, difference from inverse
+square laws, issues with chiral fermions, etc.).
+The author of this proceeding was further partial to topological models, e.g. of 𝐵𝐹 type,
+due to chance of minimizing Lagrangian form-difference between Maxwell-Yang-Mills theory and
+gravity and notions of premetric theory a la Hehl & Obukhov [31]. However, the possibility
+of computational support for any such unified model remains slim. As can be seen, there is also
+relatively little unanimous common line on the premise. It can be said that gauge-gravity unification
+is quite hopelessly ad hoc, and heavily interpretation-dependent.
+3.3 Unification and the Cartan Khronon
+Now, consider a modified premise for the theory of gravity, the Cartan Khronon [18] defined
+with the action
+𝑆𝜏[𝜏𝑎,𝜔𝑎𝑏] = 𝑖
+2𝜅 
+∫ 
+D𝜏𝑎 ∧D𝜏𝑏 ∧+𝑅𝑎𝑏
+(30)
+with the basic fields being the complexified 𝑆𝑂C(3,1) Lorentz connection 𝜔𝑎𝑏 and the symmetry
+breaking field, the Khronon8 𝜏𝑎. The specific interest arises from a subtle mixture of physical ideas
+and concepts, e.g. gravitational & ideal dust phenomenology, notions of spacetime generation and
+pregeometry, splitting of internal vs. external space.
+Rather, the metric coframe is not introduced independently, but as a composite field
+𝑒𝑎 = D𝜏𝑎,
+(31)
+8Let us comment that on occasion the Khronon has been called “Cartan-geometric”, but this is somewhat a misnomer.
+Cartan geometry as-is [52] does not introduce a contact vector, and the definition just supplies a condition of linear
+isomorphism 𝐴𝑝 : 𝑇𝑝𝑃 → g, ∀𝑝 ∈ 𝑃 to a principal bundle connection to obtain the Cartan connection. It is better to
+separate Cartan waywiser geometry [53, 54] from standard Cartan geometry models like [55, 56].
+PoS(FGRGFT2026)012
+13
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+Figure 2: The geometric analogy to define the waywiser coframe constraint, by formalizing the concept
+of a physical waywiser into abstract spaces; drawn in analogy with [53, 54] — see for details. The
+model spaces are assumed to roll without slipping. Then, the infinitesimal change of the contact vector is
+𝛿𝜏𝑎 ≡ 𝛿𝑥𝜇(𝜕𝜇𝜏𝑎 + 𝐴𝜇𝑎𝑏𝜏𝑏) = 𝛿𝑥𝜇D𝜇𝜏𝑎. Nevertheless, the constraint must be taken axiomatically, as there
+are too many concepts implicitly assumed when deriving the infinitesimal expansion.
+and in this sense it is also “pregeometric”; however, consider [57] for extended discussion on the
+notion of pregeometry — the author would emphasize this is a philosophical distinction, and the
+meaning varies case-by-case. Equation (31) can be called the coframe waywise constraint, as a
+formalizing the notion of a physical waywiser and a geometrically motivated derivation following
+Westman & Zlosnik [53, 54] suggests metric distances to be defined in such a manner; see also
+figure 2. However, introducing coframe structure through such constraints is found much earlier in
+the works of Trautman [58]. Meanwhile, a mechanical crux is the by-hand symmetry breaking into
+the “time gauge”
+𝜏𝑎 →𝜏𝛿𝑎
+0,
+(32)
+where𝜏 isassumedarealfunction, ameasureofcosmologicaltime. Thetheoryalreadystartedfrom
+a smaller configuration space (𝜏𝑎,𝜔𝑎𝑏), but the symmetry breaking retains almost exclusively the
+connectionvariables𝜔𝑎𝑏,so(30)hasbeentemptinglycalledtheLorentzgaugetheoryofgravity[59,
+60]. In particular, consider also the gauge-fixed semi-on-shell action boundary-equivalent form
+∫
+𝑆𝜏[𝜏𝑎,𝜔𝑎𝑏] 𝜏 gauge
+→
+∮
+𝜏2𝑅𝑎0 ∧+𝑅𝑎0 −
+𝜏D(𝜏𝛿𝑏
+0) ∧ +𝑅0𝑏 .
+(33)
+The boundary analysis is not trivial in terms of symplectic structure or well-posedness of the
+variational problem, but is generally dismissed in the bulk. Although still not in Yang-Mills
+form (5), the product analogy has been somewhat improved.
+In practice, the Cartan Khronon can also be seen as a self-dual formulation of Einstein-Cartan
+gravity with a modified coframe definition, as given by (31). However, the phenomenology is
+not as straightforward as the description might imply, especially as enforced by the symmetry
+PoS(FGRGFT2026)012
+14
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+breaking (32). Largely this was classified already in [18], with the Hamiltonian
+𝐻𝜏 =+𝜔𝐼0
+⊥𝜖𝐼𝐽𝐾+D(𝑒𝐽 ∧ 𝑒𝐾) + 𝑁(𝑃
+√︁
+1 +𝜕𝐼𝜏𝜕𝐼𝜏 +𝜖𝐼𝐽𝐾𝑒𝐼 ∧+𝑅𝐽𝐾)
++ 𝑁𝐼(𝑃𝜕𝐼𝜏 +2𝜖𝐼𝐽𝐾𝑒𝐽 ∧+𝑅0𝐾), (34)
+i.e. General Relativity in self-dual Ashtekar in the presence of ideal dust; the latter can be interpreted
+as cosmological time, or Dark Matter. So, action (30) recovers the phenomenology of the more
+familiar Einstein-Aether models
+𝑆𝜏 Aether[𝑔, 𝜏, 𝜌] = 1
+2 
+∫ √−𝑔d4𝑥 𝑅 − 𝜌(𝜕𝜇𝜏𝜕𝜇𝜏 +1) ,
+but in a more compact presentation and additional symmetry breaking. Dust is known to assist with
+quantization [61], while Lorentz symmetry breaking is heavily constrained [62–66].
+(35)
+What interests us here is unification. It is not entirely clear how to handle modified theories
+like (30): there are several competing possibilities. The crudest reading is just through the con
+straint (31), which can be seen as an inclusion principle to introduce the notion of some “Khronon”
+into any previously derived gauge-gravity unified model. This is a genuine issue, because it trivi
+alizes much of the possible novelty that can be obtained, reducing the task to classifying previous
+Lagrangians in the presence of new constraints. The expected physical novelty becomes brazenly
+unclear. Even here, consider the graviweak theory of Nesti & Percacci [49]. It is not difficult to
+substitute
+𝑒 ¯𝑎𝑎 → D𝜏¯𝑎𝑎
+(36)
+and then classify phenomenology, but the value proposition becomes unclear. Similarly, it is
+possible to complexify the Plebanski model of Smolin, restrict to self-dual curvatures, supplement
+an additional simplicity constraint
+𝑒𝑎 ∧𝑒𝑏 = D𝜏𝑎 ∧D𝜏𝑏,
+(37)
+and then verify consistency — but it is not clear how this would benefit either proposal.
+On more Effective Field Theory grounds, any particular Lagrangian is not sacred by itself.
+Agenuine path forward would be to classify the phenomenology of the possible Lagrangian span
+and symmetry group structure. A methodological remark is that as soon as new field content
+is introduced into the Lagrangian, it becomes a merited question what all the different possible
+contractions and products might implicate. The Khronon in particular is special because of the
+possibility of undifferentiated contractions through 𝜏𝑎.
+Theauthor tried(unsuccessfully)todeviseaparticularpreferredLagrangiananalogyto(30). As
+is always the case withunconstrainedproblems,theyrequireadditionalprinciplestoevenpossiblybe
+well-defined. For the case of the Khronon, the most pressing issue was the triviality of the inclusion
+principle(31), whichwoulddeformthetasktoanendlessverificationofconstraintconsistencyinany
+preceding unified model; there would be absolutely no specialty to the Khronon (30) itself. Rather,
+the aspiration was to achieve a greater Lagrangian similarity between the internal gauge sector and
+gravity, such that the unified phase would be topological, thus allow for maximal symmetry in the
+BF action (4a). For a smooth transition, the presence of the (4-dimensional) inverse metric
+𝑔𝜇𝜈 = 4𝜖𝛼1𝛼2𝛼3𝜇𝜖𝛽1𝛽2𝛽3𝜈𝑔𝛼1𝛽1
+𝑔𝛼2𝛽2
+𝑔𝛼3𝛽3
+𝜖𝜌1𝜌2𝜌3𝜌4𝜖 𝜎1𝜎2𝜎3𝜎4𝑔𝜌1𝜎1
+𝑔𝜌2𝜎2
+𝑔𝜌3𝜎3
+𝑔𝜌4𝜎4 
+,
+(38)
+PoS(FGRGFT2026)012
+15
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+in the Hodge star of the Yang-Mills action was to be avoided, as it is singular when the metric
+vanishes (e.g. possibly in a “pregeometric” phase). Meanwhile, the first order form of internal
+gauge theory
+∫
+𝑆1st YM =
+Tr 𝐹∧𝐵− 𝑔2
+2 𝐵∧∗𝐵 ,
+(39)
+adds a term that mimics the cosmological constant of gravitational theory. Consider that beyond just
+the introduction of a simple auxiliaryfield, itrelatestoparentsystemformalismfordualities[67,68],
+the Ostrogradski procedure to lower derivative order [69], and on more philosophical grounds,
+dynamically executes the constitutive law of premetric theory9 [31]; significantly more speculative
+readings would be toward bimetric theory or some algebraic reinterpretations and transformations
+(“rotations”) between the internal gauge and gravitational sector. Nevertheless, writing down the
+𝑈(1) Isokhronon action
+∫
+𝑆𝜙 =
+Tr 1
+2 𝜖𝑎𝑏𝑐𝑑D𝜙𝑎 ∧ 𝑒𝑏 ∧D𝜙𝑐 ∧𝑒𝑑 +𝜂𝑎𝑏D𝜙𝑎 ∧𝑒𝑏 ∧𝐹 .
+is not unsubstantiated, and indeed, the equations of motion
+𝜖𝑎𝑏𝑐𝑑𝑒𝑏D𝜙𝑐 ∧ 𝑒𝑑 +𝜂𝑎𝑏𝑒𝑏 ∧ 𝐹 = 𝑋𝑎, D𝑋𝑎 = 0,
+D𝜙𝑎 ∧𝑒𝑎 = ∗𝐹 + 1
+2 (∗𝑋𝑎) ∧𝑒𝑎.
+(40)
+(41a)
+(41b)
+do introduce a magnetization-polarization background, somewhat mimicking the ideal dust of the
+Khronon (30). However, consider that it can be shown that the Isokhronon does not introduce any
+new degrees of freedom, and indeed the constraint algebra has a torsion dependence10, so it is not
+a consistent analogue to electromagnetic theory.
+However, generally it is a rather hopeless endeavor to try to construct an internal gauge
+theory Lagrangian that would facilitate a particular theory of gravity, to then open a new window to
+unification. ThenotionofLagrangiansimilarityisinprinciplenovel, butexecutingtheseaspirations
+uniquely, in terms of something akin to a commutative diagram
+Ω𝑛−2(g)
+𝐵
+𝐶int
+Ω𝑛−2(gint)
+𝐵int=∗𝐹
+𝜙i-e
+𝜙e-i
+𝐶ext
+Ω𝑛−2(gext)
+𝐵ext=∗(𝑒𝑎∧𝑒𝑏)
+(42)
+is simply impossible, and the physical value is unclear. Such a diagram (42) is ill-defined on several
+grounds: it does not clearly extend to a map on sets, sections, polynomials, or otherwise. The
+Khronon 𝜏𝑎 should rather be modeled after the Higgs field rather than the hypersurface basis or
+9Indeed, premetric theory might be argued to be a rewriting of field theory geometry with an step-by-step introduction
+of dynamics. Inthis sense, the introduction of a connection onto a principal bundle also automatically introduces all other
+required quantities, and topological field theory is the phase of “motion” before dynamics is imposed; the constitutive
+law becomes just any transformation of topological field theory to metric theory.
+10The torsional issues can be immediately seen when integrating by parts over D𝜙𝑎.
+PoS(FGRGFT2026)012
+16
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+𝐵-field, but bereft of any preferred correspondence between the gravitational and internal sector,
+we are similarly bereft of any clear theory extension principle.
+Let us be more explicit. Formalizing the notion of “similarity” is not mathematically straight
+forward, and can obtain multiple different meanings. In a continuous sense, a metric distance might
+provide a measure of similarity between two points, but it does not carry over to functional spaces
+of actions in any simple sense. On the other hand, morphisms measure the carryover of some
+structure — similarly, this does not straightforwardly generalize to Lagrangian form-similarity. It
+is unclear how to introduce any notion of how to “rotate” between theories (motivated from group
+actions or homotopy), and equivalence relations or orderings are of little assistance. But lacking any
+preferred schema, appending modified simplicity constraints is mathematically somewhat trivial —
+overall, between a rock and a hard place.
+4. Conclusion
+A short and partly geometric perspective to the question of unification has been provided,
+with an emphasis how the premise is heavily dependent on the chosen interpretation of what the
+unified phase might constitute. Unification remains an unsolved problem, not least due to the
+lack of pressing observational and experimental guidance, but also due to some ambiguity in the
+theoretical and philosophical premise. At present, unification is not an issue that is necessarily
+demanding resolution. However, almost contradictorily, it is part of the aspiration of theoretical and
+fundamental physics, because it embodies the desire for greater explanatory depth and increased
+simplicity of the theoretical description. It remains to be seen how this direction will ultimately
+resolve.
+The standard, modern premise for gauge theory is the differential geometry of principal bun
+dles. So, is gravity part of gauge theory? Although several perspectives were provided, arguing in
+nearly opposite directions, let us conclude on more unambiguous terms — yes, gravity possesses an
+inescapably gauge structure, although this differs fundamentally from Maxwell-Yang-Mills gauge
+symmetry. However, the meaning of this insight requires careful treatment, and extends beyond
+just a semantic difference. The presence of first class constraints and redundant degrees of freedom
+is a straightforward indicator of gauge structure [26–29], but the symmetry sectors are quite fun
+damentally different [32, 33]. The problem is at the forefront when trying to unify internal gauge
+interactions with gravity, to the point that it is a point of contention what the unified phase might
+even be.
+As briefly mentioned, more speculative continuations would be to try to further internal gauge
+analogies, e.g. on the coframe 𝑒𝑎, hypersurface basis 𝑒𝑎 ∧ 𝑒𝑏, premetric excitation 𝐵, Lagrangian
+etc. level. It is tempting to reframe spacetime generation in a local approach, stitching together
+individual tangent spaces to a full manifold 𝑇𝑝𝑀 → 𝑀, or perhaps imposing the unified phase as
+junctioned to the base manifold in some tangent sense, so the total geometry becomes 𝑀uni ∪ 𝑀base;
+this embraces relationalist philosophy [45] more directly. It is tempting to interpret severely limiting
+theorems such as Coleman-Mandula [41] as implicating a more severe phase transition than what
+GUT-like models might predict; indeed, a vanishing tetrad order parameter like in graviweak
+theory [49] already predicates a degenerate metric region. A severe issue, however, is that it
+becomes incredibly difficult to write any sense of consistent theory, rather than individual solution
+PoS(FGRGFT2026)012
+17
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+candidates. In this sense, Lagrangian field theory continues to dominate, and options are many [13].
+The author would argue that the core unification issue remains a distinction between internal and
+external space, and until significantly stronger empirical or theoretical support, any attempt at
+unification requires an on-faith choice of resolution. Although the answer remains to be seen,
+nevertheless, an increase in the sophistication of the treatment of both spacetime as well as field
+theory geometry leaves a more optimistic view on the possible definition of new unified theories.
+References
+[1] G. Senjanović and M. Zantedeschi, Minimal SU(5) theory on the edge: The importance of
+being effective, Phys. Rev. D 109 (2024) 095009 [2402.19224].
+[2] J. Hisano, Proton decay in SUSY GUTs, PTEP 2022 (2022) 12B104 [2202.01404].
+[3] S. Saad, Probing minimal grand unification through gravitational waves, proton decay, and
+fermion masses, JHEP 04 (2023) 058 [2212.05291].
+[4] Particle Data Group collaboration, Review of particle physics, Phys. Rev. D 110 (2024)
+030001.
+[5] C. Fournel, S. Lazzarini and T. Masson, Formulation of gauge theories on transitive Lie
+algebroids, J. Geom. Phys. 64 (2013) 174 [1205.6725].
+[6] A. Kotov and T. Strobl, Lie algebroids, gauge theories, and compatible geometrical
+structures, Rev. Math. Phys. 31 (2018) 1950015 [1603.04490].
+[7] M.J.D. Hamilton, Mathematical Gauge Theory, Universitext, Springer, Cham (2017),
+10.1007/978-3-319-68439-0.
+[8] M. Fecko, Differential geometry and Lie groups for physicists, Cambridge University Press
+(2011).
+[9] T. Frankel, The Geometry of Physics, Cambridge University Press (1997).
+[10] M. Nakahara, Geometry, Topology and Physics, Institute of Physics Publishing (2003).
+[11] D. Bleecker, Gauge Theory and Variational Principles, Addison-Wesley Publishing
+Company (1981).
+[12] D.S. Freed and K.K. Uhlenbeck, Instantons and Four-Manifolds, Mathematical Sciences
+Research Institute Publications, Springer (1991).
+[13] K. Krasnov and R. Percacci, Gravity and Unification: A review, Class. Quant. Grav. 35
+(2018) 143001 [1712.03061].
+[14] P. Langacker, Grand Unified Theories and Proton Decay, Phys. Rept. 72 (1981) 185.
+[15] W. de Boer, Grand unified theories and supersymmetry in particle physics and cosmology,
+Prog. Part. Nucl. Phys. 33 (1994) 201 [hep-ph/9402266].
+PoS(FGRGFT2026)012
+18
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+[16] S. Raby, Grand Unified Theories, in 2nd World Summit: Physics Beyond the Standard
+Model, 2006 [hep-ph/0608183].
+[17] P. Nath and P. Fileviez Perez, Proton stability in grand unified theories, in strings and in
+branes, Phys. Rept. 441 (2007) 191 [hep-ph/0601023].
+[18] T. Złośnik, F. Urban, L. Marzola and T. Koivisto, Spacetime and dark matter from
+spontaneous breaking of Lorentz symmetry, Class. Quant. Grav. 35 (2018) 235003
+[1807.01100].
+[19] R. Penrose, Techniques of Differential Topology in Relativity, Society of Industrial and
+Applied Mathematics (1972).
+[20] S.W. Hawking and G.F.R. Ellis, The Large Scale Structure of Space-Time, Cambridge
+Monographs on Mathematical Physics, Cambridge University Press (1973).
+[21] D.J. Saunders, The Geometry of Jet Bundles, Cambridge University Press (2009).
+[22] I.M. Anderson, Introduction to the variational bicomplex, in Mathematical Aspects of
+Classical Field Theory, M. Gotay, J. Marsden and V. Moncrief, eds., vol. 132 of
+Contemporary Mathematics (1992).
+[23] Cahill, Kevin and Ozenli, Sertac, Unitary gauge theories of noncompact groups, Phys. Rev.
+D27(1983) 1396.
+[24] A.E. Margolin and V.I. Strazhev, Yang-Mills field quantization with noncompact gauge
+group, Mod. Phys. Lett. A 7 (1992) 2747.
+[25] A.A. Tseytlin, On gauge theories for nonsemisimple groups, Nucl. Phys. B 450 (1995) 231
+[hep-th/9505129].
+[26] Dirac, Paul A. M., Lectures on Quantum Mechanics, Belfer Graduate School of Science,
+Yeshiva University (1964).
+[27] Anderson, James L. and Bergmann, Peter G., Constraints in Covariant Field Theories, Phys.
+Rev. 83 (1951) 1018.
+[28] Sundermeyer, Kurt, Constrained Dynamics, Lecture Notes in Physics, Springer-Verlag
+(1982).
+[29] Henneaux, Marc and Teitelboim, Claudio, Quantization of Gauge Systems, Princeton
+University Press (1992).
+[30] R.L. Arnowitt, S. Deser and C.W. Misner, The Dynamics of general relativity, Gen. Rel.
+Grav. 40 (2008) 1997 [gr-qc/0405109].
+[31] Hehl, Friedrich W. and Obukhov, Yuri N., Foundations of Classical Electrodynamics,
+Birkhäuser (2003).
+PoS(FGRGFT2026)012
+19
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+[32] S. Brezina, E. Boffo and M. Krššák, Teleparallel gravity from the principal bundle viewpoint,
+JHEP 05 (2026) 182 [2507.23672].
+[33] A. Trautman, On groups of gauge transformations, in Geometrical and Topological Methods
+in Gauge Theories, J.P. Harnad and S. Shnider, eds., pp. 114–120, Springer, 1980.
+[34] Trautman, A. and Pirani, F. A. E. and Bondi, H., ed., Lectures on General Relativity, vol. 1,
+Prentice-Hall (1964).
+[35] Trautman, A., Yang-Mills theory and Gravitation: A comparison, 1982.
+[36] R. Martini, G.P. Vacca and O. Zanusso, Perturbative approaches to nonperturbative quantum
+gravity, in Handbook of Quantum Gravity, C. Bambi, L. Modesto and I. Shapiro, eds.,
+(Singapore), pp. 1097–1142, Springer Nature Singapore (2024), DOI.
+[37] M. Cirelli, A. Strumia and J. Zupan, Dark Matter, 2406.01705.
+[38] E. Di Valentino, O. Mena, S. Pan, L. Visinelli, W. Yang, A. Melchiorri et al., In the realm of
+the Hubble tension—a review of solutions, Class. Quant. Grav. 38 (2021) 153001
+[2103.01183].
+[39] Schwartz, Philip K., Newton–Cartan Gravity, Lecture Notes in Physics, Springer Cham
+(2026).
+[40] G. Arduini et al., Comparative evaluation of future collider options, 2025, DOI
+[2511.20417].
+[41] Coleman, Sidney and Mandula, Jeffrey, All Possible Symmetries of the 𝑆 Matrix, Phys. Rev.
+159 (1967) 1251.
+[42] R. Haag, J.T. Lopuszanski and M. Sohnius, All Possible Generators of Supersymmetries of
+the s Matrix, Nucl. Phys. B 88 (1975) 257.
+[43] C. Pfeifer and J.J. Relancio, Unified field theory from Hamilton cotangent bundle geometry
+The Einstein-Maxwell system, 2025.
+[44] J. Polchinski, String theory, Cambridge Monographs on Mathematical Physics, Cambridge
+University Press (1998).
+[45] Oliver Pooley, Substantivalist and Relationalist Approaches to Spacetime, in The Oxford
+Handbook of Philosophy of Physics, Robert Batterman, ed., Oxford University Press USA
+(2013).
+[46] L. Smolin, Plebanski action extended to a unification of gravity and Yang-Mills theory, Phys.
+Rev. D 80 (2009) 124017 [0712.0977].
+[47] Plebański, Jerzy F., On the separation of Einsteinian substructures, J. Math. Phys. 18 (1977)
+2511.
+PoS(FGRGFT2026)012
+20
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+[48] K. Krasnov, Plebanski Formulation of General Relativity: A Practical Introduction, Gen.
+Rel. Grav. 43 (2011) 1 [0904.0423].
+[49] F. Nesti and R. Percacci, Graviweak Unification, J. Phys. A 41 (2008) 075405 [0706.3307].
+[50] J.M. Overduin and P.S. Wesson, Kaluza-Klein gravity, Phys. Rept. 283 (1997) 303
+[gr-qc/9805018].
+[51] M.J. Duff, B.E.W. Nilsson and C.N. Pope, Kaluza-Klein Supergravity, Phys. Rept. 130
+(1986) 1.
+[52] R.W. Sharpe, Differential Geometry, Springer (1997).
+[53] H.F. Westman and T.G. Zlosnik, Gravity, Cartan geometry, and idealized waywisers, 2012.
+[54] H.F. Westman and T.G. Zlosnik, An introduction to the physics of Cartan gravity, Annals
+Phys. 361 (2015) 330 [1411.1679].
+[55] D.K. Wise, MacDowell-Mansouri gravity and Cartan geometry, Class. Quant. Grav. 27
+(2010) 155010 [gr-qc/0611154].
+[56] S. Gielen and D.K. Wise, Lifting General Relativity to Observer Space, J. Math. Phys. 54
+(2013) 052501 [1210.0019].
+[57] D. Meschini, M. Lehto and J. Piilonen, Geometry, pregeometry and beyond, Stud. Hist. Phil.
+Sci. B 36 (2005) 435 [gr-qc/0411053].
+[58] Trautman, Andrzej, On the Structure of the Einstein-Cartan Equations, Symposia
+Mathematica 12 (1973) 139.
+[59] T.S. Koivisto and L. Zheng, Black holes in Lorentz gauge theory, Phys. Rev. D 111 (2025)
+064008 [2408.10100].
+[60] T. Koivisto, L. Zheng and T. Zlosnik, Spin(4) gauge theory of space, time, gravitation,
+matter, and dark matter, Phys. Rev. D 113 (2026) 124069 [2507.00968].
+[61] V. Husain and T. Pawlowski, Time and a physical Hamiltonian for quantum gravity, Phys.
+Rev. Lett. 108 (2012) 141301 [1108.1145].
+[62] K. Yagi, D. Blas, E. Barausse and N. Yunes, Constraints on Einstein-Æther theory and
+Hořava gravity from binary pulsar observations, Phys. Rev. D 89 (2014) 084067
+[1311.7144].
+[63] J. Oost, S. Mukohyama and A. Wang, Constraints on Einstein-aether theory after
+GW170817, Phys. Rev. D 97 (2018) 124023 [1802.04303].
+[64] D. Mattingly, Modern tests of Lorentz invariance, Living Rev. Rel. 8 (2005) 5
+[gr-qc/0502097].
+PoS(FGRGFT2026)012
+21
+Gravity is gauge? A unification perspective
+Priidik Gallagher
+[65] S. Liberati, Tests of Lorentz invariance: a 2013 update, Class. Quant. Grav. 30 (2013)
+133001 [1304.5795].
+[66] LHAASO collaboration, Stringent Tests of Lorentz Invariance Violation from LHAASO
+Observations of GRB 221009A, Phys. Rev. Lett. 133 (2024) 071501 [2402.06009].
+[67] S.E. Hjelmeland and U. Lindstrom, Duality for the nonspecialist, 1997.
+[68] F. Quevedo, Duality and global symmetries, Nucl. Phys. B Proc. Suppl. 61 (1998) 23
+[hep-th/9706210].
+[69] Deser, S, A note on first-order formalism and odd-derivative actions, Classical and Quantum
+Gravity 23 (2006) 5773.
+PoS(FGRGFT2026)012
+22
+
+
+
+
+Home what's PoS for organizers for chairpersons for authors for readers staff
+Volume 532 - Foundations of General-Relativistic Gauge Field Theory (FGRGFT2026) - Contributed talks
+Towards General Relativity as a generalized Yang-Mills theory
+H. Winterroth* and L. Fatibene
+*: corresponding author
+Full text: pdf
+Published on: July 31, 2026
+Abstract
+As an application of the generalized principal bundle theory to covariant Lagrangian field theories, we aim at the development of an instance of generalized gauge theories, with the prospect of a unifying language for Yang-Mills theories and General Relativity. After reviewing the basic definitions of Lie group fiber bundles and generalized principal bundles, we provide horizontal lift and local characterizations of Lie group fiber bundle connections and generalized principal connections. Subsequently, we consider in the framework of classical field theories the kinematics and dynamics sides of generalized principal connections, which lead to a proposed notion of generalized Yang-Mills theories. Finally, we show how vector bundles are examples of generalized principal bundles and that a generalized principal connection on a vector bundle is an affine connection given in terms of basic soldering forms. We are able to recover, under appropriate assumptions, the Vielbein formulation of (vacuum) General Relativity in this setting, hinting at a (generalized) gauge theory of gravity.
+DOI: https://doi.org/10.22323/1.532.0010
+How to cite
+Metadata are provided both in article format (very similar to INSPIRE) as this helps creating very compact bibliographies which can be beneficial to authors and readers, and in proceeding format which is more detailed and complete.
+
+Open Access
+Creative Commons LicenseCopyright owned by the author(s) under the term of the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.
+Communicate with the PoS editorial office | Cookie policy | Privacy policy
+
+Published by SISSA Medialab srl | Partita IVA: IT01097780322
