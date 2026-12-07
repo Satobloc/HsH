@@ -18,7 +18,7 @@ measure of cognition. Inputs MPA and FAA are abstract real-valued scores.
 namespace HsHVerification.OrsonFAMAProperties
 
 /-- Per-question forgetting weight from the published criterion counts. -/
-def forgettingWeight (nPresence nForget : ℕ) : ℝ :=
+noncomputable def forgettingWeight (nPresence nForget : ℕ) : ℝ :=
   (nForget : ℝ) / ((nPresence + nForget : ℕ) : ℝ)
 
 /-- The forgetting weight is nonnegative. -/
