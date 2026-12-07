@@ -31,6 +31,7 @@ import HsHVerification.OrsonEvidenceFlowScope
 import HsHVerification.OrsonCRTCEventEvidenceBridge
 import HsHVerification.OrsonReadoutSignatureIdentifiability
 import HsHVerification.OrsonDependenceIdentifiability
+import HsHVerification.OrsonFAMAProperties
 import Mathlib
 
 /-! Smoke test for the HsH formal-verification pipeline.
