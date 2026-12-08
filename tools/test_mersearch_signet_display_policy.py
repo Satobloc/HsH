@@ -37,7 +37,7 @@ with TemporaryDirectory() as tmp:
     # Match the compatibility hotfix used by all four production request bridges.
     runtime_text = SCRIPT.read_text(encoding="utf-8")
     hotfix_applied = False
-    if not re.search(r"^TOOL_NAME\\s*=", runtime_text, flags=re.M):
+    if not re.search(r"^TOOL_NAME\s*=", runtime_text, flags=re.M):
         marker = "TEXT_EXTS="
         if marker not in runtime_text:
             raise AssertionError("Cannot apply the bridge compatibility hotfix")
