@@ -4,7 +4,6 @@ import hashlib
 import importlib.util
 import json
 import re
-import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -49,7 +48,6 @@ with TemporaryDirectory() as tmp:
         hotfix_applied = True
     runtime_script = out / "search_archive_content.py"
     runtime_script.write_text(runtime_text, encoding="utf-8")
-    shutil.copy2(SCRIPT.with_name("conversation_json_sniff.py"), out / "conversation_json_sniff.py")
 
     subprocess.run(
         [sys.executable, str(runtime_script), str(root), "--expr", "needle",
