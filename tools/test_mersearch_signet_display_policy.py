@@ -26,29 +26,15 @@ with TemporaryDirectory() as tmp:
     root = Path(tmp) / "source"
     out = Path(tmp) / "out"
     root.mkdir()
-    source = root / "fixture.json"
-    original_obj = {
-        "id": "fixture-conversation",
-        "conversation_id": "fixture-conversation",
-        "title": "Synthetic signet display fixture",
-        "mapping": {
-            "message-1": {
-                "message": {
-                    "id": "message-1",
-                    "create_time": 1796730000,
-                    "author": {"role": "user", "name": "Nathan"},
-                    "content": {"parts": ["needle " + signet + " tail"]},
-                }
-            }
-        },
-    }
-    source.write_text(json.dumps(original_obj, ensure_ascii=False), encoding="utf-8")
-    original_bytes = source.read_bytes()
+    source = root / "fixture.txt"
+    original_bytes = ("needle " + signet + " tail\n").encode("utf-8")
+    source.write_bytes(original_bytes)
     before = hashlib.sha256(original_bytes).hexdigest()
 
     subprocess.run(
-        [sys.executable, str(SCRIPT), str(root), "--expr", "needle", "--out", str(out)],
-        check=True, capture_output=True, text=True,
+        [sys.executable, str(SCRIPT), str(root), "--expr", "needle",
+         "--viewer-root", str(root), "--out", str(out)],
+        check=True,
     )
 
     outputs = {
