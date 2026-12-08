@@ -1,12 +1,15 @@
-"""Regression tests for Mersearch's source-preserving signet display rule."""
+"""End-to-end regression tests for source-preserving Mersearch signet display."""
+import csv
 import hashlib
 import importlib.util
+import json
+import subprocess
 import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-script = Path(__file__).with_name("search_archive_content.py")
-spec = importlib.util.spec_from_file_location("mersearch_searcher", script)
+SCRIPT = Path(__file__).with_name("search_archive_content.py")
+spec = importlib.util.spec_from_file_location("mersearch_searcher", SCRIPT)
 module = importlib.util.module_from_spec(spec)
 sys.modules[spec.name] = module
 spec.loader.exec_module(module)
@@ -20,15 +23,55 @@ assert shown == {"excerpt": ["x[OWL]"], "metadata": {"query": "[OWL]"}}
 assert signet not in repr(shown)
 
 with TemporaryDirectory() as tmp:
-    source = Path(tmp) / "original.txt"
-    original = ("Nathan's original " + signet + " source").encode("utf-8")
-    source.write_bytes(original)
-    before = hashlib.sha256(source.read_bytes()).hexdigest()
-    # Display transformation is applied to a derived string, never the file.
-    derived = module.display_text(source.read_text(encoding="utf-8"))
-    after = hashlib.sha256(source.read_bytes()).hexdigest()
-    assert "[OWL]" in derived and signet not in derived
-    assert before == after
-    assert source.read_bytes() == original
+    root = Path(tmp) / "source"
+    out = Path(tmp) / "out"
+    root.mkdir()
+    source = root / "fixture.json"
+    original_obj = {
+        "id": "fixture-conversation",
+        "conversation_id": "fixture-conversation",
+        "title": "Synthetic signet display fixture",
+        "mapping": {
+            "message-1": {
+                "message": {
+                    "id": "message-1",
+                    "create_time": 1796730000,
+                    "author": {"role": "user", "name": "Nathan"},
+                    "content": {"parts": ["needle " + signet + " tail"]},
+                }
+            }
+        },
+    }
+    source.write_text(json.dumps(original_obj, ensure_ascii=False), encoding="utf-8")
+    original_bytes = source.read_bytes()
+    before = hashlib.sha256(original_bytes).hexdigest()
 
-print("PASS signet substitution, nested output sanitization, and source-byte preservation")
+    subprocess.run(
+        [sys.executable, str(SCRIPT), str(root), "--expr", "needle", "--out", str(out)],
+        check=True, capture_output=True, text=True,
+    )
+
+    outputs = {
+        name: (out / name).read_text(encoding="utf-8")
+        for name in ("SEARCH_RESULTS.json", "SEARCH_RESULTS.jsonl",
+                     "SEARCH_RESULTS.csv", "SEARCH_RESULTS.md")
+    }
+    for name, content in outputs.items():
+        assert signet not in content, f"literal signet leaked into {name}"
+        assert "[OWL]" in content, f"display substitution missing from {name}"
+
+    result = json.loads(outputs["SEARCH_RESULTS.json"])
+    hit = result["hits"][0]
+    assert "[OWL]" in hit["excerpt"]
+    assert hit["source_sha256"] == before
+    jsonl_hit = json.loads(outputs["SEARCH_RESULTS.jsonl"].splitlines()[0])
+    assert "[OWL]" in jsonl_hit["excerpt"]
+    csv_hit = next(csv.DictReader(outputs["SEARCH_RESULTS.csv"].splitlines()))
+    assert "[OWL]" in csv_hit["excerpt"]
+    assert "Provenance notice" in outputs["SEARCH_RESULTS.md"]
+
+    after = hashlib.sha256(source.read_bytes()).hexdigest()
+    assert before == after
+    assert source.read_bytes() == original_bytes
+
+print("PASS: helper, JSON/JSONL/CSV/Markdown output redaction, and source-byte/hash preservation")
