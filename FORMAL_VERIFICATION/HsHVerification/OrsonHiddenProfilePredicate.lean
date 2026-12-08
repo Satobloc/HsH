@@ -154,7 +154,7 @@ theorem aggregate_filter_does_not_entail_every_agent_locally_wrong :
   exact not_every_agent_is_locally_wrong
     (implication aggregate_filter_thresholds_pass)
 
-#eval (hiddenProfilePredicate, everyAgentLocallyWrong, hiddenAccuracy, fullAccuracy)
+#eval (decide hiddenProfilePredicate, decide everyAgentLocallyWrong, hiddenAccuracy, fullAccuracy)
 
 #print axioms private_information_is_pairwise_disjoint
 #print axioms private_information_covers_unshared_information
