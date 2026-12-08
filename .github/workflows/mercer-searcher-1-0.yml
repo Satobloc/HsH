@@ -2,7 +2,7 @@ name: Mercer Searcher 1.0 Acceptance
 
 on:
   push:
-    branches: [main]
+    branches: [main, mersearch-stable-1.0]
     paths:
       - 'tools/search_archive_content.py'
       - 'WORKSPACES/MERCER/test_mercer_searcher_1_0.py'
