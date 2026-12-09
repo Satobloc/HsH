@@ -11,8 +11,8 @@ The Credenza is a small, persistent interface to a much larger repository. It ke
 1. Read **Overview** below for the larger project and its priority relationships.
 2. Read **Active Work** for the one bounded task currently being pursued.
 3. Read **Parking Lot** before resuming interrupted work.
-4. Read `runner.json` for compact aliases.
-5. Resolve source anchors only when needed, using `pilot-manifest.json`. The capsule is `pilot-capsule.b64`.
+4. Read `runner.json` for compact aliases and the live Unicode ticker strings.\n5. Use `FLOW_GLYPH_REGISTRY_v1.md` as the mandatory one-character-per-Tick codebook.
+6. Resolve source anchors only when needed, using `pilot-manifest.json`. The capsule is `pilot-capsule.b64`.
 
 ## Overview
 
@@ -36,7 +36,7 @@ The September 12 Clinamen check-in is a recovered assistant-authored concept rec
 
 **ID:** `FLOW:S07:CREDENZA:PILOT:0001`  
 **Status:** ACTIVE / PILOT / REVIEWABLE  
-**Origin:** Nathan's direct December 9 instruction to put the Credenza plan into action.
+**Origin:** Nathan's direct December 9 instruction: use the Credenza as the working tasklist, put the Training School first, and execute SAT corrections from the 2023–25 archive.
 
 Completed:
 - Read S07, the Clinamen check-in, the survey addendum, the namespace architecture and archive-tool priority protocol.
