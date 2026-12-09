@@ -1,0 +1,16 @@
+{
+  "schema": "hsh-credenza-runner/v0.1",
+  "version": "0.1",
+  "aliases": {
+    "1": {"id": "META:CREDENZA:OVERVIEW:0001", "path": "README.md#overview", "purpose": "whole-project orientation"},
+    "2": {"id": "FLOW:S07:CREDENZA:PILOT:0001", "path": "README.md#active-work", "purpose": "current bounded task"},
+    "3": {"id": "FLOW:PARKED:0001", "path": "README.md#parking-lot", "purpose": "deferred work and return points"},
+    "4": {"id": "META:CREDENZA:CODEC:0001", "path": "../../../tools/credenza_codec.py", "purpose": "reversible source-address/residual codec"},
+    "5": {"id": "META:CREDENZA:HEARTBEAT:0001", "path": "README.md#tock-tick-heartbeat", "purpose": "append-only checkpoint protocol"},
+    "6": {"id": "META:CREDENZA:SOURCE-MANIFEST:0001", "path": "pilot-manifest.json", "purpose": "pinned source addresses and semantic records"}
+  },
+  "default_start": ["1", "2", "6", "3"],
+  "current_active_id": "FLOW:S07:CREDENZA:PILOT:0001",
+  "parked_ids": ["FLOW:PARKED:0001", "FLOW:PARKED:0002", "FLOW:PARKED:0003"],
+  "authority_note": "Aliases navigate to canonical records. They do not create task assignments, identities or theory authority."
+}
