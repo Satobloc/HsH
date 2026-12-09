@@ -8,11 +8,12 @@ CREDENZA = ROOT / "WORKSPACES" / "COMMON" / "CREDENZA"
 sys.path.insert(0, str(ROOT))
 from tools.credenza_codec import unpack_document, pack_document
 
+
 class CredenzaColdStartTests(unittest.TestCase):
     def test_orientation_sections_and_runner_targets(self):
-        readme = (CREDENZA / "README.md").read_text(encoding="utf-8")
-        for phrase in ("Start here", "Tock-Tick protocol", "Compression model", "Parking", "Safety and authority"):
-            self.assertIn(phrase.lower(), readme.lower())
+        readme = (CREDENZA / "README.md").read_text(encoding="utf-8").lower()
+        for phrase in ("start here", "overview", "active work", "parking lot", "runner bar", "tock-tick heartbeat", "losslessness and failure behavior"):
+            self.assertIn(phrase, readme)
         runner = json.loads((CREDENZA / "runner.json").read_text(encoding="utf-8"))
         for alias, entry in runner["aliases"].items():
             target = entry["path"].split("#", 1)[0]
@@ -35,6 +36,7 @@ class CredenzaColdStartTests(unittest.TestCase):
         capsule = (CREDENZA / "pilot-capsule.b64").read_bytes()
         self.assertEqual(unpack_document(capsule), manifest)
         self.assertEqual(pack_document(manifest), capsule)
+
 
 if __name__ == "__main__":
     unittest.main()
