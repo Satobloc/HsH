@@ -112,3 +112,16 @@ Next validation steps:
 3. record baseline error frequencies and grader disagreements;
 4. refine rubrics and construct held-out items from distinct source/task families;
 5. measure pre/post improvement and retention before selecting any weight-training strategy.
+
+## Nathan Direct priority — training institute is first (2026-12-09)
+
+The Training School is now the **first project priority** under Nathan's direct instruction. This is an operating programme, not a side document or a proposal to evaluate whether training could work.
+
+- Required source set: [SAT Archive Must-Know Reading Set](SAT_ARCHIVE_MUST_KNOW_READING_SET_2026-12-09.md). These are mandatory learning materials for SAT/H(s)H workers.
+- Core course: [Curriculum](CURRICULUM.md), [Core Scientific Reasoning](PORTABLE_ESSENTIALS/00_CORE_SCIENTIFIC_REASONING.md), role-relevant portable packs, and [Error Taxonomy](ERROR_TAXONOMY.md).
+- Existing questions: [Open Practice Diagnostic](BENCHMARKS/PRACTICE_SET_V0.md). Workers must successfully answer the required questions; critical errors are qualification failures and require remediation before independent theory-bearing work.
+- Qualification is demonstrated by answers and a transfer task, not by being shown a document or repeating a slogan. Record the worker/model configuration, question results, critical errors, source use, transfer result, remediation and retest.
+- The open practice set has visible answer guidance. It is not a blind certification exam. A separate held-out assessment and protected answer key are still required; until they exist, do not report full certification.
+
+**SAT development posture:** begin from the actual SAT source constructions and their intended 4D geometry. Use the established model vocabulary and allowed primitives as the working framework. A mathematical defect is a repair task: recover the source reasoning, identify the broken geometric or algebraic step, correct it within the model's own constraints, and verify the corrected result. Do not substitute detached skepticism for corrective work. Keep mathematical validity, geometric correspondence, and empirical status distinct.
+
