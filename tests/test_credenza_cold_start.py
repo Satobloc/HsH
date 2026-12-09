@@ -1,0 +1,40 @@
+import json
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CREDENZA = ROOT / "WORKSPACES" / "COMMON" / "CREDENZA"
+sys.path.insert(0, str(ROOT))
+from tools.credenza_codec import unpack_document, pack_document
+
+class CredenzaColdStartTests(unittest.TestCase):
+    def test_orientation_sections_and_runner_targets(self):
+        readme = (CREDENZA / "README.md").read_text(encoding="utf-8")
+        for phrase in ("Start here", "Tock-Tick protocol", "Compression model", "Parking", "Safety and authority"):
+            self.assertIn(phrase.lower(), readme.lower())
+        runner = json.loads((CREDENZA / "runner.json").read_text(encoding="utf-8"))
+        for alias, entry in runner["aliases"].items():
+            target = entry["path"].split("#", 1)[0]
+            path = (CREDENZA / target).resolve()
+            self.assertTrue(path.is_file(), f"alias {alias}: {path}")
+            self.assertTrue(path.is_relative_to(ROOT.resolve()), f"alias {alias} escapes repo")
+
+    def test_active_id_and_parked_return_cursor_recover(self):
+        runner = json.loads((CREDENZA / "runner.json").read_text(encoding="utf-8"))
+        manifest = json.loads((CREDENZA / "pilot-manifest.json").read_text(encoding="utf-8"))
+        ids = {row["id"] for row in manifest["records"]}
+        self.assertEqual(runner["current_active_id"], "FLOW:S07:CREDENZA:PILOT:0001")
+        self.assertIn(runner["current_active_id"], ids)
+        parked = next(row for row in manifest["records"] if row["id"] == "FLOW:PARKED:0001")
+        self.assertIn("MERIDIAN_H1359_S4", parked["return_point"])
+        self.assertIn("PR2375", parked["return_point"])
+
+    def test_capsule_decodes_to_exact_committed_manifest(self):
+        manifest = json.loads((CREDENZA / "pilot-manifest.json").read_text(encoding="utf-8"))
+        capsule = (CREDENZA / "pilot-capsule.b64").read_bytes()
+        self.assertEqual(unpack_document(capsule), manifest)
+        self.assertEqual(pack_document(manifest), capsule)
+
+if __name__ == "__main__":
+    unittest.main()
