@@ -74,7 +74,91 @@ The two terms are orthogonal because \(\Omega\) is skew-symmetric. This is a gen
 
 The early-2026 BYO document is important because it explicitly treats UI as a trajectory generator and leaves the measure/action open. That is the correct separation: a kinematic generator does not uniquely determine its Lagrangian.
 
-### 3.3 Unit-cell mechanics: discrete model, not yet a continuum field theory
+### 3.3 May-2026 core equation pack: the strongest direct migration input
+
+The archive's `2026 MATH REVAMP TAKE 1.txt` contains a Nathan-labelled core equation pack. Its source message is more important for migration than the later assistant-generated “strict 4DHH Lagrangian” transcript. Preserve its expressions as a distinct source layer:
+
+**Recursive filament generator**
+
+\[
+X(s)=\sum_{k=1}^{N}R_k\mathcal H_*(k,s),\qquad
+\mathcal H_*(k,s)=
+\begin{cases}
+f_1^*(s),&k=1,\\
+f_k^*(s)\displaystyle\prod_{j=1}^{k-1}\mathcal H_*(j,s),&k>1,
+\end{cases}
+\quad f_k^*\in\{\sin,\cos\}.
+\]
+
+**Particle assembly / shifted rotated copies**
+
+\[
+X_{particles}=\mathcal F[X_0,\mathcal R,\{\delta_i\}]
+=\bigoplus_i\mathcal R_i(X_0(\lambda+\delta_i)).
+\]
+
+**UI frame and connection**
+
+\[
+y=rRx_0,\qquad
+u=\dot r Rx_0+r\Omega Rx_0,\qquad
+e=rR,\qquad
+g=e^T\eta e,\qquad
+D=\partial+\Omega.
+\]
+
+The same pack includes a spin-section notation \(\psi_{spin}=\operatorname{Sec}(S^3\to S^2)\) and phase winding \(\oint d\theta=2\pi n\).
+
+**Candidate action/functionals**
+
+\[
+L_{UI}=\frac12(\partial_\lambda r)^2+
+\frac12r^2\Omega_{\mu\nu}\Omega^{\mu\nu}=0.5,
+\]
+
+\[
+L_{SAT}=\sum_{i,o}\left[
+\frac12\mu_i\left|\frac{d\lambda}{dH}\right|^2
++\sum_j\kappa F_{braid}
++\alpha\left(\frac{d\lambda}{dH}\cdot T\right)^2
++V_{geom}(\lambda)
+\right],
+\]
+
+\[
+L_u=\int\left[\frac12(\partial u)^2+U(u)\right]d^4x.
+\]
+
+**Connection and curvature**
+
+\[
+\Omega^\mu{}_{\nu}
+=(\partial_\lambda R^\mu{}_{\alpha})R^\alpha{}_{\nu},
+\qquad
+\Omega_\mu=A_\mu^aT^a+B_\mu^i\tau^i+C_\mu Y,
+\]
+
+\[
+F_{\mu\nu}=\partial_\mu\Omega_\nu-
+\partial_\nu\Omega_\mu+[\Omega_\mu,\Omega_\nu],
+\qquad
+J_\mu=*J_{\mu\nu\rho}.
+\]
+
+This is a heterogeneous core pack, not yet one dimensionally closed action. The migration work must preserve the distinct roles:
+
+- The recursive \(\mathcal H_*\) is a filament-trajectory generator; it is not automatically a Lagrangian.
+- \(\mathcal F\) is an assembly/readout operation over shifted, rotated copies; the direct-sum symbol and its codomain need an explicit definition.
+- \(L_{UI}\) is currently a positive geometric cost candidate. Its measure, variational variables, and whether it is an energy, action density, or normalized diagnostic must be specified before calling it the physical action.
+- \(L_{SAT}\) is the strongest direct action candidate in this pack, but \(d\lambda/dH\), the indices \((i,o,j)\), \(F_{braid}\), \(T\), and \(V_{geom}\) still need typed definitions, units, and a declared integration measure.
+- \(L_u\) has a sign/convention and field-domain gate. The notation currently calls an integral a Lagrangian; distinguish \(S_u\) from \(\mathcal L_u\).
+- The non-Abelian \(F_{\mu\nu}\) is the curvature of the matrix/gauge connection \(\Omega_\mu\). It is not Blockwave's \(F=d(\alpha_*d\theta)\); the two objects must never be conflated.
+- \(J_\mu=*J_{\mu\nu\rho}\) is a one-form dual to a 3-form in four dimensions. It is not the Blockwave rank-2 worldsheet current \(J^{\mu\nu}\).
+- \(g=e^T\eta e\) requires compatible choices of the frame group and \(\eta\). If \(R\in SO(4)\) and \(\eta=I\), this is positive-definite. If \(\eta\) is Lorentzian, the transformation group and coframe convention must preserve that signature; an arbitrary \(SO(4)\) rotation does not preserve a Lorentzian \(\eta\).
+
+The later assistant synthesis in the same archive file proposes a different, potentially useful ordering: empirical Minkowski element-set → radialized Minkowski/UI extension → filament material plus finite resolving sheet \(F+\Sigma_t^{(h)}\) → effective action if needed. Treat that as a candidate architecture, not as a direct Nathan equation or established canonical rewrite. Its useful warning is that the older 24-cell/UC root should not be assumed to be the primitive layer.
+
+### 3.4 Unit-cell mechanics: discrete model, not yet a continuum field theory
 
 The February 28, 2026 source proposes the schematic 4D unit-cell structure
 
