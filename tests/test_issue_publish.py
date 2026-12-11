@@ -31,10 +31,12 @@ class PublisherFixture:
 
     def event(self, action="opened", sender="Satobloc", author="OWNER", changes=None):
         event = {
+            "repository": {"full_name": "Satobloc/HsH"},
             "action": action,
             "sender": {"login": sender},
             "issue": {
                 "number": 987654,
+                "state": "open",
                 "title": "[HSH-PUBLISH-V1] test",
                 "author_association": author,
                 "body": json.dumps(self.payload, ensure_ascii=False),
@@ -65,6 +67,18 @@ class PublisherValidationTests(unittest.TestCase, PublisherFixture):
     def test_non_owner_authored_issue_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "owner-authored"):
             publisher.validate(self.event(author="CONTRIBUTOR"))
+
+    def test_closed_issue_is_rejected(self):
+        event = self.event()
+        event["issue"]["state"] = "closed"
+        with self.assertRaisesRegex(ValueError, "must remain open"):
+            publisher.validate(event)
+
+    def test_wrong_repository_is_rejected(self):
+        event = self.event()
+        event["repository"]["full_name"] = "other/repo"
+        with self.assertRaisesRegex(ValueError, "configured repository"):
+            publisher.validate(event)
 
     def test_bodyless_edit_is_rejected(self):
         event = self.event(action="edited", changes={"title": {"from": "x"}})
@@ -129,10 +143,12 @@ class PublisherWriteTests(unittest.TestCase, PublisherFixture):
 
     def test_main_returns_nonzero_after_rejection(self):
         event = {
+            "repository": {"full_name": "Satobloc/HsH"},
             "action": "opened",
             "sender": {"login": "collaborator"},
             "issue": {
                 "number": 987654,
+                "state": "open",
                 "title": "[HSH-PUBLISH-V1] test",
                 "author_association": "OWNER",
                 "body": json.dumps(self.payload, ensure_ascii=False),
