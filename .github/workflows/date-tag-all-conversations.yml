@@ -2,6 +2,14 @@ name: Backfill and verify HsH conversation date tags
 
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/date-tag-all-conversations.yml'
+      - 'tools/date_conversation_exports.py'
+      - 'tools/audit_conversation_date_tags.py'
+      - 'tools/conversation_json_sniff.py'
+      - 'tools/build_conversation_viewer_resolved.py'
+      - 'tests/test_date_conversation_exports.py'
   push:
     branches: [main]
     paths:
@@ -30,8 +38,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  validate:
+    if: ${{ github.event_name == 'pull_request' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run date-tag and Viewer manifest regression tests
+        run: python -m unittest discover -s tests -p 'test_date_conversation_exports.py' -v
+
   tag:
-    if: ${{ github.event_name != 'push' || !contains(github.event.head_commit.message, '[skip hsh-date-tag]') }}
+    if: ${{ github.event_name != 'pull_request' && (github.event_name != 'push' || !contains(github.event.head_commit.message, '[skip hsh-date-tag]')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
