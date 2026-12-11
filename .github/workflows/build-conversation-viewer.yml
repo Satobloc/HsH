@@ -214,9 +214,47 @@ jobs:
           assert not missing, f'missing first-party source paths: {missing}'
 
           discovered = json.loads(Path('CONVERSATION_VIEWER/data/discovered_external_conversations.json').read_text(encoding='utf-8'))
+          assert discovered['schema_version'] == 1
           assert discovered['source_repository'] == 'Satobloc/SAT_THEORY_ARCHIVE_2023-25'
           assert 'HSH_RESOURCES' not in json.dumps(discovered)
           assert any(x.get('source_repository') == 'Satobloc/SAT_THEORY_ARCHIVE_2023-25' for x in data['conversations'])
+
+          for manifest_path in [
+              Path('indexes/manifests/development-conversation-dates.json'),
+              Path('indexes/manifests/live-conversation-dates.json'),
+          ]:
+              manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
+              assert isinstance(manifest.get('records'), list), f'invalid source manifest: {manifest_path}'
+
+          curation = json.loads(Path('CONVERSATION_VIEWER/CURATION.json').read_text(encoding='utf-8'))
+          assert curation['schema_version'] == 1 and isinstance(curation['rules'], list)
+          manual = json.loads(Path('CONVERSATION_VIEWER/EXTERNAL_CONVERSATIONS.json').read_text(encoding='utf-8'))
+          assert manual['schema_version'] == 1 and isinstance(manual['conversations'], list)
+          known_ids = set(ids)
+          for item in manual['conversations']:
+              assert item['id'] in known_ids, f"manual external conversation missing: {item['id']}"
+          for item in discovered['conversations']:
+              assert item['id'] in known_ids, f"discovered external conversation missing: {item['id']}"
+
+          glass = [x for x in data['conversations'] if x.get('source_repository') == 'Satobloc/SAT_THEORY_ARCHIVE_2023-25']
+          assert glass and all(x.get('external') for x in glass)
+
+          for convo in data['conversations']:
+              if convo.get('curated'):
+                  curated_path = Path('CONVERSATION_VIEWER') / convo['raw_url']
+                  derived = json.loads(curated_path.read_text(encoding='utf-8'))
+                  assert derived['derived_view'] is True
+                  assert derived['source_viewer_id'] == convo['id']
+                  assert len(derived['messages']) == convo['message_count']
+
+          landmarks = json.loads(Path('CONVERSATION_VIEWER/data/landmarks.json').read_text(encoding='utf-8'))
+          assert landmarks['schema_version'] == 1 and isinstance(landmarks['landmarks'], list)
+          known = {x['id']: x for x in data['conversations']}
+          for item in landmarks['landmarks']:
+              cid = item.get('conversation_id')
+              assert cid in known, f"unknown or hidden landmark conversation: {item}"
+              assert isinstance(item.get('message'), int) and 0 < item['message'] <= known[cid]['message_count']
+              assert isinstance(item.get('label'), str) and item['label'].strip()
 
           meta = json.loads(Path('CONVERSATION_VIEWER/data/body_search/meta.json').read_text(encoding='utf-8'))
           assert set(meta['conversation_ids']) == set(ids), 'body index/catalog mismatch'
