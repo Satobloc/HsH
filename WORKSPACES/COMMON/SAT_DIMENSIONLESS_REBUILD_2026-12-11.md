@@ -141,19 +141,77 @@ Numerically:
 | M_0 | 2.4254351048 × 10^-35 kg |
 | F_0 | 2.3921334144 × 10^-11 N |
 
-This is dimensionalization only. It does **not** establish the SAT filament scale. The theory must derive a dimensionless \hatℓ_f; then ℓ_f=\hatℓ_f L_0.
+This is dimensionalization only. It does **not** establish the SAT filament scale. The theory must derive a dimensionless scale ratio for each explicitly typed geometric length; then \ell_{\rm object}=\hat\ell_{\rm object}L_0. Do not assume every historical symbol \ell_f denotes the same physical scale.
 
-For reference only, the historical claim ℓ_f=0.7937 fm corresponds to
+Two distinct historical length claims must remain separate until their referents are recovered:
 
-\[
-\hat\ell_f^{\rm historical}\approx8.70985075\times10^{-9}.
-\]
+- The March 7 standalone material reports \ell_f\approx0.7937\,\mathrm{fm}, corresponding to \hat\ell\approx8.70985075\times10^{-9} under this anchor. This is a holdout, not a second anchor.
+- The 2026 inverse-refractive-index/NotebookLM source uses \ell_f=1.6177\times10^{-12}\,\mathrm m, explicitly selected so that \hbar=m_0c\ell_fB. That is a calibration choice by construction and a different scale by roughly three orders of magnitude; its meaning must be typed separately (the source relates it to the reduced Compton wavelength divided by B).
 
-That value is a holdout, not a second anchor and not an input to the geometry. If the dimensionless construction does not produce it, record the discrepancy.
+Neither value is inserted into the dimensionless geometry. If a source-faithful construction produces either, record which object it represents and whether the result was derived, calibrated or fitted.
 
 ### 3.3 Anchor rotation
 
 After the Rydberg-anchored run is frozen, repeat dimensionalization with a different precisely known quantity, such as a particle mass, without changing the dimensionless theory. All derived dimensional quantities must agree within propagated uncertainties. Anchor dependence is a failure signal unless explained by a declared domain or scale limitation.
+
+### 3.4 B is a bundle-dependent bending response, not one universal scalar by default
+
+The direct user statement preserved in the inverse-refractive-index key document changes how B must be represented. B is analogous to an **inverse refractive index of a worldtube relative to the timesheet/spacetime medium**: the medium is invariant, while the incident worldtube's internal structure determines its bending response. The source says B should be specific at Q=1; Q=2, Q=3 and higher bundle classes should follow from explicit bundling rules; atomic bundles make the response increasingly emergent from detailed braiding; and bulk matter should approach an averaged inertial response.
+
+The correct initial mathematical object is therefore a response functional, not an assumed universal number:
+
+\[
+B_{\rm resp}=
+\mathcal B(Q,\mathcal T,\mathcal G_{\rm local},
+\mathcal R_{\rm readout};\rho),
+\]
+
+where topology/bundle class, local worldtube geometry, interaction conditions, readout and scale must all be defined. This is a candidate type signature, not a completed constitutive law.
+
+Keep at least these historical B lineages distinct:
+
+1. \(B_0=3/(4\pi)\): historical dimensionless Q=1 baseline candidate.
+2. \(B_{\rm resp}(Q,\mathcal T,\rho)\): inverse-refractive-index-like bending response proposed by Nathan.
+3. \(B(t)\): unwrapped braid-history count in another H(s)H notation.
+4. \(B\approx0.2387\,\mathrm{rad}\): assistant-generated angular description; the radian meaning is not source-defined.
+
+The conditional historical relation \(\mu_{p/e}=3/(2B_p^5)\) gives
+
+\[
+B_p=\left(\frac{3}{2\mu_{p/e}}\right)^{1/5}
+=0.24123287565685633
+\]
+
+when the CODATA mass ratio is inserted. This is a **calibrated proton/bundle response target under that auxiliary relation**, not a derived universal correction to \(B_0\). The older pasted value \(B_{\rm stable}=0.24177\) fails its own displayed mass equation and must not be used as an anchor. The same inverse-index source reports a possible independent transfer \( \theta_{12}=B(1-B^2)\), giving about 0.22719 against a Cabibbo angle near 0.22724 rad. That relation is not promoted until its geometric derivation, observable convention (angle versus sine), and source lineage are independently established.
+
+Nathan's associated empirical map is: worldtube bending resistance ↔ inertia; worldtube bending ↔ acceleration; worldtube angle ↔ speed; worldtube helicity ↔ orbit/oscillation. A clean standard-physics bridge begins with a Minkowski worldline parameterized by proper time:
+
+\[
+u^\mu=\frac{dx^\mu}{d\tau},\quad
+u^\mu u_\mu=-c^2,\quad
+a^\mu=\frac{du^\mu}{d\tau},\quad
+\kappa=\frac{\sqrt{a^\mu a_\mu}}{c^2}.
+\]
+
+Here \(\kappa\) is the worldline curvature when arclength is \(s=c\tau\). In one-dimensional motion, rapidity \(\varphi\) obeys
+
+\[
+\frac vc=\tanh\varphi,\qquad
+p=mc\sinh\varphi,\qquad
+E=mc^2\cosh\varphi.
+\]
+
+This gives an exact kinematic comparison. It does **not** yet derive the SAT constitutive law that determines how a particular bundle resists curvature under a specified interaction. The Euclidean/S³ angle convention and its map to Lorentzian rapidity remain an explicit representation bridge, not a silently chosen identity.
+
+The proposed alpha extension is similarly a scale-dependent response,
+
+\[
+\alpha_{\rm eff}=
+\mathcal A(\rho,\mathcal G_{\rm bundle},
+\mathcal I_{\rm EM},\mathcal R_{\rm readout}),
+\]
+
+whose asymptotic behavior is Nathan's conjecture. No SAT beta function, scale variable, or geometry-to-electromagnetic-readout map is yet defined. Do not import QED running as if it were already the same flow, and do not fit an exponent or bridge coefficient.
 
 ## 4. From-scratch structural action: two reciprocal channels
 
@@ -399,7 +457,7 @@ The runnerbar is local. Its glyphs do not redefine the universal Taskhead vocabu
 
 ## 11. Repository branch hygiene — initial census
 
-The HsH repository exposes **437 branches** across five branch-list pages. The first five pull-request pages returned **416 pull requests: 371 open, 14 merged, and 31 closed without merge**. This is not a cleanup list: many open branches are active research dependencies or stacked PRs based on other research branches rather than main.
+The HsH repository exposes **437 branches** across five branch-list pages. A branch/PR join found 22 branch refs with no PR head; 19 of those are neither a PR head nor a base branch. They include valuable-looking unsubmitted work (notably the comma/B/alpha audit branch and the scalar-sector sprint), so 'no PR' is not a deletion criterion. Two apparently distinct research refs share the same commit SHA, another possible duplicate to verify. The 14 merged-PR branches are also not automatically deletable: compare checks show their head refs still have commits ahead of their bases (consistent with squash/rebase merges), so each requires patch-equivalence and dependency review. The first five pull-request pages returned **416 pull requests: 371 open, 14 merged, and 31 closed without merge**. This is not a cleanup list: many open branches are active research dependencies or stacked PRs based on other research branches rather than main.
 
 Required cleanup order:
 
