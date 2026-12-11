@@ -17,7 +17,8 @@ In a metric-compatible connection this contraction is
 Thus it vanishes on fields satisfying the differentiated unit constraint.
 After integration by parts it is a boundary term minus
   (beta/2) * (U_nu U^nu + 1) * box(Theta4),
-which can be absorbed into a freely varying local multiplier field.
+which can be absorbed into a freely varying local multiplier field,
+up to the remaining field-independent total-divergence term.
 
 This module formalizes only the finite-dimensional, pointwise algebraic
 consequence and the multiplier-coefficient rearrangement. It does not
@@ -31,7 +32,7 @@ variable {ι : Type*} [Fintype ι]
 
 /-- Derivative of the diagonal-metric norm of a vector field in one
     coordinate direction, in an orthonormal diagonal frame. -/
-def normDerivative (eps U dU : ι → ℝ) (mu : ι) : ℝ :=
+def normDerivative (eps U : ι → ℝ) (dU : ι → ι → ℝ) (mu : ι) : ℝ :=
   2 * ∑ nu, eps nu * U nu * dU mu nu
 
 /-- The archived beta interaction, represented in an orthonormal
@@ -51,7 +52,7 @@ theorem beta_coupling_vanishes_on_unit_constraint
     intro mu
     have h := hUnitDerivative mu
     dsimp [normDerivative] at h
-    nlinarith
+    linarith
   simp [betaCoupling, hProjection]
 
 /-- The bulk multiplier coefficient after integration by parts can
