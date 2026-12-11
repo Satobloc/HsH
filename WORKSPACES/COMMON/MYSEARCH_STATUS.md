@@ -11,20 +11,20 @@ Mysearch now has its own copied search engine, query tests, structural math matc
 - CI: `.github/workflows/mysearch-ci.yml`
 - Output: `indexes/mysearch_requests/<request_id>/`
 - Corpus: HsH, SAT_THEORY_ARCHIVE_2023-25, HSH_RESOURCES
-- Mersearch runtime dependency: NONE BY SOURCE DESIGN; static boundary audit completed.
+- Mersearch runtime dependency: NONE BY SOURCE DESIGN; static boundary test passed.
 
 ## Verified
 
 GitHub Actions CI **PASS** on PR #3217:
-- Run #29, run ID `48689128593`
-- Head `f11f4e76176573e2dde3f43a167203e1abab55bb`
+- Run #34, run ID `48689436273`
+- Tested head `0eea7f347a79b8170e745faa0dc710bab81f0e81`
 - Python compilation passed for the engine and math tools.
 - Copied Boolean/query acceptance suite passed.
 - End-to-end synthetic CLI test passed, including Mysearch identity, manifest path, and normalized math-field retrieval.
 - Math extraction, hopper, and SymPy structural-equivalence tests passed.
 - Compact-receipt deterministic/redaction tests passed.
-
-The search engine is a local copy of the pinned Mersearch 1.0 implementation with a Mysearch identity and local tool path. Structural math matching and the math hopper import only Mysearch files. The workflow checks out HsH, SAT_THEORY_ARCHIVE_2023-25, and HSH_RESOURCES; it does not check out a Mersearch release.
+- Static independence-boundary test passed: no Mersearch checkout, runtime import, or runtime invocation.
+- Mysearch workflow YAML parsed successfully.
 
 ## Not yet verified
 
