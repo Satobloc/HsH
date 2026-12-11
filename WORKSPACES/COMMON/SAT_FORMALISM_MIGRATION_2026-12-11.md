@@ -165,7 +165,7 @@ Therefore \(\Omega_{\mu\nu}\Omega^{\mu\nu}\) is not automatically the angular co
 
 The spin notation \(\operatorname{Sec}(S^3\to S^2)\) also needs a local/global qualification. The Hopf fibration \(S^1\to S^3\to S^2\) has no global continuous section; use local sections with transition functions, or formulate the spinor as a section of the associated bundle.
 - \(J_\mu=*J_{\mu\nu\rho}\) is a one-form dual to a 3-form in four dimensions. It is not the Blockwave rank-2 worldsheet current \(J^{\mu\nu}\).
-- \(g=e^T\eta e\) requires compatible choices of the frame group and \(\eta\). If \(R\in SO(4)\) and \(\eta=I\), this is positive-definite. If \(\eta\) is Lorentzian, the transformation group and coframe convention must preserve that signature; an arbitrary \(SO(4)\) rotation does not preserve a Lorentzian \(\eta\).
+- \(g=e^T\eta e\) requires an explicit coframe and connection convention. If \(R\in SO(4)\) and \(\eta=I\), then \(g=r^2I\), so the rotation drops out of the metric. If \(\eta\) is Lorentzian, \(g=r^2R^T\eta R\) remains Lorentzian for \(r\ne0\) by Sylvester's law of inertia, but an arbitrary \(SO(4)\) rotation does not leave \(\eta\) invariant. The induced metric and the connection/metric-compatibility condition must therefore be stated; do not silently call the SO(4) generator a Lorentz spin connection.
 
 The later assistant synthesis in the same archive file proposes a different, potentially useful ordering: empirical Minkowski element-set → radialized Minkowski/UI extension → filament material plus finite resolving sheet \(F+\Sigma_t^{(h)}\) → effective action if needed. Treat that as a candidate architecture, not as a direct Nathan equation or established canonical rewrite. Its useful warning is that the older 24-cell/UC root should not be assumed to be the primitive layer.
 
@@ -413,7 +413,67 @@ The phase-field resolver \(\phi\) in EXP002 is an optional mathematical import, 
 
 Do not put \(\sqrt{-g}\,d^4x\) around every term until the metric, field domains, pullbacks, and units have been specified. A worldtube integral \(d\tau\,ds\), a discrete unit-cell sum, and a bulk four-volume integral need explicit conversion maps before they can be assembled into one action.
 
-## 7. Immediate derivation sequence
+## 7. Minimal typed translation of the May-2026 core pack
+
+This is the first explicit normal-form translation. It preserves the source equations while making the type assumptions visible. It is a working reconstruction, not a claim that all source symbols have already been identified.
+
+Let \(E^4\) be the four-dimensional Euclidean carrier space and let \(\lambda\) be the filament parameter. Define
+
+\[
+H_1(\lambda)=f_1(\lambda),\qquad
+H_k(\lambda)=f_k(\lambda)\prod_{j=1}^{k-1}H_j(\lambda),
+\quad f_k\in\{\sin(n_k\lambda+\phi_k),\cos(n_k\lambda+\phi_k)\}.
+\]
+
+To make the source's vector-valued \(X\) well-typed, write its coefficients as \(a_k\in E^4\) (the source's \(R_k\) is retained verbatim in the source register; the vector type is a reconstruction):
+
+\[
+\gamma_0(\lambda)=\sum_{k=1}^{N}a_kH_k(\lambda).
+\]
+
+The particle-family operation is then represented as a family of curves rather than an undefined direct sum:
+
+\[
+\gamma_i(\lambda)=R_i\gamma_0(\lambda+\delta_i),
+\qquad R_i\in SO(4),\quad \delta_i\in\mathbb R.
+\]
+
+This is the typed form of the source's shifted/rotated-copy construction. The configuration is \(\Gamma=(\gamma_i)_{i\in I}\); braid/interbraid operators act on this family, not on a scalar sum unless a separate reduction is supplied.
+
+For the radialized indicatrix, take \(n_0\in S^3\), \(R(\lambda)\in SO(4)\), and \(r(\lambda)>0\):
+
+\[
+y(\lambda)=r(\lambda)R(\lambda)n_0,
+\qquad \Omega=R'R^{-1}\in\mathfrak{so}(4).
+\]
+
+Then
+
+\[
+y'=r'Rn_0+r\Omega Rn_0,
+\qquad |y'|^2=(r')^2+r^2|\Omega Rn_0|^2.
+\]
+
+The natural curve-speed cost is therefore
+
+\[
+\mathcal C_{UI}[y]=\frac12|y'|^2
+=\frac12(r')^2+\frac12r^2|\Omega Rn_0|^2.
+\]
+
+This is the trajectory-level translation. The source's \(\frac12(r')^2+\frac12r^2\Omega_{\mu\nu}\Omega^{\mu\nu}\) remains a distinct possible frame-rotation cost; it is not substituted without an explicit statement that all frame rotations, including stabilizer rotations, are being penalized.
+
+The May-2026 \(L_{SAT}\), \(L_u\), gauge connection, and 3-form dual remain separate sectors until their variables and measures are closed. In particular, the gauge curvature
+
+\[
+F=d\Omega+\Omega\wedge\Omega
+\]
+
+is a non-Abelian connection curvature, while the Blockwave pure-gradient ansatz is an Abelian exact 1-form. They have different mathematical types and different failure modes.
+
+The source's \(\psi_{spin}=\operatorname{Sec}(S^3\to S^2)\) is interpreted only as local spin-bundle section data unless transition functions are supplied. A global continuous section of the Hopf fibration does not exist.
+
+## 8. Immediate derivation sequence
 
 1. **Recover exact 4DHH generator and source chronology.** Compare the SAT-O1 curve, early-2026 UI generator, 4DHH particle-only form, and unit-cell action without blending duplicate or assistant-generated text into direct source.
 2. **Make the carrier/frame action kinematically closed.** Enforce \(X_s=Qe_1\), define the core support, and derive the Euler–Lagrange equations with boundary conditions.
@@ -424,7 +484,7 @@ Do not put \(\sqrt{-g}\,d^4x\) around every term until the metric, field domains
 7. **Derive each sector's equations and cross-sector identities.** Keep units, sign conventions, and independent parameters explicit.
 8. **Formalize the mathematical core in Lean.** Formalize exact algebraic/variational identities after the definitions stabilize; Lean validates the formal statement, not the physical premises or the correctness of the translation.
 
-## 8. Status and exclusions
+## 9. Status and exclusions
 
 - No historical source file was modified.
 - No old action was silently overwritten.
