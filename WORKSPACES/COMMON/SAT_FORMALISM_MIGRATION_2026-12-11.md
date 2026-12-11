@@ -1,0 +1,309 @@
+# SAT formalism migration — source-led reconstruction, first pass
+
+**Date:** 2026-12-11  
+**Branch:** `sat-formalism-refresh-2026-12-11`  
+**Status:** WORKING MIGRATION NOTE / NOT CANONICAL / SOURCE EQUATIONS PRESERVED  
+**Scope:** Replace SAT-O's status as the current formalism with a reconstruction that can incorporate 4DHH, Blockwave, the early/mid-2026 unit-cell work, and later H(s)H geometry. This note records source findings and exact mathematical gates; it does not claim a completed unified action.
+
+## 1. Decision
+
+SAT-O is retained as historical backbone and equation quarry, not as the current complete formalism.
+
+The migration target is layered rather than a one-step substitution:
+
+1. **Primitive history geometry:** four-dimensional filament/worldline histories and the resolving three-dimensional time surface.
+2. **4DHH kinematics:** explicit curve and frame evolution in four-dimensional geometry.
+3. **Finite-core/worldtube completion:** carrier position, transported frame, and transverse support are distinct variables.
+4. **Resolving-surface/readout interaction:** define the intersection/readout map and its reciprocal response.
+5. **Interaction sectors:** Electrogravity and Interbraid Force must acquire distinct, typed geometric functionals.
+6. **Effective spacetime/field representation:** introduce a Lorentzian metric or bulk-field action only after the map from the primitive geometry has been specified.
+
+The layers may admit equivalent representations, but equivalence requires explicit maps and conditions. The line action, discrete unit-cell action, worldtube action, and four-dimensional bulk action are not interchangeable measures.
+
+## 2. Source register and custody
+
+All original source files remain unchanged. The following are the first source set for migration.
+
+| Source | Date / source status | Exact locator |
+|---|---|---|
+| SAT-O1 4D line action | Historical SAT-O form; archive candidate | `SATOBLOC/SAT O1 4D.txt`, archive blob `6ef1e5e9b7c1a9840e8b451ebc3cc7b17c125f4f` |
+| Blockwave full action | 2025-10-19 assistant-generated action; not Nathan-authored master action | HsH conversation export `DEVELOPMENT_FULL_CONVOS/CONVO_HAUL_2NOV2026/Blockwave Lagrangian formula - assistant.md`, blob `82ff09f14367ffb872d22b7c3cc108e2473a92d0`; underlying raw conversation blob `7e5dc51d2ec7f93e2277a37b491707b7acb3df83` |
+| Blockwave participant/type audit | 2026-11-11 additive source-fidelity finding | `WORKSPACES/COMMON/2026-11-11T1300Z_LANE00_BLOCKWAVE_THETA_PARTICIPANT_PAIR_AND_MODE_FIDELITY.md`, blob `70765d1f6febd1edb1ed714196374d04d307cad9` |
+| 4DHH Lagrangian (nolat) | 2026-04-13 assistant-generated stabilization transcript; 21-page PDF extraction | Archive `_AUTO_EXTRACTED_TEXT/4DHH LAGRANGIAN (nolat).txt`, blob `24d202bdbc79f3c0d83cfd8a9db584479eed5444`; PDF SHA-256 `8443a85e8a4117422565745b848bd32764f0059e8fbedb9b73107b34e02a3923` |
+| SAT.4DHH.UC | Mixed-origin compilation; opening contains an explicit LLM-drop marker | Archive `_AUTO_EXTRACTED_TEXT/SAT.4DHH.UC.txt`, blob `c3c63e983663a1648aa78ce9f591c28e7997f055`; PDF SHA-256 `9b28c5776516af59dd661485ac519983c9b77b56c435a4ec15436d24f8bf028f` |
+| SAT_4DHH_UC | Four-page synthesized derivation outline, not a derivation | Archive `_AUTO_EXTRACTED_TEXT/SAT_4DHH_UC.txt`, blob `b989abdb1f278db771704e5609a3b64ed7360149`; PDF SHA-256 `b805d3f94b2d573a7bc7e52c0f0f7264aa88919b4522e4c1d3b92708e3e4be58` |
+| Early-2026 unit-cell Lagrangians | 2026-02-28; explicitly tentative and records 4DHH as then-official while flagging a particles-only alternative | Archive `EARLY 2026/SAT EARLY 2026 — UNIT CELL LAGRANGIANS.txt`, blob `8adfdc9e5fcd8474c69f1dded679eda5d4434608` |
+| Early-2026 BYO Lagrangian | UI generator with measure/action intentionally left to the modeler | Archive `EARLY 2026/SAT EARLY 2026 — BYO LAGRANGIAN.txt`, blob `47ee684888525d9d71a6dd701041685681f3dc49` |
+| Later H(s)H mathematical kernel | 2026-10-01 sandbox kernel; not theory authority | `WORKSPACES/COMMON/SOL_PLAYGROUND/CURRENT_MATHEMATICAL_KERNEL_2026-10-01.md`, blob `f1e09f60f5b0b7689c9be66443cd6fecbc128659` |
+| Finite-core trial action | 2026-10-01 sandbox derivation | `WORKSPACES/COMMON/SOL_PLAYGROUND/EXP002_TRIAL_HSH_ACTION.md`, blob `6737732c34c1b18f5c0a475e489e3d77e72bdca3` |
+| Refined frame kernel | 2026-10-01 sandbox synthesis | `WORKSPACES/COMMON/SOL_PLAYGROUND/EXP003_KERNEL_DELTA_AND_NEXT_TESTS.md`, blob `81405f33a6be327a829716fa05cb316070acfa5e` |
+
+The source survey describes the 4DHH (nolat) transcript as naming six sectors without supplying explicit hyperhelical kinematics, nested-helix dynamics, curvature/torsion density, or Euler–Lagrange equations. It also records unresolved and quarantined claims in the larger 4DHH/UC compilation. Those claims are not imported merely because they occur in a unified-action document.
+
+## 3. What each formalism contributes
+
+### 3.1 SAT-O: retain the backbone, replace the status
+
+The historical line-action form is
+
+\[
+S[\gamma]=\int d\lambda\,L(\gamma^\mu,v^\mu),\qquad
+L=\frac12 m v^\mu v_\mu-V_{\rm tension}(\gamma).
+\]
+
+It retains the important carrier-history structure. It does not by itself specify a finite core, a resolving-surface action, reciprocal interaction, or a complete sector decomposition.
+
+### 3.2 4DHH: explicit 4D curve and frame kinematics
+
+The early-2026 UI generator is
+
+\[
+X(\lambda)=r(\lambda)R(\lambda)n_0,\qquad
+R(\lambda)\in SO(4),\quad |n_0|=1.
+\]
+
+With \(n=Rn_0\) and \(\Omega=R'R^{-1}\in\mathfrak{so}(4)\),
+
+\[
+X'=r'n+r\Omega n,
+\qquad
+\boxed{|X'|^2=(r')^2+r^2|\Omega n|^2}.
+\]
+
+The two terms are orthogonal because \(\Omega\) is skew-symmetric. This is a genuine kinematic identity. It is more precise than replacing the angular contribution by the full Frobenius norm \(\Omega:\Omega\), which counts frame rotations that may leave the selected vector \(n\) unchanged.
+
+The early-2026 BYO document is important because it explicitly treats UI as a trajectory generator and leaves the measure/action open. That is the correct separation: a kinematic generator does not uniquely determine its Lagrangian.
+
+### 3.3 Unit-cell mechanics: discrete model, not yet a continuum field theory
+
+The February 28, 2026 source proposes the schematic 4D unit-cell structure
+
+\[
+L_{UC}=T-V+R+\Omega,
+\]
+
+with center motion, overlap interactions, resistance, and relative rotation. Its expanded version proposes sums over 24 hyperspheres and pairwise overlap functions.
+
+This is a useful discrete mechanical model candidate. Before it can be inserted into a continuum action, it needs:
+- explicit configuration variables and constraints for the 24 objects;
+- a defined overlap measure in four spatial dimensions;
+- a conservative potential or a nonconservative/dissipative law for the term called resistance;
+- a precise rotational configuration space and inertia operator;
+- a continuum/coarse-graining map with its measure and limiting assumptions.
+
+The sign of the resistance contribution is not fixed by the label “resistance”: if it is a conservative potential energy, it enters a conventional Lagrangian as minus that energy. If it is dissipative, it does not enter as an ordinary potential term.
+
+### 3.4 Blockwave: useful field vocabulary, but repair required
+
+The October 2025 assistant-generated action introduces
+
+\[
+(g_{\mu\nu},u^\mu,\theta,J^{\mu\nu}),
+\qquad
+u^\mu u_\mu=-1,
+\qquad
+P^\mu{}_\nu=\delta^\mu{}_\nu+u^\mu u_\nu,
+\]
+
+and an optional medium kernel \(\mathcal M^{\mu\nu}{}_{\rho\sigma}(\theta,u)\).
+
+This vocabulary may be useful for an effective bulk representation, but it is not a direct restatement of the primitive SAT objects:
+- \(\theta_4\) is an incidence diagnostic at a filament/timesheet intersection;
+- Blockwave \(\theta\) is a compact phase field;
+- the assistant's later \(\theta_{geo}\) is a normal/advance misalignment;
+- \(J^{\mu\nu}\) is a rank-2 worldsheet current, not automatically a 1D filament or a 4D worldtube current.
+
+The required maps between these objects have not been supplied. Keep the variables distinct until those maps are constructed.
+
+## 4. Exact mathematical gates found in the Blockwave action
+
+### Gate B1 — the advertised local field strength vanishes
+
+The recovered Blockwave definition is
+
+\[
+A=\alpha_*d\theta,\qquad F=dA.
+\]
+
+For constant \(\alpha_*\), smooth \(\theta\), and a torsion-free connection,
+
+\[
+\boxed{F=\alpha_*d^2\theta=0.}
+\]
+
+Therefore the local coupling \(\tfrac{g_h}{2}F_{\mu\nu}J^{\mu\nu}\) vanishes on every smooth patch. A circle-valued phase can still have nonzero global periods/winding on a non-simply-connected domain, but that is flat-connection holonomy; it is not nonzero local curvature. A nonzero local field strength requires a separately defined connection, defect/patch data, or another derived structure. This is an exact identity, not a numerical approximation.
+
+### Gate B2 — the proposed metric covariance does not yield Lorentzian signature as written
+
+The 4DHH/UC compilation proposes a metric from an ensemble second moment. For real vectors and nonnegative weights,
+
+\[
+C^{\mu\nu}=\sum_i w_i v_i^\mu v_i^\nu,\qquad w_i\geq0,
+\]
+
+obeys
+
+\[
+z_\mu C^{\mu\nu}z_\nu
+=\sum_i w_i(z_\mu v_i^\mu)^2\geq0.
+\]
+
+Thus \(C\) is positive semidefinite; if invertible, its inverse is positive definite. It cannot by itself be a Lorentzian metric. A Lorentzian signature requires additional structure: for example, a derived signed/indefinite bilinear form, a separately defined time direction and signature map, or another explicit construction. Simply calling the inverse “Lorentzian” does not supply that construction.
+
+There is also an index-type issue in the source notation: the inverse of \(\langle v_\mu v_\nu\rangle\) has upper indices. Define either a contravariant second moment and invert it to obtain \(g_{\mu\nu}\), or a covariant second moment and invert it to obtain \(g^{\mu\nu}\). The signature obstruction remains either way for a positive measure.
+
+### Gate B3 — the Blockwave action's scalar kinetic sign needs a declared convention
+
+With metric signature \((-+++ )\), the conventional positive-energy scalar term is
+
+\[
+\mathcal L_\theta=-\frac{f_\theta}{2}g^{\mu\nu}\partial_\mu\theta\partial_\nu\theta-V(\theta)
+\]
+
+for \(f_\theta>0\). The recovered assistant action writes the opposite sign while also using \(u^2=-1\) and \(\sqrt{-g}\). Unless its metric/action sign conventions differ and are stated consistently, that is a ghost-sign problem. Do not silently flip the source equation; record a corrected convention-specific version separately.
+
+### Gate B4 — support degree and conservation are not notation choices
+
+The 4DHH/UC material alternates among a 3-form current \(J_{\mu\nu\rho}\), while Blockwave uses a rank-2 current \(J^{\mu\nu}\). These have different degrees and support interpretations. One cannot turn one into the other by changing index labels. An explicit Hodge dual, pullback, pushforward, contraction, or integration map is required, with domains and boundary conditions.
+
+## 5. Later finite-core/frame construction: strongest current bridge candidate
+
+The October 2026 sandbox kernel provides a useful intermediate representation:
+
+\[
+X=X(s,\tau)\in\mathbb R^4,\qquad
+Q=(T,N_1,N_2,N_3)\in SO(4),\qquad
+\Omega_s=Q^{-1}Q_s.
+\]
+
+A finite core is represented by a transverse support \(K_s\), with embedding
+
+\[
+Y(s,\xi,\tau)=X(s,\tau)+N_a(s,\tau)\xi^a.
+\]
+
+The frame generator has six independent components and
+
+\[
+\mathfrak{so}(4)\cong\mathfrak{su}(2)_+\oplus\mathfrak{su}(2)_-.
+\]
+
+This supplies a mathematically real 3+3 algebraic split. Whether it is the project's independently developed 3+3 split is a separate calculation.
+
+The later trial carrier/frame density is
+
+\[
+\begin{aligned}
+\mathcal L_{carrier/frame}={}&
+\frac{\mu}{2}|X_\tau|^2+
+\frac{I}{2}\|\Omega_\tau\|^2
+-\frac{T}{2}|X_s|^2
+-\frac{B}{2}|X_{ss}|^2\\
+&-\frac{C}{2}\|\Omega_s-\Omega_*(K,\chi,n)\|^2
+-\frac{D}{2}\|\partial_s\Omega_s\|^2
+-V_{core}(K)-V_{med}-V_{int}.
+\end{aligned}
+\]
+
+The simple carrier sub-action
+
+\[
+S_0=\int d\tau\,ds\left[
+\frac{\mu}{2}|X_\tau|^2-
+\frac{T}{2}|X_s|^2-
+\frac{B}{2}|X_{ss}|^2-V(X)
+\right]
+\]
+
+gives, by direct variation,
+
+\[
+\boxed{\mu X_{\tau\tau}-TX_{ss}+BX_{ssss}+\nabla V=0.}
+\]
+
+For a Fourier mode \(X\sim e^{i(ks-\omega\tau)}\) around a constant-potential background,
+
+\[
+\boxed{\mu\omega^2=Tk^2+Bk^4.}
+\]
+
+This is an actual derived equation from the stated sub-action. It is not yet a complete SAT/H(s)H field equation.
+
+### Gate H1 — the carrier and frame must actually be coupled
+
+The kernel states both
+
+\[
+Q_s=Q\Omega_s,\qquad X_s=Qe_1,
+\]
+
+but the displayed trial density treats \(X\) and \(Q\) as independent variables and does not enforce \(X_s=Qe_1\). If both are independent, the action does not yet describe a framed curve. The next version must either:
+- define \(X\) by integrating \(X_s=Qe_1\), with closure/boundary conditions; or
+- retain independent \(X,Q\) and add a vector multiplier enforcing \(X_s-Qe_1=0\).
+
+The arclength condition \(|X_s|=1\) alone is insufficient to couple the carrier to the frame.
+
+### Gate H2 — interaction terms remain typed slots, not force laws
+
+The kernel explicitly leaves \(V_{med}\) and \(V_{int}\) unspecified. For the current two-force architecture, keep separate slots:
+
+\[
+S_{int}=S_{EG}+S_{IB},
+\]
+
+where Electrogravity (EG) and Interbraid (IB) are distinct interaction families. The archive's current descriptions associate EG with toroidal-vortex structure and IB with braid-on-braid interaction. These are source descriptions only. Neither force has yet earned a constitutive equation here. Do not collapse both into one generic \(V_{int}\) without first testing whether their configuration variables, support, range, and conservation laws differ.
+
+## 6. Candidate migration architecture
+
+The strongest provisional architecture for the next derivation cycle is
+
+\[
+\boxed{
+S_{candidate}
+=S_{carrier/frame}[X,Q,K]
++S_{resolver}[\Sigma\ \text{or}\ \phi]
++S_{readout}[X,Q,K;\Sigma]
++S_{EG}+S_{IB}.
+}
+\]
+
+The corresponding maps must be explicit:
+
+\[
+\text{filament history}
+\to (X,Q,K)
+\to \text{worldtube}
+\leftrightarrow \text{resolving timesheet}
+\to \text{intersection/readout}
+\]
+
+and
+
+\[
+(X,Q,K,\Sigma)\to
+\{\text{EG observables},\text{IB observables}\}.
+\]
+
+The phase-field resolver \(\phi\) in EXP002 is an optional mathematical import, not a primitive forced by the source. Keep a thin-level-set/timesheet construction as a control.
+
+Do not put \(\sqrt{-g}\,d^4x\) around every term until the metric, field domains, pullbacks, and units have been specified. A worldtube integral \(d\tau\,ds\), a discrete unit-cell sum, and a bulk four-volume integral need explicit conversion maps before they can be assembled into one action.
+
+## 7. Immediate derivation sequence
+
+1. **Recover exact 4DHH generator and source chronology.** Compare the SAT-O1 curve, early-2026 UI generator, 4DHH particle-only form, and unit-cell action without blending duplicate or assistant-generated text into direct source.
+2. **Make the carrier/frame action kinematically closed.** Enforce \(X_s=Qe_1\), define the core support, and derive the Euler–Lagrange equations with boundary conditions.
+3. **Derive the resolving-surface coupling.** Begin with the direct intersection geometry; compare thin-surface and finite-thickness readout. Do not identify \(\theta_4\) with a compact phase without a map.
+4. **Construct EG and IB independently.** Derive their support, variables, symmetries, and conservation laws; only then test whether they can be combined.
+5. **Recover the discrete unit-cell limit.** Specify a consistent finite-dimensional model and derive its continuum/coarse-grained correspondence, or retain it as a separate sector model.
+6. **Choose the metric route.** Repair the positive-covariance/Lorentz-signature obstruction before claiming emergent GR. Compare the result to standard GR in a declared limit.
+7. **Derive each sector's equations and cross-sector identities.** Keep units, sign conventions, and independent parameters explicit.
+8. **Formalize the mathematical core in Lean.** Formalize exact algebraic/variational identities after the definitions stabilize; Lean validates the formal statement, not the physical premises or the correctness of the translation.
+
+## 8. Status and exclusions
+
+- No historical source file was modified.
+- No old action was silently overwritten.
+- No master action is declared canonical by this note.
+- No physical prediction, CODATA comparison, fit, or independent observation is claimed.
+- No Lean compilation is claimed in this note.
+- The equations in Sections 4 and 5 are exact mathematical checks or derivations under the stated assumptions; the proposed full architecture remains a working reconstruction.
