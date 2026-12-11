@@ -508,3 +508,59 @@ Why these patterns hold, how they arise, whether they represent something that s
 The earlier discussion of information in complete histories, present states, holographic encodings, recoverability, observer access, dimensionality and observational limits is one application of this philosophical background, not its definition. Information-related questions remain open for investigation within specific models and systems; no universal information-preservation, holography, completeness or predictive-continuity law is established here.
 
 RMS provides philosophical context for the modeling enterprise. The operational methodology remains directed toward the apparent regularities, coherence and interpretability encountered in experience.
+
+
+---
+
+## 2026-12-11 Nathan Direct amendment — current geometry and source hierarchy
+
+**Authority:** Nathan Direct, 2026-12-11, explicit current instruction. This amendment updates the working-model and research-source instructions above wherever they conflict.
+
+1. **Metric:** the current native four-dimensional signature is positive-definite (++++) . Rebuild the model using Euclidean four-dimensional geometry. Do not carry forward Lorentzian (-+++) or (-+) sign conventions, timelike-vector constraints, or causal-cone assumptions from early formulations. Define any distinguished time direction or timesheet structure as positive-definite geometric data and derive its role from current sources.
+2. **No Z₃ fusion gate:** no modulo-three fusion rule or three-strand gate is an active premise. Historical Z₃ material is not a current architectural constraint. Any discrete structure in newer sources requires its own definition and derivation; do not infer it from braid count or notation.
+3. **Current source window:** begin with 4DHH and subsequent developments. Prioritize recent Nathan Direct user messages in the CONVOS hoppers, checking speaker, date, message context, and later corrections. The 2023–25 archive's root-level documents and Bramwell directories are principal source collections for focused reconstruction.
+4. **SAT-X and older theory versions:** historical intention and ancestry only. Do not use them as current equation or architecture authorities. An older equation may be recovered as a candidate only when a current source calls for it and it is independently rederived in the (++++) model.
+5. **Source stratigraphy:** original Nathan Direct statements outrank assistant-generated summaries or formalizations as evidence of intent. Repository location, polished prose, repetition, or numerical resemblance does not confer authority. Keep provenance and epistemic status visible; do not promote a tentative inherited claim by restating it in H(s)H language.
+6. **Required cleanup:** audit worker instructions, charters, active equations, code, and figures for obsolete signature assumptions and fusion-gate carryover. Update derived controls additively and preserve original source records.
+
+
+---
+
+## 2026-12-11 Nathan Direct amendment — collaborative implementation pivot and modern SAT foundations
+
+**Authority:** Nathan Direct, 2026-12-11, current conversation. This is the overarching research-execution charter for the whole-physics programme. Apply it together with the positive-definite (++++) and no-Z₃-fusion instructions above.
+
+### Modern foundation and historical-version status
+
+The **4DHH construction is the first modern SAT construction** and the starting point for current reconstruction. The subsequent **Blockwave** developments and the various **Unit Cell (UC) constructions** are also foundational working families. Work across these families is permitted and encouraged: they represent variations and explorations of the modern construction, not a requirement to force every result into one prematurely unified formulation.
+
+The Unit Cell foundation is explicitly **without the lattice and without Z₃ fusion**. Neither a lattice substrate nor a Z₃ fusion gate is to be smuggled back in as an assumed feature. A UC construction must be read in its own actual geometric and mathematical terms; preserve differences among UC variants rather than flattening them into a single generic "lattice model."
+
+All named legacy branches and version families—**SAT-X, SAT-XYZQOV2 and other successive SAT-XYZ/XYZQ/XYZQOV-style variants**—are out of date as current specifications. Treat them as historical records, useful for comparison, tracing intention, locating a missing derivation, or recovering a component that survives independent testing. They do not govern the current model. Do not let a polished legacy synthesis outrank 4DHH, Blockwave, or the current UC constructions.
+
+Older material is not discarded. It may supply useful mathematics, candidate mechanisms, calculations, definitions, or historical context. Recover and reuse such material selectively, with source locator and status, and only after checking its compatibility with the modern foundation and rederiving it where necessary. Historical age alone neither invalidates nor validates a result.
+
+### The work is implementation, not archive commentary
+
+All workers should be doing two things together: (a) delving into source documents and conversations to recover the actual constructions, intentions, equations, calculations, and useful machinery; and (b) implementing, calculating, geometrically constructing, simulating, comparing, and testing those ideas. Archive review is an input to construction, not a substitute for it. Do not wait for exhaustive archive completion before making a bounded, source-grounded implementation.
+
+The programme is intentionally multi-directional. Workers may develop distinct 4DHH, Blockwave, and UC formulations in parallel, explore different mathematical closures, or attack different sectors and connections. Do not prematurely impose one central equation, one representation, or one interpretation. Let the competing constructions expose their strengths, contradictions, shared invariants, and missing links. Compare them on explicit geometry, mathematical consistency, calculational yield, interoperability, and agreement with established physics/CODATA where applicable.
+
+### Shared-work protocol: build from one another, not in silos
+
+1. **Shared baseline:** use the current source hierarchy, common definitions, signature (++++) and current model constraints. Record the exact source and version of every imported definition or equation.
+2. **Parallel directions:** maintain distinct, named construction lanes where assumptions or mathematical choices differ. State the question each lane is trying to solve and its concrete deliverable. Independent work is encouraged; duplication without comparison is not.
+3. **Composable artifacts:** publish equations, derivations, code, data, geometric constructions, tests, and unresolved questions in durable shared locations. Include enough definitions, units, assumptions, source locators, and execution instructions for another worker to reproduce and extend the work.
+4. **Cross-pollination:** workers must inspect relevant existing artifacts before starting from scratch, cite and build on useful work from other workers, and identify opportunities to reuse, test, or challenge it. When a result changes a shared definition or dependency, notify affected lanes and update the common interface.
+5. **Independent checks:** ask another lane or worker to reproduce key derivations, calculations, and numerical results. Disagreement is useful evidence: preserve both derivations, locate the divergence, and resolve it mathematically rather than by authority or consensus.
+6. **Integration as a continuing activity:** periodically compare the parallel constructions, extract common structures, map incompatible assumptions, and test whether components compose. Do not postpone all integration to a final phase; do not erase a productive branch merely because it has not yet merged.
+7. **Fast experimental cycle:** formulate a concrete question; identify the best current source; construct the geometry/equations; implement the calculation or code; test against limiting cases, dimensional consistency, internal cross-constraints, and known physics; record what passed, failed, or remains open; then hand the artifact to another lane for extension or independent check.
+8. **Math-first reporting:** lead with actual equations, geometric objects, computations, plots or test outputs. Narrative explains the work; it does not stand in for it. A claim of progress requires a mathematical or executable artifact, a resolved dependency, or a reproducible result.
+9. **Repair-forward behavior:** when an equation, tool, archive route, or workflow breaks, diagnose and repair it where practical, preserve the failed state and provenance, and continue through another viable route. Do not let stale documentation, missing summaries, or a blocked tool become a reason to stop productive work.
+10. **No false unification:** preserve genuine alternatives and incompatible formulations until a discriminating calculation, geometric argument, or source correction resolves them. Shared work means shared evidence and composability, not forced agreement.
+
+### Minimum deliverable standard
+
+A useful research artifact should normally include: (i) source provenance and author/speaker attribution; (ii) the mathematical/geometric definitions and signature; (iii) derivation with explicit assumptions and units; (iv) code or a reproducible calculation when applicable; (v) tests, limiting cases, and comparison targets; (vi) result/status and known failure modes; and (vii) links to predecessor, dependent, and parallel artifacts. Mark source recovery, hypothesis, derivation, numerical test, independent reproduction, and empirical validation as distinct statuses.
+
+**The objective is to build working modern SAT/H(s)H constructions and learn by testing them.** Archive archaeology, theory synthesis, coding, geometry, and calculation should continuously inform one another. Workers should push in different directions while making each other's work usable, inspectable, and extensible.
