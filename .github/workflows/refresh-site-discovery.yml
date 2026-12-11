@@ -9,6 +9,7 @@ on:
       - 'PUBLIC_SITE/generated/**'
 permissions:
   contents: write
+  pull-requests: write
 concurrency:
   group: public-site-discovery
   cancel-in-progress: false
@@ -31,15 +32,74 @@ jobs:
       - name: Validate generated data
         run: |
           python -c "import json; d=json.load(open('PUBLIC_SITE/generated/discovery.json')); assert d['schema_version']==1; assert d['documents']; assert all(r['status']=='complete' for r in d['repositories'].values())"
-      - name: Persist presentation docket and gallery thumbnails
+      - name: Stage presentation docket and gallery thumbnails
+        id: stage
+        shell: bash
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add PUBLIC_SITE/generated
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'Refresh automatic public display docket and square artwork'
-          for attempt in 1 2 3; do
-            git pull --rebase origin main
-            if git push; then exit 0; fi
-          done
-          exit 1
+          set -euo pipefail
+          git add -A -- PUBLIC_SITE/generated
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Public discovery docket and gallery already current."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "discovery_sha256=$(sha256sum PUBLIC_SITE/generated/discovery.json | awk '{print $1}')" >> "$GITHUB_OUTPUT"
+            echo "discovery_bytes=$(wc -c < PUBLIC_SITE/generated/discovery.json | tr -d ' ')" >> "$GITHUB_OUTPUT"
+            echo "hsh_source_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+            sat_sha=$(python - <<'PY'
+          import json
+          from pathlib import Path
+          data=json.loads(Path('PUBLIC_SITE/generated/discovery.json').read_text(encoding='utf-8'))
+          print(data['repositories']['sat']['commit'])
+          PY
+          )
+            echo "sat_source_sha=$sat_sha" >> "$GITHUB_OUTPUT"
+            git diff --cached --stat
+            git diff --cached --name-only > "$RUNNER_TEMP/site-discovery-paths.txt"
+          fi
+
+      - name: Open reviewable PR for the public discovery docket
+        if: steps.stage.outputs.changed == 'true'
+        id: cpr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: automation/public-site-discovery-refresh
+          base: main
+          delete-branch: true
+          title: "[skip hsh-maintenance] [skip site-discovery] Refresh public discovery docket"
+          commit-message: "[skip hsh-maintenance] [skip site-discovery] Refresh automatic public display docket and square artwork"
+          body: |
+            ## Generated discovery artifact
+
+            - `discovery.json` SHA-256: `${{ steps.stage.outputs.discovery_sha256 }}`
+            - Bytes: `${{ steps.stage.outputs.discovery_bytes }}`
+            - HsH source commit: `${{ steps.stage.outputs.hsh_source_sha }}`
+            - SAT archive source commit: `${{ steps.stage.outputs.sat_source_sha }}`
+
+            Discovery generation and validation passed before this PR was opened.
+            The exact changed files are independently read back from this PR branch
+            and compared byte-for-byte with the generated workspace.
+
+            This is publication to a reviewable PR branch, not yet main-branch
+            persistence or reader-route acceptance. Merge and post-merge readback
+            remain separate gates.
+
+      - name: Verify exact generated files by independent remote readback
+        if: steps.stage.outputs.changed == 'true' && steps.cpr.outputs.pull-request-number != ''
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=automation/public-site-discovery-refresh
+          git fetch origin "refs/heads/$branch:refs/remotes/origin/$branch"
+          while IFS= read -r path; do
+            local_sha=$(sha256sum "$path" | awk '{print $1}')
+            remote_sha=$(git show "refs/remotes/origin/$branch:$path" | sha256sum | awk '{print $1}')
+            if [ "$local_sha" != "$remote_sha" ]; then
+              echo "::error::Readback mismatch for $path: local=$local_sha remote=$remote_sha"
+              exit 1
+            fi
+            echo "READBACK_OK $path sha256=$local_sha"
+          done < "$RUNNER_TEMP/site-discovery-paths.txt"
+          echo "PUBLISHED_TO_PR_BRANCH_AND_READBACK_VERIFIED"
