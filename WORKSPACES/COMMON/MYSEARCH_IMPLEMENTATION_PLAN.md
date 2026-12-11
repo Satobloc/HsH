@@ -25,6 +25,7 @@
 | Compact receipt | `tools/mysearch/compact_receipt.py` | Independent copy with Mysearch receipt schema/identity |
 | Receipt tests | `tools/mysearch/test_compact_receipt.py` | Local Mysearch module |
 | Math tests | `tools/mysearch/test_math.py` | Extraction, hopper, structural-equivalence fixtures |
+| Independence test | `tools/mysearch/test_independence.py` | Static runtime/workflow boundary assertions |
 
 Math scope is included because the portable pieces are small. Structural comparison remains optional-SymPy and conservative. The hopper extracts candidates only; it does not certify equations or run Lean proofs. Mathematical validity is not inferred from extraction or symbolic matching.
 
@@ -38,13 +39,15 @@ Raw search results remain in temporary Actions job storage. Checkout/materializa
 
 ## Validation
 
-**PASS — GitHub Actions CI, run #29 / `48689128593`, head `f11f4e76176573e2dde3f43a167203e1abab55bb`.**
+**PASS — GitHub Actions CI, run #34 / `48689436273`, head `0eea7f347a79b8170e745faa0dc710bab81f0e81`.**
 
 - Python compilation passed for the engine and math tools.
 - Copied Boolean/field/NEAR/glob/math-normalization acceptance suite passed.
 - End-to-end synthetic CLI test passed, including Mysearch identity, manifest path, and math-field retrieval.
 - Math extraction, hopper, and structural comparison tests passed.
 - Compact receipt deterministic/redaction tests passed.
+- Static independence-boundary test passed.
+- Mysearch workflow YAML parsed successfully.
 
 Static source/workflow inspection confirms no Mersearch release checkout or runtime invocation in Mysearch.
 
