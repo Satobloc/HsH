@@ -143,7 +143,7 @@ jobs:
               "note": "Checkout/materialization events are not GitHub Traffic clone observations."
           }
           pathlib.Path("/tmp/mysearch-checkout-evidence.json").write_text(
-              json.dumps(event, indent=2) + "\\n", encoding="utf-8"
+              json.dumps(event, indent=2) + "\n", encoding="utf-8"
           )
           print(json.dumps(event))
           PY
@@ -159,22 +159,22 @@ jobs:
           original = source.read_bytes()
           src = original.decode("utf-8")
           hotfix = False
-          if not re.search(r"^TOOL_NAME\\s*=", src, flags=re.M):
+          if not re.search(r"^TOOL_NAME\s*=", src, flags=re.M):
               marker = "TEXT_EXTS="
               if marker not in src:
                   raise SystemExit("Cannot apply Mersearch identity hotfix: TEXT_EXTS marker missing")
               src = src.replace(
                   marker,
-                  'TOOL_NAME = "Mercer_Searcher_1.0"\\nTOOL_VERSION = "1.0"\\n' + marker,
+                  'TOOL_NAME = "Mercer_Searcher_1.0"\nTOOL_VERSION = "1.0"\n' + marker,
                   1
               )
               hotfix = True
           runtime = Path("/tmp/mersearch-runtime.py")
           runtime.write_text(src, encoding="utf-8")
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
-              f.write("stable_script_sha256=" + hashlib.sha256(original).hexdigest() + "\\n")
-              f.write("runtime_script_sha256=" + hashlib.sha256(runtime.read_bytes()).hexdigest() + "\\n")
-              f.write("identity_hotfix_applied=" + str(hotfix).lower() + "\\n")
+              f.write("stable_script_sha256=" + hashlib.sha256(original).hexdigest() + "\n")
+              f.write("runtime_script_sha256=" + hashlib.sha256(runtime.read_bytes()).hexdigest() + "\n")
+              f.write("identity_hotfix_applied=" + str(hotfix).lower() + "\n")
           print("identity_hotfix_applied=" + str(hotfix).lower())
           PY
 
@@ -185,7 +185,7 @@ jobs:
           QUERY: ${{ inputs.query }}
         run: |
           rm -rf /tmp/mysearch-results
-          python /tmp/mersearch-runtime.py archive hsh-main resources \\
+          python /tmp/mersearch-runtime.py archive hsh-main resources \
             --expr "$QUERY" --sort date --exclude mersearch_requests --out /tmp/mysearch-results
           test -s /tmp/mysearch-results/SEARCH_RESULTS.json
           test -s /tmp/mysearch-results/SEARCH_RESULTS.md
@@ -193,15 +193,15 @@ jobs:
           import datetime, os
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
               f.write("search_finished_at_utc=" +
-                      datetime.datetime.now(datetime.timezone.utc).isoformat() + "\\n")
+                      datetime.datetime.now(datetime.timezone.utc).isoformat() + "\n")
           PY
 
       - name: Run compact receipt acceptance tests and build receipt
         shell: bash
         run: |
           python hsh-main/tools/test_mersearch_compact_receipt.py
-          python hsh-main/tools/mersearch_compact_receipt.py \\
-            --results /tmp/mysearch-results/SEARCH_RESULTS.json \\
+          python hsh-main/tools/mersearch_compact_receipt.py \
+            --results /tmp/mysearch-results/SEARCH_RESULTS.json \
             --out-dir /tmp/mysearch-results
 
       - name: Build request-scoped manifest
@@ -279,7 +279,7 @@ jobs:
               "unique_cloner_count": "UNKNOWN_NOT_QUERIED"
           }
           (out / "RUN_MANIFEST.json").write_text(
-              json.dumps(manifest, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8"
+              json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
           )
           PY
 
