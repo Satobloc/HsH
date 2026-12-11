@@ -155,6 +155,41 @@ Neither value is inserted into the dimensionless geometry. If a source-faithful 
 
 After the Rydberg-anchored run is frozen, repeat dimensionalization with a different precisely known quantity, such as a particle mass, without changing the dimensionless theory. All derived dimensional quantities must agree within propagated uncertainties. Anchor dependence is a failure signal unless explained by a declared domain or scale limitation.
 
+### 3.3A First numerical check: dimensional anchor and deliberate fault
+
+The first anchor calculation was independently recomputed. With the stated R∞, the derived units are those in §3.2. Now deliberately corrupt the anchor by +1%:
+
+\[
+R_\infty^{\rm fault}=1.01R_\infty.
+\]
+
+Because \(L_0=R_\infty^{-1}\), \(T_0=L_0/c\), \(E_0=hcR_\infty\), \(M_0=E_0/c^2\), and \(F_0=E_0/L_0\), the exact propagated ratios are
+
+\[
+\frac{L_0^{\rm fault}}{L_0}
+=\frac{T_0^{\rm fault}}{T_0}
+=\frac1{1.01}=0.9900990099,
+\]
+
+\[
+\frac{E_0^{\rm fault}}{E_0}
+=\frac{M_0^{\rm fault}}{M_0}=1.01,
+\qquad
+\frac{F_0^{\rm fault}}{F_0}=1.01^2=1.0201.
+\]
+
+| Derived quantity | Response to +1% wrong R∞ |
+|---|---:|
+| Length and time units | −0.990099% |
+| Energy and mass units | +1.000000% |
+| Force unit | +2.010000% |
+
+This passes the **dimensional conversion/fault-propagation control**. It does not yet demonstrate global SAT failure rigidity: the coupled geometric/action network and independent dimensional holdouts are not implemented. The dimensionless solution must remain unchanged under a mere anchor/unit change; only dimensionalized outputs should transform. A wrong anchor must then fail the independent physical spokes when they are connected.
+
+The conditional B cross-check also has an exact first-pass arithmetic result. With \(B_0=3/(4\pi)\), the historical \(\mu=3/(2B^5)\) relation gives \(\mu=1934.3466495\), 5.3478% above the cited mass-ratio target. Inverting that relation gives \(B_p=0.24123287565685633\). The proposed independent relation \(\theta_{12}=B(1-B^2)\) then gives \(0.2271947385\) rad against the cited \(13.02^\circ=0.2272418686\) rad, a difference of \(-4.7130\times10^{-5}\) rad (\(-0.02074\%\)). This is a **conditional calibration-to-holdout candidate**, not yet a derived prediction: the B mass law, theta relation and angle-versus-sine convention still need source-faithful derivation.
+
+A +1% fault in the mass-ratio input, passed through those same conditional relations, changes the inferred B by \(-0.1988\%\) and the theta output by \(-0.1743\%\), moving the theta residual against the cited value from \(-0.02074\%\) to \(-0.19502\%\). This demonstrates the intended cross-spoke sensitivity pattern, but no uncertainty for the cited 13.02° value was attached in this source, so this is not a statistical rejection.
+
 ### 3.4 B is a bundle-dependent bending response, not one universal scalar by default
 
 The direct user statement preserved in the inverse-refractive-index key document changes how B must be represented. B is analogous to an **inverse refractive index of a worldtube relative to the timesheet/spacetime medium**: the medium is invariant, while the incident worldtube's internal structure determines its bending response. The source says B should be specific at Q=1; Q=2, Q=3 and higher bundle classes should follow from explicit bundling rules; atomic bundles make the response increasingly emergent from detailed braiding; and bulk matter should approach an averaged inertial response.
