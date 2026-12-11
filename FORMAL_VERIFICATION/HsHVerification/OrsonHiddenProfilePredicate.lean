@@ -132,8 +132,14 @@ theorem hidden_profile_predicate_does_not_entail_every_agent_locally_wrong :
 /-- One of five agents is locally correct: exactly the 0.20 cutoff. -/
 theorem hidden_accuracy_is_one_fifth :
     hiddenAccuracy = (1 / 5 : ℚ) := by
-  norm_num [hiddenAccuracy, preDecision, initialInfo, sharedInfo,
-    privateInfo, correctOption]
+  have hfilter :
+      Finset.univ.filter
+        (fun agent : Agent =>
+          preDecision (initialInfo agent) = correctOption) = ({0} : Finset Agent) := by
+    ext agent
+    simp [preDecision, initialInfo, sharedInfo, privateInfo, correctOption]
+  rw [hiddenAccuracy, hfilter]
+  norm_num
 
 theorem full_accuracy_is_one :
     fullAccuracy = 1 := by
@@ -154,7 +160,9 @@ theorem aggregate_filter_does_not_entail_every_agent_locally_wrong :
   exact not_every_agent_is_locally_wrong
     (implication aggregate_filter_thresholds_pass)
 
-#eval (decide hiddenProfilePredicate, decide everyAgentLocallyWrong, hiddenAccuracy, fullAccuracy)
+#eval (decide hiddenProfilePredicate,
+  decide (preDecision (initialInfo (0 : Agent)) = correctOption),
+  hiddenAccuracy, fullAccuracy)
 
 #print axioms private_information_is_pairwise_disjoint
 #print axioms private_information_covers_unshared_information
