@@ -243,7 +243,37 @@ but the displayed trial density treats \(X\) and \(Q\) as independent variables 
 
 The arclength condition \(|X_s|=1\) alone is insufficient to couple the carrier to the frame.
 
-### Gate H2 — interaction terms remain typed slots, not force laws
+### Gate H2 — close the carrier/frame kinematics and remove a redundant constraint
+
+The declared frame equations are
+
+\[
+Q_s=Q\Omega_s,\qquad X_s=Qe_1,\qquad Q^TQ=I.
+\]
+
+They imply the exact identity
+
+\[
+X_{ss}=Q_s e_1=Q\Omega_s e_1,
+\qquad
+\boxed{|X_{ss}|^2=|\Omega_s e_1|^2}.
+\]
+
+Thus the bending energy can be written directly in frame variables once the carrier/frame constraint is enforced. Also, \(|X_s|=1\) follows from \(Q\in SO(4)\) and \(X_s=Qe_1\); the separate multiplier \(\Lambda(|X_s|^2-1)\) is redundant in that constrained formulation.
+
+A minimally repaired local density can retain \(X,Q\) as independent variables and impose the vector constraint with a multiplier \(p(s,\tau)\):
+
+\[
+\mathcal L_{constrained}
+=\mathcal L_{carrier/frame}
++p\cdot(X_s-Qe_1).
+\]
+
+Alternatively, define \(X\) by integrating \(X_s=Qe_1\) and enforce positional closure as a boundary condition. Do not keep both the vector constraint and a redundant unit-speed constraint unless a separate reason is supplied. With the constraint in place, the tension term \(-T|X_s|^2/2\) is constant per unit arclength for fixed \(T\); its role is then a line-energy normalization, not a bending equation.
+
+This repairs the displayed action's decoupling problem at the kinematic level. It does not yet solve the dynamics of \(Q\), the finite-core constitutive law, or the time-surface coupling.
+
+### Gate H3 — interaction terms remain typed slots, not force laws
 
 The kernel explicitly leaves \(V_{med}\) and \(V_{int}\) unspecified. For the current two-force architecture, keep separate slots:
 
