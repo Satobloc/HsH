@@ -1,0 +1,88 @@
+{
+  "schema": "hsh-credenza-runner/v0.1",
+  "version": "0.1",
+  "aliases": {
+    "1": {
+      "id": "META:CREDENZA:OVERVIEW:0001",
+      "path": "README.md#overview",
+      "purpose": "whole-project orientation"
+    },
+    "2": {
+      "id": "FLOW:TRAINING:INSTITUTE:001",
+      "path": "README.md#active-work",
+      "purpose": "current bounded task"
+    },
+    "3": {
+      "id": "FLOW:PARKED:0001",
+      "path": "README.md#parking-lot",
+      "purpose": "deferred work and return points"
+    },
+    "4": {
+      "id": "META:CREDENZA:CODEC:0001",
+      "path": "../../../tools/credenza_codec.py",
+      "purpose": "reversible source-address/residual codec"
+    },
+    "5": {
+      "id": "META:CREDENZA:HEARTBEAT:0001",
+      "path": "README.md#tock-tick-heartbeat",
+      "purpose": "append-only checkpoint protocol"
+    },
+    "6": {
+      "id": "META:CREDENZA:SOURCE-MANIFEST:0001",
+      "path": "pilot-manifest.json",
+      "purpose": "pinned source addresses and semantic records"
+    }
+  },
+  "default_start": [
+    "1",
+    "2",
+    "6",
+    "3"
+  ],
+  "current_active_id": "FLOW:S07:CREDENZA:PILOT:0001",
+  "parked_ids": [
+    "FLOW:PARKED:0001",
+    "FLOW:PARKED:0002",
+    "FLOW:PARKED:0003"
+  ],
+  "authority_note": "Aliases navigate to canonical records. They do not create task assignments, identities or theory authority.",
+  "ticker_version": "FLOW/v1",
+  "registry": "FLOW_GLYPH_REGISTRY_v1.md",
+  "tocks": [
+    {
+      "id": "FLOW:TRAINING:INSTITUTE:001",
+      "name": "Training School — mandatory qualification and SAT archive curriculum",
+      "ticker": "⌖◉⌕▣@✓⇢",
+      "cursor": "VERIFY",
+      "status": "active",
+      "tick_ids": [
+        "I-01",
+        "I-02",
+        "I-03",
+        "I-04",
+        "I-05",
+        "I-06"
+      ],
+      "return_point": "TRAINING_SCHOOL/SAT_ARCHIVE_MUST_KNOW_READING_SET_2026-12-09.md"
+    },
+    {
+      "id": "FLOW:SAT:REPAIR:001",
+      "name": "SAT-MATH-001 — H-1 Q-count and nuclear coiling-order correction",
+      "ticker": "⌖◉⌕⧖⤳▣@✓⇢",
+      "cursor": "VERIFY",
+      "status": "queued",
+      "tick_ids": [
+        "M-01",
+        "M-02",
+        "M-03",
+        "M-04",
+        "M-05",
+        "M-06",
+        "M-07",
+        "M-08"
+      ],
+      "return_point": "SAT_THEORY_ARCHIVE_2023-25/..[🎛️_NATHAN_DASH]/SAT_MATH_REPAIR_001_H1_Q_AND_ORDER.md"
+    }
+  ],
+  "current_active_tock_id": "FLOW:TRAINING:INSTITUTE:001"
+}
