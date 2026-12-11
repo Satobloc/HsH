@@ -572,8 +572,7 @@ def failureAuc : ℚ :=
   auc failed recovered
 
 theorem detection_auc_is_perfect : detectionAuc = 1 := by
-  unfold detectionAuc auc
-  decide
+  norm_num [detectionAuc, auc, corrupted, clean, pairCredit, probeScore]
 
 theorem failure_auc_is_chance : failureAuc = (1 / 2 : ℚ) := by
   norm_num [failureAuc, auc, failed, recovered, pairCredit, probeScore]
