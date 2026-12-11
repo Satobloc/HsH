@@ -528,7 +528,7 @@ SAT-DIMLESS-001: ⌖◉⌕⧖⤳▣@✓⇢
 | D-07 | ✓ | Verify | Independent readback, arithmetic and fault-injection checks pass or fail explicitly. |
 | D-08 | ⇢ | Transition | Next bounded task and handoff state recorded. |
 
-The cursor is at D-07 (Verify); D-01 through D-06 have been executed for this first seed. The glyphs retain the S07 FLOW registry meanings and are used here as a local implementation. The older Taskhead runnerbar example remains available for compact task declaration, but the FLOW Tock/Tick record supplies the operational cursor and exit conditions.
+D-01 through D-07 are complete for this first seed; the cursor is at D-08 (Transition). Independent repository readback confirmed both rebuild artifacts and the updated PR body. The first anchor arithmetic and +1% fault injection reproduce the stated scale laws. The full coupled physical fault-propagation test remains open because the dimensionless action and cross-domain maps are not yet closed.\n\n**Next Tock:** SAT-DIMLESS-002 — derive the dimensionless kinematic core and type the two reciprocal action functionals. Its exit condition is an explicit configuration space, parameter/measure, admissible transformations, dimensionless terms, and reciprocal first variations for filament–timesheet and filament–filament interactions. No physical calibration is attempted in that Tock.\n\nThe glyphs retain the S07 FLOW registry meanings and are used here as a local implementation. The older Taskhead runnerbar example remains available for compact task declaration, but the FLOW Tock/Tick record supplies the operational cursor and exit conditions.
 
 ## 11. Repository branch hygiene — initial census
 
