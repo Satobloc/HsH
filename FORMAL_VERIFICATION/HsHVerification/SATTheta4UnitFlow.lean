@@ -51,8 +51,11 @@ theorem beta_coupling_vanishes_on_unit_constraint
   have hProjection : ∀ mu, (∑ nu, eps nu * dU mu nu * U nu) = 0 := by
     intro mu
     have h := hUnitDerivative mu
-    dsimp [normDerivative] at h
-    linarith
+    have h' : (2 : ℝ) * (∑ nu, eps nu * U nu * dU mu nu) = 0 := by
+      simpa [normDerivative] using h
+    rcases mul_eq_zero.mp h' with htwo | hsum
+    · norm_num at htwo
+    · exact hsum
   simp [betaCoupling, hProjection]
 
 /-- The bulk multiplier coefficient after integration by parts can
