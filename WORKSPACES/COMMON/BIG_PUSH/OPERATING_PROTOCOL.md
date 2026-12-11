@@ -111,3 +111,20 @@ Apply the experimental Key → Memory Credenza → Castle model to navigational 
 ## 11. Governance boundaries
 
 The Big Push does not authorize changes to HsH BEDROCK, theory status, protected campaigns, existing task identities/schedules/phases, occupied Mersearch request lanes, or external account permissions. Follow current repository governance and task-specific stop conditions. No institutional architecture is selected by this protocol.
+
+
+---
+
+## 12. Whole-physics source selection and model fidelity — 2026-12-11
+
+When a Big Push operation touches SAT/H(s)H theory content, apply the current Nathan Direct charter:
+
+1. Work in the native positive-definite four-dimensional signature (++++) ; do not import Lorentzian (-+++) / (-+) assumptions or timelike-vector constraints from early formulations.
+2. Do not impose a Z₃ fusion gate or modulo-three junction/fusion rule.
+3. Start with 4DHH and subsequent developments. Search/read recent Nathan Direct user messages in the CONVOS hoppers before relying on inherited summaries.
+4. Concentrate on the 2023–25 SAT archive root-level documents and Bramwell directories. SAT-X and earlier formulations are historical-intention references only.
+5. Read and attribute original user passages before assistant-generated material. Preserve exact source, speaker, date, context, status, contradictions and later corrections.
+6. Re-derive candidate equations and geometry under (++++) . Do not treat a historical formula as current merely because it is elegant, repeated, or numerically close.
+7. Preserve original source files byte-for-byte; amend derived controls and working artifacts with dated, traceable changes.
+
+This source hierarchy governs theory-related Big Push work; it does not turn the Big Push into an exhaustive archive reread or suspend its one-bounded-operation discipline.
