@@ -102,3 +102,44 @@ This amendment supersedes older statements in this guide that the publisher list
 - **Retry discipline:** do not create a duplicate issue or retry automatically. After inspecting the original issue, comments, run and expected artifact, the repository owner may make one deliberate correction to the same issue body; that body edit creates a new event. The same submission ID remains immutable: identical bytes are idempotent; different bytes collide and are rejected. Preserve all original rejection comments.
 
 **Activation gate:** do not call the hardened route live until the PR is merged, the merged workflow and script are independently fetched from `main`, the issue-triggered test suite passes in Actions, and a real owner-authored public-safe submission returns a `PUBLISHED` comment plus exact independent file readback.
+
+
+## 2026-12-11 live activation and end-to-end verification
+
+The hardened publisher is now **live on main**. This section supersedes the earlier proposed-route activation gate above.
+
+Merged changes:
+- PR #3230 — owner/event-actor authorization, open-issue gate, exact four-key UTF-8 envelope, duplicate-key rejection, immutable submission IDs, nonzero validation/collision failures, event-SHA-pinned publisher checkout, sparse checkout, and tests before publication.
+- PR #3236 — corrected test-fixture method-resolution order so the fixture setup actually runs.
+- PR #3237 — normalizes whitespace in GitHub Contents API base64 fields before strict base64 decoding, for both existing-file comparison and post-write readback.
+
+### Verified publication
+
+Issue #3234 published:
+
+`WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/ariadne-sato-4dhh-blockwave-translation-20261211-001.md`
+
+- Initial publisher run completed successfully and returned a `PUBLISHED` receipt.
+- Publisher commit: `becc914f07872cbe0ea6247909078b410f34a65e`.
+- Declared SHA-256: `5b9ed49e58f2e48e6b0bcf1719ebe072cc32a1da8cb4c95a9b8c0521a67842ff`.
+- Independent readback of the committed file reproduced the exact byte count and SHA-256.
+- A subsequent owner-authored body-only edit of the same issue reran the publisher against the already-existing file. The workflow used Python 3.12.16, passed all 19 unit tests, and returned `PUBLISHED (idempotent)` for identical bytes. A second independent readback again matched the declared SHA-256.
+
+### Failure cases encountered and repairs
+
+The issue history intentionally retains the rejected attempts; do not delete or rewrite those receipts.
+
+1. The first hardened run exposed a test-fixture MRO error: `unittest.TestCase.setUp` shadowed the fixture setup. PR #3236 reordered the mixin and test-case bases. The job stopped before publication.
+2. The next idempotent attempt exposed newline-wrapped base64 in the GitHub Contents API response. Strict decoding rejected the permitted line breaks. PR #3237 strips whitespace and then decodes with strict validation. The existing artifact was not overwritten.
+3. The subsequent run passed the tests and publisher step, and the issue received the idempotent publication receipt.
+
+### Live retry contract
+
+- A retry is an owner-authored **body edit on the same open publisher issue**, after inspecting the prior run, issue comments, and expected artifact.
+- Keep the same submission ID. Identical bytes are idempotent; different bytes under that ID are a collision and must be rejected.
+- Do not create a second issue merely to retry a rejected or interrupted submission.
+- The workflow pins the publisher code to the issue event's `github.sha`; it does not silently switch to a later moving `main` revision.
+- The workflow checks repository identity, open issue state, owner authorship, and owner event sender. It runs the 19-test integrity suite before any publication.
+- A green workflow alone is not publication proof. Require the positive `PUBLISHED` or `PUBLISHED (idempotent)` receipt and independent exact-byte readback.
+
+**Status:** `LIVE_VERIFIED` — first write, independent readback, and same-ID idempotent retry all observed on 2026-12-11.
