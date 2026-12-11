@@ -50,3 +50,30 @@
 **State:** source changes committed to review branches / draft PRs to be opened / local codec and full test run pending / scheduler prompt-write BLOCKED_BY_PLAN_FREQUENCY_VALIDATION.
 
 `TRAINING-SCHOOL-001: ⌖◉⌕▣@✓⇢`
+
+## 2026-12-11 — M003 covariant check and next geometric coupling
+
+**TICK — Work**
+- Re-read current Primary Operational Guideline and the source-fidelity record for the July worldline/timesheet sequence.
+- Kept SAT-MATH-001 at source-local bookkeeping scope only: resolved (Q_{strand}=3A) and coarse-grained (Q_{coarse}=A) remain distinct labels within the cited old ORDERS document.
+- Reclassified SAT-MATH-002 as historical/quarantined mass-formula forensics in light of the later startup synthesis and ingestion ledger. It is not the current mass law.
+- Wrote SAT-MATH-003 from the primary SAT source plus the later angle-to-interaction correction.
+- Derived covariant relative Lorentz factor/rapidity with ((-+++)) signature and timesheet normal (n^mu).
+- Verified (h^mu{}_
+u n^
+u=0), (U^2=-c^2), (gamma=(1-v^2/c^2)^{-1/2}), and the restricted 1+1 relation (kappa=|F|/(mc^2)).
+- Derived the rapidity transport identity along the worldline and split the normal derivative into normal-congruence acceleration (a_n^mu) and timesheet extrinsic curvature (K^mu{}_
+u). Added the non-singular 1+1 tangent-projection form at (chi=0).
+
+**VERIFY**
+- The (chi=0) undivided (dotgamma) equation alone becomes (0=0); that limitation is stated and then resolved by projecting (A^mu) onto a unit sheet-tangent (e^mu).
+- No Lean compile is claimed. The identities were checked analytically and the normalization/force-curvature algebra was verified symbolically.
+- No physical mass scale, measured fit, or new constitutive interaction law was invented.
+- M3-09 is next: connect (a_n^mu) and (K^mu{}_
+u) to the source-defined timesheet propagation/interaction law from the original records.
+
+**Active:** `FLOW:TRAINING:INSTITUTE:001` — independent grading/transfer assessment and ACL seal remain open.  
+**Queued:** `FLOW:SAT:REPAIR:003` — M3-09 `⤳`, connect the geometric normal-field quantities to the source-defined interaction dynamics.  
+**Parked:** `FLOW:SAT:REPAIR:002` historical formula forensics; Meridian h1359:s4 / Orson PR #2375 unchanged.
+
+**Ticker:** `SAT-MATH-003: ⌖◉⌕⧖▣✓⧖▣@⤳▣✓⇢`
