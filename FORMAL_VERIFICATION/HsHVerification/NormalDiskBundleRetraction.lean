@@ -1,0 +1,164 @@
+import Mathlib
+
+/-!
+# Fiberwise radial retractions of nested disk bundles
+
+This module formalizes the algebraic radial clamp on a family of normed real
+vector-space fibers. The dependent sum retains the base point and its own
+fiber; no global normal-frame trivialization is chosen.
+
+The results are conditional on positive radii and the declared normed-fiber
+structure. They do not establish that a physical 4DHH carrier has this normal
+bundle, that an exponential map is embedded, or that the physical readout
+preserves these maps. Continuity, Lipschitz bounds, smoothness at the clamp
+radius, and the source-to-geometry identification are not formalized here.
+-/
+
+namespace HsHVerification.NormalDiskBundleRetraction
+
+variable {B : Type*} (F : B → Type*)
+variable [∀ b, NormedAddCommGroup (F b)]
+variable [∀ b, NormedSpace ℝ (F b)]
+
+/-- Radially clamp a vector to the closed ball of radius R. -/
+def radialClamp {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
+    (R : ℝ) (v : E) : E :=
+  if ‖v‖ ≤ R then v else (R / ‖v‖) • v
+
+lemma radialClamp_eq_self_of_norm_le {E : Type*}
+    [NormedAddCommGroup E] [NormedSpace ℝ E]
+    (R : ℝ) (v : E) (h : ‖v‖ ≤ R) :
+    radialClamp R v = v := by
+  simp [radialClamp, h]
+
+lemma radialClamp_eq_scaled_of_not_norm_le {E : Type*}
+    [NormedAddCommGroup E] [NormedSpace ℝ E]
+    (R : ℝ) (v : E) (h : ¬ ‖v‖ ≤ R) :
+    radialClamp R v = (R / ‖v‖) • v := by
+  simp [radialClamp, h]
+
+/-- The clamped vector has norm min ‖v‖ R, for nonnegative R. -/
+lemma radialClamp_norm {E : Type*}
+    [NormedAddCommGroup E] [NormedSpace ℝ E]
+    (R : ℝ) (v : E) (hR : 0 ≤ R) :
+    ‖radialClamp R v‖ = min ‖v‖ R := by
+  by_cases h : ‖v‖ ≤ R
+  · simp [radialClamp, h, min_eq_left h]
+  · have hlt : R < ‖v‖ := lt_of_not_ge h
+    have hv : 0 < ‖v‖ := lt_of_le_of_lt hR hlt
+    have hc : 0 ≤ R / ‖v‖ := div_nonneg hR (le_of_lt hv)
+    calc
+      ‖radialClamp R v‖ = ‖(R / ‖v‖) • v‖ := by
+        simp [radialClamp, h]
+      _ = |R / ‖v‖| * ‖v‖ := by
+        simp [norm_smul]
+      _ = R := by
+        rw [abs_of_nonneg hc]
+        field_simp [ne_of_gt hv]
+      _ = min ‖v‖ R := by
+        rw [min_eq_right (le_of_lt hlt)]
+
+/-- Nested radial clamps compose: clamping first to b, then to a≤b,
+is the same as clamping directly to a. -/
+lemma radialClamp_comp {E : Type*}
+    [NormedAddCommGroup E] [NormedSpace ℝ E]
+    (a b : ℝ) (v : E) (ha : 0 < a) (hb : 0 < b) (hab : a ≤ b) :
+    radialClamp a (radialClamp b v) = radialClamp a v := by
+  by_cases h : ‖v‖ ≤ b
+  · rw [radialClamp_eq_self_of_norm_le b v h]
+    rfl
+  · have hlt : b < ‖v‖ := lt_of_not_ge h
+    have hnorm : ‖radialClamp b v‖ = b := by
+      rw [radialClamp_norm b v (le_of_lt hb)]
+      exact min_eq_right (le_of_lt hlt)
+    have houter : ¬ ‖radialClamp b v‖ ≤ a := by
+      rw [hnorm]
+      exact not_le_of_gt (lt_of_le_of_lt hab hlt)
+    have hinner : ¬ ‖v‖ ≤ a :=
+      not_le_of_gt (lt_of_le_of_lt hab hlt)
+    calc
+      radialClamp a (radialClamp b v)
+          = (a / ‖radialClamp b v‖) • radialClamp b v :=
+            radialClamp_eq_scaled_of_not_norm_le a _ houter
+      _ = (a / b) • ((b / ‖v‖) • v) := by
+            rw [hnorm, radialClamp_eq_scaled_of_not_norm_le b v h]
+      _ = (a / ‖v‖) • v := by
+            rw [smul_smul]
+            congr 1
+            field_simp [ne_of_gt hb, ne_of_gt (lt_trans hb hlt)] <;> ring
+      _ = radialClamp a v := by
+            symm
+            exact radialClamp_eq_scaled_of_not_norm_le a v hinner
+
+/-- The closed disk bundle of a family of normed fibers and a radius function. -/
+abbrev DiskBundle (r : B → ℝ) :=
+  {p : Σ b : B, F b // ‖p.2‖ ≤ r p.1}
+
+/-- Inclusion of nested disk bundles. -/
+def diskBundleInclusion {r s : B → ℝ}
+    (hrs : ∀ b, r b ≤ s b) (x : DiskBundle F r) :
+    DiskBundle F s :=
+  ⟨x.1, le_trans x.2 (hrs x.1.1)⟩
+
+/-- Fiberwise radial retraction from the larger disk bundle to the smaller
+one. The nesting hypothesis is part of the map's interface. -/
+def radialRetraction {r s : B → ℝ}
+    (hr : ∀ b, 0 ≤ r b) (_hrs : ∀ b, r b ≤ s b)
+    (x : DiskBundle F s) : DiskBundle F r :=
+  ⟨⟨x.1.1, radialClamp (r x.1.1) x.1.2⟩, by
+    rw [radialClamp_norm (r x.1.1) x.1.2 (hr x.1.1)]
+    exact min_le_right _ _
+  ⟩
+
+/-- Retraction identity: P from the larger disk to the smaller disk,
+composed with inclusion of the smaller disk, is the identity there. -/
+theorem radialRetraction_restrict_id {r s : B → ℝ}
+    (hr : ∀ b, 0 ≤ r b) (hrs : ∀ b, r b ≤ s b)
+    (x : DiskBundle F r) :
+    radialRetraction (F := F) hr hrs
+      (diskBundleInclusion (F := F) hrs x) = x := by
+  apply Subtype.ext
+  rcases x with ⟨⟨b, v⟩, hv⟩
+  change (⟨b, radialClamp (r b) v⟩ : Σ b : B, F b) = ⟨b, v⟩
+  exact congrArg (fun w : F b => (⟨b, w⟩ : Σ b : B, F b))
+    (radialClamp_eq_self_of_norm_le (r b) v hv)
+
+/-- Composition law for three nested positive-radius disk bundles:
+P from rj to ri composed with P from rk to rj equals P from rk to ri. -/
+theorem radialRetraction_comp {ri rj rk : B → ℝ}
+    (hri : ∀ b, 0 < ri b) (hrj : ∀ b, 0 < rj b)
+    (hirj : ∀ b, ri b ≤ rj b) (hrjk : ∀ b, rj b ≤ rk b)
+    (x : DiskBundle F rk) :
+    radialRetraction (F := F) (fun b => le_of_lt (hri b)) hirj
+      (radialRetraction (F := F) (fun b => le_of_lt (hrj b)) hrjk x)
+      =
+    radialRetraction (F := F) (fun b => le_of_lt (hri b))
+      (fun b => le_trans (hirj b) (hrjk b)) x := by
+  apply Subtype.ext
+  rcases x with ⟨⟨b, v⟩, hv⟩
+  change (⟨b, radialClamp (ri b) (radialClamp (rj b) v)⟩ :
+      Σ b : B, F b) = ⟨b, radialClamp (ri b) v⟩
+  exact congrArg (fun w : F b => (⟨b, w⟩ : Σ b : B, F b))
+    (radialClamp_comp (ri b) (rj b) v (hri b) (hrj b) (hirj b))
+
+/-- View the retraction as an endomap of the larger disk bundle by following
+it with the inclusion. This is the correctly typed idempotent projection. -/
+def radialProjectionEndomap {r s : B → ℝ}
+    (hr : ∀ b, 0 ≤ r b) (hrs : ∀ b, r b ≤ s b)
+    (x : DiskBundle F s) : DiskBundle F s :=
+  diskBundleInclusion (F := F) hrs (radialRetraction (F := F) hr hrs x)
+
+/-- The induced endomap inclusion ∘ retraction on the larger disk bundle
+is idempotent. -/
+theorem radialProjectionEndomap_idempotent {r s : B → ℝ}
+    (hr : ∀ b, 0 ≤ r b) (hrs : ∀ b, r b ≤ s b)
+    (x : DiskBundle F s) :
+    radialProjectionEndomap (F := F) hr hrs
+      (radialProjectionEndomap (F := F) hr hrs x)
+      =
+    radialProjectionEndomap (F := F) hr hrs x := by
+  unfold radialProjectionEndomap
+  rw [radialRetraction_restrict_id (F := F) hr hrs
+    (radialRetraction (F := F) hr hrs x)]
+
+end HsHVerification.NormalDiskBundleRetraction
