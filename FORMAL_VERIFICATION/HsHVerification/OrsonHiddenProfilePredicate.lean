@@ -151,7 +151,7 @@ theorem hidden_accuracy_is_one_fifth :
     · intro h
       apply Fin.ext
       have hval := congrArg Fin.val h
-      omega
+      simpa using hval.symm
     · intro h
       subst agent
       rfl
