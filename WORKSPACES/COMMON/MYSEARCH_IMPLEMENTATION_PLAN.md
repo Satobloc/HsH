@@ -66,11 +66,17 @@ This process accesses/provisions repository-bearing environments in HsH, Glass (
 
 ## Current blockers and known state
 
-- Four standard Mersearch request lanes exist and are occupied; lane 2 contains request `perceptual-nexus-early-archive-20261120-01`. Do not overwrite or reuse it.
-- The lane-2 run `44818799476` was observed IN_PROGRESS as of the latest read. No result receipt was verified.
-- Mersearch 1.1 is an HsH-only 3 MB CI prototype; not a validated three-repository service.
-- No durable central queue/status ledger is deployed.
-- This plan does not modify existing Mersearch lane files, stable engine refs, shared scheduler tasks or unrelated workflows.
+The following are **current as of 2026-12-10**, superseding the dated 2026-11-20 snapshot below:
+
+- The original dedicated workflow had a deterministic runtime failure: the pinned stable Mersearch script references `TOOL_NAME` and `TOOL_VERSION` without defining them. The ordinary Mersearch bridge already applies a runtime-only identity hotfix; the original Mysearch workflow did not.
+- A repair candidate on branch `mysearch-repair-20261210` applies the same temporary runtime-only hotfix, records stable/runtime script hashes, records run and checkout provenance, verifies compact receipt generation, and adds publication readback. It is **not yet merged or runtime-tested**.
+- The current GitHub connector surface has no workflow-dispatch action. It can inspect files and workflow runs, but this session cannot start a `workflow_dispatch` run through the connector. Do not call the repaired workflow operational until a supported dispatch route has actually run it.
+- GitHub Actions runner allocation precedes the workflow's first acknowledgement. The current workflow does not provide a durable pre-runner queue, immediate queue receipt, reliable queue positions, or safe preemption/recovery.
+- The workflow records checkout/materialization events but does not append them to the canonical CLONE_LEDGER. Traffic clone and unique-cloner counts remain UNKNOWN unless separately queried.
+- The four ordinary Mersearch lanes are independent of Mysearch. Their occupancy does not by itself block the dedicated workflow; inspect their state only when using those lanes, and never overwrite an occupied lane.
+
+**Implementation snapshot (2026-11-20, retained as history):** The dedicated workflow and status files were independently read after commit. At that time, the known gaps were no durable pre-runner queue/preemption and incomplete clone-ledger accounting. The workflow also labeled a pre-publication timestamp as completion. These observations motivated the repair above; do not treat the November 20 state description as a current run status.
+
 
 ## Definition of done
 
