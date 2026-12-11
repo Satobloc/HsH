@@ -64,12 +64,10 @@ jobs:
         with:
           python-version: '3.12'
       - name: Date-tag conversations and prepare verified audit publication
+        id: stage
         shell: bash
         run: |
           set -euo pipefail
-          git config user.name 'HsH Date Tag Bot'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-
           git fetch origin main
           git reset --hard origin/main
           python -m unittest discover -s tests -p 'test_date_conversation_exports.py' -v
@@ -88,12 +86,12 @@ jobs:
             --apply --resolve-collisions \
             --manifest indexes/manifests/root-conversation-dates.json
 
-          # Report undatable originals without fabricating historical times.
+          # Record undatable originals; never fabricate historical timestamps.
           python tools/audit_conversation_date_tags.py \
             --output indexes/manifests/date-tag-audit.json
           python -m json.tool indexes/manifests/root-conversation-dates.json >/dev/null
 
-          # Rebuild the same derived surfaces used by both Viewer and chronology.
+          # Rebuild the same derived surfaces used by Viewer and chronology.
           python tools/build_conversation_viewer_resolved.py
           python tools/index_conversation_chronology.py \
             "DEVELOPMENT_FULL_CONVOS" \
@@ -130,6 +128,7 @@ jobs:
 
       - name: Open reviewable PR for date tags and derived indexes
         if: steps.stage.outputs.changed == 'true'
+        id: cpr
         uses: peter-evans/create-pull-request@v7
         continue-on-error: true
         with:
@@ -143,8 +142,8 @@ jobs:
             DEVELOPMENT_FULL_CONVOS
             LIVE CONVOS
             ROOT_ARCHIVE
-            '*.json'
-            '*.txt'
+            *.json
+            *.txt
             indexes/CONVERSATION_CHRONOLOGY.md
             indexes/LIVE_CONVERSATION_CHRONOLOGY.md
             indexes/OTHER_HSH_CONVERSATION_CHRONOLOGY.md
@@ -166,23 +165,7 @@ jobs:
           set -euo pipefail
           branch=automation/date-tag-backfill
           git fetch origin "refs/heads/$branch:refs/remotes/origin/$branch"
-          while IFS=        shell: bash
-        run: |
-          set -euo pipefail
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          p=Path('indexes/manifests/date-tag-audit.json')
-          data=json.loads(p.read_text(encoding='utf-8'))
-          print('Date-tag verification:', data['overall_counts'])
-          if not data['fully_tagged']:
-              for root in data['roots']:
-                  for item in root['exceptions'][:20]:
-                      print('Exception:',root['root'],item)
-              raise SystemExit('At least one datable or undatable conversation remains untagged; see the generated verification ledger and PR.')
-          print('PASS: all datable HsH conversation exports have source-timestamp date prefixes.')
-          PY
-\t' read -r expected path; do
+          while IFS=$'\t' read -r expected path; do
             remote=$(git rev-parse "refs/remotes/origin/$branch:$path")
             if [ "$remote" != "$expected" ]; then
               echo "::error::Date-tag readback mismatch for $path: local=$expected remote=$remote"
