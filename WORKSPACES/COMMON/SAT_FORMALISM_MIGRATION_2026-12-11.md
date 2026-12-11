@@ -461,6 +461,41 @@ If a helix's vertical coordinate is normalized in octaves, its return displaceme
 
 This torus model is a reconstruction of the user's stated geometry, not yet a claim that the physical universe is a standard embedded torus. The torus radii \(R,r\), the base geodesic's winding pair, the core diameter \(d\), and the transported-frame convention must be derived or fixed by source data before any numeric comma prediction can be claimed.
 
+**Teleparallel transport: the user's explicit identification changes the primary geometric test.** In the October 22 source conversation, Nathan's direct correction was: “It's teleparallel transport.” The comma problem should therefore not be approached only as an \(SO(4)\) rotational-holonomy search. The steel-bar operation and vertical rung separation point at a possible **translational closure defect** carried by torsion.
+
+In a teleparallel coframe description, let \(e^a=e^a{}_\mu dx^\mu\) and let \(\omega^a{}_b\) be a flat inertial spin connection. The torsion two-form is
+
+\[
+T^a=de^a+\omega^a{}_b\wedge e^b,
+\qquad
+R^a{}_b(\omega)=d\omega^a{}_b+\omega^a{}_c\wedge\omega^c{}_b=0.
+\]
+
+In the Weitzenböck gauge \(\omega^a{}_b=0\), a loop \(C=\partial S\) has the translational closure/Burgers vector
+
+\[
+b^a(C)=\oint_C e^a
+=\int_S de^a
+=\int_S T^a
+=\frac12\int_S T^a{}_{\mu\nu}\,dS^{\mu\nu}.
+\]
+
+This is a candidate mathematical realization of the user's vertical rung separation: rotational curvature can vanish while torsion produces a nonzero translational closure defect. The relevant readout is the component \(b_\perp\) along the material vertical/rung direction. A comma correspondence would require deriving, not imposing,
+
+\[
+\frac{b_\perp}{H}=\epsilon_P
+\quad\text{or the source-defined bar/rung operation that maps this defect to }2d,
+\]
+
+where \(H\) is a geometrically derived octave/return scale. This would make the comma a dimensionless normalized translational defect, not simply an \(SO(4)\) angle.
+
+The distinction is essential:
+- **Curvature holonomy:** rotational return of a frame, represented by a path-ordered \(SO(4)\) transport operator.
+- **Teleparallel torsion defect:** translational failure of a developed loop to close, represented by \(b^a(C)\).
+- **Musical comma:** multiplicative frequency mismatch, converted to an additive octave defect by \(\epsilon_P=\log_2 C_P\).
+
+They may be related by a common worldtube/timesheet connection, but they are not interchangeable. Compute both the rotational return operator and the translational defect from the same coframe/connection; compare them rather than identifying them by numerical proximity. The user's nonuniform-discrepancy preference is naturally expressible as a nonuniform torsion-flux distribution over the path/surface whose total is fixed by closure, without assuming equal local shares.
+
 **Exact arithmetic.** The musical Pythagorean comma is
 
 \[
