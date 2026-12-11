@@ -1,28 +1,3 @@
-      - name: Verify Viewer publication branch by Git blob identity
-        if: steps.stage.outputs.changed == 'true'
-        shell: bash
-        run: |
-          set -euo pipefail
-          branch=automation/conversation-viewer-refresh-clean-20261211
-          git fetch origin "refs/heads/$branch:refs/remotes/origin/$branch"
-          if [ -n "$(git ls-tree "refs/remotes/origin/$branch" _viewer_external/GLASS)" ]; then
-            echo "::error::Temporary GLASS checkout was incorrectly published as a gitlink."
-            exit 1
-          fi
-          while IFS=$'\t' read -r expected path; do
-            remote=$(git rev-parse "refs/remotes/origin/$branch:$path")
-            if [ "$remote" != "$expected" ]; then
-              echo "::error::Viewer readback mismatch for $path: local=$expected remote=$remote"
-              exit 1
-            fi
-            echo "VIEWER_READBACK_OK $path blob=$remote"
-          done < "$RUNNER_TEMP/viewer-blobs.tsv"
-          echo "VIEWER_BRANCH_READBACK_VERIFIED"
-
-      - name: Report Actions PR-creation permission limitation
-        if: steps.stage.outputs.changed == 'true' && steps.cpr.outcome == 'failure'
-        run: |
-          echo "::warning::The Viewer branch was pushed and blob-readback verified, but repository settings block GITHUB_TOKEN from creating or updating pull requests. An authorized GitHub connector must create the PR, or an administrator must enable Actions PR creation."
 name: Build conversation viewer catalog
 
 # Workflow edits intentionally trigger a self-test so generation and UI changes are validated on main.
@@ -340,6 +315,32 @@ jobs:
             resulting main-branch commit is GitHub-verified.
 
       - name: Verify Viewer publication branch by Git blob identity
+        if: steps.stage.outputs.changed == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=automation/conversation-viewer-refresh-clean-20261211
+          git fetch origin "refs/heads/$branch:refs/remotes/origin/$branch"
+          if [ -n "$(git ls-tree "refs/remotes/origin/$branch" _viewer_external/GLASS)" ]; then
+            echo "::error::Temporary GLASS checkout was incorrectly published as a gitlink."
+            exit 1
+          fi
+          while IFS=$'\t' read -r expected path; do
+            remote=$(git rev-parse "refs/remotes/origin/$branch:$path")
+            if [ "$remote" != "$expected" ]; then
+              echo "::error::Viewer readback mismatch for $path: local=$expected remote=$remote"
+              exit 1
+            fi
+            echo "VIEWER_READBACK_OK $path blob=$remote"
+          done < "$RUNNER_TEMP/viewer-blobs.tsv"
+          echo "VIEWER_BRANCH_READBACK_VERIFIED"
+
+      - name: Report Actions PR-creation permission limitation
+        if: steps.stage.outputs.changed == 'true' && steps.cpr.outcome == 'failure'
+        run: |
+          echo "::warning::The Viewer branch was pushed and blob-readback verified, but repository settings block GITHUB_TOKEN from creating or updating pull requests. An authorized GitHub connector must create the PR, or an administrator must enable Actions PR creation."
+
+- name: Verify Viewer publication branch by Git blob identity
         if: steps.stage.outputs.changed == 'true'
         shell: bash
         run: |
