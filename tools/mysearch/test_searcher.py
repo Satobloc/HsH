@@ -2,7 +2,7 @@
 """Deterministic acceptance tests for Mysearch 1.0 query semantics.\n\nThis fixture is intentionally synthetic: it tests search mechanics without reading archive content.\n"""
 from pathlib import Path
 import importlib.util
-import sys
+import json, subprocess, sys, tempfile
 
 HERE=Path(__file__).resolve()
 TOOL=HERE.parent/"search_archive_content.py"
@@ -89,5 +89,18 @@ assert len({h.path for h in fh})==2
 # Exclusion policy is part of 1.0's safety contract.
 assert "QUARANTINE" in m.DEFAULT_EXCLUDES
 assert "PRIOR_ART" in m.DEFAULT_EXCLUDES
+
+# End-to-end CLI, output manifest, and math-field retrieval.
+with tempfile.TemporaryDirectory() as td:
+    root=Path(td)/"corpus";out=Path(td)/"results";root.mkdir()
+    (root/"math.txt").write_text(r"B = \\frac{3}{4\\pi}; theta = θ",encoding="utf-8")
+    subprocess.run([sys.executable,str(TOOL),str(root),"--expr",'math:"B=3/(4*pi)"',
+                    "--out",str(out),"--viewer-root",str(root)],check=True,capture_output=True,text=True)
+    data=json.loads((out/"SEARCH_RESULTS.json").read_text(encoding="utf-8"))
+    assert data["tool_name"]=="Mysearch",data.get("tool_name")
+    assert data["tool_version"]=="1.0.0-clone",data.get("tool_version")
+    assert data["tool_path"]=="tools/mysearch/search_archive_content.py"
+    assert data["coverage"]["hits"]==1,data["coverage"]
+    assert data["hits"][0]["path"]=="math.txt"
 
 print("PASS: Mysearch 1.0 synthetic acceptance suite")
