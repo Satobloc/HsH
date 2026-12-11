@@ -120,7 +120,7 @@ class PublisherValidationTests(PublisherFixture, unittest.TestCase):
 
 class PublisherWriteTests(PublisherFixture, unittest.TestCase):
     def test_existing_identical_file_is_idempotent(self):
-        existing = {"content": base64.b64encode(self.content.encode()).decode()}
+        existing = {"content": base64.encodebytes(self.content.encode()).decode("ascii")}
         with patch.object(publisher, "api", return_value=existing) as api_mock, patch.object(publisher, "comment") as comment_mock:
             publisher.publish(self.payload["submission_id"], self.content, self.digest, 987654)
         api_mock.assert_called_once()
