@@ -5,7 +5,7 @@ HERE=Path(__file__).resolve().parent
 spec=importlib.util.spec_from_file_location("mysearch_hopper",HERE/"archive_math_hopper.py")
 hopper=importlib.util.module_from_spec(spec);sys.modules[spec.name]=hopper;spec.loader.exec_module(hopper)
 from mysearch_math_structural import extract_math, compare
-sample=r"plain x=2\nInline $B=3/(4\\pi)$ and display \\[y^2=x^2+1\\]"
+sample="plain x=2\nInline $B=3/(4\\pi)$ and display \\[y^2=x^2+1\\]"
 found=extract_math(sample)
 assert any("B=3" in raw for _,_,raw in found),found
 assert any("y^2" in raw for _,_,raw in found),found
