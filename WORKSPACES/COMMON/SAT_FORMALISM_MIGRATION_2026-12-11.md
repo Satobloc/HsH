@@ -34,6 +34,10 @@ All original source files remain unchanged. The following are the first source s
 | SAT_4DHH_UC | Four-page synthesized derivation outline, not a derivation | Archive `_AUTO_EXTRACTED_TEXT/SAT_4DHH_UC.txt`, blob `b989abdb1f278db771704e5609a3b64ed7360149`; PDF SHA-256 `b805d3f94b2d573a7bc7e52c0f0f7264aa88919b4522e4c1d3b92708e3e4be58` |
 | Early-2026 unit-cell Lagrangians | 2026-02-28; explicitly tentative and records 4DHH as then-official while flagging a particles-only alternative | Archive `EARLY 2026/SAT EARLY 2026 — UNIT CELL LAGRANGIANS.txt`, blob `8adfdc9e5fcd8474c69f1dded679eda5d4434608` |
 | Early-2026 BYO Lagrangian | UI generator with measure/action intentionally left to the modeler | Archive `EARLY 2026/SAT EARLY 2026 — BYO LAGRANGIAN.txt`, blob `47ee684888525d9d71a6dd701041685681f3dc49` |
+| May-2026 refinement formalization | 6,301-line mixed dialogue/derivation transcript; contains direct force-taxonomy correction and an explicit Cycle-10 audit rejecting the unsupported Z3 fusion-gate derivation | Archive `2026/SAT MAY 2026 REFINEMENT FORMALIZATION.txt`, blob `1daae93d15995c1b957e7c9abfb0558f0197ffeb` |
+| SAT UNODROP | 2026-03-20 test-prompt plus mixed assistant evaluation; contains the historical SAT Monster Lagrangian and UI summary, not a clean source-authoritative derivation | Archive `SAT UNODROP.txt`, blob `53437e7d734b8e77894a7465a8cd37cc8ac8462a` |
+| ONE FILE SAT 2 | 19-page PDF extraction; repeats SAT Monster Lagrangian/UI and later mixed explanatory content | Archive `_AUTO_EXTRACTED_TEXT/ONE FILE SAT 2.txt`, blob `a8767b229d757473e5cb3f8501d88742b14bfdad` |
+| SAT 2026 Math Backbone | Composite backbone document with 24-cell primacy, recursive superhelix, UI, and SAT action sections; must be decomposed by source/version before promotion | Archive `2026/SAT MATH — BACKBONE.txt`, blob `1854995be3311f565739f2be64269cbb0385a82f` |
 | Later H(s)H mathematical kernel | 2026-10-01 sandbox kernel; not theory authority | `WORKSPACES/COMMON/SOL_PLAYGROUND/CURRENT_MATHEMATICAL_KERNEL_2026-10-01.md`, blob `f1e09f60f5b0b7689c9be66443cd6fecbc128659` |
 | Finite-core trial action | 2026-10-01 sandbox derivation | `WORKSPACES/COMMON/SOL_PLAYGROUND/EXP002_TRIAL_HSH_ACTION.md`, blob `6737732c34c1b18f5c0a475e489e3d77e72bdca3` |
 | Refined frame kernel | 2026-10-01 sandbox synthesis | `WORKSPACES/COMMON/SOL_PLAYGROUND/EXP003_KERNEL_DELTA_AND_NEXT_TESTS.md`, blob `81405f33a6be327a829716fa05cb316070acfa5e` |
@@ -209,6 +213,47 @@ This vocabulary may be useful for an effective bulk representation, but it is no
 - \(J^{\mu\nu}\) is a rank-2 worldsheet current, not automatically a 1D filament or a 4D worldtube current.
 
 The required maps between these objects have not been supplied. Keep the variables distinct until those maps are constructed.
+
+### 3.5 May-2026 two-action clarification and the Z3 derivation stop
+
+The May-2026 refinement transcript contains a direct user correction that should govern the force taxonomy:
+
+- **Two elementary structures:** filament and time wave.
+- **Two fundamental actions:** filament–time-wave energy transfer, and filament–filament mechanical interaction.
+- **Electrogravity:** the vortex/medium-response manifestation of filament–time-wave coupling, combining the electromagnetic and gravitational regimes.
+- **Interbraid:** direct filament–filament braiding, the strong-force analogue at any scale.
+- **Intermeshing:** the “Velcro”/coil-intermeshing mechanism associated with the weak interaction; explicitly the most tentative mechanism identification, and not to be promoted as a third fundamental action without a derivation.
+
+This suggests the more fundamental split
+
+\[
+S_{fund}=S_{F\leftrightarrow\Sigma}+S_{F\leftrightarrow F},
+\]
+
+with Electrogravity and Interbraid as the two primary force families, while weak/intermeshing behavior is a candidate structural effect within filament geometry. The split is not yet a closed action: both terms still need constitutive definitions, measures, and derived equations.
+
+The same May-2026 transcript contains a useful hard stop. Its Cycle-10 audit accepts that
+
+\[
+V_{int}=kR^2\sum_{i<j}\left(1-\cos(\delta_i-\delta_j)\right)
+\]
+
+is invariant under permutations of three filament labels (an \(S_3\) symmetry containing \(Z_3\)), but explicitly rejects the inference that this symmetry enforces
+
+\[
+\sum_i\tau_i\equiv0\pmod3.
+\]
+
+The audit records that the \(\tau_i\) variables and torsion functional were not defined in the then-current formal system, the proposed quarter-turn holonomy path/manifold was unspecified, and the 120-degree configuration was a maximum of the displayed interaction potential rather than an established stable minimum. This is a source-local derivation stop, not a rejection of the whole SAT backbone. Any later derivation of a Z3 gate must define a configuration-space invariant and prove its invariance/restriction; group symmetry alone is insufficient.
+
+For \(kR^2>0\), the potential can be rewritten for three phases as
+
+\[
+V_{int}=\frac{kR^2}{2}\left(9-
+\left|e^{i\delta_1}+e^{i\delta_2}+e^{i\delta_3}\right|^2\right).
+\]
+
+Thus the equal-phase configuration has \(V_{int}=0\), while the 120-degree arrangement has the phasor sum zero and \(V_{int}=\frac92kR^2\). The latter is a maximum of this potential, not a minimum. A separate kinetic/constraint structure could alter dynamical stability, but it is not present in this potential-only argument.
 
 ## 4. Exact mathematical gates found in the Blockwave action
 
