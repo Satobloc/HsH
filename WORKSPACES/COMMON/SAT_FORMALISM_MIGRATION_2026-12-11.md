@@ -304,6 +304,39 @@ The precise map \(\mathscr S_\rho\) is not yet specified. It must be derived fro
 
 This is the current migration target: the scale-indexed reciprocal TX action, with separate \(F\!\leftrightarrow\!\Sigma\) and \(F\!\leftrightarrow\!F\) operators. It is a structural architecture derived from the user's direct instructions; the constitutive functionals are still open.
 
+### 3.7 Fourth-order shape/transform action from the 2026 backbone composite
+
+The 2026 backbone composite also carries an operationalized fourth-order shape functional:
+
+\[
+\mathcal L_{shape}
+=\frac{\kappa}{2}|H''(\lambda)|^2
++\frac{\lambda_s}{2}\bigl(|H(\lambda)|^2-R(\lambda)^2\bigr)^2
++\frac{k}{2}|H(\lambda)-G(\lambda)|^2.
+\]
+
+Treat this as a **candidate transform/shape submodel**, not automatically the ontological master action. It is useful because it gives a concrete higher-order curve functional and a target-curve coupling.
+
+Assume \(H,G:\mathbb R\to\mathbb R^4\), \(R(\lambda)\) prescribed, and constant coefficients. Direct higher-derivative Euler–Lagrange variation gives
+
+\[
+\boxed{
+\kappa H^{(4)}
++2\lambda_s\bigl(|H|^2-R^2\bigr)H
++k(H-G)=0.
+}
+\]
+
+This matches the composite's displayed equation only after identifying its \(X\) with \(H\) and its \(r^2\) with \(|H|^2\). Those identifications must be explicit; the source switches notation between the action and its equation.
+
+The same composite states
+
+\[
+\omega^4=-\frac{2\lambda_s r_h^2}{\kappa}
+\]
+
+as a stability/oscillation condition. For \(\kappa>0\), \(\lambda_s>0\), and \(r_h\ne0\), the right side is negative, so there is no real \(\omega\) satisfying this as a real-frequency equation. The background about which the action is linearized, the sign conventions, and the intended meaning of \(\omega\) must be specified before this can be called a stability result. The fourth-order Euler–Lagrange equation is derivable; the quoted stability condition is not yet established.
+
 ## 4. Exact mathematical gates found in the Blockwave action
 
 ### Gate B1 — the advertised local field strength vanishes
