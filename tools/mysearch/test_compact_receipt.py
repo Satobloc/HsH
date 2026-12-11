@@ -1,12 +1,12 @@
 """Deterministic verification and internal-source redaction for compact receipt."""
 import importlib.util
 from pathlib import Path
-sp = importlib.util.spec_from_file_location('receipt', Path(__file__).with_name('mysearch_compact_receipt.py'))
+sp = importlib.util.spec_from_file_location('receipt', Path(__file__).with_name('compact_receipt.py'))
 m = importlib.util.module_from_spec(sp)
 sp.loader.exec_module(m)
 
 sample = {
- 'tool_name': 'Mercer_Searcher_1.0', 'tool_version':'1.0', 'query':'test ' + chr(0x1F989),
+ 'tool_name': 'Mysearch', 'tool_version':'1.0.0-clone', 'query':'test ' + chr(0x1F989),
  'roots':['archive','hsh-main','resources'],
  'coverage':{'files_scanned':9,'records_scanned':44,'hits':3},
  'hits':[
