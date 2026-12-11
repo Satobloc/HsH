@@ -195,3 +195,19 @@ Additional continuity resources:
 - `WORKER_RECOMMENDATIONS.md`: reusable, explicitly experimental recommendations for other workers.
 - `CALENDAR.json`: machine-readable recurrence and review triggers.
 - `heartbeat_check.py`: read-only Python diagnostic for heartbeat age and installation status. It cannot schedule or trigger work on its own.
+
+
+---
+
+## 2026-12-11 whole-physics source and model pivot
+
+**Authority:** Nathan Direct, 2026-12-11. This directive applies to the whole-physics research prong and supersedes incompatible inherited source assumptions.
+
+- Current native metric: **positive-definite (++++)**. All current geometry, contractions, induced metrics, variational signs and calculations must use this signature. Do not import Lorentzian (-+++) / (-+) conventions or timelike-vector constraints from early theory versions.
+- **No Z₃ fusion gate.** No modulo-three fusion/junction rule or three-strand gate is an active premise.
+- Begin at **4DHH and later**. Recent Nathan Direct user messages in the CONVOS hoppers are the highest-priority evidence for current intent; inspect speaker attribution, full context and subsequent corrections.
+- Focus source work on the **2023–25 SAT archive root-level files and Bramwell directories**. Use early SAT-X only to recover historical intention, never as the default current equation set.
+- Read original user-authored passages before assistant summaries, extracted formalizations or NotebookLM text. The archive is a source collection, not a single authority tier: preserve dates, authorship, status, and contradictions.
+- Rebuild the current working architecture and its equations from this source set. Audit active controls, code, calculations and figures for obsolete signature/fusion assumptions; repair derived files without altering original source records.
+
+**Immediate source order:** (1) latest Nathan Direct conversation material in the CONVOS hoppers; (2) 4DHH-era and subsequent source documents; (3) 2023–25 root files and Bramwell source directories; (4) later checked derivations and independent audits. Early SAT-X material is consulted only when a specific lineage question requires it.
