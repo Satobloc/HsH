@@ -11,7 +11,7 @@ runtime=[
 ]
 for path in runtime:
     source=path.read_text(encoding="utf-8").casefold()
-    assert not re.search(r"(^|\\n)\\s*(from|import)\\s+mersearch\\b",source),path
+    assert not re.search(r"(^|\n)\s*(from|import)\s+mersearch\b",source),path
     assert "mersearch-stable-1.0" not in source,path
     assert "mersearch/tools/" not in source,path
 
