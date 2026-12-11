@@ -35,6 +35,8 @@ jobs:
     if: >-
       github.event_name == 'issues' &&
       startsWith(github.event.issue.title, '[HSH-PUBLISH-V1]') &&
+      github.repository == 'Satobloc/HsH' &&
+      github.event.issue.state == 'open' &&
       github.event.issue.author_association == 'OWNER' &&
       github.event.sender.login == github.repository_owner &&
       (github.event.action == 'opened' ||
@@ -47,7 +49,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.sha }}
           fetch-depth: 1
           filter: blob:none
           sparse-checkout: |
