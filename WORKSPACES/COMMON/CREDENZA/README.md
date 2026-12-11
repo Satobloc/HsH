@@ -56,13 +56,17 @@ Still open:
 - Make the archive reading sequence operational, recording exactly which source regions each worker has actually read.
 - Build competency-specific remediation and retest routes.
 
-### Next SAT repair — queued after institute setup
+### SAT repair queue — after institute qualification work
 
-**Tock:** `SAT-MATH-001` — H-1/proton Q-count and nuclear coiling-order correction.  
-**Ticker:** `SAT-MATH-001: ⌖◉⌕⧖⤳▣@✓⇢`  
-**Return:** `SAT_MATH_REPAIR_001_H1_Q_AND_ORDER.md`, `ORDERS.txt`, `MASS SPECTRUM CALCULATION.txt`, and `STANDARD ATOM (nolat).pdf`.
+**Closed at bookkeeping scope:** `SAT-MATH-001` — H-1/proton Q-count and nuclear coiling order. It establishes (Q_{strand}=3A), preserves a distinct (Q_{coarse}=A) label, and assigns H-1=proton, Q=3, first-order. It does not close the mass law.  
+**Return:** `SAT_MATH_REPAIR_001_H1_Q_AND_ORDER.md`.
 
-The source-based bookkeeping correction is in the 2023–25 Dashboard branch. Its next step is not more commentary: trace (Q=3A) through the nuclear/mass-spectrum equations and verify the geometric nesting assignments.
+**Next bounded Tock:** `SAT-MATH-002` — nuclear mass scaling, Q-resolution, braid smoothing and Tc-98.  
+**Ticker:** `SAT-MATH-002: ⌖◉⌕@⧖⤳▣✓⇢`  
+**Next unfinished Tick:** `M2-04 ⧖` — reconstruct the 4D worldtube/timewave mass geometry and the explicit (S(Q,n)) dependence.  
+**Return:** `SAT_MATH_REPAIR_002_MASS_LAW_Q_B_SMOOTHING_TC98.md`, with pinned source paths/hashes inside.
+
+The source record contains an older Q=A, (m_0/Q) isotope table and a later Q=3A proportional/smoothing branch. Treat these as different historical branches/resolution maps, not interchangeable formulas. The later Tc-98 calculation can be arithmetically reproduced for two B choices, but the explicit smoothing function, exponent, bridge provenance, and nuclear-versus-atomic target still need derivation and verification. No parameter switching to force a match.
 
 ## Credenza implementation
 
