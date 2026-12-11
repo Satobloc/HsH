@@ -74,6 +74,8 @@ jobs:
           delete-branch: true
           title: "[skip hsh-maintenance] [skip site-discovery] Refresh public discovery docket"
           commit-message: "[skip hsh-maintenance] [skip site-discovery] Refresh automatic public display docket and square artwork"
+          add-paths: |
+            PUBLIC_SITE/generated
           body: |
             ## Generated discovery artifact
 

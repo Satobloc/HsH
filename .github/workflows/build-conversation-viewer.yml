@@ -1,3 +1,28 @@
+      - name: Verify Viewer publication branch by Git blob identity
+        if: steps.stage.outputs.changed == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=automation/conversation-viewer-refresh-clean-20261211
+          git fetch origin "refs/heads/$branch:refs/remotes/origin/$branch"
+          if [ -n "$(git ls-tree "refs/remotes/origin/$branch" _viewer_external/GLASS)" ]; then
+            echo "::error::Temporary GLASS checkout was incorrectly published as a gitlink."
+            exit 1
+          fi
+          while IFS=$'\t' read -r expected path; do
+            remote=$(git rev-parse "refs/remotes/origin/$branch:$path")
+            if [ "$remote" != "$expected" ]; then
+              echo "::error::Viewer readback mismatch for $path: local=$expected remote=$remote"
+              exit 1
+            fi
+            echo "VIEWER_READBACK_OK $path blob=$remote"
+          done < "$RUNNER_TEMP/viewer-blobs.tsv"
+          echo "VIEWER_BRANCH_READBACK_VERIFIED"
+
+      - name: Report Actions PR-creation permission limitation
+        if: steps.stage.outputs.changed == 'true' && steps.cpr.outcome == 'failure'
+        run: |
+          echo "::warning::The Viewer branch was pushed and blob-readback verified, but repository settings block GITHUB_TOKEN from creating or updating pull requests. An authorized GitHub connector must create the PR, or an administrator must enable Actions PR creation."
 name: Build conversation viewer catalog
 
 # Workflow edits intentionally trigger a self-test so generation and UI changes are validated on main.
@@ -185,6 +210,8 @@ jobs:
           PY
 
       - name: Rebuild generated Viewer data from latest public inputs
+        id: stage
+        shell: bash
         run: |
           set -euo pipefail
           git fetch origin main
@@ -273,16 +300,36 @@ jobs:
             indexes/manifests/live-conversation-dates.json
           git diff --cached --check
           git diff --cached --stat
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            : > "$RUNNER_TEMP/viewer-blobs.tsv"
+            while IFS= read -r path; do
+              [ -f "$path" ] || continue
+              printf '%s\t%s\n' "$(git hash-object "$path")" "$path" >> "$RUNNER_TEMP/viewer-blobs.tsv"
+            done < <(git diff --cached --name-only)
+          fi
 
       - name: Open reviewable PR for generated Viewer artifacts
+        if: steps.stage.outputs.changed == 'true'
+        id: cpr
         uses: peter-evans/create-pull-request@v7
+        continue-on-error: true
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          branch: automation/conversation-viewer-refresh
+          branch: automation/conversation-viewer-refresh-clean-20261211
           base: main
           delete-branch: true
-          title: "Refresh Conversation Viewer catalog and search index"
-          commit-message: "[skip conversation-viewer] Refresh Viewer data, GLASS discovery and manifests"
+          title: "[skip hsh-maintenance] [skip conversation-viewer] Refresh Conversation Viewer catalog and search index"
+          commit-message: "[skip hsh-maintenance] [skip conversation-viewer] Refresh Viewer data, GLASS discovery and manifests"
+          add-paths: |
+            CONVERSATION_VIEWER/data/conversations.json
+            CONVERSATION_VIEWER/data/discovered_external_conversations.json
+            CONVERSATION_VIEWER/data/curated
+            CONVERSATION_VIEWER/data/body_search
+            indexes/manifests/development-conversation-dates.json
+            indexes/manifests/live-conversation-dates.json
           body: |
             This PR contains a rebuilt public Conversation Viewer catalog, GLASS
             discovery metadata, curated views, body-search shards, and date inputs.
@@ -291,3 +338,29 @@ jobs:
             uses a normal PR so the default branch's required-signature and
             linear-history rules remain in force. Merge with squash/rebase so the
             resulting main-branch commit is GitHub-verified.
+
+      - name: Verify Viewer publication branch by Git blob identity
+        if: steps.stage.outputs.changed == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=automation/conversation-viewer-refresh-clean-20261211
+          git fetch origin "refs/heads/$branch:refs/remotes/origin/$branch"
+          if [ -n "$(git ls-tree "refs/remotes/origin/$branch" _viewer_external/GLASS)" ]; then
+            echo "::error::Temporary GLASS checkout was incorrectly published as a gitlink."
+            exit 1
+          fi
+          while IFS=$'\t' read -r expected path; do
+            remote=$(git rev-parse "refs/remotes/origin/$branch:$path")
+            if [ "$remote" != "$expected" ]; then
+              echo "::error::Viewer readback mismatch for $path: local=$expected remote=$remote"
+              exit 1
+            fi
+            echo "VIEWER_READBACK_OK $path blob=$remote"
+          done < "$RUNNER_TEMP/viewer-blobs.tsv"
+          echo "VIEWER_BRANCH_READBACK_VERIFIED"
+
+      - name: Report Actions PR-creation permission limitation
+        if: steps.stage.outputs.changed == 'true' && steps.cpr.outcome == 'failure'
+        run: |
+          echo "::warning::The Viewer branch was pushed and blob-readback verified, but repository settings block GITHUB_TOKEN from creating or updating pull requests. An authorized GitHub connector must create the PR, or an administrator must enable Actions PR creation."
