@@ -34,7 +34,7 @@ All original source files remain unchanged. The following are the first source s
 | SAT_4DHH_UC | Four-page synthesized derivation outline, not a derivation | Archive `_AUTO_EXTRACTED_TEXT/SAT_4DHH_UC.txt`, blob `b989abdb1f278db771704e5609a3b64ed7360149`; PDF SHA-256 `b805d3f94b2d573a7bc7e52c0f0f7264aa88919b4522e4c1d3b92708e3e4be58` |
 | Early-2026 unit-cell Lagrangians | 2026-02-28; explicitly tentative and records 4DHH as then-official while flagging a particles-only alternative | Archive `EARLY 2026/SAT EARLY 2026 — UNIT CELL LAGRANGIANS.txt`, blob `8adfdc9e5fcd8474c69f1dded679eda5d4434608` |
 | Early-2026 BYO Lagrangian | UI generator with measure/action intentionally left to the modeler | Archive `EARLY 2026/SAT EARLY 2026 — BYO LAGRANGIAN.txt`, blob `47ee684888525d9d71a6dd701041685681f3dc49` |
-| May-2026 refinement formalization | 6,301-line mixed dialogue/derivation transcript; contains direct force-taxonomy correction and an explicit Cycle-10 audit rejecting the unsupported Z3 fusion-gate derivation | Archive `2026/SAT MAY 2026 REFINEMENT FORMALIZATION.txt`, blob `1daae93d15995c1b957e7c9abfb0558f0197ffeb` |
+| May-2026 refinement formalization | 6,301-line mixed dialogue/derivation transcript; contains direct force-taxonomy and scale-indexed TX instructions, plus a Cycle-10 audit rejecting an unsupported Z3 fusion-gate derivation | Archive `2026/SAT MAY 2026 REFINEMENT FORMALIZATION.txt`, blob `1daae93d15995c1b957e7c9abfb0558f0197ffeb` |
 | SAT UNODROP | 2026-03-20 test-prompt plus mixed assistant evaluation; contains the historical SAT Monster Lagrangian and UI summary, not a clean source-authoritative derivation | Archive `SAT UNODROP.txt`, blob `53437e7d734b8e77894a7465a8cd37cc8ac8462a` |
 | ONE FILE SAT 2 | 19-page PDF extraction; repeats SAT Monster Lagrangian/UI and later mixed explanatory content | Archive `_AUTO_EXTRACTED_TEXT/ONE FILE SAT 2.txt`, blob `a8767b229d757473e5cb3f8501d88742b14bfdad` |
 | SAT 2026 Math Backbone | Composite backbone document with 24-cell primacy, recursive superhelix, UI, and SAT action sections; must be decomposed by source/version before promotion | Archive `2026/SAT MATH — BACKBONE.txt`, blob `1854995be3311f565739f2be64269cbb0385a82f` |
@@ -254,6 +254,55 @@ V_{int}=\frac{kR^2}{2}\left(9-
 \]
 
 Thus the equal-phase configuration has \(V_{int}=0\), while the 120-degree arrangement has the phasor sum zero and \(V_{int}=\frac92kR^2\). The latter is a maximum of this potential, not a minimum. A separate kinetic/constraint structure could alter dynamical stability, but it is not present in this potential-only argument.
+
+### 3.6 TX as the scale-dependent action governor
+
+The same May-2026 transcript contains a further direct user instruction: the Topological Indicatrix (TX) should govern the representation; it must include a timesheet function; the expandable/rotatable hypersphere scale should drive the Lagrangian scaling; and the filament–timesheet interaction must be reciprocal. The user specifically calls for balancing time pressure against \(\theta_4\)-dependent filament resistance, with both the filament and timesheet distorted by their mutual interaction. The filament–filament interaction must be modeled at the same level of completeness.
+
+The direct source also distinguishes fundamental braids from planetary-scale worldtube braids. A planetary worldtube is a scale-dependent ensemble approximation, with effective diameter, spacing, tension, flexibility, and internal superhelical structure that need not equal the invariant properties of a fundamental filament. Future gravitational entanglement/forward pull is proposed as a possible macroscopic analogue of braid interaction, but its boundary condition and dynamics remain to be derived.
+
+A type-safe action architecture matching those instructions is
+
+\[
+S_{TX}^{(\rho)}[\Gamma,\Sigma]
+=
+S_{F\Sigma}^{(\rho)}[\Gamma,\Sigma]
++
+S_{FF}^{(\rho)}[\Gamma],
+\]
+
+where \(\rho\) is the TX-controlled scale parameter, \(\Gamma\) is the filament family, and \(\Sigma\) is the resolving timesheet. The reciprocal filament–timesheet term must produce nontrivial variations with respect to both arguments in interacting configurations:
+
+\[
+\delta_\Gamma S_{F\Sigma}^{(\rho)}\ne0,
+\qquad
+\delta_\Sigma S_{F\Sigma}^{(\rho)}\ne0.
+\]
+
+The two fundamental actions then map to the two primary force families:
+
+\[
+S_{F\Sigma}^{(\rho)}
+\longrightarrow \text{projective resistance / Electrogravity},
+\qquad
+S_{FF}^{(\rho)}
+\longrightarrow \text{Interbraid}.
+\]
+
+Weak/intermeshing behavior remains a tentative derived effect of coil geometry, not a third fundamental action. The Electrogravity vortex/medium response belongs on the filament–timesheet side; direct braid rigidity belongs on the filament–filament side.
+
+Scale dependence should be represented as an explicit operator/map, not as an untracked change of constants:
+
+\[
+\mathscr S_\rho:
+(\text{filament tension, stiffness, core size, spacing, winding, ensemble data})
+\mapsto
+(\text{effective worldtube tension, stiffness, diameter, spacing, winding, response}).
+\]
+
+The precise map \(\mathscr S_\rho\) is not yet specified. It must be derived from the TX geometry and ensemble/coarse-graining rules. It must not simply assign planetary effective properties by analogy. In particular, the forward-pull hypothesis must be distinguished from ordinary instantaneous interbraid contact and from Electrogravity's nonlocal medium response.
+
+This is the current migration target: the scale-indexed reciprocal TX action, with separate \(F\!\leftrightarrow\!\Sigma\) and \(F\!\leftrightarrow\!F\) operators. It is a structural architecture derived from the user's direct instructions; the constitutive functionals are still open.
 
 ## 4. Exact mathematical gates found in the Blockwave action
 
