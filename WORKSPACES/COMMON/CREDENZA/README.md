@@ -58,15 +58,18 @@ Still open:
 
 ### SAT repair queue — after institute qualification work
 
-**Closed at bookkeeping scope:** `SAT-MATH-001` — H-1/proton Q-count and nuclear coiling order. It establishes (Q_{strand}=3A), preserves a distinct (Q_{coarse}=A) label, and assigns H-1=proton, Q=3, first-order. It does not close the mass law.  
+**Closed at source-local bookkeeping scope:** `SAT-MATH-001` — H-1/proton Q-count and nuclear coiling-order entry in `ORDERS.txt`. It distinguishes resolved (Q_{strand}=3A) from coarse-grained (Q_{coarse}=A) within that historical document; it does not establish a current universal mass law.  
 **Return:** `SAT_MATH_REPAIR_001_H1_Q_AND_ORDER.md`.
 
-**Next bounded Tock:** `SAT-MATH-002` — nuclear mass scaling, Q-resolution, braid smoothing and Tc-98.  
-**Ticker:** `SAT-MATH-002: ⌖◉⌕@⧖⤳▣✓⇢`  
-**Next unfinished Tick:** `M2-04 ⧖` — reconstruct the 4D worldtube/timewave mass geometry and the explicit (S(Q,n)) dependence.  
-**Return:** `SAT_MATH_REPAIR_002_MASS_LAW_Q_B_SMOOTHING_TC98.md`, with pinned source paths/hashes inside.
+**Parked historical formula forensics:** `SAT-MATH-002` — old (Q=A,;m_0/Q) table and later B/S/mass formula branches. The later startup synthesis marks old exact mass formulas historical/quarantined. M002 is retained for provenance and exact arithmetic checks, not as the current mass law.  
+**Return:** `SAT_MATH_REPAIR_002_MASS_LAW_Q_B_SMOOTHING_TC98.md`.
 
-The source record contains an older Q=A, (m_0/Q) isotope table and a later Q=3A proportional/smoothing branch. Treat these as different historical branches/resolution maps, not interchangeable formulas. The later Tc-98 calculation can be arithmetically reproduced for two B choices, but the explicit smoothing function, exponent, bridge provenance, and nuclear-versus-atomic target still need derivation and verification. No parameter switching to force a match.
+**Next geometry Tock:** `SAT-MATH-003` — covariant Minkowski worldline/timesheet kinematics and interaction map.  
+**Ticker:** `SAT-MATH-003: ⌖◉⌕⧖▣✓⧖▣@⤳▣✓⇢`  
+**Next unfinished Tick:** `M3-09 ⤳` — connect the timesheet-normal acceleration and extrinsic-curvature terms to the source-defined timesheet propagation/interaction law.  
+**Return:** `SAT_MATH_REPAIR_003_MINKOWSKI_WORLDITIME_INTERACTION.md`.
+
+M003 now contains: the covariant relative Lorentz factor/rapidity map; the diagram-angle relation; the restricted 1+1 curvature/force identity; verified sign/normalization checks; and a relative-rapidity transport equation that separates worldline acceleration from timesheet-normal evolution. It does **not** yet derive the interaction constitutive law or total timesheet response. The Institute remains the active first-priority Tock; SAT-MATH-003 is queued for the next geometry pass.
 
 ## Credenza implementation
 
