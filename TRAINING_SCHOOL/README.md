@@ -1,7 +1,7 @@
 # SAT/H(s)H Training School
 
 **Version:** 0.1 foundation  
-**Status:** DRAFT — curriculum and benchmark architecture established; pilot validation pending  
+**Status:** ACTIVE BUILD PRIORITY — foundation exists; institute operation, worker qualification and held-out certification build now underway  
 **Audience:** SAT/H(s)H research workers, coding agents, mathematical workers, reviewers, coordinators, and future model-training pipelines
 
 ## Mission
@@ -15,6 +15,17 @@ The school is organized around three connected products:
 3. **Benchmarks:** independently scored tasks that test whether the worker can apply the instruction to unfamiliar cases, not merely recite it.
 
 The school is an instructional and evaluation layer. It does not create theory authority, alter BEDROCK status, certify physical claims, or replace the project's existing review and publication gates.
+
+
+## Nathan Direct operating priority — mandatory qualification
+
+The Training School is the **first programme priority**. It must be used, not merely read or evaluated as a possible system.
+
+- The [mandatory SAT archive reading set](SAT_ARCHIVE_MUST_KNOW_READING_SET_2026-12-09.md) is required learning material for all workers assigned SAT/H(s)H development.
+- Workers must complete the core curriculum and role-relevant essentials, then successfully answer the required practice questions and demonstrate transfer on unfamiliar source material.
+- **Any critical failure means NOT QUALIFIED for independent theory-bearing work.** Assign targeted remediation and retest; do not treat document exposure, acknowledgement or a high average score as a pass.
+- Record each worker's item-level answers, score, critical errors, source use, transfer result, remediation and retest. Keep self-assessment distinct from independent grading.
+- The open practice set is visible and is not a blind certification exam. A separate held-out test with a protected answer key must be built and controlled separately. Until that exists, report PRACTICE GATE PASSED separately from HELD-OUT CERTIFICATION NOT AVAILABLE.
 
 ## Why this is not model fine-tuning yet
 
