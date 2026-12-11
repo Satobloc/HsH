@@ -109,7 +109,7 @@ jobs:
           QUERY: ${{ inputs.query }}
         run: |
           rm -rf /tmp/mysearch-results
-          python hsh-main/tools/mysearch/search_archive_content.py archive hsh-main resources --expr "$QUERY" --sort date --exclude mersearch_requests --out /tmp/mysearch-results
+          python hsh-main/tools/mysearch/search_archive_content.py archive hsh-main resources --expr "$QUERY" --sort date --exclude mersearch_requests --exclude mysearch_requests --out /tmp/mysearch-results
           test -s /tmp/mysearch-results/SEARCH_RESULTS.json
           test -s /tmp/mysearch-results/SEARCH_RESULTS.md
       - name: Build compact receipt and provenance manifest
@@ -132,7 +132,7 @@ jobs:
             "tool":"Mysearch","tool_version":"1.0.0-clone","engine_source":"hsh-main/tools/mysearch/search_archive_content.py","engine_commit":git("hsh-main","rev-parse","HEAD"),"engine_script_sha256":sha(pathlib.Path("hsh-main/tools/mysearch/search_archive_content.py")),
             "query_sha256":hashlib.sha256(os.environ["QUERY"].encode()).hexdigest(),
             "source_repositories":[{"repository":n,"commit":git(p,"rev-parse","HEAD")} for n,p in repos],
-            "exclusions":["QUARANTINE","PRIOR_ART","mersearch_requests","mysearch_requests"],
+            "exclusions":[".git","node_modules","__pycache__",".venv","venv","QUARANTINE","PRIOR_ART","mersearch_requests","mysearch_requests"],
             "clone_observability":{"checkout_evidence":json.loads(pathlib.Path("/tmp/mysearch-checkout-evidence.json").read_text()),
               "traffic_clone_count":"UNKNOWN_NOT_QUERIED","unique_cloner_count":"UNKNOWN_NOT_QUERIED"},
             "outputs":{"SEARCH_RESULTS.json":sha(out/"SEARCH_RESULTS.json"),"SEARCH_RESULTS.md":sha(out/"SEARCH_RESULTS.md"),
