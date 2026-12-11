@@ -10,7 +10,7 @@
 
 The cloned core retains Mersearch 1.0 query parsing, Boolean precedence, implicit AND, phrases, NEAR windows and distance traces, field predicates, path/name globs, record extraction, math notation normalization, exclusions, result provenance, deterministic sorting, topic enrichment, and JSON/JSONL/CSV/Markdown outputs.
 
-The copied synthetic acceptance suite is in `tools/mysearch/test_searcher.py`.
+The copied synthetic acceptance suite is in `tools/mysearch/test_searcher.py`. It includes an end-to-end CLI test of Mysearch output identity and normalized math-field retrieval.
 
 ### Included math tools
 
@@ -27,6 +27,10 @@ The copied synthetic acceptance suite is in `tools/mysearch/test_searcher.py`.
 - No Mersearch release checkout or runtime invocation.
 - Raw result payloads remain in ephemeral Actions workspace; published outputs are manifest and compact redacted receipt.
 
-### Status
+### Validation
 
-Candidate only until CI passes and a real dispatch demonstrates search, receipt creation, publication, and independent readback. The workflow currently has no durable pre-runner queue or preemption/recovery.
+GitHub Actions CI passed: run #29, ID `48689128593`, head `f11f4e76176573e2dde3f43a167203e1abab55bb`. This covers compilation, query semantics, end-to-end synthetic CLI output, math tools, and receipt redaction.
+
+### Remaining gate
+
+A real dispatch must demonstrate the three-repository search, receipt creation, publication, and independent readback. A simultaneous Mysearch/Mersearch run must then demonstrate operational independence. The workflow currently has no durable pre-runner queue or preemption/recovery.
