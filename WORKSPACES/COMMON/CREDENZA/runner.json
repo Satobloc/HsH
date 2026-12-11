@@ -67,10 +67,10 @@
     },
     {
       "id": "FLOW:SAT:REPAIR:001",
-      "name": "SAT-MATH-001 — H-1 Q-count bookkeeping; closed at this scope",
+      "name": "SAT-MATH-001 — H-1 Q-count bookkeeping; closed at source-local scope",
       "ticker": "⌖◉⌕⧖⤳▣✓⇢",
       "cursor": "DONE",
-      "status": "closed-bookkeeping-scope",
+      "status": "closed-local-scope",
       "tick_ids": [
         "M-01",
         "M-02",
@@ -84,21 +84,40 @@
     },
     {
       "id": "FLOW:SAT:REPAIR:002",
-      "name": "SAT-MATH-002 — nuclear mass law, Q-resolution, braid smoothing and Tc-98",
-      "ticker": "⌖◉⌕@⧖⤳▣✓⇢",
-      "cursor": "GEOMETRIZE",
-      "status": "queued",
+      "name": "SAT-MATH-002 — historical/quarantined mass-formula forensics",
+      "ticker": "⌖◉⌕⧖▣✓⇢",
+      "cursor": "CLOSED",
+      "status": "parked-historical",
       "tick_ids": [
         "M2-01",
         "M2-02",
         "M2-03",
         "M2-04",
         "M2-05",
-        "M2-06",
-        "M2-07",
-        "M2-08"
+        "M2-06"
       ],
       "return_point": "SAT_THEORY_ARCHIVE_2023-25/..[🎛️_NATHAN_DASH]/SAT_MATH_REPAIR_002_MASS_LAW_Q_B_SMOOTHING_TC98.md"
+    },
+    {
+      "id": "FLOW:SAT:REPAIR:003",
+      "name": "SAT-MATH-003 — covariant worldline/timesheet kinematics and interaction",
+      "ticker": "⌖◉⌕⧖▣✓⧖▣@⤳▣✓⇢",
+      "cursor": "CONNECT",
+      "status": "queued",
+      "tick_ids": [
+        "M3-01",
+        "M3-02",
+        "M3-03",
+        "M3-04",
+        "M3-05",
+        "M3-06",
+        "M3-07",
+        "M3-08",
+        "M3-09",
+        "M3-10",
+        "M3-11"
+      ],
+      "return_point": "SAT_THEORY_ARCHIVE_2023-25/..[🎛️_NATHAN_DASH]/SAT_MATH_REPAIR_003_MINKOWSKI_WORLDITIME_INTERACTION.md"
     }
   ],
   "current_active_tock_id": "FLOW:TRAINING:INSTITUTE:001"
