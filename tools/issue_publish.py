@@ -50,6 +50,8 @@ def _unique_object(pairs):
 
 
 def validate(event):
+    if event.get("repository", {}).get("full_name") != REPO:
+        raise ValueError("publisher event is not from the configured repository")
     action = event.get("action")
     if action not in {"opened", "edited"}:
         raise ValueError("unsupported issue event")
@@ -62,6 +64,8 @@ def validate(event):
         raise ValueError("only the repository owner may submit or edit a publisher payload")
 
     issue = event.get("issue") or {}
+    if issue.get("state") != "open":
+        raise ValueError("publisher issue must remain open")
     if issue.get("author_association") != "OWNER":
         raise ValueError("only an owner-authored issue is accepted")
     if not isinstance(issue.get("title"), str) or not issue["title"].startswith(PREFIX):
