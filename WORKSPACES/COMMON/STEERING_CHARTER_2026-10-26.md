@@ -166,3 +166,18 @@ Both WH-07 and WH-08 inherit the 2026-11-14 15:56 America/New_York escalation cu
 Add WH-09 / [HsH issue #1712](https://github.com/Satobloc/HsH/issues/1712): treat Glass as a source archive and HsH as the canonical home for conversation exports. Nathan authorized porting Glass conversations after duplicate checking. Initial recursive inventory found 168 filename-based candidates; 117 are exact blob-SHA matches in HsH, and 20 duplicate groups exist within Glass. Of 24 unmatched JSON paths inspected, 23 unique byte-level candidates remain after collapsing a duplicate filename alias: 22 parse as ChatGPT mapping exports and one is a NotebookLM export; remaining transcript-like files require content classification. This is an initial discovery set, not a complete conversation inventory.
 
 Deduplicate by exact blob SHA, ChatGPT conversation ID across actual HsH conversation exports, and normalized/structural content fingerprints for text transcripts. Classify all candidates before import. Copy only unique conversations and explicitly selected more-complete variants into the HsH developmental conversation corpus with a versioned provenance manifest. Preserve all Glass originals and source locations; never overwrite HsH files, guess dates, or import indexes/summaries/prompts as raw conversations. Coordinate with WH-02 so Viewer, chronology and indexes include imports only after the navigation workflow validates. WH-09 inherits the 2026-11-14 15:56 America/New_York escalation cutoff; unresolved work becomes P1 / HIGH for the next existing relay. No scheduler changes or additional recurrence tasks.
+
+
+---
+
+## 2026-12-11 Nathan Direct — current-model and source-priority supersession
+
+This section supersedes earlier steering text wherever it treats a Z₃ fusion gate as a recoverable active candidate or permits older Lorentzian SAT/SAT-X formulations to govern current work.
+
+- **Native geometry:** positive-definite four-dimensional signature (++++) . Use Euclidean 4D geometry; no imported Lorentzian (-+++) / (-+) metric, timelike-vector constraint, or causal-cone assumptions. Re-derive all current equations and geometric objects under this signature.
+- **Fusion:** there is **no Z₃ fusion gate**. Do not impose a modulo-three fusion/junction rule or three-strand gate. Historical Z₃ material remains history, not a current constraint.
+- **Source order:** start with 4DHH and later developments; prioritize recent Nathan Direct messages recovered from the CONVOS hoppers, with exact speaker/date/context and later corrections. Focus source recovery on the 2023–25 archive root-level files and Bramwell directories. Prefer original user-authored passages over assistant-generated summaries/formalizations.
+- **SAT-X and earlier formulations:** consult only for historical intention, ancestry, or a specifically requested lead. They are not current theory specifications. Any equation retained from them must be independently justified by current sources and rederived under (++++).
+- **Status discipline:** a file's age, location, repetition, or polish does not establish authority. Preserve provenance, distinguish direct statements from assistant material, and retain each claim's actual maturity/status.
+
+The whole-physics programme should now build its current model from this source hierarchy. Geometry, explicit definitions, calculations, and source-backed derivations—not inherited labels—decide what enters the working construction.
