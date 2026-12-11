@@ -90,4 +90,4 @@ assert len({h.path for h in fh})==2
 assert "QUARANTINE" in m.DEFAULT_EXCLUDES
 assert "PRIOR_ART" in m.DEFAULT_EXCLUDES
 
-print("PASS: Mercer_Searcher_1.0 synthetic acceptance suite")
+print("PASS: Mysearch 1.0 synthetic acceptance suite")
