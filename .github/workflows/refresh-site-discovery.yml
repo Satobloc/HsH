@@ -44,8 +44,11 @@ jobs:
             echo "Public discovery docket and gallery already current."
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
-            echo "discovery_sha256=$(sha256sum PUBLIC_SITE/generated/discovery.json | awk '{print $1}')" >> "$GITHUB_OUTPUT"
-            echo "discovery_bytes=$(wc -c < PUBLIC_SITE/generated/discovery.json | tr -d ' ')" >> "$GITHUB_OUTPUT"
+            discovery_sha=$(sha256sum PUBLIC_SITE/generated/discovery.json | awk '{print $1}')
+            discovery_bytes=$(wc -c < PUBLIC_SITE/generated/discovery.json | tr -d ' ')
+            echo "discovery_sha256=$discovery_sha" >> "$GITHUB_OUTPUT"
+            echo "discovery_bytes=$discovery_bytes" >> "$GITHUB_OUTPUT"
+            echo "DISCOVERY_SHA256=$discovery_sha BYTES=$discovery_bytes"
             echo "hsh_source_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
             sat_sha=$(python - <<'PY'
           import json
@@ -63,6 +66,7 @@ jobs:
         if: steps.stage.outputs.changed == 'true'
         id: cpr
         uses: peter-evans/create-pull-request@v7
+        continue-on-error: true
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           branch: automation/public-site-discovery-refresh
@@ -87,7 +91,7 @@ jobs:
             remain separate gates.
 
       - name: Verify exact generated files by independent remote readback
-        if: steps.stage.outputs.changed == 'true' && steps.cpr.outputs.pull-request-number != ''
+        if: steps.stage.outputs.changed == 'true'
         shell: bash
         run: |
           set -euo pipefail
@@ -103,3 +107,8 @@ jobs:
             echo "READBACK_OK $path sha256=$local_sha"
           done < "$RUNNER_TEMP/site-discovery-paths.txt"
           echo "PUBLISHED_TO_PR_BRANCH_AND_READBACK_VERIFIED"
+ 
+      - name: Report Actions PR-creation permission limitation
+        if: steps.stage.outputs.changed == 'true' && steps.cpr.outcome == 'failure'
+        run: |
+          echo "::warning::The generated branch was pushed and readback was checked, but repository settings do not permit GITHUB_TOKEN to create or update pull requests. An authorized GitHub connector must create the PR, or an administrator must enable Actions PR creation."
