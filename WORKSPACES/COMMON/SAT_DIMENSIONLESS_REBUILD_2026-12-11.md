@@ -473,15 +473,27 @@ The One Drop source's 0.71 hysteresis width, 1/144 interaction efficiency, spin 
 
 ## 10. Taskhead implementation for this rebuild
 
-The current Taskhead core grammar is flexible: left-to-right order is the default; glyph meanings are local and must be defined at point of use; the runnerbar compresses a workflow but does not replace expanded instructions. The worked publication-release example and RUNNERBAR_SNAP.py are implementation exemplars. Do not import older candidate icon semantics as mandatory global definitions.
+The current Taskhead core grammar is flexible: left-to-right order is the default; glyph meanings are local and must be defined at point of use; the runnerbar compresses a workflow but does not replace expanded instructions. The worked publication-release example in Satobloc/BELLOMY-CASES-FULL-RECORD demonstrates expanded parallel branches and a compressed runnerbar. RUNNERBAR_SNAP.py audits redundant arrows and undefined glyphs. The S07 Credenza pilot supplies a second implementation pattern: a versioned FLOW registry, stable Tick IDs, one glyph per Tick, an explicit @ cursor, and a machine-readable runner.json. These are examples, not universal semantics to impose on unrelated lanes.
 
-**Local runnerbar**
+**Active Tock:** SAT-DIMLESS-001 — build and verify the dimensionless seed.  
+**Exit condition:** source hierarchy and source-role map recorded; one-anchor dimensionalization independently checked; first fault-injection results recorded; all remaining action terms and physical maps explicitly marked open or derived.
 
-🔰(🧾📚🗺️📐🧮)∥(🧬🌀🧭)∥(⚖️🔗🧮)→(🔭📏🧪)→(🧷🧮🔒)→(⭐🧪🔁)→(🪛🔄🧪)🚦
+**FLOW ticker**
 
-**Local key:** 🔰 active cursor; 🧾 provenance; 📚 primary-source reading; 🗺️ source/object map; 📐 dimensional/type audit; 🧮 calculation/constraint solve; ∥ independent lanes; 🧬 structural 4DHH; 🌀 Fractalscope; 🧭 geometry/scale map; ⚖️ action; 🔗 reciprocal interactions; 🔭 anchor; 📏 dimensionalization; 🧪 test; 🧷 freeze; 🔒 frozen universal set; ⭐ star/holdout map; 🔁 loop/round-trip; 🪛 constant torquing; 🔄 rerun all affected spokes; 🚦 acceptance/failure report.
+SAT-DIMLESS-001: ⌖◉⌕⧖⤳▣@✓⇢
 
-The runnerbar is local. Its glyphs do not redefine the universal Taskhead vocabulary.
+| Tick | Glyph | Operation | Exit condition |
+|---|---|---|---|
+| D-01 | ⌖ | Orient | Controlling source hierarchy, branch and authority established. |
+| D-02 | ◉ | Select Tock | Bounded task and exit condition frozen. |
+| D-03 | ⌕ | Investigate | Exact primary-source ranges read and provenance recorded. |
+| D-04 | ⧖ | Geometrize | Typed objects and transformations reconstructed. |
+| D-05 | ⤳ | Connect | Dependency graph and downstream spokes identified. |
+| D-06 | ▣ | Record | Durable artifact written with exact return point. |
+| D-07 | ✓ | Verify | Independent readback, arithmetic and fault-injection checks pass or fail explicitly. |
+| D-08 | ⇢ | Transition | Next bounded task and handoff state recorded. |
+
+The cursor is at D-07 (Verify); D-01 through D-06 have been executed for this first seed. The glyphs retain the S07 FLOW registry meanings and are used here as a local implementation. The older Taskhead runnerbar example remains available for compact task declaration, but the FLOW Tock/Tick record supplies the operational cursor and exit conditions.
 
 ## 11. Repository branch hygiene — initial census
 
