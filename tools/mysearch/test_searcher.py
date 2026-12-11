@@ -93,7 +93,7 @@ assert "PRIOR_ART" in m.DEFAULT_EXCLUDES
 # End-to-end CLI, output manifest, and math-field retrieval.
 with tempfile.TemporaryDirectory() as td:
     root=Path(td)/"corpus";out=Path(td)/"results";root.mkdir()
-    (root/"math.txt").write_text(r"B = \\frac{3}{4\\pi}; theta = θ",encoding="utf-8")
+    (root/"math.txt").write_text(r"B = \frac{3}{4\pi}; theta = θ",encoding="utf-8")
     subprocess.run([sys.executable,str(TOOL),str(root),"--expr",'math:"B=3/(4*pi)"',
                     "--out",str(out),"--viewer-root",str(root)],check=True,capture_output=True,text=True)
     data=json.loads((out/"SEARCH_RESULTS.json").read_text(encoding="utf-8"))
