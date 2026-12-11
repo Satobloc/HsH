@@ -404,6 +404,36 @@ as a stability/oscillation condition. For \(\kappa>0\), \(\lambda_s>0\), and \(r
 
 This section incorporates Nathan's October 21–22 comma/holonomy work and the December 9 direct correction. It is a required strand of the formalism migration, not an optional musical analogy.
 
+**Nathan's actual geometric construction (October 22, 2026).** The source conversation `..BRAMWELL_WORKSPACE/BRAM_CONVOS/FAILURE_RIGIDITY.txt` contains the user's construction, which must be treated as the geometric target rather than replaced by a generic phase-matching analogy:
+
+1. The circle of fifths is to be represented as a helix. Its pitch rises just enough that the projected/footprint positions of the notes align; viewed from the side, the residual displacement is vertical. Nathan identifies the comma with that rung separation.
+2. The comma is then treated as a solid bar joining two offset points. Twisting the bar into the vertical aligns the two projected points while separating them vertically; Nathan specifies the vertical separation as half the bar's length.
+3. The closed ring is not an ideal unstrained circle: it is a steel ring with overlapping ends joined by that bar. Rotating the bar is an operation that both separates the ends vertically and tensions the ring, slightly uncoiling it.
+4. The next construction is explicitly one helical order higher: a **finite-thickness wire that is already a helix**, with that helix wrapped around a torus along a geodesic that wraps both torus circumferences at least once. The number of additional interscrewed coils depends on wire thickness, total wraps, and torus dimensions. Nathan corrected an earlier visualization because it showed only a wire wrapped around a torus, not a helix wrapped around a torus.
+5. The specified initial control is wire thickness (d) and helix-rung spacing (2d). The user also distinguished a flavorless ring from a shelf-cocked/flavored configuration, asking whether the skew redistributes inner- and outer-rung lengths. The later clarification says the rungs need not themselves be pieces of matter.
+6. Nathan's associated interpretation: the persistent coil and reactive-medium soliton are the two basic structures, each occurring at different sizes. The vacuum has pitch too, with pitch tied to spatial curvature; the proposed true-vacuum condition is worldtube = metric = vacuum. The local (	heta_4) interpretation in that conversation was (0^circ) for vacuum, near-zero for vacuum energy, and approximately (90^circ) for matter. These are the user's model conjectures and need an explicit variable map into the current H(s)H geometry.
+
+The same source records the interpretive bridge: Nathan identified the relevant transport as **teleparallel transport** and suggested that apparent force may emerge without a force primitive, from determinism plus a slightly off angle; he used Spirograph curves as an analogy for related, quantized-looking trajectories whose relation is not recoverable from the finished curves alone. He described this as a pre-SAT/pre-Minkowski “scrollwork” intuition, with fractal structure and superdeterminism as related conjectures. Do not erase this conceptual layer when translating the geometry into a modern action; keep it explicitly tagged as conjecture/interpretation.
+
+**Geometric reconstruction required before a physical comma claim.** The source construction calls for at least three nested levels: (i) the 12-fifths/7-octaves phase/footprint path; (ii) the bar-twist/ring-tension operation that converts closure mismatch into vertical separation; and (iii) the finite-core helix wound around a toroidal geodesic. A minimal torus surface model is
+
+[
+X(u,v)=((R+rcos v)cos u,;(R+rcos v)sin u,;rsin v),
+qquad
+ds^2=(R+rcos v)^2du^2+r^2dv^2.
+]
+
+A geodesic is not generally a straight line in ((u,v)). For unit-speed geodesic parameter (s), the conserved Clairaut quantity (C=(R+rcos v)^2,du/ds) gives
+
+[
+left(rac{dv}{ds}ight)^2
+=rac{1}{r^2}left(1-rac{C^2}{(R+rcos v)^2}ight).
+]
+
+The longitudinal and meridional return increments must be integrated from this metric; closure requires their winding ratio to be rational. Only after this base geodesic is fixed should the finite-core secondary helix be constructed using a transported normal frame. Its local phase rate must be frame-covariant, and the core non-overlap condition must use the actual tube radius and curvature. The user's rung-spacing condition (2d) is a geometric constraint, not a freely adjustable fit parameter. The bar operation, frame transport, ring tension, and resulting vertical return defect must be computed from one shared embedding.
+
+This torus model is a reconstruction of the user's stated geometry, not yet a claim that the physical universe is a standard embedded torus. The torus radii (R,r), the base geodesic's winding pair, the core diameter (d), and the transported-frame convention must be derived or fixed by source data before any numeric comma prediction can be claimed.
+
 **Exact arithmetic.** The musical Pythagorean comma is
 
 \[
