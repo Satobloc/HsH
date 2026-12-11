@@ -432,6 +432,33 @@ left(rac{dv}{ds}ight)^2
 
 The longitudinal and meridional return increments must be integrated from this metric; closure requires their winding ratio to be rational. Only after this base geodesic is fixed should the finite-core secondary helix be constructed using a transported normal frame. Its local phase rate must be frame-covariant, and the core non-overlap condition must use the actual tube radius and curvature. The user's rung-spacing condition (2d) is a geometric constraint, not a freely adjustable fit parameter. The bar operation, frame transport, ring tension, and resulting vertical return defect must be computed from one shared embedding.
 
+**Local helix kinematics and the vacuum/matter angle.** For a local circular-helix chart around a carrier direction,
+
+[
+h(t)=(acos t,;asin t,;bt),qquad P=2pi b,
+]
+
+where (a) is the helix radius and (P) is axial advance per turn. Its speed, curvature, torsion, and tangent angle (	heta) relative to the carrier axis are
+
+[
+|h'(t)|=sqrt{a^2+b^2},qquad
+kappa_h=rac{a}{a^2+b^2},qquad
+	au_h=rac{b}{a^2+b^2},qquad
+	an	heta=rac{a}{b}=rac{2pi a}{P}.
+]
+
+This gives a precise candidate reading of Nathan's (	heta_4) interpretation: (P/a	oinfty) gives (	heta	o0) (straight/axis-aligned vacuum limit); (P/a	o0) gives (	heta	opi/2) (maximally transverse/coiled limit). This is only a local chart. The physical (a,b), the relevant axis, and the map from this (	heta) to the H(s)H incidence angle must come from the full worldtube/timesheet geometry. Do not equate wire radius, coil radius, worldtube core radius, and torus minor radius.
+
+The ratio mismatch gives a dimensionless octave residual
+
+[
+epsilon_P=12log_2(3/2)-7.
+]
+
+If a helix's vertical coordinate is normalized in octaves, its return displacement is (Delta z=epsilon_P) octave units; in a physical embedding with octave height (H), it is (Delta Z=Hepsilon_P). The angle convention (phi_P=2piepsilon_P) is the corresponding phase readout. A physical rung separation therefore requires a geometrically derived (H); the dimensionless comma alone does not supply a length. The user's stated (2d) rung spacing is a separate finite-core constraint and must be shown to coincide with (Hepsilon_P) (or with a derived operation on it), not simply declared equal.
+
+**Factor-of-two issue in the steel-bar operation.** The source says both that twisting the bar separates the points vertically by “half its length” and that the ring ends are joined by the bar. The reconstruction must distinguish (a) each endpoint's displacement from the bar midpoint, (L/2), from (b) the pairwise vertical separation, which is (L) for a rigid bar aligned vertically. If the intended pairwise separation is instead (L/2), the bar's pivot/attachment geometry must be specified. Keep both readings until the drawing or original coordinate construction resolves them.
+
 This torus model is a reconstruction of the user's stated geometry, not yet a claim that the physical universe is a standard embedded torus. The torus radii (R,r), the base geodesic's winding pair, the core diameter (d), and the transported-frame convention must be derived or fixed by source data before any numeric comma prediction can be claimed.
 
 **Exact arithmetic.** The musical Pythagorean comma is
