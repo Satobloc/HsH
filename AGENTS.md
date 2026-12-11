@@ -44,3 +44,16 @@ These rules apply to every assistant, agent, scheduled worker, coding worker, ar
 7. **No data-free numerical embellishment.** Do not add toy values, invented physical examples, synthetic test fixtures, or numerical demonstrations merely to make an explanation or deliverable look complete. Ask Nathan first when such a calculation is genuinely necessary. A non-numerical explanation of a method is not permission to fabricate a result.
 
 These are execution and reporting requirements, not new theory premises. They do not promote any hypothesis, equation, or interpretation.
+
+
+---
+
+## 2026-12-11 CURRENT THEORY CHARTER — ALL WORKERS
+
+**Nathan Direct instruction, 2026-12-11.** The current native four-dimensional metric signature is **positive-definite (++++)**. Work in Euclidean 4D geometry. Do not import Lorentzian (-+++) / (-+) conventions, timelike-vector constraints, light cones, or relativistic sign choices from early SAT/SAT-X formulations. Re-derive geometric and variational expressions under (++++). Any distinguished time direction or timesheet normal must be defined as positive-definite geometric data from current sources.
+
+**No Z₃ fusion gate.** Do not impose a modulo-three fusion/junction rule or three-strand admissibility gate. Historical Z₃/fusion material is not a current premise. A discrete sector in newer material must be separately defined and derived; braid count alone does not establish it.
+
+**Source priority:** use the current model beginning with 4DHH and later developments. Prioritize recent Nathan Direct user messages in the CONVOS hoppers, read with speaker attribution and surrounding context. The 2023–25 SAT archive root-level documents and Bramwell directories are principal source collections. SAT-X and earlier formulations are historical references for intention/ancestry only, not current specifications. Do not import their equations or architecture without current-source warrant and fresh derivation under (++++).
+
+Read current BEDROCK and the Primary Operational Guideline together; the latter retains its stated precedence where directly conflicting. Preserve original sources and distinguish Nathan Direct from assistant-generated content. Audit active instructions, equations, scripts and figures for stale signature and fusion-gate assumptions. This section is an operational charter, not a claim that any particular physical equation has been validated.
