@@ -526,6 +526,18 @@ R_-=\operatorname{diag}(R_2(\phi_P),R_2(-\phi_P)),
 \]
 the cross-plane bilinear \(Q=z_1\overline{z_2}\) transforms by \(Q\mapsto e^{2i\phi_P}Q\). In the same-sign/co-rotating case the relative phase is zero. The choice of physically meaningful planes and the reason they must counter-rotate equally are still to be derived.
 
+**Recover B from its original geometric referent before using the volume shorthand.** The Dec. 9 Bramwell training baseline says to recover the original B calculation and identify its physical referent: Nathan expects a geometric relationship involving the per-dimension contribution of the angle between the tangent to a hypersphere at its tesseract-kissing point, together with related angles in the same approximate \(0.24\) range. That is the source-level geometry to reconstruct. The later shorthand that calls \(3/(4\pi)\) the ratio of the unit 3-ball volume to the \(S^2\) area is arithmetically incorrect as stated:
+
+\[
+\operatorname{Vol}(B^3_1)=\frac{4\pi}{3},\qquad
+\operatorname{Area}(S^2_1)=4\pi,\qquad
+\frac{\operatorname{Vol}(B^3_1)}{\operatorname{Area}(S^2_1)}=\frac13,
+\qquad
+\frac{1}{\operatorname{Vol}(B^3_1)}=\frac{3}{4\pi}.
+\]
+
+Thus \(3/(4\pi)\) is the reciprocal unit-ball volume, not that volume-to-area ratio. This does not disprove that the same number arises from the hypersphere/tesseract tangency geometry; it means that the claimed derivation must be recovered from the actual construction, with its dimensions and normalization, rather than relying on the incorrect ratio description.
+
 **Do not collapse three quantities into one.** Keep separate:
 - \(B_0=3/(4\pi)\approx0.238732414637843\), the geometric baseline;
 - \(B_{stable}\) / other proposed stabilized values, which need a derivation from the dynamics and cannot be defined by CODATA fitting;
