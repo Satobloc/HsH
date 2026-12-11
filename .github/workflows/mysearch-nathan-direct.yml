@@ -8,7 +8,7 @@ on:
         required: true
         type: string
       query:
-        description: Mersearch 1.0 Boolean query
+        description: Mysearch-compatible Boolean query
         required: true
         type: string
       requester:
@@ -64,13 +64,8 @@ jobs:
       - name: Checkout HsH
         uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref }}
           path: hsh-main
-          fetch-depth: 1
-      - name: Checkout stable Mersearch 1.0
-        uses: actions/checkout@v4
-        with:
-          ref: mersearch-stable-1.0
-          path: mersearch
           fetch-depth: 1
       - name: Checkout SAT archive
         uses: actions/checkout@v4
@@ -94,7 +89,7 @@ jobs:
         run: |
           python - <<'PY'
           import json, subprocess, datetime, pathlib, os
-          roots={"HsH":"hsh-main","Mersearch":"mersearch","SAT_THEORY_ARCHIVE_2023-25":"archive","HSH_RESOURCES":"resources"}
+          roots={"HsH":"hsh-main","SAT_THEORY_ARCHIVE_2023-25":"archive","HSH_RESOURCES":"resources"}
           rows=[]
           for name,path in roots.items():
               def git(*args):
@@ -108,13 +103,13 @@ jobs:
           PY
         env:
           REQUEST_ID: ${{ inputs.request_id }}
-      - name: Execute stable Mersearch 1.0 against all permitted repositories
+      - name: Execute independent Mysearch 1.0 against all permitted repositories
         shell: bash
         env:
           QUERY: ${{ inputs.query }}
         run: |
           rm -rf /tmp/mysearch-results
-          python mersearch/tools/search_archive_content.py archive hsh-main resources --expr "$QUERY" --sort date --exclude mersearch_requests --out /tmp/mysearch-results
+          python hsh-main/tools/mysearch/search_archive_content.py archive hsh-main resources --expr "$QUERY" --sort date --exclude mersearch_requests --out /tmp/mysearch-results
           test -s /tmp/mysearch-results/SEARCH_RESULTS.json
           test -s /tmp/mysearch-results/SEARCH_RESULTS.md
       - name: Build compact receipt and provenance manifest
@@ -124,8 +119,8 @@ jobs:
           QUERY: ${{ inputs.query }}
           ACCEPTED_AT: ${{ steps.request.outputs.accepted_at }}
         run: |
-          python hsh-main/tools/test_mersearch_compact_receipt.py
-          python hsh-main/tools/mersearch_compact_receipt.py --results /tmp/mysearch-results/SEARCH_RESULTS.json --out-dir /tmp/mysearch-results
+          python hsh-main/tools/mysearch/test_compact_receipt.py
+          python hsh-main/tools/mysearch/compact_receipt.py --results /tmp/mysearch-results/SEARCH_RESULTS.json --out-dir /tmp/mysearch-results
           python - <<'PY'
           import json,hashlib,pathlib,os,subprocess,datetime
           out=pathlib.Path("/tmp/mysearch-results")
@@ -133,11 +128,11 @@ jobs:
           def git(root,*args): return subprocess.check_output(["git","-C",root,*args],text=True).strip()
           repos=[("Satobloc/HsH","hsh-main"),("Satobloc/SAT_THEORY_ARCHIVE_2023-25","archive"),("Satobloc/HSH_RESOURCES","resources")]
           manifest={"request_id":os.environ["REQUEST_ID"],"accepted_at_utc":os.environ["ACCEPTED_AT"],
-            "completed_at_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),
-            "tool":"Mercer_Searcher_1.0","stable_ref":"mersearch-stable-1.0","engine_commit":git("mersearch","rev-parse","HEAD"),
+            "search_finished_at_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),
+            "tool":"Mysearch","tool_version":"1.0.0-clone","engine_source":"hsh-main/tools/mysearch/search_archive_content.py","engine_commit":git("hsh-main","rev-parse","HEAD"),"engine_script_sha256":sha(pathlib.Path("hsh-main/tools/mysearch/search_archive_content.py")),
             "query_sha256":hashlib.sha256(os.environ["QUERY"].encode()).hexdigest(),
             "source_repositories":[{"repository":n,"commit":git(p,"rev-parse","HEAD")} for n,p in repos],
-            "exclusions":["QUARANTINE","PRIOR_ART","mersearch_requests"],
+            "exclusions":["QUARANTINE","PRIOR_ART","mersearch_requests","mysearch_requests"],
             "clone_observability":{"checkout_evidence":json.loads(pathlib.Path("/tmp/mysearch-checkout-evidence.json").read_text()),
               "traffic_clone_count":"UNKNOWN_NOT_QUERIED","unique_cloner_count":"UNKNOWN_NOT_QUERIED"},
             "outputs":{"SEARCH_RESULTS.json":sha(out/"SEARCH_RESULTS.json"),"SEARCH_RESULTS.md":sha(out/"SEARCH_RESULTS.md"),
@@ -165,4 +160,27 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$dest"
           git commit -m "Publish Mysearch request $REQUEST_ID"
-          git push origin HEAD:main
+          for attempt in 1 2 3 4 5; do
+            if git push origin HEAD:main; then
+              echo "Published after attempt $attempt"
+              break
+            fi
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "::error::Rebase conflict; refusing to overwrite existing results"
+              exit 1
+            fi
+            if [ "$attempt" -eq 5 ]; then
+              echo "::error::Publication failed after bounded retries"
+              exit 1
+            fi
+            sleep "$attempt"
+          done
+          git fetch origin main
+          git reset --hard origin/main
+          for name in RUN_MANIFEST.json SEARCH_RECEIPT.json SEARCH_RECEIPT.md; do
+            test -s "$dest/$name"
+            cmp "/tmp/mysearch-results/$name" "$dest/$name"
+          done
+          echo "MYSEARCH_PUBLICATION_READBACK=PASS request_id=$REQUEST_ID"
