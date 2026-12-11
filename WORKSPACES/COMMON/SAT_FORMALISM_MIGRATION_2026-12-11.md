@@ -20,6 +20,27 @@ The migration target is layered rather than a one-step substitution:
 
 The layers may admit equivalent representations, but equivalence requires explicit maps and conditions. The line action, discrete unit-cell action, worldtube action, and four-dimensional bulk action are not interchangeable measures.
 
+## 1A. Nathan's primary-source hierarchy — controlling
+
+The source-priority instruction for this migration is explicit:
+
+1. **2023–25 archive root:** documents located directly in the root directory of `Satobloc/SAT_THEORY_ARCHIVE_2023-25`.
+2. **Bramwell workspaces in both archives:** the complete `..BRAMWELL_WORKSPACE` in the 2023–25 archive and the complete `..BRAMWELL_WORKPLACE` in `Satobloc/HsH`, including source conversations and nested materials.
+3. **2023–25 archive H(s)H folders:** all documents under the H(s)H-named folders and subfolders (including `H(s)H Dev +`, `HsH-SAT Roundup 2`, `PRE_HSH_ROUNDUP`, and `[[SAT26 TOOLBOX]]`).
+
+This hierarchy controls over derivative surveys, synthesized status documents, migration drafts, and polished composite actions. The `PRIMARY_SOURCE_MATERIALS.txt` file in the HsH Bramwell workplace is a useful, explicitly non-exhaustive pointer list, not a replacement for the requested root/Bramwell/H(s)H corpus. The archive survey `!_ANNOTATED_ARCHIVE_SURVEY.md` is marked quarantined and must not govern conclusions.
+
+**First-pass source findings requiring preservation:**
+
+- `FOUNDATIONAL.txt` is first-person user-authored framing. It states the productive SAT starting assumptions in terms of empirical Minkowski/worldline representations, hadron and meson braid representations, time-integrated worldline angle relative to the timesheet, the relation of that angle to forces, and reciprocal force exchange between worldline tangent and timesheet. Its claims about what follows—including GR-like metric correspondence—are the user's argued postulates/expectations, not proofs supplied by that document.
+- `H(s)H NOTATION.txt` records more than one cosmological manifold proposal, including an expanding Euclidean/toroidal cyclical 4-space and a double-expansion-shell cobordism 6-space. Preserve these as distinct historical model branches; do not collapse them into one geometry or silently promote either as the current H(s)H construction.
+- `H(s)H TOOLKIT.txt` is a proposed mathematical-tool inventory (SO(4), S3, Frenet–Serret, symplectic/BV/AKSZ, graph curvature, etc.), not evidence that those structures have already been defined or used in a closed action.
+- The Dec. 9 direct Bramwell input proposes a scale-aware action, (B_{stable}), a Holonomy Bridge, and an (alpha)-dependent correction. The same Bramwell workspace's Dec. 9 training baseline explicitly says not to presume B is universal or adjustable and not to add a lattice, Z3 gate, holonomy bridge, or other mechanism merely to repair a number. Reconcile these as a conjecture to derive, not as an already accepted correction: recover the original B geometry, test the comma through actual covariant/worldtube geometry, and compare independent systems.
+- The Dec. 9 training baseline identifies the torus-winding construction as a specific exploratory steel-helix/finite-thickness winding problem, not a general SAT identity. It records the user's correction that the wire itself is helical, then that helix winds around a torus; rung spacing was specified as twice the wire diameter. Retain the actual construction and its dimensions as the source problem. Do not replace it with an arbitrary SO(4) angle-matching exercise.
+- The later Bramwell continuity record says geometry should be recovered before terminology is corrected; equations, numerical calculations, and geometric renderings should share the same inputs; and the result should be inspected geometrically rather than inferred from code execution alone. It identifies higher homotopy and holonomy as candidate mathematics only where each can be tied to an explicit object, transport rule, invariant, and calculation.
+
+The migration must therefore keep source genre and speaker explicit: Nathan's direct statements and sketches; assistant-generated derivations; later worker summaries; and mathematical checks are different evidence classes. A later, cleaner formulation does not outrank an earlier direct construction merely by being more formal.
+
 ## 2. Source register and custody
 
 All original source files remain unchanged. The following are the first source set for migration.
