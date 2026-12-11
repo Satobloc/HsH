@@ -175,7 +175,7 @@ theorem uiRadialRotation_norm
     (Q : EuclideanSpace ℝ (Fin 4) ≃ₗᵢ[ℝ] EuclideanSpace ℝ (Fin 4))
     (x₀ : EuclideanSpace ℝ (Fin 4)) :
     ‖uiRadialRotation r Q x₀‖ = |r| * ‖x₀‖ := by
-  simp [uiRadialRotation]
+  rw [uiRadialRotation, norm_smul, Q.norm_map]
 
 /-- Historical UI geodesic equation as written:
 a + ((a · x) / R²) x = 0. -/
@@ -208,7 +208,7 @@ theorem historicalUIGeodesicEquation_forces_zero_speed
     calc
       (∑ i : Fin 4, x i * a i) + c * (∑ i : Fin 4, x i * x i)
           = ∑ i : Fin 4, (x i * a i + c * (x i * x i)) := by
-              rw [← Finset.mul_sum, ← Finset.sum_add_distrib]
+              rw [Finset.mul_sum, ← Finset.sum_add_distrib]
       _ = ∑ i : Fin 4, x i * (a i + c * x i) := by
               apply Finset.sum_congr rfl
               intro i hi
@@ -218,7 +218,6 @@ theorem historicalUIGeodesicEquation_forces_zero_speed
   have hc : c * R ^ 2 = dot4 a x := by
     dsimp [c]
     field_simp [hR2]
-    ring
   have hsum2 : dot4 x a + dot4 a x = 0 := by
     calc
       dot4 x a + dot4 a x = dot4 x a + c * R ^ 2 := by rw [hc]
