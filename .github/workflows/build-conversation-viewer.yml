@@ -340,7 +340,7 @@ jobs:
         run: |
           echo "::warning::The Viewer branch was pushed and blob-readback verified, but repository settings block GITHUB_TOKEN from creating or updating pull requests. An authorized GitHub connector must create the PR, or an administrator must enable Actions PR creation."
 
-- name: Verify Viewer publication branch by Git blob identity
+      - name: Verify Viewer publication branch by Git blob identity
         if: steps.stage.outputs.changed == 'true'
         shell: bash
         run: |
