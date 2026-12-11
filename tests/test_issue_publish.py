@@ -47,7 +47,7 @@ class PublisherFixture:
         return event
 
 
-class PublisherValidationTests(unittest.TestCase, PublisherFixture):
+class PublisherValidationTests(PublisherFixture, unittest.TestCase):
     def test_owner_open_is_accepted(self):
         self.assertEqual(publisher.validate(self.event())[0], self.payload["submission_id"])
 
@@ -118,7 +118,7 @@ class PublisherValidationTests(unittest.TestCase, PublisherFixture):
             publisher.validate(self.event())
 
 
-class PublisherWriteTests(unittest.TestCase, PublisherFixture):
+class PublisherWriteTests(PublisherFixture, unittest.TestCase):
     def test_existing_identical_file_is_idempotent(self):
         existing = {"content": base64.b64encode(self.content.encode()).decode()}
         with patch.object(publisher, "api", return_value=existing) as api_mock, patch.object(publisher, "comment") as comment_mock:
