@@ -38,6 +38,11 @@ All original source files remain unchanged. The following are the first source s
 | SAT UNODROP | 2026-03-20 test-prompt plus mixed assistant evaluation; contains the historical SAT Monster Lagrangian and UI summary, not a clean source-authoritative derivation | Archive `SAT UNODROP.txt`, blob `53437e7d734b8e77894a7465a8cd37cc8ac8462a` |
 | ONE FILE SAT 2 | 19-page PDF extraction; repeats SAT Monster Lagrangian/UI and later mixed explanatory content | Archive `_AUTO_EXTRACTED_TEXT/ONE FILE SAT 2.txt`, blob `a8767b229d757473e5cb3f8501d88742b14bfdad` |
 | SAT 2026 Math Backbone | Composite backbone document with 24-cell primacy, recursive superhelix, UI, and SAT action sections; must be decomposed by source/version before promotion | Archive `2026/SAT MATH — BACKBONE.txt`, blob `1854995be3311f565739f2be64269cbb0385a82f` |
+| Pythagorean comma / SO(4) closure gate | Meridian sandbox, exact arithmetic and conditional opposite-isoclinic phase doubling; explicitly not a derivation of B or physical holonomy | `WORKSPACES/MERIDIAN/SANDBOX_2026-10-21_PYTHAGOREAN_COMMA_SO4_CLOSURE_GATE.md`, blob `29f0eb30f484cb084228b86480d3a243faf22868` |
+| 4D geometric comma / holonomy audit | Exact normal-bundle holonomy on a selected S3 curve; negative selection control and explicit distinction from the musical comma | `WORKSPACES/MERIDIAN/SANDBOX_2026-10-21_4D_GEOMETRIC_COMMA_ARCHIVE_READ_AND_HOLONOMY.md`, blob `6b274db2302252ece3ad68f44a69d2f31e8100bd` |
+| Hagalaz metric-winding and return gate | Torus-geodesic unequal phase distribution, gauge-invariant winding rate, and distinct extrinsic normal-frame return | `WORKSPACES/MERIDIAN/SANDBOX/2026-10-22_HAGALAZ_QUARTERTURN_METRIC_RETURN_GATE.md`, blob `9a90a8c86818d621ea4cf0ab1478bf7da5b657a8` |
+| December 9 direct correction / scaling instructions | User-provided proposed B-stabilization, Holonomy Bridge, alpha-asymptotic coupling, non-linear local/global scaling and CODATA mapping; proposals to audit, not verified equations | `..BRAMWELL_WORKPLACE/SOURCE_CONVERSATIONS/REBOOT_CONVO_9DEC26_FOCUSED.txt`, blob `82bc3157872d4d6a65eb4bb3239cd32abd293c6c` |
+| Comma/closure continuity | User's zero-adjustable-constants constraint and required tests for deriving 3:2, 2:1, 12 and 7 from native geometry | `WORKSPACES/MERIDIAN/CONTINUITY_2026-10-21_COMMA_AND_CHAT_BOUNDARY.md`, blob `a443472538b25a3398e84965873c247adb71378f` |
 | Later H(s)H mathematical kernel | 2026-10-01 sandbox kernel; not theory authority | `WORKSPACES/COMMON/SOL_PLAYGROUND/CURRENT_MATHEMATICAL_KERNEL_2026-10-01.md`, blob `f1e09f60f5b0b7689c9be66443cd6fecbc128659` |
 | Finite-core trial action | 2026-10-01 sandbox derivation | `WORKSPACES/COMMON/SOL_PLAYGROUND/EXP002_TRIAL_HSH_ACTION.md`, blob `6737732c34c1b18f5c0a475e489e3d77e72bdca3` |
 | Refined frame kernel | 2026-10-01 sandbox synthesis | `WORKSPACES/COMMON/SOL_PLAYGROUND/EXP003_KERNEL_DELTA_AND_NEXT_TESTS.md`, blob `81405f33a6be327a829716fa05cb316070acfa5e` |
@@ -336,6 +341,82 @@ The same composite states
 \]
 
 as a stability/oscillation condition. For \(\kappa>0\), \(\lambda_s>0\), and \(r_h\ne0\), the right side is negative, so there is no real \(\omega\) satisfying this as a real-frequency equation. The background about which the action is linearized, the sign conventions, and the intended meaning of \(\omega\) must be specified before this can be called a stability result. The fourth-order Euler–Lagrange equation is derivable; the quoted stability condition is not yet established.
+
+### 3.8 Pythagorean comma, 4D return maps, B, and nonuniform scale closure
+
+This section incorporates Nathan's October 21–22 comma/holonomy work and the December 9 direct correction. It is a required strand of the formalism migration, not an optional musical analogy.
+
+**Exact arithmetic.** The musical Pythagorean comma is
+
+\[
+C_P=\frac{(3/2)^{12}}{2^7}
+=\frac{3^{12}}{2^{19}}
+=\frac{531441}{524288}
+\approx1.0136432647705078.
+\]
+
+Its base-2 logarithmic defect and associated angular conventions are
+
+\[
+\epsilon_P=\log_2 C_P
+=12\log_2(3/2)-7
+\approx0.01955000865387418,
+\]
+
+\[
+\phi_P=2\pi\epsilon_P\approx0.122836327129256\;\mathrm{rad},
+\qquad
+\Phi_P=2\phi_P=4\pi\epsilon_P
+\approx0.245672654258512\;\mathrm{rad}.
+\]
+
+The full comma is approximately 23.4600104 cents. These are exact consequences of the imported musical generators 3:2 and 2:1 and the winding counts 12 and 7. They are not yet consequences of the SAT worldtube geometry. The factor-of-two angular result is also conditional: for opposite equal-magnitude isoclinic rotations
+\[
+R_-=\operatorname{diag}(R_2(\phi_P),R_2(-\phi_P)),
+\]
+the cross-plane bilinear \(Q=z_1\overline{z_2}\) transforms by \(Q\mapsto e^{2i\phi_P}Q\). In the same-sign/co-rotating case the relative phase is zero. The choice of physically meaningful planes and the reason they must counter-rotate equally are still to be derived.
+
+**Do not collapse three quantities into one.** Keep separate:
+- \(B_0=3/(4\pi)\approx0.238732414637843\), the geometric baseline;
+- \(B_{stable}\) / other proposed stabilized values, which need a derivation from the dynamics and cannot be defined by CODATA fitting;
+- \(\Phi_P\), a candidate relative phase from a conditional SO(4) representation.
+
+The 2026-10-21 sandbox explicitly finds \(\Phi_P-B_0\approx0.00694024\) rad and \(\Phi_P-0.24177\approx0.00390265\) rad. Numerical proximity is not identity: B is used as a bending-response/projection quantity, whereas \(\Phi_P\) is an angle. A separate native 4D helix torsion-deficit negative control at \(v=B_0\) gives approximately 0.17174212 rad, not \(\Phi_P\). A different 4D S3 normal-bundle fixture gives a selected-curve holonomy residual about 2.22043761 rad; its value varies with the selected geometry and is not the musical comma. A separate constrained torus/Hagalaz computation gives extrinsic normal-frame return \(\Omega\approx0.2737972612\) rad. These are distinct transport constructions and must remain separate until a common physical return map identifies their variables and readout.
+
+**December 9 user correction: B and scaling.** Nathan's direct input says the Pythagorean comma may be the correction to B, or part of it, and relates that possibility to \(\alpha\) as an asymptotic function. Scaling is not a simple linear curve: it depends on local and global geometry and proportionality across scales. The controlling instruction is to map CODATA and covariant equations into the 4D geometry, treating that mapped structure as the object of study; Kelvin vortices were named as primary force-transmission factors in the interactive medium. The later TX architecture must incorporate these as source-level constraints/conjectures, not discard them or silently promote them to established laws.
+
+The archive's December 9 proposed scale-aware action and bridge formulas contain contradictory arithmetic and unsupported inserted quantities. Direct arithmetic audit:
+\[
+\frac{3}{2B_0^5}=1934.3466495\ldots,
+\qquad
+\frac{3}{2(0.24177)^5}=1815.8468066\ldots.
+\]
+Thus the December 9 text's stated 1944.158 and 1825.04 values are incorrect. The target CODATA proton/electron mass ratio would imply \(B\approx0.2412328757\) **if** the uncorrected fifth-power formula were assumed; this is an inverse fit, not a derivation and not permission to define B that way. The quoted \(\Delta_{bridge}\), \(\mathcal K\), and \(\alpha^{(o)}\) expressions are not accepted as a correction until each factor is dimensionally typed, independently derived, and tested on held-out quantities. The user's recent “comma is the correction” instruction should be pursued through the actual return-map/holonomy derivation, not by multiplying a fitted B by a convenient comma factor.
+
+**Nonuniform closure is mandatory to test.** The November 2026 research handoff records Nathan's explicit preference for Bach/well-tempered, nonuniform discrepancy distribution over imposing equal temperament. For a cycle of local phase increments, preserve the total defect but do not require equal local shares:
+\[
+\sum_{i=1}^{12}c_i=\log_2 C_P,
+\qquad c_i\text{ need not be equal}.
+\]
+The continuous geometric analogue is
+\[
+\int_0^L q(s)\,ds+\Omega=2\pi N,
+\]
+where \(q(s)\) is local winding rate and \(\Omega\) is the relevant frame holonomy. The gauge-invariant rate from the Hagalaz/Mercer review is
+\[
+D_s\phi=\phi'(s)+A(s),
+\]
+so coordinate phase rate alone is not the physical winding when the transverse frame itself rotates. The torus metric example with \(R/r=3\) produced a length-stationary, exactly closing unequal winding, with a 5.7931% length reduction relative to the imposed uniform comparator. It is a mathematical control surface, not a physical SAT carrier. Its lesson is to derive local phase distribution from the metric and constraints, not import a musical temperament or force uniform sharing.
+
+**External mathematical context reviewed.** Baez's 2026 *Mathematics of Tuning Systems* explains the comma as nonclosure of the 12-fifths/7-octaves cycle and treats alternative temperaments as different ways of allocating the discrepancy. Hansen's August 2026 *Comma pumps, impossible musical figures, and holonomy* models chord progressions as a graph with multiplicative edge gains; loop products define holonomy and distinguish cycles with zero from nonzero accumulated defect. This suggests a useful abstract tool for SAT: define the admissible sequence/crossing graph, assign each transition its typed transport/gain map, and compute loop products. It does **not** imply that SAT's physical connection is the musical tuning connection, nor that the comma value is universal in SAT. Nyhoff, Aarskog and Holm's geometric construction supplies an independent geometric account of the musical scales and the exact ratio. Sources: Baez (2026), https://math.ucr.edu/home/baez/tuning_book/index.html; Hansen (2026-08-05), https://jakobhansen.org/2026/08/05/comma-pumps/; Nyhoff et al. (2023/2024), https://doi.org/10.1007/s00283-022-10260-4.
+
+**Required migration tasks.**
+1. Add the comma as an explicit candidate closure/holonomy invariant in the TX action and return-map design; do not leave it in a side note.
+2. Derive the physical section-crossing sequence and its transport/gain maps from the filament–timesheet geometry. Compute loop products, SO(4) principal angles, and the material-frame readout.
+3. Derive whether the geometry selects the prime generators 2 and 3, the 12/7 winding relation, and opposite equal-magnitude plane rotations. Keep same-sign and independently wound planes as null controls.
+4. Derive \(B\) and \(\alpha\) from the same scale-aware action/geometry, with \(\alpha\)'s proposed asymptotic behavior stated and tested. Separate local scale, global scale, and coarse-graining; do not assume a linear scaling law.
+5. Compare comma-induced correction against the native geometric return maps and held-out CODATA observables without fitting the same data used to construct the correction.
+6. Keep all zero-adjustable-constants requirements: no chosen pitch, amplitude ratio, velocity, stiffness, projection factor, or frequency ratio may be smuggled in as a “geometric” constant.
 
 ## 4. Exact mathematical gates found in the Blockwave action
 
