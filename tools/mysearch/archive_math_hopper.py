@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bulk equation discovery adapter to existing Mersearch and formalization pipeline.
+"""Bulk equation discovery using the independent Mysearch record and math extractors.
 
 No model evaluation, symbolic execution of untrusted input, or automatic Lean claim.
 """
