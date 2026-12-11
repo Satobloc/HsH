@@ -105,6 +105,16 @@ def validate(event):
     return submission_id, content, digest, issue["number"]
 
 
+def decode_contents_api_content(value):
+    if not isinstance(value, str):
+        raise ValueError("GitHub Contents API returned missing base64 content")
+    compact = "".join(value.split())
+    try:
+        return base64.b64decode(compact, validate=True)
+    except ValueError as exc:
+        raise ValueError("GitHub Contents API returned invalid base64 content") from exc
+
+
 def publish(submission_id, content, digest, number):
     path = f"{ROOT}/{submission_id}.md"
     url = f"/repos/{REPO}/contents/{path}"
@@ -117,7 +127,7 @@ def publish(submission_id, content, digest, number):
         existing = None
 
     if existing is not None:
-        existing_bytes = base64.b64decode(existing["content"], validate=True)
+        existing_bytes = decode_contents_api_content(existing.get("content"))
         if existing_bytes != content_bytes:
             raise ValueError("submission ID collision; refusing overwrite")
         comment(number, f"PUBLISHED (idempotent): `{path}`, sha256 `{digest}`.")
@@ -129,7 +139,7 @@ def publish(submission_id, content, digest, number):
         "branch": "main",
     })
     found = api("GET", url)
-    found_bytes = base64.b64decode(found["content"], validate=True)
+    found_bytes = decode_contents_api_content(found.get("content"))
     if found_bytes != content_bytes:
         raise RuntimeError("repository readback mismatch")
     readback_digest = hashlib.sha256(found_bytes).hexdigest()
