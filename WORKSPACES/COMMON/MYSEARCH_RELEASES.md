@@ -29,7 +29,7 @@ The copied synthetic acceptance suite is in `tools/mysearch/test_searcher.py`. I
 
 ### Validation
 
-GitHub Actions CI passed: run #29, ID `48689128593`, head `f11f4e76176573e2dde3f43a167203e1abab55bb`. This covers compilation, query semantics, end-to-end synthetic CLI output, math tools, and receipt redaction.
+GitHub Actions CI passed: run #34, ID `48689436273`, head `0eea7f347a79b8170e745faa0dc710bab81f0e81`. This covers compilation, query semantics, end-to-end synthetic CLI output, math tools, receipt redaction, the independence boundary, and workflow YAML parsing.
 
 ### Remaining gate
 
