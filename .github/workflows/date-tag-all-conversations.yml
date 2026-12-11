@@ -44,7 +44,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Date-tag all datable JSON conversations and commit verified audit
+      - name: Date-tag conversations and prepare verified audit publication
         shell: bash
         run: |
           set -euo pipefail
