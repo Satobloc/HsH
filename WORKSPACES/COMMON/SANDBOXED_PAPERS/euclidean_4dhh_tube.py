@@ -81,10 +81,15 @@ def run_checks() -> None:
     assert j > 0.0
     assert sufficient_local_radius_bound(0.5, sqrt(sum(x*x for x in kc)))
     assert not sufficient_local_radius_bound(10.0, sqrt(sum(x*x for x in kc)))
-    # Centered-ball first moment vanishes by symmetry; the integrated
-    # Jacobian is therefore the Euclidean 3-ball volume 4*pi*r^3/3.
+    # Point-pair symmetry: J(y)+J(-y)=2, so the odd linear term
+    # integrates to zero over a centered 3-ball. Its volume is 4*pi*r^3/3.
     r = 0.4
-    assert abs((4.0 * pi * r**3 / 3.0) - (4.0 * pi * r**3 / 3.0)) < 1e-14
+    for y0 in ((0.1, 0.0, 0.0), (0.0, -0.2, 0.0), (0.0, 0.0, 0.3)):
+        yp = tuple(t for t in y0)
+        yn = tuple(-t for t in y0)
+        assert abs(tube_jacobian(kc, yp) + tube_jacobian(kc, yn) - 2.0) < 1e-14
+    ball_volume = 4.0 * pi * r**3 / 3.0
+    assert ball_volume > 0.0
     print("PASS: Euclidean regularity, curvature, tube Jacobian, local radius gate")
 
 
