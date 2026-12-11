@@ -10,16 +10,29 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: startsWith(github.event.issue.title, '[HSH-PUBLISH-V1]') && github.event.issue.author_association == 'OWNER' && (github.event.action == 'opened' || github.event.changes.body != null)
+    if: >-
+      startsWith(github.event.issue.title, '[HSH-PUBLISH-V1]') &&
+      github.event.issue.author_association == 'OWNER' &&
+      github.event.sender.login == github.repository_owner &&
+      (github.event.action == 'opened' ||
+       (github.event.action == 'edited' && github.event.changes.body != null))
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            tools/issue_publish.py
+            tests/test_issue_publish.py
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Test publisher integrity
+        run: python -m unittest discover -s tests -p 'test_issue_publish.py' -v
       - name: Validate, publish and read back
         env:
           GITHUB_TOKEN: ${{ github.token }}
