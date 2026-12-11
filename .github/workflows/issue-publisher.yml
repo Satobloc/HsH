@@ -2,24 +2,72 @@ name: HsH Issue Publication Intake
 on:
   issues:
     types: [opened, edited]
+  push:
+    branches: [fix/issue-publisher-verified-owner-gate-20261211]
+    paths:
+      - ".github/workflows/issue-publisher.yml"
+      - "tools/issue_publish.py"
+      - "tests/test_issue_publish.py"
+      - "WORKSPACES/COMMON/ISSUE_PUBLICATION_INTAKE_V1_2026-10-15.md"
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - ".github/workflows/issue-publisher.yml"
+      - "tools/issue_publish.py"
+      - "tests/test_issue_publish.py"
+      - "WORKSPACES/COMMON/ISSUE_PUBLICATION_INTAKE_V1_2026-10-15.md"
 permissions:
-  contents: write
-  issues: write
-concurrency:
-  group: hsh-issue-publisher
-  cancel-in-progress: false
+  contents: read
 jobs:
-  publish:
-    if: startsWith(github.event.issue.title, '[HSH-PUBLISH-V1]') && github.event.issue.author_association == 'OWNER' && (github.event.action == 'opened' || github.event.changes.body != null)
+  test-branch-and-pr:
+    if: github.event_name == 'pull_request' || github.event_name == 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            tools/issue_publish.py
+            tests/test_issue_publish.py
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Test publisher integrity
+        run: python -m unittest discover -s tests -p 'test_issue_publish.py' -v
+  publish:
+    if: >-
+      github.event_name == 'issues' &&
+      startsWith(github.event.issue.title, '[HSH-PUBLISH-V1]') &&
+      github.repository == 'Satobloc/HsH' &&
+      github.event.issue.state == 'open' &&
+      github.event.issue.author_association == 'OWNER' &&
+      github.event.sender.login == github.repository_owner &&
+      (github.event.action == 'opened' ||
+       (github.event.action == 'edited' && github.event.changes.body != null))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            tools/issue_publish.py
+            tests/test_issue_publish.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test publisher integrity
+        run: python -m unittest discover -s tests -p 'test_issue_publish.py' -v
       - name: Validate, publish and read back
         env:
           GITHUB_TOKEN: ${{ github.token }}
