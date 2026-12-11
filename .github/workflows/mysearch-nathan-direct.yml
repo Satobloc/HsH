@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       request_id:
-        description: Immutable request ID
+        description: Immutable request ID (my- prefix)
         required: true
         type: string
       query:
@@ -22,147 +22,318 @@ on:
 permissions:
   contents: write
 
-# One active interactive search. Initial release is non-preemptive until
-# checkpoint/recovery acceptance tests are present. The Nathan-priority
-# preemption policy is specified in MYSEARCH_IMPLEMENTATION_PLAN.md.
+# One serialized fast lane. This is NOT a durable queue or preemption system:
+# GitHub Actions runner allocation happens before the first acknowledgement.
 concurrency:
   group: mysearch-nathan-direct
   cancel-in-progress: false
 
 jobs:
-  validate-and-acknowledge:
+  search:
     runs-on: ubuntu-latest
-    outputs:
-      request_id: ${{ steps.request.outputs.request_id }}
-      query: ${{ steps.request.outputs.query }}
-      accepted_at: ${{ steps.request.outputs.accepted_at }}
+    timeout-minutes: 45
     steps:
-      - name: Validate immutable request and emit immediate runner acknowledgement
+      - name: Validate request and record runner acknowledgement
         id: request
         shell: bash
         env:
           REQUEST_ID: ${{ inputs.request_id }}
           QUERY: ${{ inputs.query }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
         run: |
           python - <<'PY'
           import os, re, hashlib, datetime
-          rid=os.environ["REQUEST_ID"].strip()
-          query=os.environ["QUERY"].strip()
-          if not re.fullmatch(r"my-[A-Za-z0-9._-]{1,110}",rid):
+          rid = os.environ["REQUEST_ID"].strip()
+          query = os.environ["QUERY"].strip()
+          if not re.fullmatch(r"my-[A-Za-z0-9._-]{1,110}", rid):
               raise SystemExit("request_id must start my- and contain only safe characters")
           if not query:
               raise SystemExit("query must be nonempty")
-          now=datetime.datetime.now(datetime.timezone.utc).isoformat()
-          digest=hashlib.sha256(query.encode("utf-8")).hexdigest()
-          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f:
-              f.write("request_id="+rid+"\n")
-              f.write("query<<EOF\n"+query+"\nEOF\n")
-              f.write("accepted_at="+now+"\n")
-              f.write("query_sha256="+digest+"\n")
-          print("MYSEARCH_ACK state=RUNNING accepted_at_utc="+now+" query_sha256="+digest)
+          now = datetime.datetime.now(datetime.timezone.utc).isoformat()
+          digest = hashlib.sha256(query.encode("utf-8")).hexdigest()
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write("request_id=" + rid + "\n")
+              f.write("query_sha256=" + digest + "\n")
+              f.write("runner_acknowledged_at_utc=" + now + "\n")
+          print("MYSEARCH_RUNNER_ACK state=RUNNING request_id=" + rid +
+                " run_id=" + os.environ["RUN_ID"] +
+                " attempt=" + os.environ["RUN_ATTEMPT"] +
+                " acknowledged_at_utc=" + now +
+                " query_sha256=" + digest)
           PY
-      - name: Checkout HsH
+
+      - name: Checkout HsH main
         uses: actions/checkout@v4
         with:
+          ref: main
           path: hsh-main
           fetch-depth: 1
+
       - name: Checkout stable Mersearch 1.0
         uses: actions/checkout@v4
         with:
           ref: mersearch-stable-1.0
           path: mersearch
           fetch-depth: 1
+
       - name: Checkout SAT archive
         uses: actions/checkout@v4
         with:
           repository: Satobloc/SAT_THEORY_ARCHIVE_2023-25
           path: archive
           fetch-depth: 1
+
       - name: Checkout HSH_RESOURCES
         uses: actions/checkout@v4
         with:
           repository: Satobloc/HSH_RESOURCES
           path: resources
           fetch-depth: 1
+
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Record clone-observability event evidence
+
+      - name: Record checkout/materialization provenance
         id: provenance
         shell: bash
+        env:
+          REQUEST_ID: ${{ steps.request.outputs.request_id }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+          WORKFLOW: ${{ github.workflow }}
+          WORKFLOW_REF: ${{ github.workflow_ref }}
+          WORKFLOW_SHA: ${{ github.sha }}
         run: |
           python - <<'PY'
           import json, subprocess, datetime, pathlib, os
-          roots={"HsH":"hsh-main","Mersearch":"mersearch","SAT_THEORY_ARCHIVE_2023-25":"archive","HSH_RESOURCES":"resources"}
-          rows=[]
-          for name,path in roots.items():
-              def git(*args):
-                  return subprocess.check_output(["git","-C",path,*args],text=True).strip()
-              rows.append({"repository":name,"checkout_head_sha":git("rev-parse","HEAD"),"checkout_action":"actions/checkout@v4"})
-          event={"schema":"mysearch.checkout-evidence.v1","observed_at_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                 "request_id":os.environ.get("REQUEST_ID",""),"checkouts":rows,
-                 "traffic_attribution":"UNKNOWN (no Traffic observation in this workflow)"}
-          pathlib.Path("/tmp/mysearch-checkout-evidence.json").write_text(json.dumps(event,indent=2)+"\n")
+          specs = [
+            ("Satobloc/HsH", "main", "hsh-main", "Checkout HsH main"),
+            ("Satobloc/HsH", "mersearch-stable-1.0", "mersearch", "Checkout stable Mersearch 1.0"),
+            ("Satobloc/SAT_THEORY_ARCHIVE_2023-25", "default-branch-at-checkout", "archive", "Checkout SAT archive"),
+            ("Satobloc/HSH_RESOURCES", "default-branch-at-checkout", "resources", "Checkout HSH_RESOURCES")
+          ]
+          rows = []
+          for repo, ref, path, step in specs:
+              sha = subprocess.check_output(
+                  ["git", "-C", path, "rev-parse", "HEAD"], text=True
+              ).strip()
+              rows.append({
+                  "repository": repo, "requested_ref": ref, "checkout_path": path,
+                  "workflow_step": step, "action": "actions/checkout@v4",
+                  "fetch_depth": 1, "materialized_commit_sha": sha,
+                  "event_type": "checkout_materialization"
+              })
+          event = {
+              "schema": "mysearch.checkout-evidence.v2",
+              "request_id": os.environ["REQUEST_ID"],
+              "workflow": os.environ["WORKFLOW"],
+              "workflow_ref": os.environ["WORKFLOW_REF"],
+              "workflow_head_sha": os.environ["WORKFLOW_SHA"],
+              "run_id": os.environ["RUN_ID"],
+              "run_attempt": int(os.environ["RUN_ATTEMPT"]),
+              "job": "search",
+              "observed_at_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+              "checkout_events": rows,
+              "distinct_repositories": sorted(set(x["repository"] for x in rows)),
+              "traffic_clone_count": "UNKNOWN_NOT_QUERIED",
+              "unique_cloner_count": "UNKNOWN_NOT_QUERIED",
+              "note": "Checkout/materialization events are not GitHub Traffic clone observations."
+          }
+          pathlib.Path("/tmp/mysearch-checkout-evidence.json").write_text(
+              json.dumps(event, indent=2) + "\\n", encoding="utf-8"
+          )
           print(json.dumps(event))
           PY
-        env:
-          REQUEST_ID: ${{ inputs.request_id }}
-      - name: Execute stable Mersearch 1.0 against all permitted repositories
+
+      - name: Prepare runtime copy with stable 1.0 identity hotfix
+        id: runtime
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, re, os
+          source = Path("mersearch/tools/search_archive_content.py")
+          original = source.read_bytes()
+          src = original.decode("utf-8")
+          hotfix = False
+          if not re.search(r"^TOOL_NAME\\s*=", src, flags=re.M):
+              marker = "TEXT_EXTS="
+              if marker not in src:
+                  raise SystemExit("Cannot apply Mersearch identity hotfix: TEXT_EXTS marker missing")
+              src = src.replace(
+                  marker,
+                  'TOOL_NAME = "Mercer_Searcher_1.0"\\nTOOL_VERSION = "1.0"\\n' + marker,
+                  1
+              )
+              hotfix = True
+          runtime = Path("/tmp/mersearch-runtime.py")
+          runtime.write_text(src, encoding="utf-8")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write("stable_script_sha256=" + hashlib.sha256(original).hexdigest() + "\\n")
+              f.write("runtime_script_sha256=" + hashlib.sha256(runtime.read_bytes()).hexdigest() + "\\n")
+              f.write("identity_hotfix_applied=" + str(hotfix).lower() + "\\n")
+          print("identity_hotfix_applied=" + str(hotfix).lower())
+          PY
+
+      - name: Execute stable Mersearch 1.0 over all three permitted roots
+        id: execute
         shell: bash
         env:
           QUERY: ${{ inputs.query }}
         run: |
           rm -rf /tmp/mysearch-results
-          python mersearch/tools/search_archive_content.py archive hsh-main resources --expr "$QUERY" --sort date --exclude mersearch_requests --out /tmp/mysearch-results
+          python /tmp/mersearch-runtime.py archive hsh-main resources \\
+            --expr "$QUERY" --sort date --exclude mersearch_requests --out /tmp/mysearch-results
           test -s /tmp/mysearch-results/SEARCH_RESULTS.json
           test -s /tmp/mysearch-results/SEARCH_RESULTS.md
-      - name: Build compact receipt and provenance manifest
+          python - <<'PY'
+          import datetime, os
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write("search_finished_at_utc=" +
+                      datetime.datetime.now(datetime.timezone.utc).isoformat() + "\\n")
+          PY
+
+      - name: Run compact receipt acceptance tests and build receipt
         shell: bash
-        env:
-          REQUEST_ID: ${{ inputs.request_id }}
-          QUERY: ${{ inputs.query }}
-          ACCEPTED_AT: ${{ steps.request.outputs.accepted_at }}
         run: |
           python hsh-main/tools/test_mersearch_compact_receipt.py
-          python hsh-main/tools/mersearch_compact_receipt.py --results /tmp/mysearch-results/SEARCH_RESULTS.json --out-dir /tmp/mysearch-results
+          python hsh-main/tools/mersearch_compact_receipt.py \\
+            --results /tmp/mysearch-results/SEARCH_RESULTS.json \\
+            --out-dir /tmp/mysearch-results
+
+      - name: Build request-scoped manifest
+        shell: bash
+        env:
+          REQUEST_ID: ${{ steps.request.outputs.request_id }}
+          QUERY: ${{ inputs.query }}
+          RUNNER_ACK: ${{ steps.request.outputs.runner_acknowledged_at_utc }}
+          QUERY_SHA256: ${{ steps.request.outputs.query_sha256 }}
+          SEARCH_FINISHED: ${{ steps.execute.outputs.search_finished_at_utc }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+          WORKFLOW: ${{ github.workflow }}
+          WORKFLOW_REF: ${{ github.workflow_ref }}
+          WORKFLOW_SHA: ${{ github.sha }}
+          STABLE_SCRIPT_SHA256: ${{ steps.runtime.outputs.stable_script_sha256 }}
+          RUNTIME_SCRIPT_SHA256: ${{ steps.runtime.outputs.runtime_script_sha256 }}
+          IDENTITY_HOTFIX_APPLIED: ${{ steps.runtime.outputs.identity_hotfix_applied }}
+        run: |
           python - <<'PY'
-          import json,hashlib,pathlib,os,subprocess,datetime
-          out=pathlib.Path("/tmp/mysearch-results")
-          def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
-          def git(root,*args): return subprocess.check_output(["git","-C",root,*args],text=True).strip()
-          repos=[("Satobloc/HsH","hsh-main"),("Satobloc/SAT_THEORY_ARCHIVE_2023-25","archive"),("Satobloc/HSH_RESOURCES","resources")]
-          manifest={"request_id":os.environ["REQUEST_ID"],"accepted_at_utc":os.environ["ACCEPTED_AT"],
-            "completed_at_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),
-            "tool":"Mercer_Searcher_1.0","stable_ref":"mersearch-stable-1.0","engine_commit":git("mersearch","rev-parse","HEAD"),
-            "query_sha256":hashlib.sha256(os.environ["QUERY"].encode()).hexdigest(),
-            "source_repositories":[{"repository":n,"commit":git(p,"rev-parse","HEAD")} for n,p in repos],
-            "exclusions":["QUARANTINE","PRIOR_ART","mersearch_requests"],
-            "clone_observability":{"checkout_evidence":json.loads(pathlib.Path("/tmp/mysearch-checkout-evidence.json").read_text()),
-              "traffic_clone_count":"UNKNOWN_NOT_QUERIED","unique_cloner_count":"UNKNOWN_NOT_QUERIED"},
-            "outputs":{"SEARCH_RESULTS.json":sha(out/"SEARCH_RESULTS.json"),"SEARCH_RESULTS.md":sha(out/"SEARCH_RESULTS.md"),
-              "SEARCH_RECEIPT.json":sha(out/"SEARCH_RECEIPT.json"),"SEARCH_RECEIPT.md":sha(out/"SEARCH_RECEIPT.md")}}
-          (out/"RUN_MANIFEST.json").write_text(json.dumps(manifest,indent=2)+"\n")
+          import json, hashlib, pathlib, os, subprocess, datetime
+          out = pathlib.Path("/tmp/mysearch-results")
+          def git(root, *args):
+              return subprocess.check_output(["git", "-C", root, *args], text=True).strip()
+          def sha(path):
+              return hashlib.sha256(path.read_bytes()).hexdigest()
+          repos = [
+              ("Satobloc/HsH", "hsh-main", "hsh-main/"),
+              ("Satobloc/SAT_THEORY_ARCHIVE_2023-25", "archive", "archive/"),
+              ("Satobloc/HSH_RESOURCES", "resources", "resources/")
+          ]
+          evidence = json.loads(pathlib.Path("/tmp/mysearch-checkout-evidence.json").read_text())
+          manifest = {
+              "schema": "mysearch-run-manifest-v2",
+              "request_id": os.environ["REQUEST_ID"],
+              "requester": "nathan_direct",
+              "query": os.environ["QUERY"].replace(chr(0x1F989), "[OWL]"),
+              "query_sha256": os.environ["QUERY_SHA256"],
+              "runner_acknowledged_at_utc": os.environ["RUNNER_ACK"],
+              "search_finished_at_utc": os.environ["SEARCH_FINISHED"],
+              "publication_state_at_manifest_creation": "NOT_YET_PUBLISHED",
+              "workflow": {
+                  "name": os.environ["WORKFLOW"], "ref": os.environ["WORKFLOW_REF"],
+                  "head_sha": os.environ["WORKFLOW_SHA"], "run_id": os.environ["RUN_ID"],
+                  "run_attempt": int(os.environ["RUN_ATTEMPT"]), "job": "search"
+              },
+              "engine": {
+                  "name": "Mercer_Searcher_1.0", "version": "1.0",
+                  "stable_ref": "mersearch-stable-1.0",
+                  "stable_commit": git("mersearch", "rev-parse", "HEAD"),
+                  "stable_script_sha256": os.environ["STABLE_SCRIPT_SHA256"],
+                  "runtime_script_sha256": os.environ["RUNTIME_SCRIPT_SHA256"],
+                  "identity_hotfix_applied": os.environ["IDENTITY_HOTFIX_APPLIED"].lower() == "true",
+                  "hotfix_note": "Runtime-only injection of TOOL_NAME/TOOL_VERSION when absent; stable branch unchanged."
+              },
+              "source_repositories": [
+                  {"repository": name, "commit": git(path, "rev-parse", "HEAD"), "search_root": root}
+                  for name, path, root in repos
+              ],
+              "checkout_observability": evidence,
+              "exclusions": ["QUARANTINE", "PRIOR_ART", "mersearch_requests"],
+              "coverage_note": "Three repositories were checked out and searched; stable engine extension, size and path exclusions still apply. This is not a guarantee of semantic completeness.",
+              "publication_policy": {
+                  "published": ["RUN_MANIFEST.json", "SEARCH_RECEIPT.json", "SEARCH_RECEIPT.md"],
+                  "withheld": ["SEARCH_RESULTS.json", "SEARCH_RESULTS.jsonl", "SEARCH_RESULTS.csv", "SEARCH_RESULTS.md"],
+                  "raw_retention": "temporary Actions job workspace only"
+              },
+              "outputs": {
+                  "SEARCH_RESULTS.json": sha(out / "SEARCH_RESULTS.json"),
+                  "SEARCH_RESULTS.md": sha(out / "SEARCH_RESULTS.md"),
+                  "SEARCH_RECEIPT.json": sha(out / "SEARCH_RECEIPT.json"),
+                  "SEARCH_RECEIPT.md": sha(out / "SEARCH_RECEIPT.md")
+              },
+              "traffic_clone_count": "UNKNOWN_NOT_QUERIED",
+              "unique_cloner_count": "UNKNOWN_NOT_QUERIED"
+          }
+          (out / "RUN_MANIFEST.json").write_text(
+              json.dumps(manifest, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8"
+          )
           PY
+
       - name: Publish manifest and compact receipts only
         shell: bash
         env:
-          REQUEST_ID: ${{ inputs.request_id }}
+          REQUEST_ID: ${{ steps.request.outputs.request_id }}
         run: |
           cd hsh-main
           git fetch origin main
           git reset --hard origin/main
           dest="indexes/mysearch_requests/$REQUEST_ID"
           if [ -e "$dest" ]; then
-            echo "::error::Refusing to overwrite existing request output"
+            echo "::error::Refusing to overwrite existing request output: $dest"
             exit 1
           fi
           mkdir -p "$dest"
-          cp /tmp/mysearch-results/RUN_MANIFEST.json "$dest/"
-          cp /tmp/mysearch-results/SEARCH_RECEIPT.json "$dest/"
-          cp /tmp/mysearch-results/SEARCH_RECEIPT.md "$dest/"
+          for name in RUN_MANIFEST.json SEARCH_RECEIPT.json SEARCH_RECEIPT.md; do
+            test -s "/tmp/mysearch-results/$name"
+            cp "/tmp/mysearch-results/$name" "$dest/$name"
+          done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$dest"
+          test "$(git diff --cached --name-only | grep -vc "^$dest/")" -eq 0
           git commit -m "Publish Mysearch request $REQUEST_ID"
-          git push origin HEAD:main
+          for attempt in 1 2 3 4 5; do
+            if git push origin HEAD:main; then
+              echo "Published after attempt $attempt"
+              exit 0
+            fi
+            echo "Concurrent main update; rebasing only this generated-results commit (attempt $attempt)"
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "::error::Rebase conflict; refusing to overwrite existing results"
+              exit 1
+            fi
+            sleep "$attempt"
+          done
+          echo "::error::Publication failed after bounded retries"
+          exit 1
+
+      - name: Verify durable publication readback
+        shell: bash
+        env:
+          REQUEST_ID: ${{ steps.request.outputs.request_id }}
+        run: |
+          cd hsh-main
+          git fetch origin main
+          git reset --hard origin/main
+          dest="indexes/mysearch_requests/$REQUEST_ID"
+          for name in RUN_MANIFEST.json SEARCH_RECEIPT.json SEARCH_RECEIPT.md; do
+            test -s "$dest/$name"
+            cmp "/tmp/mysearch-results/$name" "$dest/$name"
+          done
+          echo "MYSEARCH_PUBLICATION_READBACK=PASS request_id=$REQUEST_ID"
