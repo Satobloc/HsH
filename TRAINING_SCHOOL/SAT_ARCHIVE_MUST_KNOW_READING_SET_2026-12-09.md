@@ -49,7 +49,7 @@ All paths below are exact archive-root names supplied by Nathan. The mathematica
 26. `DIMENSIONAL_NORMALIZATION.tex`
 27. `ORDERS.txt`
 28. `TADA.txt`
-29. `..MATHEMATICAL_REPOSITORY/`
+29. `..MATHEMATICAL_REPOSITORY`
 30. `..MATHEMATICAL_REPOSITORY_ADDENDUM_2026-06-09.txt`
 
 ### Actions, Lagrangians, physical sectors, and data fits
@@ -67,7 +67,7 @@ All paths below are exact archive-root names supplied by Nathan. The mathematica
 41. `ST-QM-GR-SM (nolat).pdf`
 42. `STANDARD ATOM (nolat).pdf`
 43. `String Theory Synthesis — raw.json`
-44. `..✅ BOSONIC_TIME.pdf`
+44. ` ..✅ BOSONIC_TIME.pdf`
 
 ### Papers, synthesis, and historical/formal crosswalks
 
@@ -97,3 +97,14 @@ The open practice set is instructional and has visible answer guidance; it must 
 The initial bounded repair is recorded in the 2023–25 Dashboard as `SAT-MATH-001`: reconcile the H-1/proton Q-count and coiling-order ambiguity in `ORDERS.txt` against the model's own explicit Q definition and the crosswalk already present in `SAT-TO-STANDARD 2.txt`. Preserve the original note; record the resolution as a dated addendum with the inference, geometric interpretation, and remaining scope. The working resolution is H-1 nucleus = proton = Q=3, first-order nucleon braid; do not retain a distinct second-order H-1 assignment unless a distinct observable and geometry are specified.
 
 **Current execution status:** the sources above have been located selectively, not all read in full. This file is a master requirement and route, not a false claim of completed reading.
+
+
+## Source-availability findings from link verification
+
+The 49 supplied entries were checked against the archive's current main branch. The following source-access details must remain visible:
+
+- `..MATHEMATICAL_REPOSITORY` is a plain text clearinghouse file, not a directory. It explicitly says it is not a proof document or canon; follow its source locators to the underlying equations.
+- `FINAL_CLOSURE.pdf` exists at the supplied path but the GitHub contents endpoint returns the empty-blob SHA-1 (`e69de29bb2d1d6434b8b29ae775ad8c2e48c5391`) and zero bytes. It is therefore **not readable as supplied**. Recover the original PDF from its source/export and replace or supplement the empty archive entry through the normal provenance-preserving route. Do not reconstruct it from its title or adjacent documents.
+- ` ..✅ BOSONIC_TIME.pdf` has a leading space in its repository path. That leading space is part of the exact source path; preserve it when retrieving.
+
+A path resolving is not the same as a readable source. Log the empty PDF as a source-recovery blocker rather than marking the required reading complete.
