@@ -7,6 +7,18 @@
 **Pinned commit:** `89933c358b67ccbfbbaa680aadeb1f35d22d91b2`  
 **Release basis:** last runtime-green synthetic acceptance state before experimental API/facet/result-mode development began.
 
+## Mysearch companion workflow status (10 December 2026)
+
+Mysearch is a separate Nathan Direct ingress/workflow using the stable 1.0 engine; it is not a Mersearch engine release and does not alter 1.0 query semantics.
+
+- Workflow: `.github/workflows/mysearch-nathan-direct.yml`
+- Intended engine: `mersearch-stable-1.0` at `89933c358b67ccbfbbaa680aadeb1f35d22d91b2`
+- Repair candidate: branch `mysearch-repair-20261210`; not yet merged or runtime-validated.
+- Root cause found: Mysearch originally invoked the pinned script without the runtime-only `TOOL_NAME`/`TOOL_VERSION` identity definitions already injected by the Mersearch bridge. The repaired candidate adds the same scoped injection and records both script hashes.
+- Operational limitations: no durable pre-runner queue, no safe preemption/recovery, no canonical clone-ledger append, and no end-to-end run verification yet. The current GitHub connector does not expose workflow dispatch.
+
+See [Mysearch status](MYSEARCH_STATUS.md) and [implementation plan](MYSEARCH_IMPLEMENTATION_PLAN.md). Do not describe Mysearch as available or validated until a real post-merge run and independent artifact readback pass.
+
 ## Release policy
 
 Workers should use a **named stable Mersearch ref**, not assume repository `main` is production-safe.
