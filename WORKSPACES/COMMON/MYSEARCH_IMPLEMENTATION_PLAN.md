@@ -1,6 +1,6 @@
 # Mysearch independent clone
 
-**Disposition:** IMPLEMENTATION CANDIDATE — independent code and workflow added; CI and live runtime validation pending.  
+**Disposition:** IMPLEMENTATION COMPLETE / CI PASS / LIVE RUNTIME VALIDATION PENDING.  
 **Design:** faithful Mersearch-compatible clone with its own engine, math tools, release identity, workflow, concurrency group, and output namespace.
 
 ## Contract
@@ -19,7 +19,7 @@
 | Component | Mysearch implementation | Baseline |
 |---|---|---|
 | Core parser/searcher | `tools/mysearch/search_archive_content.py` | Copied from Mersearch stable 1.0 commit `89933c358b67ccbfbbaa680aadeb1f35d22d91b2`; identity and tool path changed |
-| Query acceptance suite | `tools/mysearch/test_searcher.py` | Mersearch 1.0 synthetic acceptance cases |
+| Query acceptance suite | `tools/mysearch/test_searcher.py` | Mersearch 1.0 synthetic acceptance cases plus Mysearch CLI fixture |
 | Structural math matching | `tools/mysearch/mysearch_math_structural.py` | Copied independently; optional SymPy |
 | Math extraction/hopper | `tools/mysearch/archive_math_hopper.py` | Independent local-core import; no Mersearch import |
 | Compact receipt | `tools/mysearch/compact_receipt.py` | Independent copy with Mysearch receipt schema/identity |
@@ -36,18 +36,28 @@ The workflow checks out only HsH (for Mysearch code), SAT_THEORY_ARCHIVE_2023-25
 
 Raw search results remain in temporary Actions job storage. Checkout/materialization observations are not GitHub Traffic clone counts; Traffic and unique-cloner values remain UNKNOWN unless separately queried.
 
-## Validation gates
+## Validation
 
-1. CI compiles the independent engine and math tools.
-2. CI passes the copied Boolean/field/NEAR/glob/math-normalization acceptance suite.
-3. CI passes compact-receipt redaction tests.
-4. CI passes math extraction, hopper, and structural comparison tests.
-5. Source audit confirms no Mersearch checkout, import, invocation, artifact, cache, queue, or output dependency in Mysearch runtime.
-6. A real dispatched run must demonstrate three-root search, receipt generation, publication, and independent readback before Mysearch is called operational.
+**PASS — GitHub Actions CI, run #29 / `48689128593`, head `f11f4e76176573e2dde3f43a167203e1abab55bb`.**
+
+- Python compilation passed for the engine and math tools.
+- Copied Boolean/field/NEAR/glob/math-normalization acceptance suite passed.
+- End-to-end synthetic CLI test passed, including Mysearch identity, manifest path, and math-field retrieval.
+- Math extraction, hopper, and structural comparison tests passed.
+- Compact receipt deterministic/redaction tests passed.
+
+Static source/workflow inspection confirms no Mersearch release checkout or runtime invocation in Mysearch.
+
+## Remaining runtime gates
+
+1. A live dispatched run must demonstrate the three-repository search.
+2. It must produce the manifest and compact receipt, publish without overwrite, and pass independent readback.
+3. A simultaneous Mysearch and Mersearch run must demonstrate that each lane proceeds independently.
+
+The available GitHub connector does not expose workflow dispatch, so no live run is claimed.
 
 ## Known limits
 
 - No durable pre-runner queue or guaranteed queue-position receipt.
 - No preemption/checkpoint/recovery mechanism; active work is not cancelled.
-- The GitHub connector available in this session does not expose workflow dispatch. A live run cannot be claimed until a supported dispatch route is used.
-- CI and live end-to-end execution are not yet verified at the time of this candidate.
+- No measured runtime/latency distribution yet.
