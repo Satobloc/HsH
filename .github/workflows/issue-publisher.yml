@@ -2,6 +2,13 @@ name: HsH Issue Publication Intake
 on:
   issues:
     types: [opened, edited]
+  push:
+    branches: [fix/issue-publisher-verified-owner-gate-20261211]
+    paths:
+      - ".github/workflows/issue-publisher.yml"
+      - "tools/issue_publish.py"
+      - "tests/test_issue_publish.py"
+      - "WORKSPACES/COMMON/ISSUE_PUBLICATION_INTAKE_V1_2026-10-15.md"
   pull_request:
     types: [opened, synchronize, reopened]
     paths:
@@ -12,14 +19,14 @@ on:
 permissions:
   contents: read
 jobs:
-  test-pr:
-    if: github.event_name == 'pull_request'
+  test-branch-and-pr:
+    if: github.event_name == 'pull_request' || github.event_name == 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.sha }}
           fetch-depth: 1
           filter: blob:none
           sparse-checkout: |
