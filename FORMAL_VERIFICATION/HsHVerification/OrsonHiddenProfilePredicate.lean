@@ -19,6 +19,13 @@ every agent is locally unable to decide.
 The second result is a logical witness about what the aggregate filter
 does not guarantee. It is not a claim that any released benchmark task
 has this defect, and it is not a model run or empirical reanalysis.
+
+Important source boundary: this toy witness is a countermodel to the A.2
+existential predicate and numeric threshold in isolation, not an A.4-compliant
+HiddenBench task. Agent 0 receives fact 0, and this deliberately abstract
+decision map returns the correct option from that fact alone. Appendix A.4's
+task-generation rules instead require shared information plus any single
+hidden item to remain misleading for every participant.
 -/ 
 
 namespace HsHVerification.OrsonHiddenProfilePredicate
@@ -137,7 +144,17 @@ theorem hidden_accuracy_is_one_fifth :
         (fun agent : Agent =>
           preDecision (initialInfo agent) = correctOption) = ({0} : Finset Agent) := by
     ext agent
+    simp only [Finset.mem_filter, Finset.mem_univ, true_and,
+      Finset.mem_singleton]
     simp [preDecision, initialInfo, sharedInfo, privateInfo, correctOption]
+    constructor
+    · intro h
+      apply Fin.ext
+      have hval := congrArg Fin.val h
+      omega
+    · intro h
+      subst agent
+      rfl
   rw [hiddenAccuracy, hfilter]
   norm_num
 
@@ -160,8 +177,8 @@ theorem aggregate_filter_does_not_entail_every_agent_locally_wrong :
   exact not_every_agent_is_locally_wrong
     (implication aggregate_filter_thresholds_pass)
 
-#eval (decide hiddenProfilePredicate,
-  decide (preDecision (initialInfo (0 : Agent)) = correctOption),
+#eval (decide (preDecision (initialInfo (1 : Agent)) ≠ correctOption),
+  decide (postDecision pooledInfo [] = correctOption),
   hiddenAccuracy, fullAccuracy)
 
 #print axioms private_information_is_pairwise_disjoint
