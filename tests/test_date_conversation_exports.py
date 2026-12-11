@@ -70,24 +70,28 @@ class DateConversationExportsTests(unittest.TestCase):
             canonical_dir=root/"indexes"/"manifests"; canonical_dir.mkdir(parents=True)
             canonical_dev=canonical_dir/"development-conversation-dates.json"
             canonical_live=canonical_dir/"live-conversation-dates.json"
+            canonical_root=canonical_dir/"root-conversation-dates.json"
             canonical_dev.write_text('{"mode":"apply","sentinel":"dev"}\n',encoding="utf-8")
             canonical_live.write_text('{"mode":"dry-run","sentinel":"live"}\n',encoding="utf-8")
+            canonical_root.write_text('{"mode":"apply","sentinel":"root"}\n',encoding="utf-8")
 
             private=root/"viewer-private"; private.mkdir()
-            private_dev=private/"development.json"; private_live=private/"live.json"
+            private_dev=private/"development.json"; private_live=private/"live.json"; private_root=private/"root.json"
 
             old_cwd=Path.cwd()
             try:
                 import os
                 os.chdir(root)
-                viewer_resolved.refresh_source_manifests(private_dev,private_live)
+                viewer_resolved.refresh_source_manifests(private_dev,private_live,private_root)
             finally:
                 os.chdir(old_cwd)
 
             self.assertEqual(canonical_dev.read_text(encoding="utf-8"),'{"mode":"apply","sentinel":"dev"}\n')
             self.assertEqual(canonical_live.read_text(encoding="utf-8"),'{"mode":"dry-run","sentinel":"live"}\n')
+            self.assertEqual(canonical_root.read_text(encoding="utf-8"),'{"mode":"apply","sentinel":"root"}\n')
             self.assertEqual(json.loads(private_dev.read_text(encoding="utf-8"))["mode"],"dry-run")
             self.assertEqual(json.loads(private_live.read_text(encoding="utf-8"))["mode"],"dry-run")
+            self.assertEqual(json.loads(private_root.read_text(encoding="utf-8"))["mode"],"dry-run")
 
 if __name__=="__main__":
     unittest.main()
