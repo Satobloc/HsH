@@ -141,6 +141,14 @@ class PublisherWriteTests(unittest.TestCase, PublisherFixture):
         self.assertEqual(api_mock.call_count, 3)
         self.assertIn("Readback verified", comment_mock.call_args.args[1])
 
+    def test_readback_mismatch_fails_closed(self):
+        missing = urllib.error.HTTPError("url", 404, "Not Found", {}, None)
+        different = {"content": base64.b64encode(b"not the submitted bytes").decode()}
+        with patch.object(publisher, "api", side_effect=[missing, {"commit": {"sha": "abc123"}}, different]), patch.object(publisher, "comment") as comment_mock:
+            with self.assertRaisesRegex(RuntimeError, "readback mismatch"):
+                publisher.publish(self.payload["submission_id"], self.content, self.digest, 987654)
+        comment_mock.assert_not_called()
+
     def test_main_returns_nonzero_after_rejection(self):
         event = {
             "repository": {"full_name": "Satobloc/HsH"},
