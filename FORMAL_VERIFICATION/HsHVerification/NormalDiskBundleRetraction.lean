@@ -54,7 +54,7 @@ lemma radialClamp_norm {E : Type*}
         rw [norm_smul, Real.norm_eq_abs]
       _ = R := by
         rw [abs_of_nonneg hc]
-        field_simp [ne_of_gt hv] <;> ring
+        field_simp [ne_of_gt hv]
       _ = min ‖v‖ R := by
         rw [min_eq_right (le_of_lt hlt)]
 
@@ -90,7 +90,7 @@ lemma radialClamp_comp {E : Type*}
         _ = (a / ‖v‖) • v := by
               rw [smul_smul]
               congr 1
-              field_simp [ne_of_gt hb, ne_of_gt (lt_trans hb hlt)] <;> ring
+              field_simp [ne_of_gt hb, ne_of_gt (lt_trans hb hlt)]
         _ = radialClamp a v := by
               symm
               exact radialClamp_eq_scaled_of_not_norm_le a v hinner
@@ -165,5 +165,11 @@ theorem radialProjectionEndomap_idempotent {r s : B → ℝ}
   unfold radialProjectionEndomap
   rw [radialRetraction_restrict_id (F := F) hr hrs
     (radialRetraction (F := F) hr hrs x)]
+
+#print axioms radialClamp_norm
+#print axioms radialClamp_comp
+#print axioms radialRetraction_restrict_id
+#print axioms radialRetraction_comp
+#print axioms radialProjectionEndomap_idempotent
 
 end HsHVerification.NormalDiskBundleRetraction
