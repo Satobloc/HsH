@@ -93,5 +93,35 @@ class DateConversationExportsTests(unittest.TestCase):
             self.assertEqual(json.loads(private_live.read_text(encoding="utf-8"))["mode"],"dry-run")
             self.assertEqual(json.loads(private_root.read_text(encoding="utf-8"))["mode"],"dry-run")
 
+    def test_repository_remainder_excludes_support_trees_but_keeps_conversation_sources(self):
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td); tz=ZoneInfo("America/New_York")
+            keep=[
+                root/"ROOT_ARCHIVE"/"archive.json",
+                root/"SAT_THEORY_DOCS"/"theory.json",
+                root/"PUBLIC_SITE"/"Explain Sites_ — raw.json",
+                root/"🔑"/"key.json",
+            ]
+            excluded=[
+                root/"indexes"/"manifests"/"root-conversation-dates.json",
+                root/"WORKSPACES"/"handoff.json",
+                root/"tools"/"fixture.json",
+                root/"TRAINING_SCHOOL"/"lesson.json",
+                root/"formalization"/"tensor.json",
+                root/"PUBLIC_SITE"/"PAPERS"/"paper.json",
+                root/"PUBLIC_SITE"/"STAGING"/"manifest.json",
+                root/"PUBLIC_SITE"/"generated"/"discovery.json",
+                root/"PUBLIC_SITE"/"instruments"/"registry.json",
+                root/"PUBLIC_SITE"/"live_influx"/"packet.json",
+            ]
+            for i,path in enumerate(keep+excluded):
+                path.parent.mkdir(parents=True,exist_ok=True)
+                self.write_convo(path,1780000000+i)
+
+            records=build_records(root,tz)
+            found={Path(row.old_path) for row in records}
+            self.assertTrue(set(keep).issubset(found))
+            self.assertTrue(set(excluded).isdisjoint(found))
+
 if __name__=="__main__":
     unittest.main()
