@@ -2,6 +2,14 @@ name: Backfill and verify HsH conversation date tags
 
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/date-tag-all-conversations.yml'
+      - 'tools/date_conversation_exports.py'
+      - 'tools/audit_conversation_date_tags.py'
+      - 'tools/conversation_json_sniff.py'
+      - 'tools/build_conversation_viewer_resolved.py'
+      - 'tests/test_date_conversation_exports.py'
   push:
     branches: [main]
     paths:
@@ -23,14 +31,26 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 concurrency:
   group: hsh-date-tag-backfill
   cancel-in-progress: false
 
 jobs:
+  validate:
+    if: ${{ github.event_name == 'pull_request' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run date-tag and Viewer manifest regression tests
+        run: python -m unittest discover -s tests -p 'test_date_conversation_exports.py' -v
+
   tag:
-    if: ${{ github.event_name != 'push' || !contains(github.event.head_commit.message, '[skip hsh-date-tag]') }}
+    if: ${{ github.event_name != 'pull_request' && (github.event_name != 'push' || !contains(github.event.head_commit.message, '[skip hsh-date-tag]')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -43,78 +63,83 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Date-tag all datable JSON conversations and commit verified audit
+      - name: Date-tag conversations and prepare verified audit publication
         shell: bash
         run: |
           set -euo pipefail
           git config user.name 'HsH Date Tag Bot'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
-          for attempt in 1 2 3 4; do
-            echo "Backfill attempt $attempt: synchronize before inspecting live files."
-            git fetch origin main
-            git reset --hard origin/main
-            python -m unittest discover -s tests -p 'test_date_conversation_exports.py' -v
+          git fetch origin main
+          git reset --hard origin/main
+          python -m unittest discover -s tests -p 'test_date_conversation_exports.py' -v
 
-            mkdir -p indexes/manifests
-            python tools/date_conversation_exports.py \
-              "DEVELOPMENT_FULL_CONVOS" \
-              --apply --resolve-collisions \
-              --manifest indexes/manifests/development-conversation-dates.json
-            python tools/date_conversation_exports.py \
-              "LIVE CONVOS" \
-              --apply --resolve-collisions \
-              --manifest indexes/manifests/live-conversation-dates.json
-            python tools/date_conversation_exports.py \
-              "." \
-              --apply --resolve-collisions \
-              --manifest indexes/manifests/root-conversation-dates.json
+          mkdir -p indexes/manifests
+          python tools/date_conversation_exports.py \
+            "DEVELOPMENT_FULL_CONVOS" \
+            --apply --resolve-collisions \
+            --manifest indexes/manifests/development-conversation-dates.json
+          python tools/date_conversation_exports.py \
+            "LIVE CONVOS" \
+            --apply --resolve-collisions \
+            --manifest indexes/manifests/live-conversation-dates.json
+          python tools/date_conversation_exports.py \
+            "." \
+            --apply --resolve-collisions \
+            --manifest indexes/manifests/root-conversation-dates.json
 
-            # Report undatable originals without fabricating historical times.
-            python tools/audit_conversation_date_tags.py \
-              --output indexes/manifests/date-tag-audit.json
-            python -m json.tool indexes/manifests/root-conversation-dates.json >/dev/null
+          # Report undatable originals without fabricating historical times.
+          python tools/audit_conversation_date_tags.py \
+            --output indexes/manifests/date-tag-audit.json
+          python -m json.tool indexes/manifests/root-conversation-dates.json >/dev/null
 
-            # Rebuild the same derived surfaces used by both Viewer and chronology.
-            python tools/build_conversation_viewer_resolved.py
-            python tools/index_conversation_chronology.py \
-              "DEVELOPMENT_FULL_CONVOS" \
-              --output indexes/CONVERSATION_CHRONOLOGY.md
-            python tools/index_conversation_chronology.py \
-              "LIVE CONVOS" \
-              --output indexes/LIVE_CONVERSATION_CHRONOLOGY.md
-            python tools/index_conversation_chronology.py "." --output indexes/OTHER_HSH_CONVERSATION_CHRONOLOGY.md
+          # Rebuild the same derived surfaces used by both Viewer and chronology.
+          python tools/build_conversation_viewer_resolved.py
+          python tools/index_conversation_chronology.py \
+            "DEVELOPMENT_FULL_CONVOS" \
+            --output indexes/CONVERSATION_CHRONOLOGY.md
+          python tools/index_conversation_chronology.py \
+            "LIVE CONVOS" \
+            --output indexes/LIVE_CONVERSATION_CHRONOLOGY.md
+          python tools/index_conversation_chronology.py "." --output indexes/OTHER_HSH_CONVERSATION_CHRONOLOGY.md
 
-            git add -A -- "DEVELOPMENT_FULL_CONVOS" "LIVE CONVOS"
-            git add -A -- '*.json' '*.txt'
-            git add -A -- \
-              indexes/manifests/development-conversation-dates.json \
-              indexes/manifests/live-conversation-dates.json \
-              indexes/manifests/root-conversation-dates.json \
-              indexes/manifests/date-tag-audit.json \
-              indexes/CONVERSATION_CHRONOLOGY.md \
-              indexes/LIVE_CONVERSATION_CHRONOLOGY.md \
-              indexes/OTHER_HSH_CONVERSATION_CHRONOLOGY.md \
-              CONVERSATION_VIEWER/data/conversations.json \
-              CONVERSATION_VIEWER/data/curated
+          git add -A -- "DEVELOPMENT_FULL_CONVOS" "LIVE CONVOS"
+          git add -A -- '*.json' '*.txt'
+          git add -A -- \
+            indexes/manifests/development-conversation-dates.json \
+            indexes/manifests/live-conversation-dates.json \
+            indexes/manifests/root-conversation-dates.json \
+            indexes/manifests/date-tag-audit.json \
+            indexes/CONVERSATION_CHRONOLOGY.md \
+            indexes/LIVE_CONVERSATION_CHRONOLOGY.md \
+            indexes/OTHER_HSH_CONVERSATION_CHRONOLOGY.md \
+            CONVERSATION_VIEWER/data/conversations.json \
+            CONVERSATION_VIEWER/data/curated
+          git diff --cached --check
+          git diff --cached --stat
 
-            if git diff --cached --quiet; then
-              echo 'All date-tag and derived artifacts already match the current checkout.'
-              break
-            fi
+      - name: Open reviewable PR for date tags and derived indexes
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: automation/date-tag-backfill
+          base: main
+          delete-branch: true
+          title: "Apply and audit all HsH conversation date tags"
+          commit-message: "[skip hsh-maintenance] [skip hsh-date-tag] Apply and audit all HsH conversation date tags"
+          body: |
+            This PR contains source-timestamp date tags, the complete date-tag audit,
+            and rebuilt chronology/Viewer-derived surfaces.
 
-            git commit -m '[skip hsh-maintenance] [skip hsh-date-tag] Apply and audit all HsH conversation date tags'
-            if git push origin HEAD:main; then
-              echo "Successfully committed date tags and verification ledger."
-              break
-            fi
-            echo "Remote changed during date tagging; rebuilding from the current main." >&2
-            if [ "$attempt" = 4 ]; then
-              echo "::error::Could not commit date-tag changes after four fresh attempts."
-              exit 1
-            fi
-          done
+            The audit remains strict. Any conversation that lacks a recoverable
+            source timestamp remains explicitly listed as undatable; no date is
+            inferred from filenames or external assumptions. Review the manifest
+            and unresolved exceptions before merging.
 
+      - name: Enforce strict date-tag audit result
+        shell: bash
+        run: |
+          set -euo pipefail
           python - <<'PY'
           import json
           from pathlib import Path
@@ -125,6 +150,6 @@ jobs:
               for root in data['roots']:
                   for item in root['exceptions'][:20]:
                       print('Exception:',root['root'],item)
-              raise SystemExit('At least one datable or undatable conversation remains untagged; see committed verification ledger.')
+              raise SystemExit('At least one datable or undatable conversation remains untagged; see the generated verification ledger and PR.')
           print('PASS: all datable HsH conversation exports have source-timestamp date prefixes.')
           PY
