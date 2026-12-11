@@ -60,10 +60,10 @@ jobs:
             echo "sat_source_sha=$sat_sha" >> "$GITHUB_OUTPUT"
             git diff --cached --stat
             git diff --cached --name-only > "$RUNNER_TEMP/site-discovery-paths.txt"
-            : > "$RUNNER_TEMP/site-discovery-hashes.tsv"
+            : > "$RUNNER_TEMP/site-discovery-hashes.txt"
             while IFS= read -r path; do
               [ -f "$path" ] || continue
-              printf '%s\t%s\n' "$(sha256sum "$path" | awk '{print $1}')" "$path" >> "$RUNNER_TEMP/site-discovery-hashes.tsv"
+              printf '%s %s\n' "$(sha256sum "$path" | awk '{print $1}')" "$path" >> "$RUNNER_TEMP/site-discovery-hashes.txt"
             done < "$RUNNER_TEMP/site-discovery-paths.txt"
           fi
 
@@ -104,23 +104,18 @@ jobs:
           set -euo pipefail
           branch=automation/public-site-discovery-refresh
           git fetch origin "refs/heads/$branch:refs/remotes/origin/$branch"
-          while IFS=
-          echo "PUBLISHED_TO_PR_BRANCH_AND_READBACK_VERIFIED"
- 
-      - name: Report Actions PR-creation permission limitation
-        if: steps.stage.outputs.changed == 'true' && steps.cpr.outcome == 'failure'
-        run: |
-          echo "::warning::The generated branch was pushed and readback was checked, but repository settings do not permit GITHUB_TOKEN to create or update pull requests. An authorized GitHub connector must create the PR, or an administrator must enable Actions PR creation."
-\t' read -r expected path; do
+          while IFS= read -r line; do
+            expected="${line%% *}"
+            path="${line#* }"
             remote_sha=$(git show "refs/remotes/origin/$branch:$path" | sha256sum | awk '{print $1}')
             if [ "$expected" != "$remote_sha" ]; then
               echo "::error::Readback mismatch for $path: expected=$expected remote=$remote_sha"
               exit 1
             fi
             echo "READBACK_OK $path sha256=$remote_sha"
-          done < "$RUNNER_TEMP/site-discovery-hashes.tsv"
+          done < "$RUNNER_TEMP/site-discovery-hashes.txt"
           echo "PUBLISHED_TO_PR_BRANCH_AND_READBACK_VERIFIED"
- 
+
       - name: Report Actions PR-creation permission limitation
         if: steps.stage.outputs.changed == 'true' && steps.cpr.outcome == 'failure'
         run: |
