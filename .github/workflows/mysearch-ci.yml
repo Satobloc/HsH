@@ -19,6 +19,7 @@ jobs:
         with:
           sparse-checkout: |
             tools/mysearch
+            .github/workflows/mysearch-nathan-direct.yml
           sparse-checkout-cone-mode: true
       - uses: actions/setup-python@v5
         with:
@@ -28,3 +29,5 @@ jobs:
       - run: python tools/mysearch/test_searcher.py
       - run: python tools/mysearch/test_math.py
       - run: python tools/mysearch/test_compact_receipt.py
+      - run: python tools/mysearch/test_independence.py
+      - run: ruby -e 'require "yaml"; YAML.load_file(".github/workflows/mysearch-nathan-direct.yml")'
