@@ -23,9 +23,16 @@ def core():
     return module
 
 def get_records(path, engine):
-    if path.suffix.lower() in {".json",".jsonl"}:
+    if path.suffix.lower()==".json":
         for rec in engine.iter_records(path):
             yield rec.text,rec.locator,rec.message_id,rec.conversation_id,rec.speaker,rec.role
+    elif path.suffix.lower()==".jsonl":
+        import json
+        for line_no,line in enumerate(path.read_text(encoding="utf-8-sig",errors="replace").splitlines(),1):
+            try: obj=json.loads(line)
+            except ValueError: continue
+            for rec in engine.iter_json(obj,path,f"line:{line_no}"):
+                yield rec.text,rec.locator,rec.message_id,rec.conversation_id,rec.speaker,rec.role
     elif path.suffix.lower()==".pdf":
         try:
             from pypdf import PdfReader
