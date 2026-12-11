@@ -153,6 +153,17 @@ This is a heterogeneous core pack, not yet one dimensionally closed action. The 
 - \(L_{SAT}\) is the strongest direct action candidate in this pack, but \(d\lambda/dH\), the indices \((i,o,j)\), \(F_{braid}\), \(T\), and \(V_{geom}\) still need typed definitions, units, and a declared integration measure.
 - \(L_u\) has a sign/convention and field-domain gate. The notation currently calls an integral a Lagrangian; distinguish \(S_u\) from \(\mathcal L_u\).
 - The non-Abelian \(F_{\mu\nu}\) is the curvature of the matrix/gauge connection \(\Omega_\mu\). It is not Blockwave's \(F=d(\alpha_*d\theta)\); the two objects must never be conflated.
+
+The May-2026 UI kinematics also gives a direct test of the proposed \(L_{UI}\). With \(n=Rx_0\), \(\Omega=R'R^{-1}\), and \(R\in SO(4)\),
+
+\[
+y=rn,\qquad y'=r'n+r\Omega n,
+\qquad |y'|^2=(r')^2+r^2|\Omega n|^2.
+\]
+
+Therefore \(\Omega_{\mu\nu}\Omega^{\mu\nu}\) is not automatically the angular contribution to the trajectory speed: it is the full frame-generator norm, whereas \(|\Omega n|^2\) is the motion of the selected direction. The full norm may still be appropriate as a frame-rotation cost, but it is a different functional and counts rotations that leave \(n\) fixed. The action must state which quantity it intends to measure.
+
+The spin notation \(\operatorname{Sec}(S^3\to S^2)\) also needs a local/global qualification. The Hopf fibration \(S^1\to S^3\to S^2\) has no global continuous section; use local sections with transition functions, or formulate the spinor as a section of the associated bundle.
 - \(J_\mu=*J_{\mu\nu\rho}\) is a one-form dual to a 3-form in four dimensions. It is not the Blockwave rank-2 worldsheet current \(J^{\mu\nu}\).
 - \(g=e^T\eta e\) requires compatible choices of the frame group and \(\eta\). If \(R\in SO(4)\) and \(\eta=I\), this is positive-definite. If \(\eta\) is Lorentzian, the transformation group and coframe convention must preserve that signature; an arbitrary \(SO(4)\) rotation does not preserve a Lorentzian \(\eta\).
 
