@@ -1,13 +1,22 @@
-# Mysearch activation and implementation record
+# Mysearch status
 
-This file documents the first repository-backed implementation scaffold. It does not claim operational availability.
+**10 December 2026 — INDEPENDENT CLONE CANDIDATE / VALIDATION PENDING**
 
-- Current architecture and requirements: [Mysearch implementation plan](MYSEARCH_IMPLEMENTATION_PLAN.md).
-- Current executable ingress: [dedicated workflow](../../.github/workflows/mysearch-nathan-direct.yml).
-- Engine: pinned stable Mersearch 1.0, not 1.1-dev.
-- Scope: three existing archives; existing exclusions and compact-receipt privacy gate retained.
-- Priority behavior: isolated single-flight lane. Initial workflow deliberately sets `cancel-in-progress: false`; disruptive preemption is not activated until a durable checkpoint/recovery implementation passes tests. The policy and acceptance criteria are specified separately.
-- Clone observability: workflow captures checkout heads and writes a run manifest that distinguishes checkout evidence from Traffic and unique-cloner observations. Traffic and unique-cloner values remain UNKNOWN unless separately retrieved from the authorized Traffic source. A later step is required to append the evidence to the existing CLONE_LEDGER; this scaffold does not claim that append has occurred.
-- Current request-lane-2 search remains untouched and in progress as of the observed run readback.
+Mysearch now has its own copied search engine, query tests, structural math matcher, math extraction hopper, compact receipt generator, CI workflow, and dedicated Nathan Direct workflow. The runtime workflow no longer checks out or invokes the Mersearch release.
 
-**Disposition:** SCAFFOLD ONLY / NOT VALIDATED / NOT YET A PRODUCTION SEARCH SERVICE.
+- Engine: `tools/mysearch/search_archive_content.py`
+- Version: `Mysearch 1.0.0-clone`
+- Math tools: `mysearch_math_structural.py` and `archive_math_hopper.py`
+- Workflow: `.github/workflows/mysearch-nathan-direct.yml`
+- CI: `.github/workflows/mysearch-ci.yml`
+- Output: `indexes/mysearch_requests/<request_id>/`
+- Corpus: HsH, SAT_THEORY_ARCHIVE_2023-25, HSH_RESOURCES
+- Mersearch runtime dependency: NONE BY SOURCE DESIGN; CI and source audit pending.
+
+The engine/query suite was copied from the pinned Mersearch 1.0 implementation and acceptance tests. Mysearch has a separate tool identity and manifest path. Its math tools were copied into its own directory and their runtime imports point only to Mysearch files.
+
+**Not yet established:** CI pass, simultaneous live Mersearch/Mysearch execution, or Mysearch end-to-end publication/readback. Do not describe Mysearch as deployed or operational until those gates pass.
+
+The workflow uses a separate GitHub Actions concurrency group. Runner allocation occurs before acknowledgement; there is no durable pre-runner queue, preemption, or checkpoint recovery. This is an explicit current limitation, not a hidden capability.
+
+See [MYSEARCH_IMPLEMENTATION_PLAN.md](MYSEARCH_IMPLEMENTATION_PLAN.md) and [MYSEARCH_RELEASES.md](MYSEARCH_RELEASES.md).
