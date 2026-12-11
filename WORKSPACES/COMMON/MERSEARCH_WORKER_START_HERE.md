@@ -9,7 +9,7 @@
 >
 > **THERE IS NO “MYSEARCH TOOL EXPOSURE” OR “MERSEARCH TOOL EXPOSURE” TO LOOK FOR.**
 >
-> Mysearch and Mersearch are bespoke archive search systems. Their code, documentation, request formats, workflows, and result structures live **inside the archives**. Invoke them **through the connected archive connector**, using its repository read/write, workflow-dispatch/Actions, and artifact-retrieval operations to operate the archive-resident interfaces. The archive connector is the access surface; Mysearch/Mersearch are the search systems used through it.
+> Mysearch and Mersearch are bespoke archive search systems. Their code, documentation, request formats, workflows, and result structures live **inside the archives**. Operate them through the connected archive connector's repository read/write and artifact-retrieval operations, plus GitHub Actions dispatch where that action is actually available. **Do not assume the connector exposes workflow dispatch:** inspect its available actions. If dispatch is absent, do not claim that a workflow ran; use an approved manual/API dispatch route or report the exact blocker. The archive connector is the access surface; Mysearch/Mersearch are the search systems used through it.
 >
 > When the task is archive search, these bespoke systems **take the place of the connector's generic search functions** wherever their documented route supports the request. Do not decide they are unavailable because no standalone Mysearch/Mersearch tool appears in a tool list. Do not silently replace them with generic GitHub code search or ordinary file search.
 >
@@ -29,6 +29,14 @@
 3. `Satobloc/HSH_RESOURCES` (public supporting literature, datasets, reference resources, and toolkit; **not** theory authority)
 
 Treat `PRIOR_ART` and `QUARANTINE` as excluded. Do not silently limit a historical search to one archive. If one source is unavailable, **state which repository was missing** and report that results are **partial**. Repository names alone do not establish access rights; follow actual permissions and source classification.
+
+### Mysearch: direct Nathan fast lane (separate from Mersearch lanes)
+
+Mysearch is a dedicated Nathan Direct workflow, not a fifth Mersearch request lane. Its workflow is `.github/workflows/mysearch-nathan-direct.yml`; it uses pinned Mersearch 1.0 and the same three permitted repositories. The intended request output is `indexes/mysearch_requests/<request_id>/`.
+
+**Current state (10 December 2026): repair candidate on branch `mysearch-repair-20261210`; not merged, not run, and not production-validated.** The original workflow omitted the runtime-only `TOOL_NAME`/`TOOL_VERSION` hotfix required by stable 1.0 and therefore had a deterministic failure at result-manifest creation. The repair candidate applies the bridge's existing hotfix and strengthens provenance/publication readback. See [Mysearch status](MYSEARCH_STATUS.md) and [implementation plan](MYSEARCH_IMPLEMENTATION_PLAN.md).
+
+The current connected GitHub action set does **not** expose workflow dispatch. Repository writes and workflow-run inspection do not themselves start a `workflow_dispatch` run. Never describe Mysearch as executed unless a real run ID, attempt, completed job and request-scoped publication have been verified. The workflow also has no durable pre-runner queue or safe preemption/recovery; runner acknowledgement is not an immediate submission receipt. Do not imply those requirements are met.
 
 ### Choose the search interface you actually have
 
