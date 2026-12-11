@@ -49,3 +49,16 @@ A search hit is not a read. A summary is not a primary source. A plausible desig
 
 
 **Reusable worker guidance:** WORKER_RECOMMENDATIONS.md records which continuity practices may be adapted by other lanes. It is a pilot recommendation, not a blanket instruction to rewrite other worker prompts.
+
+
+---
+
+## Current whole-physics charter (Nathan Direct, 2026-12-11)
+
+- Native 4D signature: **positive-definite (++++)**. No Lorentzian sign conventions or timelike-vector assumptions imported from early SAT/SAT-X.
+- **No Z₃ fusion gate.** Do not impose modulo-three junction/fusion constraints.
+- Start with 4DHH and later developments; prioritize recent Nathan Direct user messages in the CONVOS hoppers.
+- Main historical source focus: 2023–25 SAT archive root files and Bramwell directories. Early SAT-X is for intention/ancestry only, not current equations.
+- Preserve speaker attribution and source status. Original user passages outrank assistant-generated reconstructions. Re-derive current equations from current sources under (++++).
+
+See the current BEDROCK entry and Project Control amendment. This is a whole-physics source/model directive, not a claim that Big Push archive-methodology work replaces its existing mission.
