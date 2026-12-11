@@ -508,3 +508,17 @@ Why these patterns hold, how they arise, whether they represent something that s
 The earlier discussion of information in complete histories, present states, holographic encodings, recoverability, observer access, dimensionality and observational limits is one application of this philosophical background, not its definition. Information-related questions remain open for investigation within specific models and systems; no universal information-preservation, holography, completeness or predictive-continuity law is established here.
 
 RMS provides philosophical context for the modeling enterprise. The operational methodology remains directed toward the apparent regularities, coherence and interpretability encountered in experience.
+
+
+---
+
+## 2026-12-11 Nathan Direct amendment — current geometry and source hierarchy
+
+**Authority:** Nathan Direct, 2026-12-11, explicit current instruction. This amendment updates the working-model and research-source instructions above wherever they conflict.
+
+1. **Metric:** the current native four-dimensional signature is positive-definite (++++) . Rebuild the model using Euclidean four-dimensional geometry. Do not carry forward Lorentzian (-+++) or (-+) sign conventions, timelike-vector constraints, or causal-cone assumptions from early formulations. Define any distinguished time direction or timesheet structure as positive-definite geometric data and derive its role from current sources.
+2. **No Z₃ fusion gate:** no modulo-three fusion rule or three-strand gate is an active premise. Historical Z₃ material is not a current architectural constraint. Any discrete structure in newer sources requires its own definition and derivation; do not infer it from braid count or notation.
+3. **Current source window:** begin with 4DHH and subsequent developments. Prioritize recent Nathan Direct user messages in the CONVOS hoppers, checking speaker, date, message context, and later corrections. The 2023–25 archive's root-level documents and Bramwell directories are principal source collections for focused reconstruction.
+4. **SAT-X and older theory versions:** historical intention and ancestry only. Do not use them as current equation or architecture authorities. An older equation may be recovered as a candidate only when a current source calls for it and it is independently rederived in the (++++) model.
+5. **Source stratigraphy:** original Nathan Direct statements outrank assistant-generated summaries or formalizations as evidence of intent. Repository location, polished prose, repetition, or numerical resemblance does not confer authority. Keep provenance and epistemic status visible; do not promote a tentative inherited claim by restating it in H(s)H language.
+6. **Required cleanup:** audit worker instructions, charters, active equations, code, and figures for obsolete signature assumptions and fusion-gate carryover. Update derived controls additively and preserve original source records.
