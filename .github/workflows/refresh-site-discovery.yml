@@ -60,6 +60,11 @@ jobs:
             echo "sat_source_sha=$sat_sha" >> "$GITHUB_OUTPUT"
             git diff --cached --stat
             git diff --cached --name-only > "$RUNNER_TEMP/site-discovery-paths.txt"
+            : > "$RUNNER_TEMP/site-discovery-hashes.txt"
+            while IFS= read -r path; do
+              [ -f "$path" ] || continue
+              printf '%s %s\n' "$(sha256sum "$path" | awk '{print $1}')" "$path" >> "$RUNNER_TEMP/site-discovery-hashes.txt"
+            done < "$RUNNER_TEMP/site-discovery-paths.txt"
           fi
 
       - name: Open reviewable PR for the public discovery docket
@@ -99,17 +104,18 @@ jobs:
           set -euo pipefail
           branch=automation/public-site-discovery-refresh
           git fetch origin "refs/heads/$branch:refs/remotes/origin/$branch"
-          while IFS= read -r path; do
-            local_sha=$(sha256sum "$path" | awk '{print $1}')
+          while IFS= read -r line; do
+            expected="${line%% *}"
+            path="${line#* }"
             remote_sha=$(git show "refs/remotes/origin/$branch:$path" | sha256sum | awk '{print $1}')
-            if [ "$local_sha" != "$remote_sha" ]; then
-              echo "::error::Readback mismatch for $path: local=$local_sha remote=$remote_sha"
+            if [ "$expected" != "$remote_sha" ]; then
+              echo "::error::Readback mismatch for $path: expected=$expected remote=$remote_sha"
               exit 1
             fi
-            echo "READBACK_OK $path sha256=$local_sha"
-          done < "$RUNNER_TEMP/site-discovery-paths.txt"
+            echo "READBACK_OK $path sha256=$remote_sha"
+          done < "$RUNNER_TEMP/site-discovery-hashes.txt"
           echo "PUBLISHED_TO_PR_BRANCH_AND_READBACK_VERIFIED"
- 
+
       - name: Report Actions PR-creation permission limitation
         if: steps.stage.outputs.changed == 'true' && steps.cpr.outcome == 'failure'
         run: |
