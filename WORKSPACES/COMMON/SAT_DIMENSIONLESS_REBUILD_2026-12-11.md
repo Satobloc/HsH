@@ -64,6 +64,8 @@ The recovered spelling is **Fractalscope**. The NotebookLM-derived GRAVITATIONAL
 
 Nathan's direct correction is important: **morphology determines fundamental properties; holonomy quantizes them.** This implies multiple-scale quantization. Geometry is not merely decorated with holonomy after the fact.
 
+**NotebookLM wording recovered.** In the 6 October 2026 NotebookLM transcript, *The New Physics - Is Quantum Gravityfoam The Answer?*, the speech-to-text line reads “the scale and variant fractal scope,” immediately glossed as the framework's coarse-graining scale and a mathematical zoom dial; the next lines say the same underlying topological structures resolve differently at high- and low-frequency focus. This may be a transcription of “scale-invariant fractal scope”; I am not silently correcting the source. The canonical archive spelling elsewhere is **Fractalscope**. The exact compound “self-expanding fractalscope” has not yet been located verbatim, so retain it as a possible remembered variant, not a verified quotation. The SAT-TO-STANDARD 2 terminology map gives the operational equivalents: coarse-graining operator, resolution-scale map, and multiscale renormalization lens.
+
 The Fractalscope must distinguish:
 
 1. **Unit/coordinate rescaling:** reversible changes of units or dimensionless coordinates.
