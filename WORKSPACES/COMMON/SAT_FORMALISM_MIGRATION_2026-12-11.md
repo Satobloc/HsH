@@ -365,7 +365,7 @@ The kernel explicitly leaves \(V_{med}\) and \(V_{int}\) unspecified. For the cu
 S_{int}=S_{EG}+S_{IB},
 \]
 
-where Electrogravity (EG) and Interbraid (IB) are distinct interaction families. The archive's current descriptions associate EG with toroidal-vortex structure and IB with braid-on-braid interaction. These are source descriptions only. Neither force has yet earned a constitutive equation here. Do not collapse both into one generic \(V_{int}\) without first testing whether their configuration variables, support, range, and conservation laws differ.
+where Electrogravity (EG) and Interbraid (IB) are distinct interaction families. The author-labelled Superhelicalism document distinguishes filament-on-filament trans-temporal tug from vortical medium response, and describes EG as toroidal vortices spun by helical filaments and IB as braid-on-braid action. The separate `SPHERES2QC.txt` backend boundary is more operational: EG is a nonlocal BEC-medium response to worldtube motion; IB is direct contact, braid, exclusion, reconnection, and history tension. It explicitly allows observed gravity to combine outputs from both without merging their primitive operators. These are source descriptions, not completed constitutive laws. Do not collapse both into one generic \(V_{int}\) without first testing whether their configuration variables, support, range, and conservation laws differ.
 
 ## 6. Candidate migration architecture
 
