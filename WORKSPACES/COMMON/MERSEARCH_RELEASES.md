@@ -132,6 +132,33 @@ Current development on `main` includes/targets:
 
 At the time this release note was created, the latest experimental machine-output patch on `main` had a syntax regression and was **not green**. This is exactly why the stable release is pinned separately. Do not adopt development changes until a later release note says they passed.
 
+## Connector bridge operational verification — 2026-11-28
+
+A fresh three-root Lane 2 execution has been verified end to end against the current bridge implementation:
+
+- Request ID: ariadne-sat-equation-source-sweep-20261128t0340z-001
+- Request file: WORKSPACES/COMMON/MERSEARCH_REQUEST_LANE_2.json
+- Request-file-changing commit / Actions head SHA: 88907956d6fbda675309aec45155ae3b7c551675
+- Workflow: Mersearch Request Bridge Lane 2; workflow ID 395264519
+- Actions run: 46103739394, attempt 1; conclusion success
+- Job: search, ID 140851737941; conclusion success
+- Run started: 2026-11-27 22:37 ET; completed: 2026-11-28 02:40 ET
+- Request-scoped outputs: indexes/mersearch_requests/ariadne-sat-equation-source-sweep-20261128t0340z-001/
+- Manifest Git blob SHA: ade1073e1723cbfd07f52e3f97826cafafc101b5
+- SEARCH_RECEIPT.json Git blob SHA: 753c6ac2ef1a7e08b9d1759f1a43aa112e4090fa
+- SEARCH_RECEIPT.md Git blob SHA: 7e08dbae78a8ee05ca52107cea57d0b5ebae2f5b
+- Stable implementation: mersearch-stable-1.0 at 89933c358b67ccbfbbaa680aadeb1f35d22d91b2
+- Checked-out source commits: SAT archive 4b3961a6b8b38e58f103a9b224665d53d385f1a8; HsH 88907956d6fbda675309aec45155ae3b7c551675; HSH_RESOURCES b2c4a6f22a2c91c8bad91d5e749d2391b2bb6ee5
+- Receipt totals: 24,454 files scanned; 23,293,085 records scanned; 274,085 counted hits; 5,840 distinct source paths. Per-root counts: archive 123,274; HsH 144,132; resources 6,679.
+- Default exclusions: QUARANTINE and PRIOR_ART; bridge exclusion: mersearch_requests.
+- Runtime identity hotfix: applied to a temporary runtime copy only; stable branch unchanged. Stable script SHA-256 5fb48b8a5f19422313246445d0c663a2a39064934706082dd9100d3368b4b8c7; runtime script SHA-256 be9efdb308268c8a941fc6385b72d64517dd62caacb0dbfdabd6878ebfb3e4b4.
+
+The Actions run head SHA exactly matches the manifest request_commit. The run/job succeeded, all three repository checkouts and the Run Mersearch/manifest/receipt/publication steps completed successfully, and all three durable outputs were independently fetched from the request-scoped folder. This is verified evidence that the connector-only bridge works; it is not evidence of exhaustive result access, semantic completeness, or theory correctness. The raw SEARCH_RESULTS files were intentionally withheld from durable publication. The compact receipt is a bounded navigation view.
+
+**Stale request status observed:** the request JSON still reports status=requested even though the matching Actions run succeeded and all three outputs exist. Therefore request-file status is not a reliable lane-occupancy signal. Determine lane state from the exact request ID, request commit/head SHA, matching workflow run, job conclusion, and independently read-back outputs. See the controlling step-by-step protocol in MERSEARCH_WORKER_START_HERE.md.
+
+**Current write gate (observed 2026-12-01):** the bridge is triggered by a push to main that changes the exact lane request file. An attempted connector contents-API write to Lane 2 on main was rejected with HTTP 409: “Commits must have verified signatures.” No request commit was created and no fresh workflow was triggered by that attempt. This is a repository-signature gate on dispatch, not a Mersearch search-engine failure. Use an authorized verified-signature path; do not treat a side-branch edit, PR, or generic search as a dispatched Mersearch request. The connector can create a documentation branch, but that branch does not trigger the Mersearch workflow.
+
 ## Version-note template
 
 For each promoted release record:
@@ -154,7 +181,9 @@ For each promoted release record:
 Use results as discovery evidence. For consequential historical, mathematical, currentness or supersession claims, follow through to the underlying sources and relevant provenance review.
 
 
-## Shared request bridge for connector-only workers (live implementation checked 2026-10-11)
+## Historical bridge notes (2026-10-11; superseded by current four-lane protocol below)
+
+The single-slot request description in this historical section is retained for provenance only. Current workers must follow the four-lane protocol in MERSEARCH_WORKER_START_HERE.md and the 2026-11-28 operational verification below.
 
 **Use `WORKSPACES/COMMON/MERSEARCH_WORKER_START_HERE.md` for the controlling worker procedure.** This section updates the original *single-archive* bridge instructions in this release record. The tool's **stable search implementation remains `mersearch-stable-1.0`** (pinned commit above), while the **bridge workflow on HsH `main`** has evolved.
 
