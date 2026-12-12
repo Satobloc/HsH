@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# Assistant/worker access: use the connected GitHub tool for repository source,
+# request/configuration, commit, and artifact operations. Invoke documented GitHub
+# Actions workflows only when workflow dispatch is exposed; repository access and
+# workflow-run inspection do not themselves start a run. Verify run/job/artifact
+# readback before claiming execution. GitHub code search is not search-engine execution.
+
 """Read-only probe for a Mersearch immutable SQLite generation."""
 from __future__ import annotations
 import argparse,json,sqlite3,time
