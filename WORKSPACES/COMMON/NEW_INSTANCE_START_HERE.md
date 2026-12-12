@@ -33,6 +33,8 @@
 
 > **IMMEDIATE REFERENCE/TOOL FAMILIARITY — Nathan directive, 2026-10-05:** Before substantive work, overview-read `WORKSPACES/COMMON/REFERENCE_DESK/README.md`. Every worker is expected to know this desk exists and to become familiar with its BigBook indexes, H(s)H Toolkit/source indexes, historical/Kerr/Einstein-Minkowski references, data/index/info/tool surfaces, Nathan preference router, source-inventory route, HQ Tool Chest, and **all links carried by the current War Room `DECLARATION.txt`**. Use overview → triage → role-relevant spot/deep read; this is a familiarity/navigation requirement, not a command to ingest every large directory in one pass. Supporting-resource inclusion does not itself confer theory authority.
 
+> **NATHAN DIRECT, 2026-12-11 — LIVE-GUIDELINE CHECK AND INTENT FIDELITY:** At the start of every work session and before each new substantive task, inspect the live root `AGENTS.md`, current `BEDROCK.md`, and task-relevant governing documents/updates. Recheck live refs and intervening amendments; memory, summaries and prior reports never substitute for reading the current sources. Never substitute a different task or deliverable for what Nathan requested. If blocked, accurately explain the blocker, attempts, remaining work and what would enable completion; that is successful reporting, not task completion. A substitute presented as fulfillment is a failure. See the mandatory rules in [root AGENTS.md](../../AGENTS.md).
+
 Before choosing substantive work, read:
 
 1. `WORKSPACES/COMMON/INSTANCE_ONBOARDING_3REPO.md`
