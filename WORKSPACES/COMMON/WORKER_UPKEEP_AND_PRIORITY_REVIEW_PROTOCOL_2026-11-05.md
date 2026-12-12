@@ -23,14 +23,17 @@ Before selecting the substantive operation:
    - a priority change caused by a new directive, deadline, result, or external event;
    - a lower-priority task that has become a low-cost complement to work already underway;
    - duplicate, superseded, or completed entries still consuming attention;
-   - a survey, review, approval, or handoff that was opened but never actually delivered to a responsible worker.
+   - a survey, review, approval, or handoff that was opened but never actually delivered to a responsible worker;
+   - existing Git branches and open PRs relevant to the work, including ready-to-merge work, unresolved review/check gates, stale drafts, duplicate implementations, and branches with no active owner or return path. No new Git branch may be created without Nathan's explicit prior permission; merge ready work promptly once all required conditions pass.
 3. Select at most one upkeep-derived task to execute in the current activation, unless the controlling priority owner has explicitly bundled several tiny dependent actions.
 4. Execute it only when it is within remit, source/access-cleared, reversible, and does not displace a higher-priority commitment or break concentration on a fragile operation.
-5. Otherwise update the existing issue/branch/plan with the reason it remains pending, a named owner or eligible owner class, the next action, the trigger for review, dependencies, and an exit criterion. Reuse existing records; do not create duplicate issues or parallel plans.
+5. Otherwise update the existing issue/task-graph/plan and the existing branch/PR, if any, with the reason it remains pending, a named owner or eligible owner class, the next action, the trigger for review, dependencies, and an exit criterion. Reuse existing records; do not create duplicate issues or parallel plans, and do not create a new Git branch without Nathan's explicit prior permission.
 
 The scan can be brief. A worker does not need to conduct a full portfolio review every hour.
 
 ## 2. Deeper rolling review
+
+At least once per five actual completed worker activations, inspect the current repository branch/PR inventory relevant to the active project: identify merge-ready work and merge it promptly; identify blocked, stale, duplicate, or abandoned work and give it a concrete repair, owner, disposition and return trigger. This review must not create new Git branches as a way to avoid consolidating existing work.
 
 At least once per **five actual completed worker activations** across the relay, perform a deeper open-work sweep. Count completed activations, not the number of enabled scheduler leases or nominal slots. Also trigger a deeper sweep when a major milestone closes, a major dependency clears, Nathan changes priorities, or evidence shows a recurring task has been stranded.
 
