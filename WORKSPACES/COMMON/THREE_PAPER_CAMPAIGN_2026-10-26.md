@@ -1,5 +1,24 @@
 # Three-Manuscript Campaign, October 26 to December 14, 2026
 
+## 2026-12-11 Nathan Direct — campaign scope and live status
+
+**Priority relationship:** The 2026-12-11 science-first reset makes actual SAT/H(s)H model construction and testing the primary project work. This campaign remains active as a bounded manuscript workstream, but it no longer defines the general Workshop Relay's default task or overall priority. The current direction is recorded in [Nathan Direct issue #3229](https://github.com/Satobloc/HsH/issues/3229) and [science-first sprint charter #3239](https://github.com/Satobloc/HsH/issues/3239); consult those records together with live `AGENTS.md`, `BEDROCK.md`, and the Primary Operational Guideline. Do not let the older campaign priority language override the newer direct instruction.
+
+**Latest recorded campaign snapshot:** the Workshop Relay :48 result recorded at 2026-12-11 22:29 EST (run `0b0259c4-c528-8331-a18c-4b8179f0cb02`) reported:
+- **P1, Nov 9:** overdue, FROZEN, ORSON-OWNED; last campaign issue update then reported as November 23.
+- **P2, Nov 30:** HOLD; last campaign issue update then reported as December 2.
+- **P3, Dec 14:** incomplete.
+- **Scope/title correction:** [PR #3254](https://github.com/Satobloc/HsH/pull/3254) remains OPEN / DRAFT / UNMERGED as of the 2026-12-11 live PR read. Its proposed title is “4DHH, Blockwave, and Unit Cell: Euclidean 4D Constructions, Known-Physics Limits, and Open Requirements.” Treat the correction as proposed until merged.
+
+These are dated recorded statuses, not a claim that the underlying issues were re-audited in this amendment. Refresh issue, PR, manuscript, source, review and reader-route state before acting on any paper. November 9 and November 30 targets have passed; December 14 is still the stated P3 target. No target date or manuscript status is silently changed here.
+
+**Worker ownership:** P1's Orson cognition ownership and its approximately four-of-five meaningful Orson-activation expectation remain worker-specific. They apply when Orson is selected and do not make all Workshop Relay :48 activations a cognition lane. Other workers may select P1/P2/P3 actions only when those actions rank highest under the current project priorities and their genuine role obligations.
+
+**Campaign gate discipline:** maintain independent status for source LaTeX, actual observations/trial inputs, formalization and exact execution, independent criticism, compiled artifact, readable reader route, author disposition and publication permission. A manuscript draft or a successful isolated build does not advance unrelated gates. Preserve null, failed, blocked and unresolved results.
+
+---
+
+
 > **UNIVERSAL SHAPE-TO-LEAN REVIEW GATE (Nathan Direct 2026-10-26):** P1 (LLM cognition), P2 (real-system geometry), P3 (full theory) each require a source-faithful geometric/mathematical triage and, wherever a definite theorem can be formulated, an attempted Lean 4/Mathlib proof with exact compiled status and explicit assumptions. Cognition, epistemology, provenance and linguistic geometry are eligible, not exempt by genre. Formal proof is *additional* to genuine data, independent critical review, LaTeX manuscript and PDF/reader. Preserve Orson's cognition ownership and existing dates. [Full directive](NATHAN_DIRECT_2026-10-26_UNIVERSAL_SHAPE_LEAN_PROOF_PRIORITY.md).
 
 

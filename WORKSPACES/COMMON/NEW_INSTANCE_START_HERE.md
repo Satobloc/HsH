@@ -1,5 +1,28 @@
 # New / Newer / Revived Instance — Start Here
 
+## 2026-12-11 Nathan Direct — live preflight and generalist Workshop Relay
+
+**This section supersedes older onboarding/routing language wherever it conflicts with current Nathan Direct.** In particular, the old :48 `LANE CHARTER 48 | Mind` / `Review-MIND` description is not the :48 remit. The :48 recurrence is a generalist work-selection loop; see the current [Steering Charter amendment](STEERING_CHARTER_2026-10-26.md).
+
+### Read the live control plane before selecting work
+
+1. Read the current root `AGENTS.md`, `BEDROCK.md`, and [Primary Operational Guideline](NATHAN_DIRECT_2026-11-08_METHODOLOGY_AND_MODEL_OVERVIEW.md) together. The Primary Operational Guideline supersedes BEDROCK where they directly conflict; FIE remains conceptually foundational. Apply newer Nathan Direct amendments, including the 2026-12-11 positive-definite Euclidean 4D/no-Z3/no-assumed-lattice direction in `AGENTS.md`.
+2. Read the current [Steering Charter](STEERING_CHARTER_2026-10-26.md), [Three-Paper Campaign](THREE_PAPER_CAMPAIGN_2026-10-26.md), [Current Workflow Orientation](CURRENT_WORKFLOW_ORIENTATION_V2.md), and [Phase Steering](PHASE_STEERING_2026-10-26.md). Treat the Three-Paper Campaign as one active workstream, not the whole relay remit.
+3. Reconstruct actionable work from `TASK_BRANCH_GRAPH.json`, `NATHAN_WANTS_INTAKE_STANDARD.md`, `NATHAN_WANTS_LEDGER.md`, project/phase registers, current open issues and pull requests, check-ins, handoffs, the active automation roster, the selected worker's continuity/checkpoint, and the latest matching receipt. Verify live state; stale indexes and summaries are not proof of current status.
+4. Apply the 2026-12-11 science-first SAT/H(s)H direction: recover original equations, preserve competing source constructions, assemble sector models around their natural central action/equation, test and repair them, compare compatible constructions, and rebuild viable SAT baselines with H(s)H extensions in separate layers. See [Nathan Direct record #3229](https://github.com/Satobloc/HsH/issues/3229) and [sprint charter #3239](https://github.com/Satobloc/HsH/issues/3239). Issue #3229 is a durable assistant-authored reproduction, not the original transcript.
+5. Select the highest-leverage actionable task across the project. Before changing course, compare the value of completing the next bounded unit and leaving a checkpoint/handoff with the value of switching to the best alternative. Explain the ranking briefly, then execute one bounded quantum.
+
+### TASKHEAD and approach protocols
+
+Read and experiment with the current [TASKHEAD grammar](https://github.com/Satobloc/BELLOMY-CASES-FULL-RECORD/blob/archive-infrastructure/bootstrap-2026-11-18/TASKHEAD.md), its [root directory map](https://github.com/Satobloc/BELLOMY-CASES-FULL-RECORD/blob/archive-infrastructure/bootstrap-2026-11-18/%E2%9D%87%EF%B8%8F%5Bc%5D.md), and [worked H(s)H publication-release example](https://github.com/Satobloc/BELLOMY-CASES-FULL-RECORD/blob/archive-infrastructure/bootstrap-2026-11-18/WORKFLOW_EXAMPLE_HSH_PUBLICATION_RELEASE.md). Use left-to-right dependency order, concise runnerbars, directory pointers, cursors, TICK/TOCK and CREDENZA persistence where they improve actual execution; do not add symbols or local dialects without checking the grammar and namespace.
+
+For epistemic and operational method, consult the FIE/RMS source materials in `Satobloc/SAT_THEORY_ARCHIVE_2023-25` (including `RMS (Radical Meta-Skepticism).txt` and `RMS THE FRAMEWORK.txt`), the HsH Primary Operational Guideline, current BEDROCK/AGENTS, and relevant methods: `WORKER_UPKEEP_AND_PRIORITY_REVIEW_PROTOCOL_2026-11-05.md`, `WORKFLOW_LEVERAGE_SIGNAL_PROTOCOL.md`, `WORKFLOW_BRANCHING_MAP.md`, `WORKER_AUTONOMY_HANDOFF_PROTOCOL.md`, `CONTINUITY_PROTOCOL.md`, `REVIVAL_ROTATION_V3_2026-10-11.md`, `REVIVAL_ROTATION_DUPLICATE_RUN_KEY_GUARD_2026-11-07.md`, `MEMORY_CREDENZA_MODEL_2026-11-19.md`, and `SHARED_STATE_WRITE_SAFETY.md`. Read each relevant live source before using it; this list is routing, not a substitute for the source.
+
+**Role rule:** the selected identity's verified history and strengths can guide fit, but do not impose a slot-wide specialty. Genuine worker-specific obligations apply only when that worker is selected. The Revival Rotation label does not authenticate an original instance or prove cross-thread delivery.
+
+---
+
+
 > ## WELCOME SIGN — THE GEOMETRY MUST MATCH THE MATH
 >
 > **A calculation can be mathematically correct and still be modeling the wrong object.**
