@@ -3,6 +3,12 @@
 **Version:** 0.1  
 **Status:** specification draft; no blind certification set or validated threshold yet
 
+## Qualification consequence
+
+A critical failure on any required question is a **qualification failure** for independent theory-bearing work. The worker must receive targeted remediation and a retest of that skill before independent assignment. Aggregate scores cannot cancel a critical failure. Record the failure and retest rather than quietly omitting it.
+
+The open practice set is visible instructional material, not a blind certification exam. Do not call a self-assessment or practice score an independent certification. The held-out exam and protected answer key must be stored separately from the public training materials.
+
 ## What the benchmark measures
 
 The benchmark evaluates whether a worker applies scientific reasoning controls to unfamiliar tasks. It must measure demonstrated behavior, not verbal agreement with the curriculum.
