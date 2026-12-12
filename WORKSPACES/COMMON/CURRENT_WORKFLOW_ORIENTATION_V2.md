@@ -1,5 +1,22 @@
 # Current Workflow Orientation — v2
 
+## 2026-12-11 Nathan Direct — current science-first priority and relay orientation
+
+This dated amendment supersedes older priority statements in this document wherever they conflict with the 2026-12-11 science-first reset. The primary project work is now **actual SAT/H(s)H model construction and testing**, not archive administration or manuscript production as ends in themselves. The detailed instruction capture is [Nathan Direct issue #3229](https://github.com/Satobloc/HsH/issues/3229); the implementation charter is [science-first sprint charter #3239](https://github.com/Satobloc/HsH/issues/3239). Issue #3229 is an assistant-authored reproduction of Nathan's direct instruction, not the original conversation transcript.
+
+The near-term execution sequence is source-faithful recovery of original equations; preservation of competing constructions; candidate full-theory models built around their natural central actions/equations; sector derivation and testing; correction of dimensional, sign, constraint, limit, numerical and cross-sector errors; translation into current H(s)H where appropriate; comparison and selective integration of compatible elements; and a separately versioned H(s)H extension of the strongest SAT baseline. Keep candidate Electrogravity and Interbraid Force families distinct until their actual relationship is derived. Use Factory Floor Lean on the strongest well-bounded statements, while keeping formalization, geometric fidelity, numerical results and empirical comparison as separate statuses.
+
+The current theory charter in root `AGENTS.md` governs the December 11 native positive-definite Euclidean 4D (++++) direction, no Z3 fusion gate, no assumed Unit Cell lattice, and the status of 4DHH, Blockwave and distinct Unit Cell families. Read it live; this summary does not replace it. For epistemic/operational hierarchy read `BEDROCK.md` together with the [Primary Operational Guideline](NATHAN_DIRECT_2026-11-08_METHODOLOGY_AND_MODEL_OVERVIEW.md); the Primary Operational Guideline retains its stated precedence where directly conflicting, while FIE remains conceptually foundational.
+
+For Workshop Relay :48, the current remit is generalist work selection, not the old `Review-MIND` / `LANE CHARTER 48 | Mind` specialty. Inspect current goals, issues/PRs, dependencies and receipts; choose the highest-leverage actionable task. Before switching, compare the value of completing and checkpointing the current bounded unit with the value of the best alternative. Use the current Steering Charter amendment and the live upkeep, workflow-leverage, branching, TASKHEAD, epistemic and continuity methods.
+
+The Three-Paper Campaign remains an active, separately gated workstream, but it is not the overall scheduler's default priority. The Big Push and earlier two-coequal-priority language remain historical/contextual unless renewed by a later Nathan Direct instruction; do not let old workflow text override the December 11 science-first reset.
+
+**Currentness warning:** this orientation was originally written 2026-11-22 and the task graph is a routing index with older embedded notes. Re-read live AGENTS/BEDROCK/Primary Operational Guideline, current Nathan Direct issues, Steering Charter, current task/branch state and receipts before every substantive selection.
+
+---
+
+
 > **2026-11-21 Nathan Direct:** Prior-art research access is open. Recover internal SAT/H(s)H provenance first; research access is not endorsement, adoption or theory authority. Privacy, exposure, redistribution and publication controls remain separate. See `BEDROCK.md` and `NEW_INSTANCE_START_HERE.md`.
 
 **Current as of:** 2026-11-22  
