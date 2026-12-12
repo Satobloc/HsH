@@ -44,6 +44,17 @@ These requirements apply to every assistant, agent, scheduled worker, coding/res
 
 ---
 
+## 2026-12-12 NATHAN DIRECT — NO NEW GIT BRANCHES; MERGE READY WORK PROMPTLY
+
+**Authority and scope:** Nathan Direct, 2026-12-12. This is a repository-wide operating rule for every assistant, agent, scheduled worker, coding/research worker, reviewer, and maintenance process contributing to HsH or carrying out HsH project work.
+
+1. **Do not create Git branches.** No new local or remote Git branch/ref may be created without Nathan's explicit prior permission. Reuse the appropriate existing branch or PR and its history. Where no suitable existing branch or authorized route exists, stop before creating one and report the exact blocker/request the necessary permission. Do not use a new branch as a convenience, scratchpad, worker-identity marker, or substitute for inspecting existing work.
+2. **Inspect existing work first.** Before beginning or publishing a repository change, inspect the relevant existing branches, open PRs, recent commits, diffs, status checks, and related issue/task records. Determine whether the work is already present, in progress, stranded, ready for review, or ready to merge. Prefer continuing, repairing, integrating, or closing the loop on existing work over starting another parallel implementation.
+3. **Merge promptly when ready.** Review existing branch/PR work without avoidable delay. As soon as the intended change is complete, the diff is correct, conflicts are resolved, required checks pass, required reviews/approvals are present, and all applicable source, evidence, privacy, security, publication, and other project gates are satisfied, merge it promptly—normally in the same work session/activation. Do not leave merge-ready work waiting for an arbitrary later cycle, additional ceremonial review, or a new worker.
+4. **Do not bypass real gates.** “Without delay” means promptly after the actual acceptance conditions are met; it does not authorize merging drafts, failing or pending checks, unresolved conflicts, missing mandatory reviews, unsafe changes, or work with unmet scientific, provenance, access, exposure, publication, or user-authorization requirements. When not ready, identify each exact missing condition, owner, next action, and review trigger; then actively repair or route the blocker rather than letting the PR age without disposition.
+5. **Keep logical work decomposition distinct from Git branches.** Separate investigations, hypotheses, dependencies, and child tasks may still be represented as logical branches/nodes in `TASK_BRANCH_GRAPH.json`, issues, plans, or handoffs. This is not permission to create a Git branch. Preserve valuable alternatives and task history in those existing planning surfaces while minimizing repository-ref proliferation.
+6. **Verify integration.** After merging, independently read back the intended files/artifacts from the target branch (normally `main`), verify the merge commit and resulting state, and update the existing task/receipt/branch record. Do not equate a PR being open, approved, or marked mergeable with a completed merge.
+
 ## MANDATORY WORKER EXECUTION, EVIDENCE, AND COMPLETION DISCIPLINE
 
 These rules apply to every assistant, agent, scheduled worker, coding worker, archive worker, and maintenance workflow operating in this repository.
