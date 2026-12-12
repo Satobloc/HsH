@@ -1,0 +1,1443 @@
+{
+  "generated_at_utc": "2026-12-12T09:48:29.285524+00:00",
+  "root": ".",
+  "timezone": "America/New_York",
+  "mode": "apply",
+  "filename_format": "YY.MM.DD•YY.MM.DD•OriginalName.ext",
+  "summary": {
+    "skipped": 25,
+    "renamed": 113
+  },
+  "records": [
+    {
+      "old_path": "PUBLIC_SITE/ASSET_MANIFEST.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "PUBLIC_SITE/CURRENT_WORK.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "PUBLIC_SITE/Explain Sites_ — raw.json",
+      "new_path": "PUBLIC_SITE/26.09.20•26.09.20•Explain Sites_ — raw.json",
+      "start_local": "2026-09-20T03:46:45.964000-04:00",
+      "end_local": "2026-09-20T04:53:21.795056-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 369,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "PUBLIC_SITE/FEATURED_QUOTES.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "PUBLIC_SITE/GALLERY_FEED.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "PUBLIC_SITE/NEWS_FEED.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "PUBLIC_SITE/OWNER_CURATION_PUBLIC.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "PUBLIC_SITE/OWNER_CURATION_PUBLIC_SCHEMA.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "PUBLIC_SITE/PAPERS_FEED.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "PUBLIC_SITE/WEBSITE_INTEGRATION_ROUTES.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/4D Science History - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.03•25.08.31•4D Science History - raw.json",
+      "start_local": "2025-06-03T21:58:29.077000-04:00",
+      "end_local": "2025-08-31T19:37:36.981189-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 254,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Alternate World Names - raw (1).json",
+      "new_path": "ROOT_ARCHIVE/26.10.23•26.10.30•Alternate World Names - raw (1).json",
+      "start_local": "2026-10-23T12:36:07.953562-04:00",
+      "end_local": "2026-10-30T18:15:12.425619-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 1029,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Audit Module O6 - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.03•25.06.03•Audit Module O6 - raw.json",
+      "start_local": "2025-06-03T10:16:13.160000-04:00",
+      "end_local": "2025-06-03T10:32:31.784748-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 11,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Audit Protocol Initiation - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.23•25.06.23•Audit Protocol Initiation - raw.json",
+      "start_local": "2025-06-23T14:13:20.491311-04:00",
+      "end_local": "2025-06-23T14:13:21.916362-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 2,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Blockwave Theory Redubbed - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.09.12•25.09.12•Blockwave Theory Redubbed - raw.json",
+      "start_local": "2025-09-12T21:24:38.151857-04:00",
+      "end_local": "2025-09-12T22:41:01.027723-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 16,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Blockwave Theory overview - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.09.12•25.09.12•Blockwave Theory overview - raw.json",
+      "start_local": "2025-09-12T22:25:26.000220-04:00",
+      "end_local": "2025-09-12T23:01:24.225426-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 22,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Code Audit Request - raw (1).json",
+      "new_path": "ROOT_ARCHIVE/25.06.23•25.06.23•Code Audit Request - raw (1).json",
+      "start_local": "2025-06-23T14:09:33.810000-04:00",
+      "end_local": "2025-06-23T14:41:05.543493-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 70,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Code Audit Request - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.23•25.06.23•Code Audit Request - raw.json",
+      "start_local": "2025-06-23T14:09:33.810000-04:00",
+      "end_local": "2025-06-23T14:41:05.543493-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 70,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Core SAT Equation Derivation - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.02•25.08.31•Core SAT Equation Derivation - raw.json",
+      "start_local": "2025-06-02T15:00:43.974658-04:00",
+      "end_local": "2025-08-31T19:29:29.061080-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 19,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Create UI Gallery - raw.json",
+      "new_path": "ROOT_ARCHIVE/26.10.15•26.11.02•Create UI Gallery - raw.json",
+      "start_local": "2026-10-15T20:38:14.913000-04:00",
+      "end_local": "2026-11-02T07:07:19.778755-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 1454,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Current model progress - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.09.12•25.09.12•Current model progress - raw.json",
+      "start_local": "2025-09-12T20:42:25.013364-04:00",
+      "end_local": "2025-09-12T20:59:52.232792-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 20,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Emergent Time Model Summary - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.03•25.08.31•Emergent Time Model Summary - raw.json",
+      "start_local": "2025-06-03T23:59:02.738000-04:00",
+      "end_local": "2025-08-31T19:32:28.427938-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 14,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Filament Topology to Lie Algebras - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.03•25.06.03•Filament Topology to Lie Algebras - raw.json",
+      "start_local": "2025-06-03T10:07:06.645000-04:00",
+      "end_local": "2025-06-03T10:09:03.476301-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 4,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/GREAT_MOMENTS_CONCORDANCE.txt",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "Expecting value: line 1 column 2 (char 1)"
+      ]
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Gemini Notebook__NotebookLM_export.txt",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Gravitational Action Derivation - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.03•25.06.03•Gravitational Action Derivation - raw.json",
+      "start_local": "2025-06-03T10:06:43.457000-04:00",
+      "end_local": "2025-06-03T10:08:54.504545-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 4,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Introduction message - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.08.10•25.08.11•Introduction message - raw.json",
+      "start_local": "2025-08-10T18:31:30.236748-04:00",
+      "end_local": "2025-08-11T22:18:51.258235-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 93,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Lagrangian Density Compilation - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.05.31•25.05.31•Lagrangian Density Compilation - raw.json",
+      "start_local": "2025-05-31T00:34:19.548000-04:00",
+      "end_local": "2025-05-31T00:34:31.440193-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 4,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Lagrangian Permutations Analysis - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.18•25.06.18•Lagrangian Permutations Analysis - raw.json",
+      "start_local": "2025-06-18T21:18:10.315906-04:00",
+      "end_local": "2025-06-18T21:25:47.355527-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 8,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/MERSEARCH_REQUEST.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/MIRA - raw.json",
+      "new_path": "ROOT_ARCHIVE/26.09.22•26.11.01•MIRA - raw.json",
+      "start_local": "2026-09-22T22:41:26.805000-04:00",
+      "end_local": "2026-11-01T20:25:57.649588-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 268,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Narration of Alberr's Arrival - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.09.12•25.09.12•Narration of Alberr's Arrival - raw.json",
+      "start_local": "2025-09-12T03:11:06.563404-04:00",
+      "end_local": "2025-09-12T03:25:25.273092-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 6,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/O4 AUDIT Cosmological Constant Derivation - raw (1).json",
+      "new_path": "ROOT_ARCHIVE/25.06.03•25.06.06•O4 AUDIT Cosmological Constant Derivation - raw (1).json",
+      "start_local": "2025-06-03T10:07:30.821000-04:00",
+      "end_local": "2025-06-06T12:39:25.683639-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 6,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/O4 AUDIT Cosmological Constant Derivation - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.03•25.06.06•O4 AUDIT Cosmological Constant Derivation - raw.json",
+      "start_local": "2025-06-03T10:07:30.821000-04:00",
+      "end_local": "2025-06-06T12:39:25.683639-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 6,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Predict the Song Style - raw.json",
+      "new_path": "ROOT_ARCHIVE/26.10.15•26.10.31•Predict the Song Style - raw.json",
+      "start_local": "2026-10-15T09:07:22.121000-04:00",
+      "end_local": "2026-10-31T05:24:57.705003-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 1646,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Prism Mode Exploration - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.05.28•25.05.31•Prism Mode Exploration - raw.json",
+      "start_local": "2025-05-28T17:10:57.918000-04:00",
+      "end_local": "2025-05-31T01:03:22.213387-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 32,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Quantum mechanics and SAT - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.08.07•25.08.31•Quantum mechanics and SAT - raw.json",
+      "start_local": "2025-08-07T10:05:20.736694-04:00",
+      "end_local": "2025-08-31T18:48:33.529253-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 43,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Repurposeable narrative skeleton - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.10.08•26.11.01•Repurposeable narrative skeleton - raw.json",
+      "start_local": "2025-10-08T18:22:42.185938-04:00",
+      "end_local": "2026-11-01T19:40:06.703706-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 280,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Ret--Filament Intersection Geometry - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.01•25.06.01•Ret--Filament Intersection Geometry - raw.json",
+      "start_local": "2025-06-01T04:40:02.339000-04:00",
+      "end_local": "2025-06-01T06:28:44.045080-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 139,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Ret--Jun1 SAT Z Review - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.01•25.06.01•Ret--Jun1 SAT Z Review - raw.json",
+      "start_local": "2025-06-01T08:20:32.713000-04:00",
+      "end_local": "2025-06-01T08:55:21.944659-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 68,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Ret--May31 SAT Project Status Checklist - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.01•25.06.01•Ret--May31 SAT Project Status Checklist - raw.json",
+      "start_local": "2025-06-01T06:42:25.159000-04:00",
+      "end_local": "2025-06-01T08:16:08.258180-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 68,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Run Python code results - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.09.28•25.09.28•Run Python code results - raw.json",
+      "start_local": "2025-09-28T00:01:45.429846-04:00",
+      "end_local": "2025-09-28T00:05:42.658868-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 18,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/SAT Holonomy - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.09.12•25.09.12•SAT Holonomy - raw.json",
+      "start_local": "2025-09-12T14:53:19.559337-04:00",
+      "end_local": "2025-09-12T19:58:27.758416-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 217,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/SAT O Audit Report - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.22•25.06.22•SAT O Audit Report - raw.json",
+      "start_local": "2025-06-22T23:50:13.735000-04:00",
+      "end_local": "2025-06-22T23:57:22.728690-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 31,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/SAT Pass_Fail Testing - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.17•25.06.17•SAT Pass_Fail Testing - raw.json",
+      "start_local": "2025-06-17T16:20:55.509239-04:00",
+      "end_local": "2025-06-17T17:36:48.294313-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 202,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/SAT Quantum Framework Overview - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.17•25.08.31•SAT Quantum Framework Overview - raw.json",
+      "start_local": "2025-06-17T17:05:25.710000-04:00",
+      "end_local": "2025-08-31T18:30:57.234817-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 19,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/SAT Quark Binding Rewrite - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.19•25.06.19•SAT Quark Binding Rewrite - raw.json",
+      "start_local": "2025-06-19T21:23:38.492603-04:00",
+      "end_local": "2025-06-19T21:46:42.553428-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 53,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/SAT Scattering Amplitude Checklist - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.29•25.08.31•SAT Scattering Amplitude Checklist - raw.json",
+      "start_local": "2025-06-29T15:26:03.275367-04:00",
+      "end_local": "2025-08-31T18:59:30.328087-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 35,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/SAT project review - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.08.07•25.08.07•SAT project review - raw.json",
+      "start_local": "2025-08-07T22:03:41.109999-04:00",
+      "end_local": "2025-08-07T23:03:58.829640-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 14,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/SAT20 Module Audit - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.03•25.06.04•SAT20 Module Audit - raw.json",
+      "start_local": "2025-06-03T10:15:00.052000-04:00",
+      "end_local": "2025-06-04T13:08:35.208772-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 17,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Sage Mode Engaged - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.22•25.08.31•Sage Mode Engaged - raw.json",
+      "start_local": "2025-06-22T05:56:56.733278-04:00",
+      "end_local": "2025-08-31T18:45:37.170978-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 51,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Song Structure Arrangement - raw.json",
+      "new_path": "ROOT_ARCHIVE/26.10.08•26.10.12•Song Structure Arrangement - raw.json",
+      "start_local": "2026-10-08T13:54:41.618545-04:00",
+      "end_local": "2026-10-12T11:55:26.336103-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 192,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/String Theory and Calculations - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.29•25.08.31•String Theory and Calculations - raw.json",
+      "start_local": "2025-06-29T14:29:39.607877-04:00",
+      "end_local": "2025-08-31T08:09:50.105348-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 35,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Theory Cleanup and Legacy Integration - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.11•25.08.31•Theory Cleanup and Legacy Integration - raw.json",
+      "start_local": "2025-06-11T10:41:29.168000-04:00",
+      "end_local": "2025-08-31T19:40:25.720132-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 14,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Theory name suggestions - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.09.12•25.09.12•Theory name suggestions - raw.json",
+      "start_local": "2025-09-12T21:13:21.015662-04:00",
+      "end_local": "2025-09-12T21:23:19.672400-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 20,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/Transparent Camera Concept - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.07.22•25.07.24•Transparent Camera Concept - raw.json",
+      "start_local": "2025-07-22T14:19:58.454755-04:00",
+      "end_local": "2025-07-24T01:56:55.568160-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 24,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] Quantum mechanics and SAT - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.08.07•25.08.31•[+] Quantum mechanics and SAT - raw.json",
+      "start_local": "2025-08-07T10:05:20.736694-04:00",
+      "end_local": "2025-08-31T18:48:33.529253-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 43,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] Relay conversation setup - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.08.10•25.08.31•[+] Relay conversation setup - raw.json",
+      "start_local": "2025-08-10T18:33:41.009684-04:00",
+      "end_local": "2025-08-31T19:27:31.728797-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 104,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] Ret--Jun1 SAT Z Review - raw (1).json",
+      "new_path": "ROOT_ARCHIVE/25.06.01•25.06.01•[+] Ret--Jun1 SAT Z Review - raw (1).json",
+      "start_local": "2025-06-01T08:20:32.713000-04:00",
+      "end_local": "2025-06-01T08:55:21.944659-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 68,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] Ret--Jun1 SAT Z Review - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.01•25.06.01•[+] Ret--Jun1 SAT Z Review - raw.json",
+      "start_local": "2025-06-01T08:20:32.713000-04:00",
+      "end_local": "2025-06-01T08:55:21.944659-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 68,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] Ret--SAT Model Readiness Check - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.05.31•25.06.01•[+] Ret--SAT Model Readiness Check - raw.json",
+      "start_local": "2025-05-31T03:08:56.818000-04:00",
+      "end_local": "2025-06-01T05:00:26.685463-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 88,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] Run code in first mode - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.09.28•26.10.01•[+] Run code in first mode - raw.json",
+      "start_local": "2025-09-28T02:12:13.957849-04:00",
+      "end_local": "2026-10-01T16:49:24.808862-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 46,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] SAT Findings Summary - raw.json",
+      "new_path": "ROOT_ARCHIVE/26.09.24•26.09.24•[+] SAT Findings Summary - raw.json",
+      "start_local": "2026-09-24T23:48:35.718285-04:00",
+      "end_local": "2026-09-24T23:49:46.602318-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 7,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] SAT First Principles Opportunities - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.01•25.06.01•[+] SAT First Principles Opportunities - raw.json",
+      "start_local": "2025-06-01T10:38:33.524000-04:00",
+      "end_local": "2025-06-01T11:12:02.809984-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 20,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] SAT Framework and Ion Filters - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.17•25.06.17•[+] SAT Framework and Ion Filters - raw.json",
+      "start_local": "2025-06-17T13:47:34.909880-04:00",
+      "end_local": "2025-06-17T16:20:00.513879-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 38,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] SAT Quantum Framework Overview - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.17•25.08.31•[+] SAT Quantum Framework Overview - raw.json",
+      "start_local": "2025-06-17T17:05:25.710000-04:00",
+      "end_local": "2025-08-31T18:30:57.234817-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 19,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] SAT Quark Binding Rewrite - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.19•25.06.19•[+] SAT Quark Binding Rewrite - raw.json",
+      "start_local": "2025-06-19T21:23:38.492603-04:00",
+      "end_local": "2025-06-19T21:46:42.553428-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 53,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] SAT Scattering Amplitude Checklist - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.29•25.08.31•[+] SAT Scattering Amplitude Checklist - raw.json",
+      "start_local": "2025-06-29T15:26:03.275367-04:00",
+      "end_local": "2025-08-31T18:59:30.328087-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 35,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] SAT Theory Progress Update - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.01•25.06.01•[+] SAT Theory Progress Update - raw.json",
+      "start_local": "2025-06-01T09:07:27.170000-04:00",
+      "end_local": "2025-06-01T10:07:03.970265-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 52,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] SAT Whitepaper Revision Start - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.02•25.08.31•[+] SAT Whitepaper Revision Start - raw.json",
+      "start_local": "2025-06-02T03:36:31.292000-04:00",
+      "end_local": "2025-08-31T18:27:53.544247-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 165,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] SAT-QR Framework Audit - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.01•25.06.02•[+] SAT-QR Framework Audit - raw.json",
+      "start_local": "2025-06-01T23:44:33.897000-04:00",
+      "end_local": "2025-06-02T02:48:31.718621-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 134,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] SAT20 Module Audit - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.03•25.06.04•[+] SAT20 Module Audit - raw.json",
+      "start_local": "2025-06-03T10:15:00.052000-04:00",
+      "end_local": "2025-06-04T13:08:35.208772-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 17,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] Sage Mode Engaged - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.22•25.08.31•[+] Sage Mode Engaged - raw.json",
+      "start_local": "2025-06-22T05:56:56.733278-04:00",
+      "end_local": "2025-08-31T18:45:37.170978-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 51,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] Slow Walker Exploration - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.05.28•25.05.31•[+] Slow Walker Exploration - raw.json",
+      "start_local": "2025-05-28T23:41:52.204000-04:00",
+      "end_local": "2025-05-31T01:06:37.117890-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 8,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] Storytelling Voice Analysis - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.07.14•26.10.16•[+] Storytelling Voice Analysis - raw.json",
+      "start_local": "2025-07-14T07:02:10.546000-04:00",
+      "end_local": "2026-10-16T10:21:31.346486-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 35,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] String Theory and Calculations - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.29•25.08.31•[+] String Theory and Calculations - raw.json",
+      "start_local": "2025-06-29T14:29:39.607877-04:00",
+      "end_local": "2025-08-31T08:09:50.105348-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 35,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] Translate scientific equation - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.09.12•25.09.12•[+] Translate scientific equation - raw.json",
+      "start_local": "2025-09-12T11:20:27.877986-04:00",
+      "end_local": "2025-09-12T13:19:22.331527-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 126,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] Viz Mode 2.0 Deployment - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.01•25.06.01•[+] Viz Mode 2.0 Deployment - raw.json",
+      "start_local": "2025-06-01T09:17:56.719000-04:00",
+      "end_local": "2025-06-01T11:38:53.931195-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 21,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[+] White Paper Strategy Discussion - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.06.01•25.06.01•[+] White Paper Strategy Discussion - raw.json",
+      "start_local": "2025-06-01T13:17:35.212000-04:00",
+      "end_local": "2025-06-01T17:46:13.369899-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 180,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[A] Geometry in Physics — raw.json",
+      "new_path": "ROOT_ARCHIVE/26.06.07•26.09.08•[A] Geometry in Physics — raw.json",
+      "start_local": "2026-06-07T13:12:03.844767-04:00",
+      "end_local": "2026-09-08T11:02:30.881526-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 1343,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[A] SAT Daily Action — raw.json",
+      "new_path": "ROOT_ARCHIVE/26.07.08•26.09.07•[A] SAT Daily Action — raw.json",
+      "start_local": "2026-07-08T22:08:45.412000-04:00",
+      "end_local": "2026-09-07T18:13:53.967699-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 435,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[A] ⚒️ Pulsar Glitch Modeling — raw.json",
+      "new_path": "ROOT_ARCHIVE/26.07.31•26.07.31•[A] ⚒️ Pulsar Glitch Modeling — raw.json",
+      "start_local": "2026-07-31T14:48:46.227000-04:00",
+      "end_local": "2026-07-31T17:44:18.366749-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 147,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[B] ⚒️ Identify Eggplant Book — raw.json",
+      "new_path": "ROOT_ARCHIVE/26.08.24•26.09.12•[B] ⚒️ Identify Eggplant Book — raw.json",
+      "start_local": "2026-08-24T11:35:41.844085-04:00",
+      "end_local": "2026-09-12T08:25:36.859667-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 25,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[B] 🧮 0.239 Radians in Science — raw.json",
+      "new_path": "ROOT_ARCHIVE/26.02.24•26.09.12•[B] 🧮 0.239 Radians in Science — raw.json",
+      "start_local": "2026-02-24T20:02:09.891849-05:00",
+      "end_local": "2026-09-12T06:51:32.245426-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 369,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[_] Tales from the Museum Floor_ A Curator's Collection__NotebookLM_export.txt",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/[🗄️] Genre__NotebookLM_export.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/nathan-direct-lookup.txt",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "Extra data: line 2 column 1 (char 412)"
+      ]
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/sPHENIX first results - raw.json",
+      "new_path": "ROOT_ARCHIVE/25.07.20•25.08.31•sPHENIX first results - raw.json",
+      "start_local": "2025-07-20T10:45:11.692150-04:00",
+      "end_local": "2025-08-31T18:46:51.000794-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 29,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "ROOT_ARCHIVE/♾️ SAT_O METASUPERVISOR - raw (1).json",
+      "new_path": "ROOT_ARCHIVE/25.06.01•25.09.13•♾️ SAT_O METASUPERVISOR - raw (1).json",
+      "start_local": "2025-06-01T23:30:43.613000-04:00",
+      "end_local": "2025-09-13T15:23:17.175186-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 492,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/2 ND Reconstitute PHYS Conversation - raw.txt",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.25•26.11.25•2 ND Reconstitute PHYS Conversation - raw.txt",
+      "start_local": "2026-11-25T01:00:39.685000-05:00",
+      "end_local": "2026-11-25T02:06:51.945761-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 622,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/Activator Modes List - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/25.05.31•25.06.01•Activator Modes List - raw.json",
+      "start_local": "2025-05-31T13:24:37.383000-04:00",
+      "end_local": "2025-06-01T05:26:20.473609-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 197,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/EARLY B - 2025 DOMAIN WALL PREDITION(1).txt",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "Expecting value: line 1 column 2 (char 1)"
+      ]
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/Mind as core sample continuation - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/25.10.22•25.10.22•Mind as core sample continuation - raw.json",
+      "start_local": "2025-10-22T08:47:16.162000-04:00",
+      "end_local": "2025-10-22T08:49:05.583479-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 4,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/Mind as core sample continuation — raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/25.10.22•25.10.22•Mind as core sample continuation — raw.json",
+      "start_local": "2025-10-22T08:47:16.162000-04:00",
+      "end_local": "2025-10-22T08:49:05.583479-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 4,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Assess clone traffic - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.09.23•26.09.24•ND Assess clone traffic - raw.json",
+      "start_local": "2026-09-23T02:03:24.938000-04:00",
+      "end_local": "2026-09-24T11:59:05.065124-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 754,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND BIO thread [Reconstitute HsH Research] - raw (2).txt",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.24•26.11.25•ND BIO thread [Reconstitute HsH Research] - raw (2).txt",
+      "start_local": "2026-11-24T23:32:23.694000-05:00",
+      "end_local": "2026-11-25T03:06:50.232522-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 728,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND BIO thread [Reconstitute HsH Research] - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.24•26.11.25•ND BIO thread [Reconstitute HsH Research] - raw.json",
+      "start_local": "2026-11-24T23:32:23.694000-05:00",
+      "end_local": "2026-11-25T02:31:12.189210-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 709,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Bell theorem explained - raw.TXT",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.22•26.11.22•ND Bell theorem explained - raw.TXT",
+      "start_local": "2026-11-22T03:34:05.215129-05:00",
+      "end_local": "2026-11-22T06:35:11.728106-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 158,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Calculation Relay _24 _ House Tools - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.10.22•26.11.01•ND Calculation Relay _24 _ House Tools - raw.json",
+      "start_local": "2026-10-22T08:28:19.147228-04:00",
+      "end_local": "2026-11-01T20:19:37.687093-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 1093,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Calculation Relay _48 _ House Tools - raw (1).json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.10.15•26.11.13•ND Calculation Relay _48 _ House Tools - raw (1).json",
+      "start_local": "2026-10-15T02:47:37.198730-04:00",
+      "end_local": "2026-11-13T14:37:45.025592-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 1228,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Continue Biology Research - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.24•26.11.24•ND Continue Biology Research - raw.json",
+      "start_local": "2026-11-24T17:07:01.603609-05:00",
+      "end_local": "2026-11-24T22:27:34.170610-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 796,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Explain Quantum Field Theory - raw (1).json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.27•26.11.27•ND Explain Quantum Field Theory - raw (1).json",
+      "start_local": "2026-11-27T09:32:30.622000-05:00",
+      "end_local": "2026-11-27T22:44:14.071640-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 436,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Explain Quantum Field Theory - raw (2).json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.27•26.11.28•ND Explain Quantum Field Theory - raw (2).json",
+      "start_local": "2026-11-27T09:32:30.622000-05:00",
+      "end_local": "2026-11-28T13:31:39.583105-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 534,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Explain Worldline QED_ - raw (1).json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.28•26.11.28•ND Explain Worldline QED_ - raw (1).json",
+      "start_local": "2026-11-28T07:05:00.705000-05:00",
+      "end_local": "2026-11-28T13:23:42.253488-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 220,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Explain Worldline QED_ - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.28•26.11.28•ND Explain Worldline QED_ - raw.json",
+      "start_local": "2026-11-28T07:05:00.705000-05:00",
+      "end_local": "2026-11-28T13:23:42.253488-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 220,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND GIT thread [Reconstitute Clone Traffic] - raw (1).json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.25•26.11.25•ND GIT thread [Reconstitute Clone Traffic] - raw (1).json",
+      "start_local": "2026-11-25T00:17:01.086000-05:00",
+      "end_local": "2026-11-25T02:48:06.678585-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 1203,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND HsH Traffic Rules - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.24•26.11.24•ND HsH Traffic Rules - raw.json",
+      "start_local": "2026-11-24T22:05:56.440912-05:00",
+      "end_local": "2026-11-24T22:48:11.805927-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 399,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Meridian Solver Loop - raw (3).json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.09.27•26.11.01•ND Meridian Solver Loop - raw (3).json",
+      "start_local": "2026-09-27T01:06:24.868284-04:00",
+      "end_local": "2026-11-01T20:41:17.788430-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 850,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND PHYS paradigm [Reconstitute Clone Traffic] - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.25•26.11.25•ND PHYS paradigm [Reconstitute Clone Traffic] - raw.json",
+      "start_local": "2026-11-25T00:40:37.275000-05:00",
+      "end_local": "2026-11-25T00:47:19.486191-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 123,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Reboot Geometry Project - raw (1).json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.02•26.11.05•ND Reboot Geometry Project - raw (1).json",
+      "start_local": "2026-11-02T07:31:37.620000-05:00",
+      "end_local": "2026-11-05T06:18:10.806406-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 906,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Research Higher Dimensional Biology - raw (1).json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.24•26.11.24•ND Research Higher Dimensional Biology - raw (1).json",
+      "start_local": "2026-11-24T10:21:36.268510-05:00",
+      "end_local": "2026-11-24T14:13:55.408920-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 741,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Research Higher Dimensional Biology - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.24•26.11.24•ND Research Higher Dimensional Biology - raw.json",
+      "start_local": "2026-11-24T10:21:36.268510-05:00",
+      "end_local": "2026-11-24T14:13:55.408920-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 741,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Restore GIT Tocktick Thread - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.25•26.11.29•ND Restore GIT Tocktick Thread - raw.json",
+      "start_local": "2026-11-25T03:32:54.922000-05:00",
+      "end_local": "2026-11-29T22:02:28.781913-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 639,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Review Workflow State - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.24•26.11.24•ND Review Workflow State - raw.json",
+      "start_local": "2026-11-24T14:22:15.739000-05:00",
+      "end_local": "2026-11-24T16:49:50.570320-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 358,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Save Research Handoff - raw (2).json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.10.21•26.11.03•ND Save Research Handoff - raw (2).json",
+      "start_local": "2026-10-21T20:26:43.818000-04:00",
+      "end_local": "2026-11-03T11:59:18.717613-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 1284,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Workshop Relay _24 _ Geometry - raw (3).json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.29•26.11.29•ND Workshop Relay _24 _ Geometry - raw (3).json",
+      "start_local": "2026-11-29T03:32:58.813188-05:00",
+      "end_local": "2026-11-29T22:43:38.407491-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 19,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND Workshop Relay _24 _ Geometry - raw (4).json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.29•26.11.29•ND Workshop Relay _24 _ Geometry - raw (4).json",
+      "start_local": "2026-11-29T03:32:58.813188-05:00",
+      "end_local": "2026-11-29T22:43:38.407491-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 19,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND [🗄️] Archive retrieval snag - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.10.21•26.11.10•ND [🗄️] Archive retrieval snag - raw.json",
+      "start_local": "2026-10-21T19:51:11.285000-04:00",
+      "end_local": "2026-11-10T17:52:44.181782-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 471,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND [🗄️] Calculation Relay _12 _ House Tools - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.10.18•26.11.03•ND [🗄️] Calculation Relay _12 _ House Tools - raw.json",
+      "start_local": "2026-10-18T03:12:32.934162-04:00",
+      "end_local": "2026-11-03T13:26:28.245841-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 580,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND [🗄️] Calculation Relay _24 _ House Tools - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.10.18•26.11.03•ND [🗄️] Calculation Relay _24 _ House Tools - raw.json",
+      "start_local": "2026-10-18T09:32:36.420875-04:00",
+      "end_local": "2026-11-03T13:06:23.021718-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 658,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND [🗄️] Resume Historical Recovery - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.05•26.11.05•ND [🗄️] Resume Historical Recovery - raw.json",
+      "start_local": "2026-11-05T06:25:06.197000-05:00",
+      "end_local": "2026-11-05T23:43:55.485202-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 735,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND [🗄️] Save Research Handoff - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.10.21•26.11.03•ND [🗄️] Save Research Handoff - raw.json",
+      "start_local": "2026-10-21T20:26:43.818000-04:00",
+      "end_local": "2026-11-03T11:59:18.717613-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 1284,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/ND [🗄️] Workshop Relay _12 _ Mind - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.10.30•26.11.04•ND [🗄️] Workshop Relay _12 _ Mind - raw.json",
+      "start_local": "2026-10-30T16:38:58.849453-04:00",
+      "end_local": "2026-11-04T06:21:32.531884-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 487,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/Progress update - raw(2).json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/25.09.13•25.09.13•Progress update - raw(2).json",
+      "start_local": "2025-09-13T01:37:25.912000-04:00",
+      "end_local": "2025-09-13T01:57:10.525919-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 17,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/RENS_AND_OM(1).txt",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "Expecting value: line 1 column 2 (char 1)"
+      ]
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/Sato py.txt",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/Satobloc_HSH_RESOURCES_e8b830.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/Satopy.txt.txt",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/SlowWalker Q&A Session - raw(1).json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/25.05.30•25.05.31•SlowWalker Q&A Session - raw(1).json",
+      "start_local": "2025-05-30T18:16:37.509000-04:00",
+      "end_local": "2025-05-31T01:34:55.131563-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 107,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/TheDebateRages - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/25.05.28•25.05.28•TheDebateRages - raw.json",
+      "start_local": "2025-05-28T16:51:18.054000-04:00",
+      "end_local": "2025-05-28T17:04:43.481085-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 30,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/Whirligig_reconstructed_candidate.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/[+] SAT Development Modes - raw.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/25.05.28•25.05.31•[+] SAT Development Modes - raw.json",
+      "start_local": "2025-05-28T07:15:57.285000-04:00",
+      "end_local": "2025-05-31T00:52:15.938000-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 32,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/audit_results.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/identity_template.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "expected one conversation object"
+      ]
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/recoil_results.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/reconstitute.json",
+      "new_path": "SAT_THEORY_DOCS/COMPENDIUM_1/26.11.24•26.11.25•reconstitute.json",
+      "start_local": "2026-11-24T23:52:03.533000-05:00",
+      "end_local": "2026-11-25T00:04:13.646740-05:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 148,
+      "status": "renamed",
+      "warnings": []
+    },
+    {
+      "old_path": "SAT_THEORY_DOCS/COMPENDIUM_1/results.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "🔑/FODDER/Orson Free Build — raw.json",
+      "new_path": "🔑/FODDER/26.10.06•26.10.07•Orson Free Build — raw.json",
+      "start_local": "2026-10-06T08:18:05.177783-04:00",
+      "end_local": "2026-10-07T02:14:31.598687-04:00",
+      "timestamp_source": "message.create_time",
+      "message_count": 100,
+      "status": "renamed",
+      "warnings": []
+    }
+  ]
+}

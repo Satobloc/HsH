@@ -2,10 +2,10 @@
 
 > Generated navigation across all subfolders; original files and provenance folders are preserved.
 
-- Generated: `2026-11-13T07:00:26.963823+00:00`
+- Generated: `2026-12-12T09:49:25.274503+00:00`
 - Display timezone: `America/New_York`
 - Dated conversation exports: **945**
-- Skipped non-conversation or unparseable files: **437**
+- Skipped non-conversation or unparseable files: **438**
 - Exact duplicate-content groups: **132**
 - Sort key: first active-branch user/assistant message, then final message, then source path.
 
@@ -2090,6 +2090,7 @@ These remain in place and are not assigned conversation dates.
 - [DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_24/Fine-structure Constant Variation - current branch.json](../DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_24/Fine-structure%20Constant%20Variation%20-%20current%20branch.json) — no usable conversation or message timestamps
 - [DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_24/Gemini Notebook__NotebookLM_export.json](../DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_24/Gemini%20Notebook__NotebookLM_export.json) — no usable conversation or message timestamps
 - [DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_24/Star Explosions_ No Chain - current branch.json](../DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_24/Star%20Explosions_%20No%20Chain%20-%20current%20branch.json) — no usable conversation or message timestamps
+- [DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_25/[TBD] SAT Theory_ A Zero-Parameter Unified Geometric Framework__NotebookLM_export.json](../DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_25/%5BTBD%5D%20SAT%20Theory_%20A%20Zero-Parameter%20Unified%20Geometric%20Framework__NotebookLM_export.json) — no usable conversation or message timestamps
 - [DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_5/Suno AI Model Insights .txt](../DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_5/Suno%20AI%20Model%20Insights%20.txt) — Extra data: line 41287 column 1 (char 2389672)
 - [DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_6/1 Planetology -- Geometric Foundations Evaluation — raw (1) - Copy.txt](../DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_6/1%20Planetology%20--%20Geometric%20Foundations%20Evaluation%20%E2%80%94%20raw%20%281%29%20-%20Copy.txt) — Expecting property name enclosed in double quotes: line 65962 column 1 (char 4339371)
 - [DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_6/1 Planetology -- Geometric Foundations Evaluation — raw (1).txt](../DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_6/1%20Planetology%20--%20Geometric%20Foundations%20Evaluation%20%E2%80%94%20raw%20%281%29.txt) — Expecting property name enclosed in double quotes: line 65962 column 1 (char 4339371)

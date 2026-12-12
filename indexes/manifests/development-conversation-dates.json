@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-11-13T06:59:09.365767+00:00",
+  "generated_at_utc": "2026-12-12T09:48:24.712351+00:00",
   "root": "DEVELOPMENT_FULL_CONVOS",
   "timezone": "America/New_York",
   "mode": "apply",
   "filename_format": "YY.MM.DD•YY.MM.DD•OriginalName.ext",
   "summary": {
     "unchanged": 945,
-    "skipped": 437
+    "skipped": 438
   },
   "records": [
     {
@@ -13581,6 +13581,18 @@
     },
     {
       "old_path": "DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_24/Star Explosions_ No Chain - current branch.json",
+      "new_path": null,
+      "start_local": null,
+      "end_local": null,
+      "timestamp_source": null,
+      "message_count": 0,
+      "status": "skipped",
+      "warnings": [
+        "no usable conversation or message timestamps"
+      ]
+    },
+    {
+      "old_path": "DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_25/[TBD] SAT Theory_ A Zero-Parameter Unified Geometric Framework__NotebookLM_export.json",
       "new_path": null,
       "start_local": null,
       "end_local": null,
