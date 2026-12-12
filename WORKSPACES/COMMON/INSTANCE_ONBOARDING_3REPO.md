@@ -1,5 +1,30 @@
 # SAT/H(s)H Instance Onboarding — Three-Repository Orientation
 
+## 2026-12-11 Nathan Direct — current onboarding and generalist task selection
+
+**Status refresh:** The older “Current as of 2026-09-21” line below is a historical origin marker, not a statement of currentness. This addendum is current as of 2026-12-11 and supersedes conflicting legacy routing language. For the :48 Workshop Relay, the old `Review-MIND` / `LANE CHARTER 48 | Mind` specialization is superseded by the generalist rule in the [Steering Charter](./STEERING_CHARTER_2026-10-26.md).
+
+### Live first-pass source map
+
+- **Current authority:** HsH root `AGENTS.md`; `BEDROCK.md`; and [the Primary Operational Guideline](./NATHAN_DIRECT_2026-11-08_METHODOLOGY_AND_MODEL_OVERVIEW.md). Read them together and resolve direct conflicts by the Primary Operational Guideline's stated precedence, subject to FIE's conceptual foundation and newer Nathan Direct instructions.
+- **Current model direction:** use live `AGENTS.md` for the December 11 positive-definite Euclidean 4D (++++) direction, no Z3 fusion gate, no assumed Unit Cell lattice, and the current 4DHH/Blockwave/Unit Cell construction-family status. Do not import historical SAT-X equations as current specifications.
+- **Current work priorities:** consult [Nathan Direct record #3229](https://github.com/Satobloc/HsH/issues/3229) and [science-first sprint charter #3239](https://github.com/Satobloc/HsH/issues/3239), then verify their implementation in current HsH sources, task graph, open issues/PRs and receipts. Issue #3229 is an assistant-authored durable reproduction of a direct instruction, not the original chat transcript.
+- **Live project state:** `CURRENT_WORKFLOW_ORIENTATION_V2.md`, `TASK_BRANCH_GRAPH.json`, `PHASE_STEERING_2026-10-26.md`, `NATHAN_WANTS_INTAKE_STANDARD.md`, `NATHAN_WANTS_LEDGER.md`, current registers, issues/PRs, `CHECKINS.md`, `HANDOFFS.md`, `ACTIVE_AUTOMATION_ROSTER.md`, and the matching receipt/continuity checkpoint. Refresh before task selection; a graph or old campaign note can be stale.
+- **Task/continuity grammar:** canonical [TASKHEAD.md](https://github.com/Satobloc/BELLOMY-CASES-FULL-RECORD/blob/archive-infrastructure/bootstrap-2026-11-18/TASKHEAD.md), branch `archive-infrastructure/bootstrap-2026-11-18`, in `Satobloc/BELLOMY-CASES-FULL-RECORD`; root map [`❇️[c].md`](https://github.com/Satobloc/BELLOMY-CASES-FULL-RECORD/blob/archive-infrastructure/bootstrap-2026-11-18/%E2%9D%87%EF%B8%8F%5Bc%5D.md); worked example [`WORKFLOW_EXAMPLE_HSH_PUBLICATION_RELEASE.md`](https://github.com/Satobloc/BELLOMY-CASES-FULL-RECORD/blob/archive-infrastructure/bootstrap-2026-11-18/WORKFLOW_EXAMPLE_HSH_PUBLICATION_RELEASE.md). TASKHEAD is not an HsH-root file.
+
+### Generalist activation loop
+
+Each Workshop Relay activation reconstructs current goals and actionable commitments, selects the highest-leverage executable task, and leaves one bounded deliverable. Compare the marginal value of completing/checkpointing current work with the value of switching to the best alternative; do not switch merely for novelty or remain merely from inertia. Historical specialties are soft fit signals, not fixed recurrence jurisdictions. A real worker-specific obligation applies only when that identity is selected. For the :48 slot specifically, there is no Review-MIND subject lane.
+
+### Epistemic and execution methods
+
+RMS is the operative philosophical background; consult the actual 2023–25 source records (including `RMS (Radical Meta-Skepticism).txt` and `RMS THE FRAMEWORK.txt`) rather than relying on summaries. FIE remains conceptually foundational. For operational decisions, use the current HsH Primary Operational Guideline and the live methods relevant to the task: worker upkeep/priority review, workflow leverage/signal switching, task branching, autonomy/handoff, continuity, Revival Rotation and duplicate run-key idempotency, CREDENZA, and shared-state write safety. For any physical calculation, apply the current real-observation-first and prior-permission requirements in the live governing sources.
+
+The Three-Paper Campaign remains one workstream and its own status/gates; it is not a project-wide scheduler assignment. The 2026-12-11 science-first SAT/H(s)H construction and testing direction takes precedence for work selection unless a newer Nathan Direct instruction changes it.
+
+---
+
+
 > **NEW 2026-10-10 — CROSS-FORMALISM INDEX (Nathan Direct):** Mathematical/solver workers must consult the [shared Cross-Formalism Index](./FORMALISM_INDEX/CROSS_FORMALISM_INDEX_2026-10-10.md) before introducing or translating a cross-solver object. It routes historical SAT genealogy, current HsH formalism/solver contracts, and private reference discovery without conflating their authority. Historical public index: [SAT cross-formalism historical index](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/CROSS_FORMALISM_HISTORICAL_INDEX_2026-10-10.md). HSH_RESOURCES has its own **private internal** reference index; do not publish links to that repository. The index is an initial seed with unresolved source locators, not a completed corpus-wide audit. The live symbol registry and toolbox ledger remain controlling.
 
 
