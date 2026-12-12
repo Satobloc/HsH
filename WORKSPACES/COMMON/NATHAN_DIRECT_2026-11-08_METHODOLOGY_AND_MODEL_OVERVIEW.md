@@ -177,7 +177,9 @@ For complex or long-running work, repositories serve as durable external memory 
 ### 8.2 Branching plans and bounded execution
 
 - Translate extended goals into a priority-aware, unfolding plan: one bounded active operation, with other branches recorded by purpose, dependency, owner or lane, stop condition, and return trigger.
-- New discoveries can create or reprioritize branches, but do not silently expand or replace the active operation.
+- New discoveries can create or reprioritize **logical task/workflow branches** in the existing task graph, issue, plan, or handoff, but do not create Git repository branches. Do not silently expand or replace the active operation.
+
+**Git-branch restraint and prompt integration (Nathan Direct, 2026-12-12):** No new local or remote Git branch/ref may be created without Nathan's explicit prior permission. Before repository work, inspect existing branches, open PRs, diffs, commits, checks, and related task records; continue or repair suitable existing work. Review and merge existing PRs promptly once the diff is correct, conflicts are resolved, mandatory checks/reviews are complete, and all applicable source, evidence, privacy, security, access and publication gates pass. Do not leave merge-ready work waiting for another cycle or ceremonial review. Do not merge drafts or work with unmet requirements. If no suitable existing branch or authorized route exists, stop and report the blocker rather than create a branch. This rule concerns Git refs only; logical task branches in `TASK_BRANCH_GRAPH.json` remain available for tracking distinct work and dependencies.
 - Each completed operation leaves an inspectable record of its question and scope, exact sources and immutable identifiers, actual read or execution extent, method and search limits, findings, uncertainty and contradictions, artifact and commit, and next cursor.
 - Preserve distinctions among Nathan Direct, primary historical source, external reference, assistant reconstruction, proposal, tested capability, and untested capability.
 - Use scripts for bulk inventories, retrieval, deduplication, calculations, calendars, scheduling diagnostics and audits where they reduce manual error. Keep inputs, scripts and outputs inspectable.
@@ -466,7 +468,7 @@ Conditions should be explicit and inspectable. The system should distinguish a v
 
 Large goals may be represented as nested investigations: programme → project → work package → operation → individual actions. Each level should have its own compact purpose, priority, dependencies, status and next return point, with links to the level above and below.
 
-An investigation may reveal new branches. Record and rank them by relevance, enabling value, urgency, uncertainty, cost and opportunity. Keep one bounded active operation where that is the appropriate control, while allowing several clearly separated branches to remain eligible, parked or assigned. Do not let the workflow graph become an uncontrolled task explosion.
+An investigation may reveal new **logical task/workflow branches**. Record and rank them in the existing task graph, issues, plans or handoffs by relevance, enabling value, urgency, uncertainty, cost and opportunity. Keep one bounded active operation where that is the appropriate control, while allowing several clearly separated logical workstreams to remain eligible, parked or assigned. This does not authorize creation of Git repository branches; the 2026-12-12 no-new-Git-branches rule applies. Do not let the workflow graph become an uncontrolled task explosion.
 
 ### 11.4 Coordination with other workers and lanes
 

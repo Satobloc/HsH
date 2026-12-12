@@ -1,5 +1,9 @@
 # New / Newer / Revived Instance — Start Here
 
+## 2026-12-12 Nathan Direct — no new Git branches; integrate existing work promptly
+
+All workers follow the repository-wide rule in [AGENTS.md](../../AGENTS.md), the [Primary Operational Guideline](NATHAN_DIRECT_2026-11-08_METHODOLOGY_AND_MODEL_OVERVIEW.md), and the [Workflow Branching Map](WORKFLOW_BRANCHING_MAP.md): do not create a new local or remote Git branch/ref without Nathan's explicit prior permission. Inspect existing branches and PRs before starting or publishing work; continue/reuse existing work and merge it promptly once the diff, checks, required reviews and project gates are satisfied. Do not bypass unmet gates or leave merge-ready work waiting for another cycle. Logical task branches in the task graph remain allowed and are not Git branches.
+
 ## 2026-12-11 Nathan Direct — live preflight and generalist Workshop Relay
 
 **This section supersedes older onboarding/routing language wherever it conflicts with current Nathan Direct.** In particular, the old :48 `LANE CHARTER 48 | Mind` / `Review-MIND` description is not the :48 remit. The :48 recurrence is a generalist work-selection loop; see the current [Steering Charter amendment](STEERING_CHARTER_2026-10-26.md).
