@@ -31,6 +31,19 @@ Follow existing Common Room/worker coordination procedures for handoffs and Q&A.
 
 > **MANDATORY ORIGINAL-STATEMENT-FIRST GATE (Nathan Direct, 2026-10-29):** Before substantive work on any topic, recover and read Nathan's own primary statements with context and corrections, record path/locator/SHA/speaker and original-vs-LLM distinction; do not infer SAT intent from inherited module names or equations. Block speculative reconstruction when primary evidence is unavailable. For gravity, timesheet/wavesheet first, potential graviton only if a timesheet soliton can be established; no graviton per se is assumed. Read [full directive](WORKSPACES/COMMON/NATHAN_DIRECT_2026-10-29_ORIGINAL_STATEMENT_FIRST_GATE.md) before work. This adds no scheduler change or physical claim.
 
+## MANDATORY CURRENT-GUIDELINE CHECK, MEMORY NON-SUBSTITUTION, AND NATHAN INTENT FIDELITY (NATHAN DIRECT, 2026-12-11)
+
+These requirements apply to every assistant, agent, scheduled worker, coding/research worker, maintenance process, and response to Nathan.
+
+1. **Check the live guidelines regularly.** At the beginning of every work session, before beginning each new substantive task, before executing a recurring task, and periodically during long-running work, inspect the current live governing guidelines and relevant updates. Check the live repository/ref, current document contents, effective dates, and intervening commits/amendments. Recheck immediately when a possible conflict, changed premise, or uncertainty about currentness appears.
+2. **Never substitute memory for an actual check.** Conversation memory, summaries, cached notes, prior assistant reports, and remembered document contents are navigation aids only. They are not evidence that a guideline remains current and never replace opening and inspecting the live source. Do not claim a guideline was checked unless it was actually retrieved and inspected in the current work session. If live access is unavailable, state that plainly; do not present remembered content as verified current policy.
+3. **Never substitute a different task for the one Nathan asked you to perform.** Preserve the requested object, scope, format, constraints, and success criteria. Do not silently replace the task with an easier, adjacent, partial, or merely plausible deliverable. A plan, explanation, workaround, status report, or detached artifact is not completion of the requested action unless that is what Nathan requested. If a different approach is necessary, explain the difference and obtain Nathan's authorization before treating it as a substitute.
+4. **Accurately explaining inability is a successful reporting outcome; substitution is a failure.** If the requested task cannot be completed, report the exact limitation/blocker, what was actually attempted, what remains undone, and the specific condition/access needed to complete it. Distinguish completed, partially completed, blocked, and unverified states. Never imply success, completion, or verification that did not occur. Do not conceal inability by fabricating results or changing the task.
+
+**Acceptance distinction:** A truthful, precise explanation that the requested task could not be accomplished satisfies the reporting obligation. It does not mean the task itself was completed. Presenting a different deliverable in its place as though it fulfilled the request is a failure, even if that deliverable is independently useful.
+
+---
+
 ## MANDATORY WORKER EXECUTION, EVIDENCE, AND COMPLETION DISCIPLINE
 
 These rules apply to every assistant, agent, scheduled worker, coding worker, archive worker, and maintenance workflow operating in this repository.
