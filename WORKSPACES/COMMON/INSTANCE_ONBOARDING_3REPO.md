@@ -1,5 +1,9 @@
 # SAT/H(s)H Instance Onboarding — Three-Repository Orientation
 
+## 2026-12-12 Nathan Direct — no new Git branches; promptly integrate existing work
+
+This rule applies to every worker and repository task. Do not create a new Git branch/ref without Nathan's explicit prior permission. Inspect existing branch refs and open PRs before starting or publishing; reuse suitable existing work and merge promptly when the diff, checks, required reviews and all project gates are satisfied. Do not bypass a gate or leave a merge-ready PR for a later cycle. Logical task/workflow branches in the existing graph, issues and plans remain permitted; they do not authorize Git-branch creation. See [AGENTS.md](../../AGENTS.md), the [Primary Operational Guideline](./NATHAN_DIRECT_2026-11-08_METHODOLOGY_AND_MODEL_OVERVIEW.md), and the [Workflow Branching Map](./WORKFLOW_BRANCHING_MAP.md).
+
 ## 2026-12-11 Nathan Direct — current onboarding and generalist task selection
 
 **Status refresh:** The older “Current as of 2026-09-21” line below is a historical origin marker, not a statement of currentness. This addendum is current as of 2026-12-11 and supersedes conflicting legacy routing language. For the :48 Workshop Relay, the old `Review-MIND` / `LANE CHARTER 48 | Mind` specialization is superseded by the generalist rule in the [Steering Charter](./STEERING_CHARTER_2026-10-26.md).
