@@ -1,5 +1,11 @@
 # SAT / H(s)H Federated Archive Map
 
+> **SEARCH-SOFTWARE ACCESS — USE THE CONNECTED GITHUB TOOL**
+>
+> Mysearch and Mersearch are repository-resident search systems, not standalone connector tools. Use connected GitHub repository operations for source, request, configuration, commit, and artifact access. Invoke documented GitHub Actions workflows only when workflow dispatch is actually exposed in the current session; an absent dispatch action means no workflow run has occurred. Verify the run ID, attempt, job conclusion, request-scoped artifacts, and independent readback before reporting execution. GitHub code search and ordinary file search are not execution of the Mysearch or Mersearch engines. State unavailable operations and any fallback explicitly.
+>
+
+
 > Cross-repository navigation surface. This is a router, not a theory-status ranking.
 
 The project record is distributed across three repositories with different jobs. Search all three when the question spans development history, current formulation, external literature, public exposure, or priority—but do **not** treat all three as equivalent public link targets.

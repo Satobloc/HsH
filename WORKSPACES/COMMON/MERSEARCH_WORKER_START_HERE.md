@@ -1,5 +1,14 @@
 # 🔎 MERSEARCH — START HERE FOR EVERY ARCHIVE RESEARCH WORKER
 
+**Current connector capability correction (2026-12-12):** the GitHub connector available in this session exposes repository and Actions inspection, but no workflow-dispatch action. This supersedes older wording below that presumes dispatch is exposed. Do not claim Mysearch/Mersearch Actions execution unless a real dispatch route is available and a completed run plus artifact readback is verified.
+
+
+> **SEARCH-SOFTWARE ACCESS — USE THE CONNECTED GITHUB TOOL**
+>
+> Mysearch and Mersearch are repository-resident search systems, not standalone connector tools. Use connected GitHub repository operations for source, request, configuration, commit, and artifact access. Invoke documented GitHub Actions workflows only when workflow dispatch is actually exposed in the current session; an absent dispatch action means no workflow run has occurred. Verify the run ID, attempt, job conclusion, request-scoped artifacts, and independent readback before reporting execution. GitHub code search and ordinary file search are not execution of the Mysearch or Mersearch engines. State unavailable operations and any fallback explicitly.
+>
+
+
 > **Nathan Direct 2026-10-24:** Prior-art research quarantine is fully lifted, including the two classes that remained hard-quarantined under the 2026-10-09 rule. **Internal-first remains mandatory as provenance discipline, not as an access prohibition.** Search/recover SAT/H(s)H precedent and Nathan-authored intent before treating external parallels as inputs. Workers should also deliberately read conversational and non-obvious material across all three repositories, not only equation-bearing or task-labeled files. Public-index/search exposure rules are separate from research access. See `NATHAN_DIRECT_2026-10-24_PRIOR_ART_UI_ARCHIVE_READING_ANNOUNCEMENT.md`.
 
 **Effective 2026-10-09. Direct user instruction:** SAT/H(s)H LLM workers **should be using Mersearch now** for archive archaeology, source recovery, prior calculations, theory history, provenance, and source-first mathematical work. It is an active shared tool, not a future idea. **Search before claiming a construction is absent, novel, unrecoverable or superseded.**
