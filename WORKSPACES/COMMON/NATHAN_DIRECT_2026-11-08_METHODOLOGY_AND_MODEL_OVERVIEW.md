@@ -564,3 +564,68 @@ The programme is intentionally multi-directional. Workers may develop distinct 4
 A useful research artifact should normally include: (i) source provenance and author/speaker attribution; (ii) the mathematical/geometric definitions and signature; (iii) derivation with explicit assumptions and units; (iv) code or a reproducible calculation when applicable; (v) tests, limiting cases, and comparison targets; (vi) result/status and known failure modes; and (vii) links to predecessor, dependent, and parallel artifacts. Mark source recovery, hypothesis, derivation, numerical test, independent reproduction, and empirical validation as distinct statuses.
 
 **The objective is to build working modern SAT/H(s)H constructions and learn by testing them.** Archive archaeology, theory synthesis, coding, geometry, and calculation should continuously inform one another. Workers should push in different directions while making each other's work usable, inspectable, and extensible.
+
+
+---
+
+## Construction Map — Constraint-Driven SAT/H(s)H Reconstruction
+
+**Status:** Working construction workflow; assistant-organized reproduction of the construction map supplied by Nathan in the conversation of 2026-12-11. The diagram is a process map, not a claim that every stage has been completed or that any candidate construction is validated.
+
+The construction cycle is deliberately closed. Dimensionless geometry generates candidate central actions and sector equations; independent derivation paths meet at shared constraints; one precise dimensional anchor sets scale; dimensional consequences propagate through sectors; CODATA and empirical comparisons torque the construction; and controlled perturbation/fault injection exposes failures for localization and repair. Fractalscope supplies cross-scale coarse-graining and feeds the resulting comparisons back into the construction.
+
+```mermaid
+flowchart TD
+    P[Perturbation / fault injection]
+    A[Dimensionless SAT axioms and geometry]
+    R[Failure localization and repair]
+    C[Candidate central action / geometric generator]
+    F[Fractalscope: cross-scale coarse-graining]
+    S[Sector equations and dimensionless invariants]
+    D[Star-shaped independent derivation paths]
+    N[Common constraint nodes]
+    X[One precise dimensional anchor]
+    G[Dimensional propagation through all sectors]
+    E[CODATA and empirical comparisons]
+    T[Constant torquing and closed loops]
+
+    A --> C
+    P --> R
+    R --> C
+    C --> S
+    F --> S
+    S --> D
+    D --> N
+    N --> X
+    X --> G
+    G --> E
+    F --> E
+    E --> T
+    T --> P
+    G --> F
+```
+
+### Construction sequence and operating meaning
+
+1. **Dimensionless SAT axioms and geometry.** Establish the dimensionless geometric structure before dimensional calibration. Keep definitions, signatures, namespaces, and source provenance explicit.
+2. **Candidate central action / geometric generator.** Derive candidate generators from the shared geometry and constraints. Retain competing candidates where the source or mathematics does not yet select one.
+3. **Fractalscope: cross-scale coarse-graining.** Map microstructure to effective geometry at a stated resolving scale. Specify what is preserved, averaged, and discarded; track scale-dependent effective parameters and dimensionless relations. Feed scale-aware constraints into sector construction and empirical comparison.
+4. **Sector equations and dimensionless invariants.** Derive sector-specific equations from the candidate generator and geometric structure. Identify invariant combinations and interfaces; keep sector namespaces distinct.
+5. **Star-shaped independent derivation paths.** Derive the same shared quantities or constraints through independent spokes rather than relying on one serial derivation. Preserve the provenance and assumptions of each path.
+6. **Common constraint nodes.** Intersect the independent paths at shared constraints. Disagreement is a localization signal: identify the earliest divergent assumption, definition, sign, dimension, or source equation.
+7. **One precise dimensional anchor.** Introduce one precisely known dimensional value as the scale-setting anchor only after the dimensionless structure is explicit. Record its source, uncertainty, and chosen unit convention.
+8. **Dimensional propagation through all sectors.** Propagate the anchor through every dependent sector and interface. Check dimensions and units at each edge; do not introduce hidden independent scales.
+9. **CODATA and empirical comparisons.** Compare derived quantities with appropriate reference values and observations, carrying uncertainty and residuals. Distinguish exact identities, fitted values, predictions, and post hoc matches.
+10. **Constant torquing and closed loops.** Use known constants and independently derived quantities to tighten one another. Traverse chains across sectors and return to the starting point; a closed loop must reproduce its starting constraint within stated uncertainty and tolerance.
+11. **Perturbation / fault injection.** Deliberately perturb inputs, including controlled insertion of a known-wrong measurement. Trace which downstream constraints should respond and which independent spokes should remain stable. Use the observed break pattern to localize the fault, then repair and rerun the loop.
+12. **Failure localization and repair.** Diagnose the specific source, assumption, interface, implementation, or calculation responsible. Preserve the failed state and evidence; repair the smallest responsible unit; rerun affected tests and the full relevant loop.
+
+### Mandatory interpretation safeguards
+
+- A wrong injected input should break the constraints mathematically downstream of that input; unaffected independent paths should remain stable. If an expected dependent result does not move, investigate a missing dependency or implementation path. Do not mistake indiscriminate error amplification for useful fault localization.
+- Constant torquing is reciprocal constraint checking, not permission to tune parameters until values agree. Record which quantities are independent, which are derived, and which are used as checks.
+- A dimensional anchor fixes units/scale; it must not conceal additional adjustable parameters.
+- Fractalscope is an explicit scale map, not a decorative label. Every coarse-graining operation must state its scale, input/output structures, retained information, discarded information, and effect on effective equations.
+- Preserve competing constructions until discriminating mathematics, geometry, or evidence resolves them. A closed symbolic loop is an internal consistency result, not by itself empirical validation.
+- Report actual equations, code, calculations, residuals, plots, and test outcomes. Do not report a stage as complete merely because it has been described.
+
