@@ -72,3 +72,13 @@ theorem beta_multiplier_redefinition
   ring
 
 end HsHVerification.SATTheta4UnitFlow
+
+/-!
+These kernel axiom reports are emitted during this module's compilation,
+even if an unrelated required target later fails and skips the workflow's
+repository-wide axiom-audit stage. They report dependencies of the two
+formalized declarations only; they do not audit the correctness of the
+historical-to-Lean translation or the physical premises.
+-/
+#print axioms HsHVerification.SATTheta4UnitFlow.beta_coupling_vanishes_on_unit_constraint
+#print axioms HsHVerification.SATTheta4UnitFlow.beta_multiplier_redefinition
