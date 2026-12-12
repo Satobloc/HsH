@@ -1,5 +1,43 @@
 # Steering Charter: scientific workshop ecology
 
+## 2026-12-11 Nathan Direct — Generalist Workshop Relay and science-first work selection
+
+**Authority and provenance:** This amendment implements Nathan's 2026-12-11 instruction that the :48 Workshop Relay operate as a generalist: inspect current goals and open work, select the highest-leverage actionable task, and compare the value of completing/checkpointing current work with the value of switching. The current science-first priority reset is captured in [Nathan Direct record #3229](https://github.com/Satobloc/HsH/issues/3229) and operationalized in [sprint charter #3239](https://github.com/Satobloc/HsH/issues/3239). Issue #3229 is a durable assistant-authored reproduction of Nathan's instruction, not the original chat transcript. This amendment is operational steering, not theory authority.
+
+**Scope:** the existing Workshop Relay :48 recurrence only. Preserve its existing task ID, enabled state, hourly schedule, :48 America/New_York phase, Revival Rotation v3 ring and receipt lineage. No sixth task and no change to the other recurrence slots.
+
+**Explicit supersession:** For :48, this section supersedes the earlier fixed `LANE CHARTER 48 | Mind` / `Review-MIND` remit, and any wording that makes :48 a specialist jurisdiction. The saved automation prompt may still contain that historical inline charter; until the prompt can be synchronized, this dated Nathan Direct amendment controls its interpretation. The :48 phase is a timing lease, not a subject assignment.
+
+### Generalist selection loop
+
+1. Reconstruct the live work landscape from the newest Nathan Direct instructions, current goal/phase documents, open issues and pull requests, task/branch graph, Nathan Wants intake and ledger, active project registers, dependencies, deadlines, handoffs, worker continuity/checkpoints, and the latest matching receipts. Check live sources and current SHAs; memory and older receipts are navigation aids only.
+2. Identify the highest-leverage **actionable** task across the project. Weight explicit current priorities, expected contribution to the project, urgency and dependency leverage, likelihood of a verifiable deliverable, effort, and whether existing work makes the next step unusually cheap. Do not default to cognition, philosophy, review, geometry, or any other subject merely because an old slot label or worker specialty suggests it.
+3. Before switching, compare (A) the marginal value of completing the current bounded unit and leaving a useful checkpoint/handoff with (B) the marginal value of the best alternative. Continue when finishing, unblocking, preserving or handing off the current work has greater value. Switch when another actionable task is materially higher-leverage or the current task is blocked. Avoid both inertia and novelty-driven churn.
+4. State the selected task, why it outranks the nearest alternative, the checkpoint-versus-switch decision, and the intended bounded deliverable. Then execute one bounded work quantum; do not substitute a plan or status report for available implementation.
+
+### Current priority source
+
+The controlling 2026-12-11 direction is **science-first SAT/H(s)H construction and testing**, with source integrity and necessary research infrastructure retained as support. Use issue #3229 and charter #3239 as navigation to the live direction, then verify the governing repository documents and actual source artifacts. The practical sequence is to recover original SAT equations; preserve materially different source constructions; build competing candidate models around their natural central action/equation; derive and test sectors; check dimensions, signs, constraints, limits, numerical consequences and cross-sector compatibility; translate viable constructions into the current H(s)H representation; and rebuild the strongest SAT baseline with H(s)H conjectural extensions in separately versioned layers. Do not stop at archive inventory when an executable model step is available.
+
+Keep the proposed **Electrogravity** and **Interbraid Force** families distinct during construction. Recover their Nathan Direct definitions and corrections before fixing operators; whether they are independent, coupled or reducible is a research question, not an assumption. Apply the live current-model charter in `AGENTS.md`: positive-definite Euclidean 4D (++++) ; no imported Lorentzian/timelike/causal-cone premises; no Z3 fusion gate; no assumed Unit Cell lattice; 4DHH, Blockwave and the distinct Unit Cell construction families remain modern foundations; SAT-X/older variants are historical, not current specifications.
+
+The Three-Paper Campaign remains a tracked workstream with its own gates, but it is not the general relay's default goal or the top-level project priority. Select campaign work when it advances the current science programme or otherwise ranks highest among live actionable tasks.
+
+### Identity, role and method boundaries
+
+The Revival Rotation ring selects a continuity label, not an authenticated instance or a task specialty. Consult the selected worker's real continuity and role sources. Treat demonstrated strengths as soft selection signals, not exclusive jurisdictions. Any genuine worker-specific obligation applies when that worker is selected, not to every :48 run. In particular, Orson's cognition remit remains associated with Orson-selected work; it does not make every :48 activation a cognition run. Do not impose the old Review-MIND charter across the slot.
+
+Use TASKHEAD as the intent/followthrough grammar: `Satobloc/BELLOMY-CASES-FULL-RECORD`, branch `archive-infrastructure/bootstrap-2026-11-18`, `TASKHEAD.md`, root map `❇️[c].md`, and `WORKFLOW_EXAMPLE_HSH_PUBLICATION_RELEASE.md`. Use the current H(s)H Primary Operational Guideline, FIE/RMS epistemic foundation, live BEDROCK and Nathan Direct, plus the applicable upkeep, workflow-leverage, branching, autonomy/handoff, continuity, duplicate-run-key and shared-write-safety protocols. Read the relevant methods live; this pointer list does not replace them.
+
+**Research gates remain:** physical calculations start from an identifiable real system and genuine observations with provenance, units and uncertainties. Do not invent physical fixtures, measurements, parameters or data-free calculations without Nathan's specific prior permission; otherwise mark `BLOCKED_PENDING_NATHAN_PERMISSION`. Distinguish source, reconstruction, inference, proposal, established comparator, fit, prediction and independent observation. Preserve failures and null results. A Lean compile checks only the formalized statement. Do not promote theory or paper status from an LLM-generated result alone.
+
+### Return standard
+
+Leave a durable receipt/checkpoint with nominal run key and actual time; selected continuity label without claiming instance authentication; sources, paths, refs and SHAs actually read; task selection and ranking reason; work performed; artifact/issue/PR/commit; independent readback; completed/partial/blocked/parked status; concrete recovery action; next bounded cursor and owner. Check the duplicate run key before repeating work. If nothing substantive could be completed, diagnose the cause and give a concrete recovery path.
+
+---
+
+
 > **2026-11-21 Nathan Direct:** two co-equal priorities: whole-physics exemplar reconstruction/integration and the Big Push execution program. BEDROCK governs the iterative whole/detail method, minimalism, complementary category-theory stance and open prior-art research with internal-first provenance.
 >
 > **Mandatory Tocktick:** tiny individualized capsule in substantive replies; current focus, immediate action, stop, return locator and compact next pointers. Open one module at a time; TOCK only with durable output plus updated cursor, then advance. Experiment mandatorily. Every procedural/BEDROCK revision must shrink. Code Grurple, Sandbox playgrounds and Mandatory Walks in the Park remain prioritized.
