@@ -45,3 +45,10 @@ The GitHub connector available in this session does not expose workflow dispatch
 The workflow uses a separate GitHub Actions concurrency group and request output namespace. Runner allocation precedes acknowledgement; there is no durable pre-runner queue, preemption, or checkpoint recovery. Active Mysearch work is not cancelled. This is independent from Mersearch's runtime and ordinary request lanes.
 
 See [MYSEARCH_IMPLEMENTATION_PLAN.md](MYSEARCH_IMPLEMENTATION_PLAN.md) and [MYSEARCH_RELEASES.md](MYSEARCH_RELEASES.md).
+
+
+## Historical repair branch disposition — 2026-12-12
+
+PR [#3214](https://github.com/Satobloc/HsH/pull/3214), branch `mysearch-repair-20261210`, contained a source-level repair candidate for the original Mysearch workflow. Its proposed repair injected `TOOL_NAME`/`TOOL_VERSION` into a temporary copy of the pinned Mersearch 1.0 engine and strengthened run/checkout provenance and publication readback. No Actions runtime test was performed on that branch.
+
+**Superseded by the independent Mysearch clone integrated through PR #3217.** The current main workflow and `tools/mysearch/` implementation follow the independent-clone design and do not rely on runtime invocation of the Mersearch stable engine. Do not restore the PR #3214 workflow over the current independent implementation. The branch's full source and commit history are retained as a merged Git ancestry for historical comparison; its unvalidated workflow candidate is not the active workflow. Mysearch still requires a real post-merge dispatch, completed run, request-scoped artifacts, and independent readback before being described as runtime-validated.
