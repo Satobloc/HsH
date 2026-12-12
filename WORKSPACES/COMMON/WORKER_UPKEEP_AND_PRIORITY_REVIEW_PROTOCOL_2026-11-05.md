@@ -33,7 +33,7 @@ The scan can be brief. A worker does not need to conduct a full portfolio review
 
 ## 2. Deeper rolling review
 
-At least once per five actual completed worker activations, inspect the current repository branch/PR inventory relevant to the active project: identify merge-ready work and merge it promptly; identify blocked, stale, duplicate, or abandoned work and give it a concrete repair, owner, disposition and return trigger. This review must not create new Git branches as a way to avoid consolidating existing work.
+**Nathan Direct, 2026-12-12:** At least once per five actual completed worker activations, inspect the current repository branch/PR inventory relevant to the active project: identify merge-ready work and merge it promptly; identify blocked, stale, duplicate, or abandoned work and give it a concrete repair, owner, disposition and return trigger. This review must not create new Git branches as a way to avoid consolidating existing work.
 
 At least once per **five actual completed worker activations** across the relay, perform a deeper open-work sweep. Count completed activations, not the number of enabled scheduler leases or nominal slots. Also trigger a deeper sweep when a major milestone closes, a major dependency clears, Nathan changes priorities, or evidence shows a recurring task has been stranded.
 
