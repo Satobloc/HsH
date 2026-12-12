@@ -18,7 +18,9 @@ Thus it vanishes on fields satisfying the differentiated unit constraint.
 After integration by parts it is a boundary term minus
   (beta/2) * (U_nu U^nu + 1) * box(Theta4),
 which can be absorbed into a freely varying local multiplier field,
-up to the remaining field-independent total-divergence term.
+provided that multiplier is genuinely local and the boundary conditions
+justify discarding the divergence. The divergence current is field-dependent
+off shell because it contains (U_nu U^nu + 1).
 
 This module formalizes only the finite-dimensional, pointwise algebraic
 consequence and the multiplier-coefficient rearrangement. It does not
@@ -31,9 +33,11 @@ namespace HsHVerification.SATTheta4UnitFlow
 variable {ι : Type*} [Fintype ι]
 
 /-- Derivative of the diagonal-metric norm of a vector field in one
-    coordinate direction, in an orthonormal diagonal frame. -/
+    coordinate direction, in an orthonormal diagonal frame. The product
+    order matches the beta contraction below; commutativity of ℝ identifies
+    this with the usual differentiated quadratic norm. -/
 def normDerivative (eps U : ι → ℝ) (dU : ι → ι → ℝ) (mu : ι) : ℝ :=
-  2 * ∑ nu, eps nu * U nu * dU mu nu
+  2 * ∑ nu, eps nu * dU mu nu * U nu
 
 /-- The archived beta interaction, represented in an orthonormal
     diagonal frame with metric signs eps. -/
@@ -51,7 +55,7 @@ theorem beta_coupling_vanishes_on_unit_constraint
   have hProjection : ∀ mu, (∑ nu, eps nu * dU mu nu * U nu) = 0 := by
     intro mu
     have h := hUnitDerivative mu
-    have h' : (2 : ℝ) * (∑ nu, eps nu * U nu * dU mu nu) = 0 := by
+    have h' : (2 : ℝ) * (∑ nu, eps nu * dU mu nu * U nu) = 0 := by
       simpa [normDerivative] using h
     rcases mul_eq_zero.mp h' with htwo | hsum
     · norm_num at htwo
