@@ -20,7 +20,7 @@ The programme is developed incrementally through real project work, selective ex
 - Distinguish source-derived facts, Nathan Direct, assistant reconstruction, historical assistant output, external literature, and current inference.
 - Preserve unsuccessful designs and negative findings. Do not silently retrofit historical intentions into current capabilities.
 - Do not select an institutional architecture until the historical reconstruction, current-capability assay, field orientation, and competing design sketches are complete.
-- No physical calculation is part of this programme unless it independently satisfies current BEDROCK requirements and the specific permission gate for data-free calculations.
+- No physical calculation is part of this programme unless it independently satisfies current BEDROCK requirements and the measured-system provenance/calibration/uncertainty/prediction-versus-fit gates. Pure symbolic mathematics and conditional Lean formalization from explicit definitions are distinct and remain subject to the proof-first directive. Data-free physical numerical calculations, synthetic physical fixtures or simulations still require Nathan's specific prior permission.
 - Preserve existing automation IDs, schedules, phases, and enabled states. Modify an existing task prompt only when Nathan expressly authorizes it and record the exact change. Do not create another automation.
 - Do not overwrite occupied Mersearch request lanes. Verify request-scoped manifests and receipts before using a lane.
 - Success is measured by inspected sources, validated capability, completed artifacts, and useful decisions, not by the number of documents written.
@@ -157,7 +157,7 @@ A successor must read the source documents named in the packet, not rely solely 
 
 ## Continuity and recurrence scaffold — 2026-11-05
 
-Nathan designated THE BIG PUSH the highest-priority active programme and requested an explicit continuity mechanism for context limits and periods of one or two days without interactive progress.
+**Historical status, 2026-11-21:** Nathan designated THE BIG PUSH the highest-priority active programme and requested an explicit continuity mechanism for context limits and periods of one or two days without interactive progress. This priority designation is superseded by the 2026-12-11 science-first research pivot; the continuity mechanism itself remains an operational support tool.
 
 The following repository-backed scaffold is now present:
 
@@ -253,3 +253,8 @@ The programme is intentionally multi-directional. Workers may develop distinct 4
 A useful research artifact should normally include: (i) source provenance and author/speaker attribution; (ii) the mathematical/geometric definitions and signature; (iii) derivation with explicit assumptions and units; (iv) code or a reproducible calculation when applicable; (v) tests, limiting cases, and comparison targets; (vi) result/status and known failure modes; and (vii) links to predecessor, dependent, and parallel artifacts. Mark source recovery, hypothesis, derivation, numerical test, independent reproduction, and empirical validation as distinct statuses.
 
 **The objective is to build working modern SAT/H(s)H constructions and learn by testing them.** Archive archaeology, theory synthesis, coding, geometry, and calculation should continuously inform one another. Workers should push in different directions while making each other's work usable, inspectable, and extensible.
+
+
+## 2026-12-12 current programme scope
+
+The Big Push continues to improve archive methodology, continuity, documentation, workflow and research infrastructure. It must support, not displace, the active science programme. Current theory and research rules are in BEDROCK and [the current research execution charter](../NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). The five existing hourly leases and their IDs/phases remain unchanged; Big Push :00 does not absorb or repurpose Workshop Relay :24.

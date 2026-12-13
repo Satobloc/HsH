@@ -17,8 +17,8 @@ Do not duplicate long instructions across layers. A short pointer should say wha
 ## 2. Priority and scope control
 
 1. P0 continuity, provenance, user authority, and protected project controls are never traded away for speed.
-2. The whole-physics exemplar/integration prong and Big Push remain co-equal central priorities.
-3. Other active project priorities continue unless Nathan explicitly supersedes them; do not convert them into P3 merely because the Big Push is active.
+2. **Historical 2026-11-21 priority relation, superseded 2026-12-11:** the whole-physics exemplar/integration prong and Big Push were described as co-equal central priorities. Current Nathan Direct makes actual SAT/H(s)H construction, implementation, mathematics and testing the primary research programme. Big Push remains supporting workflow/continuity/archive-methodology infrastructure; it is not a co-equal competing theory-research prong.
+3. Other current project priorities and fixed specialist lanes continue under the December 11 hierarchy. In particular, the Big Push :00 continuity lease does not alter Workshop Relay :24's H(s)H generative geometry/worldtube/CODATA remit or any task ID/schedule/phase.
 4. Keep one foreground bounded operation, with compact PINs for parallel obligations and live workstreams. Resolve contention explicitly.
 5. Historical recovery is selective and exemplar-led, not exhaustive by default. Use it to answer concrete methodological or design questions.
 
@@ -170,3 +170,8 @@ The programme is intentionally multi-directional. Workers may develop distinct 4
 A useful research artifact should normally include: (i) source provenance and author/speaker attribution; (ii) the mathematical/geometric definitions and signature; (iii) derivation with explicit assumptions and units; (iv) code or a reproducible calculation when applicable; (v) tests, limiting cases, and comparison targets; (vi) result/status and known failure modes; and (vii) links to predecessor, dependent, and parallel artifacts. Mark source recovery, hypothesis, derivation, numerical test, independent reproduction, and empirical validation as distinct statuses.
 
 **The objective is to build working modern SAT/H(s)H constructions and learn by testing them.** Archive archaeology, theory synthesis, coding, geometry, and calculation should continuously inform one another. Workers should push in different directions while making each other's work usable, inspectable, and extensible.
+
+
+## 2026-12-12 current research charter interface
+
+When Big Push work touches SAT/H(s)H model content, use [Nathan Direct — Current Research Execution and Worker Allocation Charter](../NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md) with BEDROCK and AGENTS. The Big Push may recover historical machinery and improve execution paths, but current construction authority is 4DHH-first with parallel Blockwave and distinct Unit Cell families under (++++) and no assumed lattice/Z₃ gate. Apply proof-first Lean to explicit mathematics; do not create invented physical inputs or unauthorized data-free physical calculations. Preserve the distinct :00 continuity programme and :24 research lane.
