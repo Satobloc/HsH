@@ -103,3 +103,4 @@ historical-to-Lean translation or the physical premises.
 -/
 #print axioms HsHVerification.SATTheta4UnitFlow.beta_coupling_vanishes_on_unit_constraint
 #print axioms HsHVerification.SATTheta4UnitFlow.beta_multiplier_redefinition
+#print axioms HsHVerification.SATTheta4UnitFlow.positiveDiagonalNormSq4_ne_neg_one
