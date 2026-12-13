@@ -1,6 +1,6 @@
 # Three-Manuscript Campaign, October 26 to December 14, 2026
 
-## 2026-12-11 Nathan Direct — campaign scope and live status
+## 2026-12-11 Nathan Direct — campaign scope and 2026-12-12 status correction
 
 **Priority relationship:** The 2026-12-11 science-first reset makes actual SAT/H(s)H model construction and testing the primary project work. This campaign remains active as a bounded manuscript workstream, but it no longer defines the general Workshop Relay's default task or overall priority. The current direction is recorded in [Nathan Direct issue #3229](https://github.com/Satobloc/HsH/issues/3229) and [science-first sprint charter #3239](https://github.com/Satobloc/HsH/issues/3239); consult those records together with live `AGENTS.md`, `BEDROCK.md`, and the Primary Operational Guideline. Do not let the older campaign priority language override the newer direct instruction.
 
@@ -8,7 +8,7 @@
 - **P1, Nov 9:** overdue, FROZEN, ORSON-OWNED; last campaign issue update then reported as November 23.
 - **P2, Nov 30:** HOLD; last campaign issue update then reported as December 2.
 - **P3, Dec 14:** incomplete.
-- **Scope/title correction:** [PR #3254](https://github.com/Satobloc/HsH/pull/3254) remains OPEN / DRAFT / UNMERGED as of the 2026-12-11 live PR read. Its proposed title is “4DHH, Blockwave, and Unit Cell: Euclidean 4D Constructions, Known-Physics Limits, and Open Requirements.” Treat the correction as proposed until merged.
+- **Scope/title correction:** [PR #3254](https://github.com/Satobloc/HsH/pull/3254) was **MERGED on 2026-12-12 at 07:17:31Z**, merge commit `cb0a66357e705770cd93d244a9b03c534e608363`. Its scope correction is operative: **“4DHH, Blockwave, and Unit Cell: Euclidean 4D Constructions, Known-Physics Limits, and Open Requirements.”** The P3 manuscript begins with 4DHH and treats Blockwave and distinct Unit Cell constructions as parallel families under (++++) with no assumed lattice or Z₃ fusion gate. The merge changes the campaign specification only; it does not complete the manuscript, advance P3, or validate the theory.
 
 These are dated recorded statuses, not a claim that the underlying issues were re-audited in this amendment. Refresh issue, PR, manuscript, source, review and reader-route state before acting on any paper. November 9 and November 30 targets have passed; December 14 is still the stated P3 target. No target date or manuscript status is silently changed here.
 
@@ -22,7 +22,7 @@ These are dated recorded statuses, not a claim that the underlying issues were r
 > **UNIVERSAL SHAPE-TO-LEAN REVIEW GATE (Nathan Direct 2026-10-26):** P1 (LLM cognition), P2 (real-system geometry), P3 (full theory) each require a source-faithful geometric/mathematical triage and, wherever a definite theorem can be formulated, an attempted Lean 4/Mathlib proof with exact compiled status and explicit assumptions. Cognition, epistemology, provenance and linguistic geometry are eligible, not exempt by genre. Formal proof is *additional* to genuine data, independent critical review, LaTeX manuscript and PDF/reader. Preserve Orson's cognition ownership and existing dates. [Full directive](NATHAN_DIRECT_2026-10-26_UNIVERSAL_SHAPE_LEAN_PROOF_PRIORITY.md).
 
 
-**Status: ACTIVE PLAN, no new papers yet delivered.** Nathan's Oct 26 directive makes production of a minor, major, and full-theory manuscript the highest near-term output goal. These labels mean scale/scope, not new publication types. Existing [Live New Papers standards](LIVE_NEW_PAPERS_STANDARD.md) still distinguish field-facing vs framework-building papers. Current Code Grurple formatting/interlock status must be verified, not presumed complete.
+**Status: ACTIVE PLAN, no new papers yet delivered.** The October 26 instruction established minor, major and full-theory manuscript targets as a near-term campaign. The December 11 science-first reset supersedes the claim that manuscript production is the highest overall project output: the campaign remains a bounded, separately gated publication workstream alongside the primary construction/implementation/testing programme. The labels mean scale/scope, not new publication types. Existing [Live New Papers standards](LIVE_NEW_PAPERS_STANDARD.md) still distinguish field-facing vs framework-building papers. Current Code Grurple formatting/interlock status must be verified, not presumed complete.
 
 ## Target docket
 
@@ -88,3 +88,10 @@ The current P3 manuscript begins with 4DHH as the first modern SAT construction 
 Minkowski geometry and established physics remain explicit comparison controls where relevant, not the native metric prescription. Preserve source attribution, distinguish Nathan Direct from assistant reconstruction, and keep mathematical construction, numerical testing, independent reproduction, and empirical validation as separate statuses.
 
 This amendment changes the P3 scope and title only. The December 14, 2026 target remains unchanged; P1 and P2 gates, ownership, and status remain unchanged. No paper is marked complete by this amendment.
+
+
+## 2026-12-12 currentness correction — campaign issue and manuscript status
+
+The PR #3254 status above supersedes the dated December 11 open/draft snapshot. Live issue checks on December 12 show #564 P1, #565 P2 and #566 P3 remain **OPEN**. Their latest recorded issue updates are November 23, December 2 and November 23 respectively. The issue bodies and manuscript sources were not otherwise re-audited here; do not infer completion from being open, from the P3 scope merge, or from the existence of formalization work. P1 remains overdue/frozen and Orson-owned; P2 remains HOLD with no selected system admitted; P3 remains incomplete against its December 14 target. Issue #566's old provisional Minkowski-native title is stale relative to the merged campaign specification and should be corrected in its own authorized issue update, not silently represented as a manuscript change.
+
+The general research programme follows the Dec11 science-first construction/implementation/testing direction; this campaign remains three separate manuscript/evidence/reader gates. Proof-first Lean formalization is additional to, not a substitute for, primary sources, genuine LLM experiment inputs or measured physical data, independent review, LaTeX/PDF and reader-route acceptance.

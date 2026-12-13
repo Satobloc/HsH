@@ -6,7 +6,7 @@ This dated amendment supersedes older priority statements in this document where
 
 The near-term execution sequence is source-faithful recovery of original equations; preservation of competing constructions; candidate full-theory models built around their natural central actions/equations; sector derivation and testing; correction of dimensional, sign, constraint, limit, numerical and cross-sector errors; translation into current H(s)H where appropriate; comparison and selective integration of compatible elements; and a separately versioned H(s)H extension of the strongest SAT baseline. Keep candidate Electrogravity and Interbraid Force families distinct until their actual relationship is derived. Use Factory Floor Lean on the strongest well-bounded statements, while keeping formalization, geometric fidelity, numerical results and empirical comparison as separate statuses.
 
-The current theory charter in root `AGENTS.md` governs the December 11 native positive-definite Euclidean 4D (++++) direction, no Z3 fusion gate, no assumed Unit Cell lattice, and the status of 4DHH, Blockwave and distinct Unit Cell families. Read it live; this summary does not replace it. For epistemic/operational hierarchy read `BEDROCK.md` together with the [Primary Operational Guideline](NATHAN_DIRECT_2026-11-08_METHODOLOGY_AND_MODEL_OVERVIEW.md); the Primary Operational Guideline retains its stated precedence where directly conflicting, while FIE remains conceptually foundational.
+The current theory charter in root `AGENTS.md` governs the December 11 native positive-definite Euclidean 4D (++++) direction, no Z3 fusion gate, no assumed Unit Cell lattice, and the status of 4DHH, Blockwave and distinct Unit Cell families. Read it live; this summary does not replace it. For epistemic/model hierarchy read `BEDROCK.md` and root `AGENTS.md` together with the [current research execution/worker-allocation charter](NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). The Primary Operational Guideline supplies compatible methodology but does not supersede BEDROCK's Dec11 model charter; FIE/RMS remain conceptual/epistemic foundations.
 
 For Workshop Relay :48, the current remit is generalist work selection, not the old `Review-MIND` / `LANE CHARTER 48 | Mind` specialty. Inspect current goals, issues/PRs, dependencies and receipts; choose the highest-leverage actionable task. Before switching, compare the value of completing and checkpointing the current bounded unit with the value of the best alternative. Use the current Steering Charter amendment and the live upkeep, workflow-leverage, branching, TASKHEAD, epistemic and continuity methods.
 
@@ -27,7 +27,7 @@ The Three-Paper Campaign remains an active, separately gated workstream, but it 
 
 The project is a distributed reconstruction, provenance, tooling, archive, benchmarking and sandbox-theory programme, not a linear paper pipeline.
 
-Two co-equal priorities govern current work: whole-physics exemplar reconstruction/integration and Big Push execution. Follow BEDROCK's detail↔panorama method and the Steering Charter/Three Paper Campaign for current execution and manuscript gates. FIE remains foundational; H(s)H inherits from SAT where supported and may diverge with justification. Currentness, provenance, mathematical correctness, model correctness, empirical compatibility and theory authority remain distinct.
+The current primary work is source-faithful construction and testing across 4DHH, Blockwave and the distinct Unit Cell families under Euclidean (++++) . Recover original equations; preserve competing constructions; develop their natural actions/equations; derive sectors; implement and test; correct dimensional, sign, constraint, limit, numerical and cross-sector errors; compare and selectively integrate compatible components; maintain a separately versioned H(s)H extension of the strongest SAT baseline. Earlier “two co-equal priorities” and Big Push wording is historical unless renewed by newer Nathan Direct. Keep mathematical validity, geometric fidelity, formalization, numerical results, empirical compatibility and theory authority distinct.
 
 ## 2. Read first
 
@@ -143,3 +143,8 @@ This orientation is a living front door, not historical theory authority. Update
 Do not change or suggest changing the **user-visible title/name of a ChatGPT conversation**.
 
 This rule does **not** restrict task reassignment, ownership changes, branch switching, queue movement, workflow-path changes, recurrence repurposing, scheduler rotation, revival, or other project-work routing. See `NO_CONVERSATION_RENAMING_POLICY.md`.
+
+
+## 2026-12-12 — current :24 and worker-allocation clarification
+
+Workshop Relay :24 remains the H(s)H generative geometry/worldtube/CODATA lane, subject to P0 and current Lane 24 hold controls. The :48 generalist selection amendment does not repurpose :24. The current contribution overlay for all 19 ring labels is in [the current research execution and worker-allocation charter](NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). It does not replace historical charters, authenticate threads or grant access.

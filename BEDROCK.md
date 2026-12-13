@@ -846,3 +846,12 @@ The programme is intentionally multi-directional. Workers may develop distinct 4
 A useful research artifact should normally include: (i) source provenance and author/speaker attribution; (ii) the mathematical/geometric definitions and signature; (iii) derivation with explicit assumptions and units; (iv) code or a reproducible calculation when applicable; (v) tests, limiting cases, and comparison targets; (vi) result/status and known failure modes; and (vii) links to predecessor, dependent, and parallel artifacts. Mark source recovery, hypothesis, derivation, numerical test, independent reproduction, and empirical validation as distinct statuses.
 
 **The objective is to build working modern SAT/H(s)H constructions and learn by testing them.** Archive archaeology, theory synthesis, coding, geometry, and calculation should continuously inform one another. Workers should push in different directions while making each other's work usable, inspectable, and extensible.
+
+
+---
+
+## 2026-12-12 — operative research execution and worker-allocation pointer
+
+The December 11 current-model charter above controls the current 4DHH/Blockwave/Unit Cell foundations. For the executable research sequence, proof-first implementation method, real-measured-system/CODATA admission, typed geometry and current 19-worker contribution map, use [Nathan Direct — Current Research Execution and Worker Allocation Charter](WORKSPACES/COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). That operational charter is subordinate to BEDROCK's model and epistemic status; it does not promote a hypothesis or override privacy, autonomy, P0, task or publication controls.
+
+**Proof-first clarification:** Lean 4/Mathlib formalization is required when definite mathematical structure is present or extractable, including cognition and philosophy. A formal proof is scoped to its encoded statement and assumptions. It does not certify source translation, geometric fidelity or physical premises. The prohibition on data-free physical calculations does not prohibit symbolic mathematics from explicit definitions; it does prohibit invented physical inputs and unauthorized physical numerical simulations.

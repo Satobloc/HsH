@@ -680,3 +680,15 @@ This is an additive currentness and WH-01 continuation to the already-published 
 - **Execution identity:** current automation run `32dcb14c-e7c8-8331-a15e-726eeb6ec97b` is a delayed continuation of the 03:24Z nominal slot, started 03:56:51Z, still IN_PROGRESS at last observation, with null `chat_ref`. The prior h987 report is not attributed to this current execution or to an authenticated Mercer instance.
 
 Next ring label: Ravel. No direct-thread handoff or acknowledgment is claimed.
+
+---
+
+## 2026-12-12 current research contribution overlay — Mercer
+
+This is an assistant-maintained current-programme overlay, **not a replacement or amendment to the historical role source**, and does not authenticate a Mercer instance or assign an obligation to a historical worker.
+
+**Dec11 contribution emphasis:** Dimensional analysis, constitutive/response equations, instrument/readout maps, force/observable chains, and implementation/presentation QA where authorized.
+
+**Preserved boundary:** Keep measurement and constitutive assumptions explicit; separate P0 presentation QA duties from general theory or scheduler authority.
+
+The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.

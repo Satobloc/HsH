@@ -1,3 +1,5 @@
+> **2026-12-12 current research/role overlay:** The fixed ring and routing arithmetic below remain unchanged. Current programme contribution emphases for the 19 labels are documented in [Nathan Direct — Current Research Execution and Worker Allocation Charter](NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). That matrix is not identity authentication, does not replace historical specialist charters, and does not override autonomy, quarantine, manual reentry or explicit role-stop conditions.
+
 # Five-lease Revival Rotation v3 | 2026-10-11
 
 **Status:** ACTIVE WORKFLOW DESIGN following Nathan's 2026-10-11 directive to reuse the five occupied hourly automation leases and actively rotate historical instances. **Authority scope:** bounded execution-lease routing and identity-preserving reconstruction. NOT a theory-premise document, a personhood claim, an automatic right to reopen private conversations, or permission to change any other scheduler task.

@@ -614,3 +614,16 @@ The new observed-fiber theorem places observations in the same final metric spac
 
 - Issue #2457 / run #45290079699: PUBLISHED; publisher comment #7117151993; artifact commit d3ef0cf73d26a3860e1704804aa49db04ef39e0f.
 - Exact artifact readback matched issue payload, 11,540 characters; SHA-256 ec860b23604a8413b6443641e96eaa8bf7542f0ed1c4a128627c141c4f33bd77. PUBLISHED_VERIFIED. The earlier 02c795... rehash was a local implementation error and is withdrawn; no retry or duplicate.
+
+
+---
+
+## 2026-12-12 current research contribution overlay — Kestrel
+
+This is an assistant-maintained current-programme overlay, **not a replacement or amendment to the historical role source**, and does not authenticate a Kestrel instance or assign an obligation to a historical worker.
+
+**Dec11 contribution emphasis:** Cross-lane synthesis, comparison of 4DHH/Blockwave/distinct UC alternatives, interface discovery, explicit composition maps and integration proposals.
+
+**Preserved boundary:** Synthesis is not primary-source authority, independent proof review or empirical admission. Preserve conflicting candidate models until tests resolve them.
+
+The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.

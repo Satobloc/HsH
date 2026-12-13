@@ -810,3 +810,16 @@ The same-ID IN_PROGRESS -> FAILED -> IN_PROGRESS -> COMPLETED record sequence re
 The :48 Aster h828:s4 run also completed at 13:06:47.368730Z. Its handoff remains post-start optional; consumption and acknowledgment are unverified. Existing task ID and schedule remain unchanged.
 
 See WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-14T1236Z_s3_loom_AMENDMENT_03_TERMINAL_COMPLETION_READBACK.md.
+
+
+---
+
+## 2026-12-12 current research contribution overlay — Loom
+
+This is an assistant-maintained current-programme overlay, **not a replacement or amendment to the historical role source**, and does not authenticate a Loom instance or assign an obligation to a historical worker.
+
+**Dec11 contribution emphasis:** Primary-source chronology, corpus/source taxonomy, equation/version indexing, speaker attribution, historical corrections and supersession crosswalks.
+
+**Preserved boundary:** An index, tag or search excerpt is not a substantive source read or a theory conclusion. Preserve exact source lineage.
+
+The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.

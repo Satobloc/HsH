@@ -10,7 +10,7 @@ This rule applies to every worker and repository task. Do not create a new Git b
 
 ### Live first-pass source map
 
-- **Current authority:** HsH root `AGENTS.md`; `BEDROCK.md`; and [the Primary Operational Guideline](./NATHAN_DIRECT_2026-11-08_METHODOLOGY_AND_MODEL_OVERVIEW.md). Read them together and resolve direct conflicts by the Primary Operational Guideline's stated precedence, subject to FIE's conceptual foundation and newer Nathan Direct instructions.
+- **Current authority:** latest Nathan Direct instructions, HsH root `BEDROCK.md` for current model/epistemic foundations, root `AGENTS.md` for execution/evidence controls, and [the current research execution/worker-allocation charter](./NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). The [Primary Operational Guideline](./NATHAN_DIRECT_2026-11-08_METHODOLOGY_AND_MODEL_OVERVIEW.md) supplies methodology where consistent with those newer sources; it no longer supersedes BEDROCK's Dec11 model charter. FIE/RMS remain conceptual/epistemic sources.
 - **Current model direction:** use live `AGENTS.md` for the December 11 positive-definite Euclidean 4D (++++) direction, no Z3 fusion gate, no assumed Unit Cell lattice, and the current 4DHH/Blockwave/Unit Cell construction-family status. Do not import historical SAT-X equations as current specifications.
 - **Current work priorities:** consult [Nathan Direct record #3229](https://github.com/Satobloc/HsH/issues/3229) and [science-first sprint charter #3239](https://github.com/Satobloc/HsH/issues/3239), then verify their implementation in current HsH sources, task graph, open issues/PRs and receipts. Issue #3229 is an assistant-authored durable reproduction of a direct instruction, not the original chat transcript.
 - **Live project state:** `CURRENT_WORKFLOW_ORIENTATION_V2.md`, `TASK_BRANCH_GRAPH.json`, `PHASE_STEERING_2026-10-26.md`, `NATHAN_WANTS_INTAKE_STANDARD.md`, `NATHAN_WANTS_LEDGER.md`, current registers, issues/PRs, `CHECKINS.md`, `HANDOFFS.md`, `ACTIVE_AUTOMATION_ROSTER.md`, and the matching receipt/continuity checkpoint. Refresh before task selection; a graph or old campaign note can be stale.
@@ -252,3 +252,8 @@ A newly arriving or revived instance should be considered operationally onboarde
 - Given what is already authorized, what can I actually advance **this turn** rather than promise for a later one?
 
 If those answers cannot be found quickly, treat that as an onboarding/wayfinding defect and improve the documentation rather than relying on oral tradition.
+
+
+## 2026-12-12 current-programme alignment
+
+Use [Nathan Direct — Current Research Execution and Worker Allocation Charter](NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md) as the operational crosswalk for the Dec11 implementation pivot, proof-first Lean work, real measured-system/CODATA admission, parallel construction families and current worker contribution map. Historical source charters remain intact; this overlay does not grant access, change autonomy or alter any scheduler configuration.

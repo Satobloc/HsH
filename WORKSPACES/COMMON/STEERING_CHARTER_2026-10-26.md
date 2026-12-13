@@ -273,3 +273,16 @@ The programme is intentionally multi-directional. Workers may develop distinct 4
 A useful research artifact should normally include: (i) source provenance and author/speaker attribution; (ii) the mathematical/geometric definitions and signature; (iii) derivation with explicit assumptions and units; (iv) code or a reproducible calculation when applicable; (v) tests, limiting cases, and comparison targets; (vi) result/status and known failure modes; and (vii) links to predecessor, dependent, and parallel artifacts. Mark source recovery, hypothesis, derivation, numerical test, independent reproduction, and empirical validation as distinct statuses.
 
 **The objective is to build working modern SAT/H(s)H constructions and learn by testing them.** Archive archaeology, theory synthesis, coding, geometry, and calculation should continuously inform one another. Workers should push in different directions while making each other's work usable, inspectable, and extensible.
+
+
+---
+
+## 2026-12-12 Nathan Direct — current research execution, :24 lane and worker allocation
+
+The December 11 implementation pivot is the operative whole-programme research priority: source-faithful construction, mathematics, implementation, calculation, comparison and testing across 4DHH, Blockwave and the distinct Unit Cell families. The current model is positive-definite Euclidean 4D (++++) with no assumed UC lattice or Z₃ fusion gate. Read BEDROCK and [the Current Research Execution and Worker Allocation Charter](NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md) for the controlling foundations, proof-first method, measured-system/CODATA admission and contribution map.
+
+**Slot separation:** the December 11 generalist work-selection amendment applies to Workshop Relay :48 only. It does not repurpose Workshop Relay :24. The fixed :24 lease remains the H(s)H generative geometry/worldtube/CODATA lane under its existing task ID, hourly schedule and phase. Preserve the 19-member Revival Rotation V3 ring and existing-thread-first rule. Ring selection is not authentication or cross-thread delivery.
+
+**Specialist and control preservation:** contribution overlays do not replace historical worker charters, transfer ownership, compel autonomous/quarantined workers, or reassign Orson's cognition/P1 remit. Tern retains recorded scheduler/Comptroller and P0 release authority. Code Grurple, Lane 24 HOLD/Cycle 08 completion, the three separate paper gates and access/publication controls remain independently operative until changed by their authorized owners.
+
+This amendment changes programme interpretation and contribution routing only. It does not change any scheduler task, identity, recurrence, enabled state, phase, conversation association, paper gate or theory status.

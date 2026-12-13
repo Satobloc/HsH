@@ -1,3 +1,7 @@
+> **2026-12-12 current programme overlay:** Lane 24's substantive research target is H(s)H generation/worldtube characterization under the Dec11 4DHH-first, Blockwave/Unit Cell-parallel, Euclidean (++++) foundation. Prioritize source-locked constructions, explicit typed maps, conditional mathematics/Lean 4, implementation and comparison with actual measured systems; CODATA comparisons require the exact adjustment/version and measurement/correlation/uncertainty history. Use [the current research execution charter](NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md).
+>
+> **Control interlock unchanged:** this overlay does not clear Code Grurple P0, stand down Tern, start Cycle 09, admit a P2 system, advance a paper gate, authorize a data-free physical calculation, or promote BEDROCK. Retain the P0 / BACKSEAT / HOLD conditions below until the authorized release trigger is actually verified.
+
 # Lane 24 Geometry / H(s)H Generation — Quick Capsule
 
 **Status:** EXPERIMENTAL NAVIGATION AID / assistant-maintained / not a theory premise, worker-authored check-in, new task system, or priority authority.  

@@ -104,3 +104,8 @@ The programme is intentionally multi-directional. Workers may develop distinct 4
 A useful research artifact should normally include: (i) source provenance and author/speaker attribution; (ii) the mathematical/geometric definitions and signature; (iii) derivation with explicit assumptions and units; (iv) code or a reproducible calculation when applicable; (v) tests, limiting cases, and comparison targets; (vi) result/status and known failure modes; and (vii) links to predecessor, dependent, and parallel artifacts. Mark source recovery, hypothesis, derivation, numerical test, independent reproduction, and empirical validation as distinct statuses.
 
 **The objective is to build working modern SAT/H(s)H constructions and learn by testing them.** Archive archaeology, theory synthesis, coding, geometry, and calculation should continuously inform one another. Workers should push in different directions while making each other's work usable, inspectable, and extensible.
+
+
+## 2026-12-12 current-programme boundary
+
+The December 11 whole-physics pivot makes source-faithful SAT/H(s)H construction, implementation, mathematics, calculation and testing the primary research programme. Big Push remains the supporting workflow/continuity/archive-methodology programme defined here, not a co-equal competing theory-research prong. Its historical heartbeat and :00 continuity rules are preserved. They do not alter the fixed :24 H(s)H generative geometry/worldtube/CODATA lane or any scheduler lease. See [current research execution charter](../NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md) and live BEDROCK.

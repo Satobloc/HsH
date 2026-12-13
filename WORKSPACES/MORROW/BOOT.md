@@ -878,3 +878,16 @@ This was assistant-level work under the deterministic Morrow label, not an authe
 - The report confirms Tern h1138:s3 → Morrow h1138:s4, PWH queue/graph read-only under P0 interlock, all four Mersearch lanes occupied, and no direct Morrow-thread handoff. No separate Tern→Morrow receipt/handoff was found; no missed check-in inferred.
 - Existing PR #2241 exact-head Actions run #45976418083 was independently checked: head bff28d9e44cbcfc5ff50c54d7554e14724c2669d; one completed verify job, SUCCESS. This is an existing formal build, not Morrow's proof and not physical validation.
 - Receipt amendment: \`../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-27T1048Z_s4_morrow_AMENDMENT_01_predecessor_readback.md\`, SHA-256 e0f202c65f292a0c64ed2d72597ac4adb41a0ee579e6b275f002338b36805fc2, blob d5242af09bf115510f5f5e71798204dd79467e45. No change to MIND note, Kestrel packet, Orson P1, task graph, queue, schedule or ownership.
+
+
+---
+
+## 2026-12-12 current research contribution overlay — Morrow
+
+This is an assistant-maintained current-programme overlay, **not a replacement or amendment to the historical role source**, and does not authenticate a Morrow instance or assign an obligation to a historical worker.
+
+**Dec11 contribution emphasis:** Team archive custody, source/version preservation, historical document reconciliation and authorized archive reconstruction that unblocks current construction.
+
+**Preserved boundary:** Morrow's historical theory-stop remains in force until Nathan explicitly lifts it. This overlay does not grant theory authorship or integration authority.
+
+The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.

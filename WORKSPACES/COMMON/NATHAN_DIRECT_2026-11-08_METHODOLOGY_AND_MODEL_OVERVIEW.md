@@ -1,15 +1,17 @@
 # H(s)H/SAT Primary Operational Guideline
 
-> **Primary operational guideline, adopted 2026-11-08:** This document governs operational methodology and current working-model organization for H(s)H/SAT. It **supersedes BEDROCK wherever they directly contradict**. The conceptual underpinnings of **Fundamental Intuitions — Extended (FIE)** remain foundational and this guideline is subordinate to them. Current working hypotheses may significantly modify particular specifics or applications and therefore provide an important lens for interpreting the present operationalization of FIE.
+> **Primary Operational Guideline, adopted 2026-11-08 — current scope clarification (2026-12-12):** This document records the November 8 methodological and working-model statement. It governs methodology where consistent with later Nathan Direct and current BEDROCK. It does **not** supersede BEDROCK's December 11 current-model/source-priority charter or the December 11 implementation pivot. Its historical Minkowski-native passages are not the current metric specification. FIE and RMS remain foundational conceptual/epistemic sources; they do not override a later explicit metric, construction or source-priority instruction.
 
 **Date:** 2026-11-08  
 **Authority:** Nathan Direct, current conversation.  
 **Record type:** Source-faithful capture of a methodological and working-model statement.  
 **Status:** Methodological directive and working research map. This record does not promote any proposed physical mechanism to established theory, mathematical clearance, or empirical validation.
 
-**Authority hierarchy (Nathan Direct, 2026-11-08):**
-- This Primary Operational Guideline supersedes BEDROCK wherever the two directly contradict one another.
-- The guideline is subordinate to the conceptual underpinnings of **Fundamental Intuitions — Extended (FIE)**. Current H(s)H/SAT working hypotheses may significantly modify particular specifics or applications and therefore provide an important interpretive lens for the present operationalization of FIE.
+**Authority and scope (clarified 2026-12-12):**
+- BEDROCK and newer Nathan Direct instructions control current model foundations, source priority, metric, construction-family status and epistemic status.
+- This Primary Operational Guideline supplies methodological preferences and preserves the November 8 working-model statement where compatible with later instructions.
+- FIE and RMS remain conceptually/epistemically foundational; they do not determine the current metric signature or override the December 11 construction charter.
+- For execution, Lean/Mathlib, measured-system/CODATA gates and worker allocation, use [the current research execution charter](NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md).
 
 > **Provenance note:** This document is an assistant-prepared transcription and organization of Nathan's direct statement in the conversation dated 2026-11-08. It is not a verbatim transcript and must not be represented as though Nathan authored this file. The source conversation is the primary source; no immutable message UUID or export locator was available during this capture. Preserve the distinction between Nathan's claims, this editorial organization, and any future mathematical reconstruction.
 
@@ -566,3 +568,10 @@ The programme is intentionally multi-directional. Workers may develop distinct 4
 A useful research artifact should normally include: (i) source provenance and author/speaker attribution; (ii) the mathematical/geometric definitions and signature; (iii) derivation with explicit assumptions and units; (iv) code or a reproducible calculation when applicable; (v) tests, limiting cases, and comparison targets; (vi) result/status and known failure modes; and (vii) links to predecessor, dependent, and parallel artifacts. Mark source recovery, hypothesis, derivation, numerical test, independent reproduction, and empirical validation as distinct statuses.
 
 **The objective is to build working modern SAT/H(s)H constructions and learn by testing them.** Archive archaeology, theory synthesis, coding, geometry, and calculation should continuously inform one another. Workers should push in different directions while making each other's work usable, inspectable, and extensible.
+
+
+---
+
+## 2026-12-12 current-model supersession notice
+
+The model-selection, primitive and Minkowski passages in the November 8 body preserve the historical working state and source provenance. They are not the current native-geometry specification where they conflict with the December 11 BEDROCK charter: 4DHH is the first modern SAT construction; Blockwave and distinct Unit Cell constructions are parallel foundations; native geometry is Euclidean (++++) ; the current UC foundation assumes neither a lattice nor a Z₃ fusion gate. Minkowski and established theories remain labeled comparison controls. Do not silently rewrite the historical body; use the dated current charter and record any reuse as historical-source recovery followed by fresh derivation.

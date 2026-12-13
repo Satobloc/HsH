@@ -53,11 +53,11 @@ Use this shared project-level hierarchy as a default. Specific Nathan Direct ins
 
 | Class | Meaning |
 |---|---|
-| **P0 — immediate control / emergency** | Active safety, integrity, publication, or operational emergency; explicit urgent Nathan direction. Active Code Grurple interlock remains an overriding current control while active. |
-| **P1 — core theory and protected milestones** | Core SAT/H(s)H theory, required geometry-first gates, and fixed-date campaign commitments with named ownership. Existing P1 paper commitments remain protected; do not demote them merely because the broad subject is LLM cognition. |
-| **P2 — strategic second tier** | Whirligig; bounded operational investigations whose evidence window or unresolved dependency makes timely completion important; other explicitly elevated strategic work. Whirligig remains below core theory and above general LLM-cognition and general provenance/archival work. |
-| **P3 — general specialist and provenance work** | General LLM-cognition research outside protected P1 deliverables, general provenance/archival enrichment, and ordinary specialist development. |
-| **P4 — discretionary / exploratory backlog** | Useful but non-urgent exploration, optional enrichment, and work without a current dependency or deadline. |
+| **P0 — immediate control / interlock** | Safety, security, source integrity, publication and operational emergencies; current Code Grurple P0 remains overriding until its authorized standdown. P0 ownership/release authority is not transferred by this priority table. |
+| **P1 — current science construction and protected commitments** | Source-faithful 4DHH-first SAT/H(s)H construction; parallel Blockwave and distinct Unit Cell development; explicit mathematics, Lean 4/Mathlib, implementations, calculations from real measurements, cross-sector comparisons, repairs and independent tests. Protected campaign deliverables retain their own owners and gates: in particular Orson's P1 cognition remit remains Orson-owned and protected. |
+| **P2 — enabling strategic work** | Measured-system acquisition/readiness, calibrated readout and dataset preparation, Whirligig/solver development, CODATA source/evaluation reconstruction, standard-physics comparisons, infrastructure/tooling that unblocks P1 construction or tests, and bounded secondary investigations. Elevation depends on a real dependency or discriminating payoff. |
+| **P3 — specialist, source and continuity support** | Archive/provenance work, literature/citation crosswalks, worker continuity, general specialist work and operational documentation when they enable or protect current construction/testing or a required gate. |
+| **P4 — discretionary backlog** | Useful but non-urgent exploration without a current dependency, evidence window or deadline. |
 | **UNCLASSIFIED** | Priority has not been established from current authority. Do not silently assign a rank by intuition; surface it for review. |
 
 Priority is not a substitute for ownership, access, or evidence. A high-ranked task can remain blocked. An item does not rise merely because it is interesting or easy.
@@ -153,3 +153,8 @@ Prioritize minimality gains, modest extensions with a clear payoff, discriminati
 ### 9.5 Regular review and adoption evidence
 Every actual activation includes a lightweight intake/fallow/queue scan. The deeper review at least every five actual completed activations must explicitly inspect Nathan-origin commitments, missed pickup, aged/fallow tasks, historical candidates and whether durable items were actually delivered to workers. Trigger earlier after any new Nathan priority, missed pickup, major dependency change, milestone or report of stranded work. Record queue aging, priority changes, delivery/consumption evidence, owner, blocker, escalation and outcome. A published rule is not proof of adoption; audit real receipts and execution.
 
+
+
+## 2026-12-12 Nathan Direct — science-first priority clarification
+
+The December 11 programme pivot supersedes any reading of the older priority table that would make archive administration, manuscript production, a particular tool, or an old lane label the general project default. Current science construction and testing is the primary programme; the P1/P2/P3 campaign labels remain separate manuscript gates, not the whole task hierarchy. The 19-worker contribution map and lane-specific protections are in [the current research execution charter](NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Preserve P0 interlocks, Orson's protected cognition ownership, historical autonomy/quarantine, actual delivery evidence and existing scheduler configuration.

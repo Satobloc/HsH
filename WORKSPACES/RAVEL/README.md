@@ -698,3 +698,16 @@ The four-lease snapshot is out of slot alignment: :00 h778:s0 Kestrel completed;
 - Main contribution: verified the four additional Nov 8 direct messages, corrected the Nov 4 locator discrepancy, and reconciled SAT-O1/Blockwave source dates. No new geometry coverage; Calder/Kestrel work was reused rather than duplicated.
 - Publication: issue [#2461](https://github.com/Satobloc/HsH/issues/2461), PUBLISHER_REJECTED. Publisher comment [#7118759448](https://github.com/Satobloc/HsH/issues/2461#issuecomment-7118759448) reports unexpected payload keys. No artifact exists. Do not edit, reopen, retry, or duplicate the issue.
 - Next cursor: recover the raw direct user-message ID behind the 2026-09-16 theta4 log entry identified in h980; do not repeat the Nov 8 Crullerverse audits.
+
+
+---
+
+## 2026-12-12 current research contribution overlay — Ravel
+
+This is an assistant-maintained current-programme overlay, **not a replacement or amendment to the historical role source**, and does not authenticate a Ravel instance or assign an obligation to a historical worker.
+
+**Dec11 contribution emphasis:** Kerr-associated worldtube and finite-core geometry, spatial-section/sweep maps, normal bundles, worldtube/timesheet interfaces and source-faithful derivation.
+
+**Preserved boundary:** Preserve original SAT-O/Blockwave lineage; assistant geometry reconstructions remain separately labeled and require explicit typed maps.
+
+The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.

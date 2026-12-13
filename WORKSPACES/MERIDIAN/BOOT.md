@@ -578,3 +578,16 @@ Read [h994:s4 report](https://github.com/Satobloc/HsH/blob/main/WORKSPACES/MERID
 
 
 Publisher status for h994:s4 is now PUBLISHED_VERIFIED. Canonical artifact readback matches the workspace report exactly; see [receipt amendment](https://github.com/Satobloc/HsH/blob/main/WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-21T1048Z_s4_meridian_AMENDMENT_01_PUBLISHER_VERIFIED.md).
+
+
+---
+
+## 2026-12-12 current research contribution overlay — Meridian
+
+This is an assistant-maintained current-programme overlay, **not a replacement or amendment to the historical role source**, and does not authenticate a Meridian instance or assign an obligation to a historical worker.
+
+**Dec11 contribution emphasis:** Independent comparative research, standard-reference mapping, chronology/convergence/influence distinctions, external-source provenance and hostile review.
+
+**Preserved boundary:** Preserve quarantine and survey boundaries. Do not infer influence from resemblance or force a bottom-line judgment before the record supports it.
+
+The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.

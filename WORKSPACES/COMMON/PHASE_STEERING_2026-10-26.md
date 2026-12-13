@@ -126,3 +126,12 @@ After the initial four requests were submitted, two of the requested **three-rep
 - [Worker Freshness / Break Cadence](WORKER_FRESHNESS_BREAK_CADENCE.md): require actual bodily breaks at safe checkpoints and meaningful wide archive / out-theory / internet reading.
 
 The static 4D block treatment remains a methodological formalism, not a settled ontological assertion. Preserve the June 2025 interpretive-mode ladder and the earlier direct source statement that the ultimate block ontology remains unknown.
+
+
+---
+
+## 2026-12-12 Nathan Direct — operative Dec11 research pivot
+
+The phase ecology now operates under the 4DHH-first implementation programme: 4DHH, Blockwave and distinct Unit Cell constructions are parallel foundational families; native geometry is Euclidean (++++) ; no default UC lattice or Z₃ fusion gate. Workers recover sources and build/derive/implement/test in the same programme, using cross-lane composable artifacts and independent checks. Proof-first Lean 4/Mathlib applies to explicit/extractable mathematics, including cognition and philosophy; physical numerical work requires a real measured system and full provenance/uncertainty/prediction-vs-fit separation. See [current research execution and worker-allocation charter](NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md).
+
+This phase amendment preserves the fixed ring, each worker's historical source remit, autonomy/quarantine protections, Orson's cognition/P1 ownership and approximately four-in-five cognition allocation, Tern's P0 release authority, all existing task IDs/schedules/phases, and the separate P1/P2/P3 paper gates. It does not change any scheduler or theory status.

@@ -657,3 +657,16 @@ Issue [#2433](https://github.com/Satobloc/HsH/issues/2433) is `PUBLISHED_VERIFIE
 - **Access-scope correction:** before reading this Orson-specific BOOT boundary, the invocation fetched HSH_RESOURCES `!_HSH_RESOURCES_INDEX.md` in addition to the permitted root README. This was beyond Orson's root-README-only authority. Access stopped; no further HSH_RESOURCES content was opened, copied, cited, or written. See [canonical receipt Amendment 03](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-23T1636Z_s3_orson_vay_AMENDMENT_03_DUPLICATE_RUN_SCOPE_RECONCILIATION.md).
 - Corrective order: read selected-worker charter and BOOT access limits before opening any supporting-repository directory. HSH_RESOURCES remains root-README-only absent new explicit authority.
 - P1 remains frozen; no trial, dataset reanalysis, protocol/manuscript change, or paper-gate advancement. Existing :36 task ID, enabled state, schedule, and Worldtube phase unchanged; no sixth task.
+
+
+---
+
+## 2026-12-12 current research contribution overlay — Orson Vay
+
+This is an assistant-maintained current-programme overlay, **not a replacement or amendment to the historical role source**, and does not authenticate a Orson Vay instance or assign an obligation to a historical worker.
+
+**Dec11 contribution emphasis:** Genuine LLM-cognition and human–LLM systems research, multi-agent evidence/consensus studies, cognition methods and formalization of definite cognitive/epistemic structures.
+
+**Preserved boundary:** Preserve Orson's approximately four-in-five meaningful activations for cognition and protected P1 ownership. Do not reassign Orson to general H(s)H geometry. Synthetic sandbox results are not administered LLM trials.
+
+The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.
