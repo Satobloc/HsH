@@ -353,15 +353,20 @@ Complete ordered follower coverage is the construction's information-coverage co
 
 ## 10. Reference implementation
 
-- `tools/whirligig_rq/axis_pinned_analemma.py`
-- `tools/whirligig_rq/test_axis_pinned_analemma.py`
+The accompanying release bundle contains:
 
-Run from `tools/whirligig_rq/`:
+- `axis_pinned_analemma.py` — standard-library reference engine;
+- `test_axis_pinned_analemma.py` — executable regression tests;
+- the default unwrapped-curve CSV and SVG plots.
+
+Run the tests from the extracted bundle directory:
 
 ```bash
 python -m unittest -v test_axis_pinned_analemma.py
 python axis_pinned_analemma.py
 ```
+
+The intended HsH placement for later integration is `tools/whirligig_rq/`. The construction note is committed on the candidate branch; the reference engine and tests are supplied in the accompanying bundle and have not yet been copied into that branch. The canonical browser on `main` has not been changed.
 
 The reference engine inverts each monotone bearing equation directly and computes the midpoint-to-sphere intersection analytically. Arclength quadrature is used only to evaluate the Analemma's continuous material-phase law.
 
