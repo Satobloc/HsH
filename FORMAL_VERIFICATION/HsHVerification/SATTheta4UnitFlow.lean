@@ -71,6 +71,27 @@ theorem beta_multiplier_redefinition
       (lambda - (beta / 2) * boxTheta) * constraint := by
   ring
 
+
+/-- A positive diagonal metric in four real dimensions assigns a
+    nonnegative squared norm to every vector. -/
+def positiveDiagonalNormSq4 (w u : Fin 4 → ℝ) : ℝ :=
+  ∑ i, w i * (u i) ^ 2
+
+/-- No real four-vector has squared norm -1 under strictly positive
+    diagonal metric weights. This checks the Euclidean signature
+    incompatibility of the archived unit-timelike constraint in this
+    explicitly represented diagonal-frame case. -/
+theorem positiveDiagonalNormSq4_ne_neg_one
+    (w u : Fin 4 → ℝ) (hw : ∀ i, 0 < w i) :
+    positiveDiagonalNormSq4 w u ≠ -1 := by
+  have hnonneg : 0 ≤ positiveDiagonalNormSq4 w u := by
+    unfold positiveDiagonalNormSq4
+    exact Finset.sum_nonneg fun i hi =>
+      mul_nonneg (le_of_lt (hw i)) (sq_nonneg (u i))
+  intro h
+  rw [h] at hnonneg
+  norm_num at hnonneg
+
 end HsHVerification.SATTheta4UnitFlow
 
 /-!
