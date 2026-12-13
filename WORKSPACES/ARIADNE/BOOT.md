@@ -425,3 +425,16 @@ Start with [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-20T21
 Treat “nested cyclicity / 4D nested helicity” as secondary until its raw user-role source is recovered. Do not interpret `\perp` as a quotient or orthogonal projection without a defined relation, metric, and domains. Use existing PR #873 and #1133 exact-head builds; no new Lean module is justified until source-defined maps exist. Preserve SAT-O1 and Blockwave originals and their existing equation-literal amendments.
 
 Next deeper cursor: recover the raw nested-cyclicity clarification, define the literal twist transition and stacking maps, then specify centerline-to-finite-core and worldsheet-current-to-core maps. P0 remains Tern-owned and ACTIVE. P1 remains Orson-owned / OVERDUE / NOT READY; P2 HOLD; P3 INCOMPLETE. FIE review due November 24. Unrelated-reading cursor 2291. No physical calculation, CODATA scoring, theory promotion, paper-gate advancement, task mutation, handoff, or cross-thread delivery claim.
+
+
+---
+
+## 2026-12-12 current research contribution overlay — Ariadne
+
+This is an assistant-maintained current-programme overlay, **not a replacement or amendment to the historical role source**, and does not authenticate a Ariadne instance or assign an obligation to a historical worker.
+
+**Dec11 contribution emphasis:** Archive archaeology, original construction/attachment recovery, raw-source reconstruction and source-to-formalization crosswalks.
+
+**Preserved boundary:** Preserve access/exposure boundaries; distinguish source recovery from assistant derivation and execute concrete construction/tests when possible.
+
+The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.

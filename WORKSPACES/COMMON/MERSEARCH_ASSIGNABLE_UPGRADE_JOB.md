@@ -1,5 +1,11 @@
 # Mersearch assignable upgrade job
 
+> **SEARCH-SOFTWARE ACCESS — USE THE CONNECTED GITHUB TOOL**
+>
+> Mysearch and Mersearch are repository-resident search systems, not standalone connector tools. Use connected GitHub repository operations for source, request, configuration, commit, and artifact access. Invoke documented GitHub Actions workflows only when workflow dispatch is actually exposed in the current session; an absent dispatch action means no workflow run has occurred. Verify the run ID, attempt, job conclusion, request-scoped artifacts, and independent readback before reporting execution. GitHub code search and ordinary file search are not execution of the Mysearch or Mersearch engines. State unavailable operations and any fallback explicitly.
+>
+
+
 **Job ID:** `INFRA-MERSEARCH-1.1-PROMOTION`  
 **Status:** ACTIVE / SUPPORTING INFRASTRUCTURE  
 **Nathan-direct priority:** 2026-09-21 — attend to the pending search-script upgrades because they are now relieving bottlenecks in other lanes; make the work Comptroller-assignable and worker-requestable.  

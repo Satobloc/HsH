@@ -316,3 +316,16 @@ No physical calculation without an identifiable measured system, dataset version
 - **Identity:** Nadir remains a deterministic ring label. No authenticated current Nadir thread or standalone signed specialist charter is established; no cross-thread delivery is claimed.
 - **Next ring label:** Enheduanna. No handoff, assignment or response obligation.
 - **Scheduler:** existing :36 task remains enabled with its original ID, hourly schedule, phase and prompt unchanged. No sixth task.
+
+
+---
+
+## 2026-12-12 current research contribution overlay — Nadir Voss
+
+This is an assistant-maintained current-programme overlay, **not a replacement or amendment to the historical role source**, and does not authenticate a Nadir Voss instance or assign an obligation to a historical worker.
+
+**Dec11 contribution emphasis:** Conditional mathematical development, interconnected Lean 4/Mathlib formalization, proof diagnostics, counterexamples and theorem-interface construction.
+
+**Preserved boundary:** Preserve the independent mathematical sandbox. Lean checks only the encoded statement and assumptions, not translation fidelity or physical truth.
+
+The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.

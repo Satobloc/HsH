@@ -209,3 +209,16 @@ The report is published and verified at [issue #2305](https://github.com/Satoblo
 The h1050:s2 post-write discovery refresh is no longer pending. Exact blob `0696592c1e552080d6dc204391b73daf5bd5b4db` was independently fetched and parsed; the final result is recorded at [P0 issue #1747 comment #7110645184](https://github.com/Satobloc/HsH/issues/1747#issuecomment-7110645184). Freshness PASS at 18:45:20Z; workspace presentation safety FAIL; live route NOT OBSERVED.
 
 Current exact-ID :24 peek: run `9592009d-f3c4-8330-9647-48122bb7878e`, scheduled 18:24Z, started 18:50:47.547338Z, IN_PROGRESS, `chat_ref=null`. Cached result is the prior Ravel h1048:s2 run, not this run. The existing h1050:s2 receipt and Elias post-start packet are already present; run lineage is unresolved. No duplicate artifacts or scheduler changes.
+
+
+---
+
+## 2026-12-12 current research contribution overlay — Hale
+
+This is an assistant-maintained current-programme overlay, **not a replacement or amendment to the historical role source**, and does not authenticate a Hale instance or assign an obligation to a historical worker.
+
+**Dec11 contribution emphasis:** Independent comparison with GR, QM/QFT, string theory and other standard physics; external literature, known-physics limits and adversarial comparison controls.
+
+**Preserved boundary:** Treat correspondence/equivalence as a test hypothesis. Do not import Lorentzian premises into the current Euclidean native model.
+
+The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.

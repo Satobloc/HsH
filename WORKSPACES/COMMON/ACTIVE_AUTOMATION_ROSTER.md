@@ -1,4 +1,10 @@
 > **LIVE SCHEDULER READBACK — 2026-10-26 (NEWER THAN ALL SNAPSHOTS BELOW).** In response to Nathan's direct delegation of joint methodology/steering authority, all five **existing** enabled hourly task IDs have been updated in place to charter-first **Workshop Relay** instructions. They still fire hourly at the same local minute and execute the same 19-worker deterministic rotation. No additional active recurrence was created and the disabled Tern/Shuttle task remains disabled. Primary worker remits (especially Orson's LLM cognition), non-theory source reading, tool recon, P1/P2/P3 manuscript dates, real-data-first calculations and anti-rut checks are now in their live prompts. This is **verified scheduler configuration**, not yet evidence that subsequent workers followed the instructions. See [Steering Charter](STEERING_CHARTER_2026-10-26.md), [Three Paper Campaign](THREE_PAPER_CAMPAIGN_2026-10-26.md) and [Phase Steering](PHASE_STEERING_2026-10-26.md).
+
+## 2026-12-11 Nathan Direct — :48 generalist remit clarification
+
+The :48 entry's historical display label `Workshop Relay :48 / Review` does **not** define a Review-MIND subject assignment. The existing :48 task is the Workshop Relay generalist work-selection recurrence under the 2026-12-11 [Steering Charter amendment](STEERING_CHARTER_2026-10-26.md). The :48 phase, original task ID and Revival Rotation identity selection remain unchanged. Select the highest-leverage actionable work across the current project; compare completion/checkpointing of current work with switching to a higher-value task. Worker-specific obligations apply only when that identity is selected. This note does not claim the saved automation title or inline prompt was changed; the automation service rejected that update because the current plan does not support editing hourly tasks.
+
+---
 >
 > | Phase EDT | Live title (readback) | Existing task ID |
 > |---|---|---|

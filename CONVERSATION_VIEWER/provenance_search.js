@@ -1,3 +1,12 @@
+/*
+ * ASSISTANT/WORKER ACCESS — USE THE CONNECTED GITHUB TOOL.
+ * Inspect and maintain this repository-resident search component and its index/configuration
+ * through the connected GitHub tool. Its interactive query execution occurs in the browser
+ * Conversation Viewer; GitHub code search is not a substitute for that UI or an engine run.
+ * Use the documented GitHub Actions workflow for rebuilds when available, then verify outputs
+ * through GitHub. Disclose unavailable operations; never claim an unverified run.
+ */
+
 (() => {
   "use strict";
 

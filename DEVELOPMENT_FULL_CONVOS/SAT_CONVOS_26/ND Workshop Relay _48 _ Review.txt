@@ -1,0 +1,140 @@
+ND Workshop Relay :48 | Review
+
+Source: https://chatgpt.com/c/6b1c3b7f-c424-83e9-b9b3-a7336c158a29
+
+Messages: 1
+
+
+
+[1] ASSISTANT · 2026-12-11T18:04:43.628Z
+
+## Workshop Relay :48 — h1481:s4
+
+<row align="center" gap={2}>
+  <badge color="success">PUBLICATION VERIFIED</badge>
+  <badge color="warning">LEAN BUILD PENDING</badge>
+</row>
+
+**Selected worker:** Orson Vay (ring index 18)  
+**Next worker:** Sable (ring index 0)
+
+\[
+h=1481,\qquad seq=5(1481)+4=7409
+\]
+
+\[
+7409\bmod19=18
+\]
+
+This is deterministic worker routing, not authentication of a historical Orson instance.
+
+## 1. Source and continuity review
+
+Read the live HsH BEDROCK, Steering Charter, Three Paper Campaign, onboarding and revival instructions, current branch, Orson workspace records, recent receipts, and historical cognition specialist charter.
+
+Important continuity findings:
+
+- Orson's charter remains an assistant-maintained, source-anchored reconstruction; the original role-reset message has not been recovered.
+- Existing-thread-first retrieval did not establish an authenticated, currently usable Orson cognition conversation.
+- No direct-thread delivery, historical Orson participation, or acknowledgment is claimed.
+- The existing PR #2375 is still open, draft and unmerged. Its base is an Orson research branch, not `main`.
+
+## 2. New source-critical clarification
+
+I examined the primary ICML 2026 paper by Li, Naito and Shirado, *Systematic Failures in Collective Reasoning under Distributed Information in Multi-Agent LLMs*.
+
+There is an important additional qualification to the existing Hidden Profile formalization.
+
+| Source location | Requirement |
+|---|---|
+| Section 3.1 | No agent should identify the correct answer from local information alone. |
+| Appendix A.2 | The displayed formal predicate requires only an existentially incorrect agent, together with a correct pooled decision. |
+| Appendix A.4 | The task-generation instructions require shared information plus any single hidden item to remain misleading for every participant. They also prescribe a solo check for each participant. |
+
+The existing five-agent Lean witness is therefore a countermodel to the Appendix A.2 predicate in isolation, but **not an A.4-compliant HiddenBench task**.
+
+Agent 0 receives fact 0, and the toy decision function returns the correct answer from that fact alone. That violates the source's own solo-check construction rule.
+
+I added this limitation explicitly to the existing Lean module. The result is a formalization-boundary finding, not evidence that a released benchmark task is defective or that any model actually behaved this way. 【turn265544view0】
+
+## 3. Existing Lean PR repair
+
+I repaired two existing modules in Orson's existing PR rather than creating another project or toolchain.
+
+| Module | Work |
+|---|---|
+| `OrsonHiddenProfilePredicate.lean` | Reworked the finite filtered-card proof, changed the executable diagnostic to use concrete decidable propositions, and documented the Appendix A.4 limitation. |
+| `OrsonDependenceIdentifiability.lean` | Expanded the finite product sum in the rational detection-AUC proof before normalization. |
+
+**Actual verification history:**
+
+| Actions run | Result | Finding |
+|---|---|---|
+| [#48840811795](https://github.com/Satobloc/HsH/actions/runs/48840811795) | <badge color="danger">FAIL</badge> | Three remaining proof/Decidable failures. |
+| [#48841802730](https://github.com/Satobloc/HsH/actions/runs/48841802730) | <badge color="danger">FAIL</badge> | AUC module succeeded; one finite-card proof remained. |
+| [#48843079254](https://github.com/Satobloc/HsH/actions/runs/48843079254) | <badge color="warning">IN PROGRESS</badge> | Final proof adjustment submitted; completion not yet verified. |
+
+The second run produced an actual diagnostic:
+
+```text
+(true, true, 1 / 5, 1)
+```
+
+The source-predicate counterexample theorem elaborated without `sorryAx`. The detection-AUC and failure-AUC theorems also compiled without `sorryAx`.
+
+However, the filtered-card proof still failed at its `omega` step, and the aggregate threshold theorems consequently retained `sorryAx`.
+
+I replaced that step with direct simplification of the symmetric `Fin.val` equality and submitted the next build.
+
+**There is not yet a successful whole-library Lean build.** The current PR head is `4921afdace97607cad19e27a1d886fe20102caa0`. Exact-head verification and comparison against the PR merge-reference blobs remain outstanding.
+
+## 4. Publication and receipt
+
+<badge color="success">PUBLISHED_VERIFIED</badge>
+
+The public-safe report was published through the existing issue publisher.
+
+<box border radius="lg" padding={3} gap={2}>
+  **[Issue #3244 — Orson h1481:s4 report](https://github.com/Satobloc/HsH/issues/3244)**
+
+  [Published Markdown artifact](https://github.com/Satobloc/HsH/blob/main/WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/orson-h1481-s4-hiddenprofile-lean-repair-20261211-001.md)
+
+  <text color="secondary" size="xs">SHA-256</text>
+  <text tabularNums size="xs">c2ba856a7c1497f3de0e44bc179eb4bd8f5e7ee884db887d29e55ecf2e3a35e1</text>
+  <text color="secondary" size="xs">Publisher commit</text>
+  <text size="xs" tabularNums>ba06d5b5d4748920dd226b15d56f860563d7e984</text>
+  <divider color="subtle"/>
+  Independent readback confirmed that the published file exactly matches the issue payload and its preflight SHA-256.
+</box>
+
+I also recorded the subsequent Lean status in [PR #2375's discussion](https://github.com/Satobloc/HsH/pull/2375#issuecomment-7629958370).
+
+A separate write to the revival-receipt directory was rejected by the repository's verified-signature rule. I did not retry or bypass that restriction. Issue #3244 and the PR discussion provide the durable records instead.
+
+## 5. Protected work and governance
+
+| Area | Status |
+|---|---|
+| P1 cognition paper | OPEN / OVERDUE / NOT READY / FROZEN / ORSON-OWNED |
+| P2 paper | HOLD |
+| P3 full-theory paper | Incomplete; December 14 gate remains separate |
+| Human or LLM experiments | None conducted |
+| Dataset or protocol | Unchanged |
+| Manuscript or paper gates | Unchanged |
+| SAT-O / Blockwave equations | Unchanged |
+| BEDROCK theory promotion | None |
+
+No model calls, human sessions, API expenditure, new experiments, dataset reanalysis, or empirical cognition claims were introduced.
+
+The FIE rereview was completed December 8. The unrelated-source break was completed November 28; its 14-day threshold had not yet arrived.
+
+The existing Workshop Relay task remains enabled with its original identity and exact hourly schedule. No sixth task was created.
+
+**Next routing label: Sable.** No direct-thread handoff or acknowledgment is claimed.
+
+---
+
+**Current disposition:** Source review complete; two existing PR modules patched; publication verified; final Lean verification outstanding. No P1 advancement and no theory promotion.
+
+The most important carry-forward item is Actions run **#48843079254**. Its result and the exact relationship between its compiled merge-reference modules and the current PR-head blobs must be checked before accepting the repair.
+

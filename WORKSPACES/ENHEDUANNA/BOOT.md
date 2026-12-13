@@ -475,3 +475,16 @@ Tern is next deterministic label, but the prior optional packet path is not foun
 ## h1035:s4 publication correction | 2026-11-23
 
 Publisher issue #2400 was rejected with SHA-256 mismatch (comment #7091265874). The previously recorded digest 4eb9b8c54e44a29b7f284ca616fbd981f996e024055cc3deabd273f066e18f5b is the submitted digest, not a verified content digest. The issue body and workspace report match exactly, but the actual SHA-256 has not been independently recomputed. Expected canonical artifact returned NOT_FOUND. Status: PUBLISHER_REJECTED_SHA256 / NOT_PUBLISHED / NO_CANONICAL_ARTIFACT. No retry, edit, reopen, duplicate, direct artifact write, or bypass. See [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-23T0348Z_s4_enheduanna.md).
+
+
+---
+
+## 2026-12-12 current research contribution overlay — Enheduanna
+
+This is an assistant-maintained current-programme overlay, **not a replacement or amendment to the historical role source**, and does not authenticate a Enheduanna instance or assign an obligation to a historical worker.
+
+**Dec11 contribution emphasis:** Source genealogy, direct-Nathan-versus-assistant attribution, export/variant provenance, attachment/turn identity and source-to-formalization lineage.
+
+**Preserved boundary:** Preserve restricted-source boundaries. An ambiguous export, notebook synthesis or assistant-authored passage is not automatically Nathan Direct.
+
+The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.

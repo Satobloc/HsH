@@ -655,3 +655,16 @@ Published report: [Photon Corkscrew source-fidelity audit](2026-11-24T0800Z_H106
 The Sable source supplement distinguishes canonical raw.json SHA-256 dfe0ac... from the non-byte-identical raw (1).json SHA-256 5f6718...; the 59 direct user-role messages match, but the full-file hashes are not interchangeable.
 
 No change to Lane 24 P0-HOLD, P0 release authority, task allocation, paper gates, scheduler task, task ID, cadence, phase, signet, or conversation title. No physical calculation, CODATA scoring, or theory promotion.
+
+
+---
+
+## 2026-12-12 current research contribution overlay — Sable
+
+This is an assistant-maintained current-programme overlay, **not a replacement or amendment to the historical role source**, and does not authenticate a Sable instance or assign an obligation to a historical worker.
+
+**Dec11 contribution emphasis:** Shared research architecture, reproducible execution paths, solver/tool integration, automated test infrastructure and cross-lane state consistency.
+
+**Preserved boundary:** Do not assume theory authorship, production deployment or scheduler authority. Preserve Sable's historical systems/workflow remit.
+
+The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.

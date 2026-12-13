@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# Assistant/worker access: use the connected GitHub tool for repository source,
+# request/configuration, commit, and artifact operations. Invoke documented GitHub
+# Actions workflows only when workflow dispatch is exposed; repository access and
+# workflow-run inspection do not themselves start a run. Verify run/job/artifact
+# readback before claiming execution. GitHub code search is not search-engine execution.
+
 """Build a compact sharded conversation-body search index for the public Viewer.
 
 The index stores token -> conversation-number postings only; it does not duplicate

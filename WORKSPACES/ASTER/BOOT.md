@@ -434,3 +434,16 @@ Source-locator receipt Amendment 02 records exact Library raw-export filenames: 
 - The Ariadne INBOX pointer and Common seed are repository fallback only. No new conversation or direct-thread post was created.
 - Amendment: ../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-16T0248Z_s4_aster_AMENDMENT_01_ARIADNE_EXISTING_THREAD_LOOKUP.md.
 
+
+
+---
+
+## 2026-12-12 current research contribution overlay — Aster
+
+This is an assistant-maintained current-programme overlay, **not a replacement or amendment to the historical role source**, and does not authenticate a Aster instance or assign an obligation to a historical worker.
+
+**Dec11 contribution emphasis:** Positive-definite Euclidean 4D geometry: 4DHH coordinates, frames, embeddings, normal bundles, slices, projections, cross-sections and geometric solvers.
+
+**Preserved boundary:** Preserve distinct construction objects, exact source-to-construction lineage and local/global regularity limits.
+
+The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.

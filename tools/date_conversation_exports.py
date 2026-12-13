@@ -26,7 +26,21 @@ except ImportError:  # direct script execution
 DEFAULT_ROOT=Path("DEVELOPMENT_FULL_CONVOS"); DEFAULT_TIMEZONE="America/New_York"
 PREFIX_RE=re.compile(r"^\d{2}\.\d{2}\.\d{2}•\d{2}\.\d{2}\.\d{2}•")
 HUMAN_ROLES={"user","assistant"}
-INDEX_EXCLUDED_DIRS={".GIT","PRIOR_ART","QUARANTINE","_VIEWER_EXTERNAL","DEVELOPMENT_FULL_CONVOS","LIVE CONVOS","CONVERSATION_VIEWER","__PYCACHE__"}
+# Keep the repository-remainder scan focused on conversation-source locations.
+# These support trees contain generated indexes, workflow state, schemas, and
+# project artifacts rather than ChatGPT conversation exports.
+INDEX_EXCLUDED_DIRS={
+    ".GIT","PRIOR_ART","QUARANTINE","_VIEWER_EXTERNAL",
+    "DEVELOPMENT_FULL_CONVOS","LIVE CONVOS","CONVERSATION_VIEWER","__PYCACHE__",
+    "INDEXES","WORKSPACES","TOOLS","TRAINING_SCHOOL","FORMALIZATION",
+}
+INDEX_EXCLUDED_PATH_PREFIXES={
+    ("PUBLIC_SITE","PAPERS"),
+    ("PUBLIC_SITE","STAGING"),
+    ("PUBLIC_SITE","GENERATED"),
+    ("PUBLIC_SITE","INSTRUMENTS"),
+    ("PUBLIC_SITE","LIVE_INFLUX"),
+}
 
 @dataclass
 class RenameRecord:
@@ -93,7 +107,10 @@ def candidates(root:Path)->Iterable[Path]:
     repository_remainder_scan = root == Path(".")
     for path in sorted(root.rglob("*")):
         relative_parts = path.relative_to(root).parts
+        upper_parts = tuple(part.upper() for part in relative_parts)
         if any(part.upper() in INDEX_EXCLUDED_DIRS for part in relative_parts[:-1]):
+            continue
+        if any(upper_parts[:len(prefix)] == prefix for prefix in INDEX_EXCLUDED_PATH_PREFIXES):
             continue
         # The repository-remainder corpus is deliberately limited to .json and
         # JSON-formatted .txt. Dedicated corpora retain suffix-independent scanning.

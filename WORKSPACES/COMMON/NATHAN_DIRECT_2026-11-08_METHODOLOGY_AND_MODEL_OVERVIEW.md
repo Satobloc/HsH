@@ -1,15 +1,17 @@
 # H(s)H/SAT Primary Operational Guideline
 
-> **Primary operational guideline, adopted 2026-11-08:** This document governs operational methodology and current working-model organization for H(s)H/SAT. It **supersedes BEDROCK wherever they directly contradict**. The conceptual underpinnings of **Fundamental Intuitions — Extended (FIE)** remain foundational and this guideline is subordinate to them. Current working hypotheses may significantly modify particular specifics or applications and therefore provide an important lens for interpreting the present operationalization of FIE.
+> **Primary Operational Guideline, adopted 2026-11-08 — current scope clarification (2026-12-12):** This document records the November 8 methodological and working-model statement. It governs methodology where consistent with later Nathan Direct and current BEDROCK. It does **not** supersede BEDROCK's December 11 current-model/source-priority charter or the December 11 implementation pivot. Its historical Minkowski-native passages are not the current metric specification. FIE and RMS remain foundational conceptual/epistemic sources; they do not override a later explicit metric, construction or source-priority instruction.
 
 **Date:** 2026-11-08  
 **Authority:** Nathan Direct, current conversation.  
 **Record type:** Source-faithful capture of a methodological and working-model statement.  
 **Status:** Methodological directive and working research map. This record does not promote any proposed physical mechanism to established theory, mathematical clearance, or empirical validation.
 
-**Authority hierarchy (Nathan Direct, 2026-11-08):**
-- This Primary Operational Guideline supersedes BEDROCK wherever the two directly contradict one another.
-- The guideline is subordinate to the conceptual underpinnings of **Fundamental Intuitions — Extended (FIE)**. Current H(s)H/SAT working hypotheses may significantly modify particular specifics or applications and therefore provide an important interpretive lens for the present operationalization of FIE.
+**Authority and scope (clarified 2026-12-12):**
+- BEDROCK and newer Nathan Direct instructions control current model foundations, source priority, metric, construction-family status and epistemic status.
+- This Primary Operational Guideline supplies methodological preferences and preserves the November 8 working-model statement where compatible with later instructions.
+- FIE and RMS remain conceptually/epistemically foundational; they do not determine the current metric signature or override the December 11 construction charter.
+- For execution, Lean/Mathlib, measured-system/CODATA gates and worker allocation, use [the current research execution charter](NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md).
 
 > **Provenance note:** This document is an assistant-prepared transcription and organization of Nathan's direct statement in the conversation dated 2026-11-08. It is not a verbatim transcript and must not be represented as though Nathan authored this file. The source conversation is the primary source; no immutable message UUID or export locator was available during this capture. Preserve the distinction between Nathan's claims, this editorial organization, and any future mathematical reconstruction.
 
@@ -177,7 +179,9 @@ For complex or long-running work, repositories serve as durable external memory 
 ### 8.2 Branching plans and bounded execution
 
 - Translate extended goals into a priority-aware, unfolding plan: one bounded active operation, with other branches recorded by purpose, dependency, owner or lane, stop condition, and return trigger.
-- New discoveries can create or reprioritize branches, but do not silently expand or replace the active operation.
+- New discoveries can create or reprioritize **logical task/workflow branches** in the existing task graph, issue, plan, or handoff, but do not create Git repository branches. Do not silently expand or replace the active operation.
+
+**Git-branch restraint and prompt integration (Nathan Direct, 2026-12-12):** No new local or remote Git branch/ref may be created without Nathan's explicit prior permission. Before repository work, inspect existing branches, open PRs, diffs, commits, checks, and related task records; continue or repair suitable existing work. Review and merge existing PRs promptly once the diff is correct, conflicts are resolved, mandatory checks/reviews are complete, and all applicable source, evidence, privacy, security, access and publication gates pass. Do not leave merge-ready work waiting for another cycle or ceremonial review. Do not merge drafts or work with unmet requirements. If no suitable existing branch or authorized route exists, stop and report the blocker rather than create a branch. This rule concerns Git refs only; logical task branches in `TASK_BRANCH_GRAPH.json` remain available for tracking distinct work and dependencies.
 - Each completed operation leaves an inspectable record of its question and scope, exact sources and immutable identifiers, actual read or execution extent, method and search limits, findings, uncertainty and contradictions, artifact and commit, and next cursor.
 - Preserve distinctions among Nathan Direct, primary historical source, external reference, assistant reconstruction, proposal, tested capability, and untested capability.
 - Use scripts for bulk inventories, retrieval, deduplication, calculations, calendars, scheduling diagnostics and audits where they reduce manual error. Keep inputs, scripts and outputs inspectable.
@@ -466,7 +470,7 @@ Conditions should be explicit and inspectable. The system should distinguish a v
 
 Large goals may be represented as nested investigations: programme → project → work package → operation → individual actions. Each level should have its own compact purpose, priority, dependencies, status and next return point, with links to the level above and below.
 
-An investigation may reveal new branches. Record and rank them by relevance, enabling value, urgency, uncertainty, cost and opportunity. Keep one bounded active operation where that is the appropriate control, while allowing several clearly separated branches to remain eligible, parked or assigned. Do not let the workflow graph become an uncontrolled task explosion.
+An investigation may reveal new **logical task/workflow branches**. Record and rank them in the existing task graph, issues, plans or handoffs by relevance, enabling value, urgency, uncertainty, cost and opportunity. Keep one bounded active operation where that is the appropriate control, while allowing several clearly separated logical workstreams to remain eligible, parked or assigned. This does not authorize creation of Git repository branches; the 2026-12-12 no-new-Git-branches rule applies. Do not let the workflow graph become an uncontrolled task explosion.
 
 ### 11.4 Coordination with other workers and lanes
 
@@ -568,64 +572,6 @@ A useful research artifact should normally include: (i) source provenance and au
 
 ---
 
-## Construction Map — Constraint-Driven SAT/H(s)H Reconstruction
+## 2026-12-12 current-model supersession notice
 
-**Status:** Working construction workflow; assistant-organized reproduction of the construction map supplied by Nathan in the conversation of 2026-12-11. The diagram is a process map, not a claim that every stage has been completed or that any candidate construction is validated.
-
-The construction cycle is deliberately closed. Dimensionless geometry generates candidate central actions and sector equations; independent derivation paths meet at shared constraints; one precise dimensional anchor sets scale; dimensional consequences propagate through sectors; CODATA and empirical comparisons torque the construction; and controlled perturbation/fault injection exposes failures for localization and repair. Fractalscope supplies cross-scale coarse-graining and feeds the resulting comparisons back into the construction.
-
-```mermaid
-flowchart TD
-    P[Perturbation / fault injection]
-    A[Dimensionless SAT axioms and geometry]
-    R[Failure localization and repair]
-    C[Candidate central action / geometric generator]
-    F[Fractalscope: cross-scale coarse-graining]
-    S[Sector equations and dimensionless invariants]
-    D[Star-shaped independent derivation paths]
-    N[Common constraint nodes]
-    X[One precise dimensional anchor]
-    G[Dimensional propagation through all sectors]
-    E[CODATA and empirical comparisons]
-    T[Constant torquing and closed loops]
-
-    A --> C
-    P --> R
-    R --> C
-    C --> S
-    F --> S
-    S --> D
-    D --> N
-    N --> X
-    X --> G
-    G --> E
-    F --> E
-    E --> T
-    T --> P
-    G --> F
-```
-
-### Construction sequence and operating meaning
-
-1. **Dimensionless SAT axioms and geometry.** Establish the dimensionless geometric structure before dimensional calibration. Keep definitions, signatures, namespaces, and source provenance explicit.
-2. **Candidate central action / geometric generator.** Derive candidate generators from the shared geometry and constraints. Retain competing candidates where the source or mathematics does not yet select one.
-3. **Fractalscope: cross-scale coarse-graining.** Map microstructure to effective geometry at a stated resolving scale. Specify what is preserved, averaged, and discarded; track scale-dependent effective parameters and dimensionless relations. Feed scale-aware constraints into sector construction and empirical comparison.
-4. **Sector equations and dimensionless invariants.** Derive sector-specific equations from the candidate generator and geometric structure. Identify invariant combinations and interfaces; keep sector namespaces distinct.
-5. **Star-shaped independent derivation paths.** Derive the same shared quantities or constraints through independent spokes rather than relying on one serial derivation. Preserve the provenance and assumptions of each path.
-6. **Common constraint nodes.** Intersect the independent paths at shared constraints. Disagreement is a localization signal: identify the earliest divergent assumption, definition, sign, dimension, or source equation.
-7. **One precise dimensional anchor.** Introduce one precisely known dimensional value as the scale-setting anchor only after the dimensionless structure is explicit. Record its source, uncertainty, and chosen unit convention.
-8. **Dimensional propagation through all sectors.** Propagate the anchor through every dependent sector and interface. Check dimensions and units at each edge; do not introduce hidden independent scales.
-9. **CODATA and empirical comparisons.** Compare derived quantities with appropriate reference values and observations, carrying uncertainty and residuals. Distinguish exact identities, fitted values, predictions, and post hoc matches.
-10. **Constant torquing and closed loops.** Use known constants and independently derived quantities to tighten one another. Traverse chains across sectors and return to the starting point; a closed loop must reproduce its starting constraint within stated uncertainty and tolerance.
-11. **Perturbation / fault injection.** Deliberately perturb inputs, including controlled insertion of a known-wrong measurement. Trace which downstream constraints should respond and which independent spokes should remain stable. Use the observed break pattern to localize the fault, then repair and rerun the loop.
-12. **Failure localization and repair.** Diagnose the specific source, assumption, interface, implementation, or calculation responsible. Preserve the failed state and evidence; repair the smallest responsible unit; rerun affected tests and the full relevant loop.
-
-### Mandatory interpretation safeguards
-
-- A wrong injected input should break the constraints mathematically downstream of that input; unaffected independent paths should remain stable. If an expected dependent result does not move, investigate a missing dependency or implementation path. Do not mistake indiscriminate error amplification for useful fault localization.
-- Constant torquing is reciprocal constraint checking, not permission to tune parameters until values agree. Record which quantities are independent, which are derived, and which are used as checks.
-- A dimensional anchor fixes units/scale; it must not conceal additional adjustable parameters.
-- Fractalscope is an explicit scale map, not a decorative label. Every coarse-graining operation must state its scale, input/output structures, retained information, discarded information, and effect on effective equations.
-- Preserve competing constructions until discriminating mathematics, geometry, or evidence resolves them. A closed symbolic loop is an internal consistency result, not by itself empirical validation.
-- Report actual equations, code, calculations, residuals, plots, and test outcomes. Do not report a stage as complete merely because it has been described.
-
+The model-selection, primitive and Minkowski passages in the November 8 body preserve the historical working state and source provenance. They are not the current native-geometry specification where they conflict with the December 11 BEDROCK charter: 4DHH is the first modern SAT construction; Blockwave and distinct Unit Cell constructions are parallel foundations; native geometry is Euclidean (++++) ; the current UC foundation assumes neither a lattice nor a Z₃ fusion gate. Minkowski and established theories remain labeled comparison controls. Do not silently rewrite the historical body; use the dated current charter and record any reuse as historical-source recovery followed by fresh derivation.

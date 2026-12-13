@@ -1,5 +1,32 @@
 # New / Newer / Revived Instance — Start Here
 
+## 2026-12-12 Nathan Direct — no new Git branches; integrate existing work promptly
+
+All workers follow the repository-wide rule in [AGENTS.md](../../AGENTS.md), the [Primary Operational Guideline](NATHAN_DIRECT_2026-11-08_METHODOLOGY_AND_MODEL_OVERVIEW.md), and the [Workflow Branching Map](WORKFLOW_BRANCHING_MAP.md): do not create a new local or remote Git branch/ref without Nathan's explicit prior permission. Inspect existing branches and PRs before starting or publishing work; continue/reuse existing work and merge it promptly once the diff, checks, required reviews and project gates are satisfied. Do not bypass unmet gates or leave merge-ready work waiting for another cycle. Logical task branches in the task graph remain allowed and are not Git branches.
+
+## 2026-12-11 Nathan Direct — live preflight and generalist Workshop Relay
+
+**This section supersedes older onboarding/routing language wherever it conflicts with current Nathan Direct.** In particular, the old :48 `LANE CHARTER 48 | Mind` / `Review-MIND` description is not the :48 remit. The :48 recurrence is a generalist work-selection loop; see the current [Steering Charter amendment](STEERING_CHARTER_2026-10-26.md).
+
+### Read the live control plane before selecting work
+
+1. Read latest Nathan Direct, root `AGENTS.md`, `BEDROCK.md`, and [the current research execution/worker-allocation charter](NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). BEDROCK controls current model foundations and epistemic status; AGENTS controls execution/evidence discipline. The [Primary Operational Guideline](NATHAN_DIRECT_2026-11-08_METHODOLOGY_AND_MODEL_OVERVIEW.md) supplies methodology where consistent with these newer sources; it does not supersede the Dec11 BEDROCK model charter. FIE/RMS remain conceptually and epistemically foundational. Apply the positive-definite Euclidean 4D/no-Z3/no-assumed-lattice direction.
+2. Read the current [Steering Charter](STEERING_CHARTER_2026-10-26.md), [Three-Paper Campaign](THREE_PAPER_CAMPAIGN_2026-10-26.md), [Current Workflow Orientation](CURRENT_WORKFLOW_ORIENTATION_V2.md), and [Phase Steering](PHASE_STEERING_2026-10-26.md). Treat the Three-Paper Campaign as one active workstream, not the whole relay remit.
+3. Reconstruct actionable work from `TASK_BRANCH_GRAPH.json`, `NATHAN_WANTS_INTAKE_STANDARD.md`, `NATHAN_WANTS_LEDGER.md`, project/phase registers, current open issues and pull requests, check-ins, handoffs, the active automation roster, the selected worker's continuity/checkpoint, and the latest matching receipt. Verify live state; stale indexes and summaries are not proof of current status.
+4. Apply the 2026-12-11 science-first SAT/H(s)H direction: recover original equations, preserve competing source constructions, assemble sector models around their natural central action/equation, test and repair them, compare compatible constructions, and rebuild viable SAT baselines with H(s)H extensions in separate layers. See [Nathan Direct record #3229](https://github.com/Satobloc/HsH/issues/3229) and [sprint charter #3239](https://github.com/Satobloc/HsH/issues/3239). Issue #3229 is a durable assistant-authored reproduction, not the original transcript.
+5. Select the highest-leverage actionable task across the project. Before changing course, compare the value of completing the next bounded unit and leaving a checkpoint/handoff with the value of switching to the best alternative. Explain the ranking briefly, then execute one bounded quantum.
+
+### TASKHEAD and approach protocols
+
+Read and experiment with the current [TASKHEAD grammar](https://github.com/Satobloc/BELLOMY-CASES-FULL-RECORD/blob/archive-infrastructure/bootstrap-2026-11-18/TASKHEAD.md), its [root directory map](https://github.com/Satobloc/BELLOMY-CASES-FULL-RECORD/blob/archive-infrastructure/bootstrap-2026-11-18/%E2%9D%87%EF%B8%8F%5Bc%5D.md), and [worked H(s)H publication-release example](https://github.com/Satobloc/BELLOMY-CASES-FULL-RECORD/blob/archive-infrastructure/bootstrap-2026-11-18/WORKFLOW_EXAMPLE_HSH_PUBLICATION_RELEASE.md). Use left-to-right dependency order, concise runnerbars, directory pointers, cursors, TICK/TOCK and CREDENZA persistence where they improve actual execution; do not add symbols or local dialects without checking the grammar and namespace.
+
+For epistemic and operational method, consult the FIE/RMS source materials in `Satobloc/SAT_THEORY_ARCHIVE_2023-25` (including `RMS (Radical Meta-Skepticism).txt` and `RMS THE FRAMEWORK.txt`), the HsH Primary Operational Guideline, current BEDROCK/AGENTS, and relevant methods: `WORKER_UPKEEP_AND_PRIORITY_REVIEW_PROTOCOL_2026-11-05.md`, `WORKFLOW_LEVERAGE_SIGNAL_PROTOCOL.md`, `WORKFLOW_BRANCHING_MAP.md`, `WORKER_AUTONOMY_HANDOFF_PROTOCOL.md`, `CONTINUITY_PROTOCOL.md`, `REVIVAL_ROTATION_V3_2026-10-11.md`, `REVIVAL_ROTATION_DUPLICATE_RUN_KEY_GUARD_2026-11-07.md`, `MEMORY_CREDENZA_MODEL_2026-11-19.md`, and `SHARED_STATE_WRITE_SAFETY.md`. Read each relevant live source before using it; this list is routing, not a substitute for the source.
+
+**Role rule:** the selected identity's verified history and strengths can guide fit, but do not impose a slot-wide specialty. Genuine worker-specific obligations apply only when that worker is selected. The Revival Rotation label does not authenticate an original instance or prove cross-thread delivery.
+
+---
+
+
 > ## WELCOME SIGN — THE GEOMETRY MUST MATCH THE MATH
 >
 > **A calculation can be mathematically correct and still be modeling the wrong object.**
@@ -33,6 +60,8 @@
 
 > **IMMEDIATE REFERENCE/TOOL FAMILIARITY — Nathan directive, 2026-10-05:** Before substantive work, overview-read `WORKSPACES/COMMON/REFERENCE_DESK/README.md`. Every worker is expected to know this desk exists and to become familiar with its BigBook indexes, H(s)H Toolkit/source indexes, historical/Kerr/Einstein-Minkowski references, data/index/info/tool surfaces, Nathan preference router, source-inventory route, HQ Tool Chest, and **all links carried by the current War Room `DECLARATION.txt`**. Use overview → triage → role-relevant spot/deep read; this is a familiarity/navigation requirement, not a command to ingest every large directory in one pass. Supporting-resource inclusion does not itself confer theory authority.
 
+> **NATHAN DIRECT, 2026-12-11 — LIVE-GUIDELINE CHECK AND INTENT FIDELITY:** At the start of every work session and before each new substantive task, inspect the live root `AGENTS.md`, current `BEDROCK.md`, and task-relevant governing documents/updates. Recheck live refs and intervening amendments; memory, summaries and prior reports never substitute for reading the current sources. Never substitute a different task or deliverable for what Nathan requested. If blocked, accurately explain the blocker, attempts, remaining work and what would enable completion; that is successful reporting, not task completion. A substitute presented as fulfillment is a failure. See the mandatory rules in [root AGENTS.md](../../AGENTS.md).
+
 Before choosing substantive work, read:
 
 1. `WORKSPACES/COMMON/INSTANCE_ONBOARDING_3REPO.md`
@@ -47,7 +76,7 @@ Before choosing substantive work, read:
 10. current central task/branch, directive, milestone, check-in, handoff, and execution-lease state using the live control-plane pointers below
 11. only then the repository-specific sources needed for the selected task
 
-**Training School pilot:** The [SAT/H(s)H Training School](../../TRAINING_SCHOOL/README.md) now provides a draft curriculum, portable reasoning packs, an error taxonomy, and an open practice diagnostic. New or returning workers may use the [core reasoning pack](../../TRAINING_SCHOOL/PORTABLE_ESSENTIALS/00_CORE_SCIENTIFIC_REASONING.md) plus the role-relevant packs as a training aid. This v0.1 material is under pilot; it is not theory authority, and the open practice set is not a certification benchmark. Record actual assessment results rather than treating document exposure as evidence of competence.
+**MANDATORY TRAINING INSTITUTE — FIRST PRIORITY (Nathan Direct, 2026-12-09):** The [SAT/H(s)H Training School](../../TRAINING_SCHOOL/README.md) is the first programme priority and must be used. Complete its core curriculum, the [mandatory SAT archive reading set](../../TRAINING_SCHOOL/SAT_ARCHIVE_MUST_KNOW_READING_SET_2026-12-09.md), and the required practice questions. Demonstrate transfer on an unfamiliar source. Any critical failure means **NOT QUALIFIED** for independent theory-bearing work until targeted remediation and retest. Record item-level results. The open practice set is visible and is not independent certification; a separate held-out assessment with a protected answer key remains required.
 
 **Scheduler authority is a hard workflow control.** Comptroller Tern controls scheduled tasks. As of 2026-09-23, all five active scheduler slots are committed. Do not independently create, pause, delete, repurpose, or compete for a scheduled task. Unless Nathan or Comptroller explicitly allocates scheduler capacity, instructions such as “check periodically” mean manual/opportunistic checking through live work or another already-authorized execution path. Route recurrence/cadence/slot proposals to Comptroller. See `SCHEDULER_AUTHORITY_MUST_READ.md`.
 
@@ -111,3 +140,8 @@ Returning instances may initially browse, use the Braintrust Memorial Commons, l
 If onboarding instructions and newer Nathan directives conflict, newer directives control and the onboarding docs should be corrected.
 
 > **NATHAN DIRECT 2026-10-29 — READ NATHAN FIRST:** Before doing substantive research on **any** subject, read Nathan's authentic original subject-specific words with their conversational context, corrections and revision history. Record exact immutable source SHA, message speaker and locator; distinguish his geometry from LLM-authored equations. If unavailable, mark SOURCE_RECOVERY_BLOCKED and do not posit his intent. For gravity, start from the time wavefront/wavesheet; a graviton is only a possible soliton on the timesheet, not a primary assumed object. [Mandatory full directive](NATHAN_DIRECT_2026-10-29_ORIGINAL_STATEMENT_FIRST_GATE.md). Worker receipts must prove compliance; merely publishing this instruction does not.
+
+
+## 2026-12-12 — Dec11 research execution and worker map
+
+The operative programme is actual 4DHH-first SAT/H(s)H construction, with Blockwave and distinct Unit Cell families developed and compared in parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate; proof-first Lean 4/Mathlib when definite mathematics is present; and physical calculation only from identified real measurements with provenance, units, calibration, uncertainty/covariance and prediction-versus-fit separation. Read the [current research execution and worker-allocation charter](NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). It is a contribution overlay, not worker authentication or a replacement for historical charters.

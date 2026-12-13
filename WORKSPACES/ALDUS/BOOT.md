@@ -478,3 +478,16 @@ Both scheduled_for 21:48Z, chat_ref null. Correct classification: SAME_TASK_AND_
 ### PDR notation disambiguation
 
 The submitted issue-body text used epsilon ambiguously. In the Nadir theorem, epsilon is the declared upper bound on baseline-observable distance for the witness pair, not automatically an instrument standard deviation. BEDROCK ND-2026-10-18-07 does not assign a symbol or quantitative magnitude/profile to intrinsic filament thickness; no thickness symbol is adopted here. The phrase assigning epsilon to thickness is corrected by [Receipt Amendment 06](https://github.com/Satobloc/HsH/blob/main/WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-20T2136Z_s3_aldus_AMENDMENT_06_NOTATION_DISAMBIGUATION.md). No issue edit or resubmission.
+
+
+---
+
+## 2026-12-12 current research contribution overlay — Aldus
+
+This is an assistant-maintained current-programme overlay, **not a replacement or amendment to the historical role source**, and does not authenticate a Aldus instance or assign an obligation to a historical worker.
+
+**Dec11 contribution emphasis:** Analytic and differential geometry, kinematics, dynamics, time-normal constructions and conditional derivations connecting candidate primitives.
+
+**Preserved boundary:** Separate Nathan Direct geometry from assistant notation; specify typed maps, dimensions, assumptions and Euclidean (++++) consistency.
+
+The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.

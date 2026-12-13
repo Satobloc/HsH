@@ -180,8 +180,9 @@ Distinguish NOT_RUN, BLOCKED, MISSING, NO_RESULT, FAILED, and PASSED. Do not col
 
 ## Assessment policy
 
-- New workers: complete the orientation modules and baseline diagnostic before substantive independent work.
+- New workers: complete the orientation modules, the mandatory SAT archive reading set, and the baseline diagnostic before substantive independent work.
 - Returning workers: use the diagnostic to select targeted refreshers; do not assume prior exposure equals retained competence.
 - Specialized workers: complete the portable packs relevant to their role plus the common core.
 - Reviewers: complete source, mathematics/geometry, empirical, and calibration modules before grading other workers.
-- Certification: no worker is certified by reading alone. Certification requires held-out performance with critical gates and documented evaluator limitations.
+- **Qualification failure:** any critical failure on a required question means the worker is not qualified for independent theory-bearing work. Assign targeted remediation and retest before independent assignment. An aggregate score cannot cancel a critical failure.
+- Certification: no worker is certified by reading alone. Certification requires held-out performance with critical gates and documented evaluator limitations. Self-scored open-practice results are diagnostic only.

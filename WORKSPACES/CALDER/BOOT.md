@@ -503,3 +503,16 @@ Next Lane 00 cursor: recover the raw summer 2025 Bosonic Time / Temporon source 
 ## H1054:s0 publication/source amendment (2026-11-23T2229Z)
 
 Latest H1054 report status: **PUBLISHED_VERIFIED** via existing issue #2453, publisher confirmation #7115739051. A prior completed Morrow Mersearch result supplied raw December 9, 2025 time-field / finite-slab / intersection-angle source evidence. This is not evidence for a summer 2025 “time is a boson” / “Temporon” origin; that raw source remains unresolved. See [H1054 amendment](2026-11-23T2200Z_H1054_S0_AMENDMENT_01_DEC9_RAW_SOURCE_AND_PUBLISHER_VERIFICATION.md) and the [receipt amendment](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-23T2200Z_s0_calder_AMENDMENT_01_PUBLISHED_VERIFIED_AND_DEC9_SOURCE.md). Calder's empirical/statistical/null-design specialty remains protected; Lane 00 was a one-run source-fidelity overlay only.
+
+
+---
+
+## 2026-12-12 current research contribution overlay — Calder
+
+This is an assistant-maintained current-programme overlay, **not a replacement or amendment to the historical role source**, and does not authenticate a Calder instance or assign an obligation to a historical worker.
+
+**Dec11 contribution emphasis:** Experimental design, acquisition-unit discipline, calibration, covariance, uncertainty, filtering, effective sample counts, holdout separation and falsifier design.
+
+**Preserved boundary:** Distinguish measured, derived, calibrated and fitted quantities; preserve independence and provenance requirements.
+
+The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.

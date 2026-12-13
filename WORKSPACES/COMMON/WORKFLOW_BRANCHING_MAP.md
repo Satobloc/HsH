@@ -15,6 +15,12 @@ Related controls:
 
 ---
 
+## 2026-12-12 Nathan Direct — repository branch restraint and immediate integration
+
+No worker, lane, instance, or maintenance process may create a new local or remote Git branch/ref without Nathan's explicit prior permission. Inspect and reuse existing branches/PRs; inspect their diffs, commits, checks, dependencies and related task records. Merge existing work promptly once it is correct and all required checks, reviews, and project gates pass—normally in the same activation. Do not postpone a merge-ready change for an arbitrary later cycle or ceremonial review. Do not merge drafts, conflicts, failing/pending checks, missing mandatory approvals, or work with unmet source, evidence, privacy, access, security or publication gates. If blocked, state and actively route the exact missing condition, owner and next action.
+
+**Terminology:** this map's task/workflow branches are logical workstreams recorded in `TASK_BRANCH_GRAPH.json`, issues, plans and handoffs. They may be split, prioritized, handed off or parked without creating Git refs. This distinction preserves useful task decomposition while prohibiting routine Git-branch proliferation.
+
 ## 1. Master work router
 
 ```mermaid
@@ -36,11 +42,11 @@ flowchart TD
     D4 --> E
     D5 --> E
 
-    E --> F{Existing branch already covers it?}
-    F -- Yes --> G[Join / continue / cover existing branch]
-    F -- No --> H{Does a genuinely distinct branch need to exist?}
+    E --> F{Existing task/workflow record already covers it?}
+    F -- Yes --> G[Join / continue / cover existing work]
+    F -- No --> H{Does a distinct logical task node need recording?}
     H -- No --> G
-    H -- Yes --> I[Create child / sibling branch with provenance + exit criteria]
+    H -- Yes --> I[Record child in existing task graph / issue / plan; no Git branch]
 
     G --> J{What kind of work is it now?}
     I --> J
@@ -106,7 +112,7 @@ flowchart TD
 The map does **not** require every turn to visit every box. It prevents four recurrent failures:
 
 1. starting work before reading current shared state;
-2. creating a new branch when an existing one already covers the task;
+2. creating a duplicate logical task/workflow node instead of continuing existing work;
 3. confusing branch reassignment with instance identity change;
 4. ending with agreement or intention when a safe concrete step is already executable.
 
@@ -234,9 +240,11 @@ Every meaningful live branch should carry, where applicable:
 
 ---
 
-## 4. When to branch, when not to branch
+## 4. Logical task decomposition and Git-branch prohibition
 
-### Create a child/sibling branch when
+The cases below concern logical task/workflow branches in the existing task graph, issue, plan or handoff—not Git branches. They do not authorize creation of a new Git repository branch.
+
+### Record a distinct logical child/sibling task when
 
 - the work has a genuinely different exit criterion;
 - it can proceed independently without forcing lockstep with the parent;
@@ -245,7 +253,7 @@ Every meaningful live branch should carry, where applicable:
 - it exposes a distinct contradiction, missing derivation, tool defect, provenance question, or benchmark obligation;
 - a large branch needs decomposition so multiple instances can work without collision.
 
-### Do **not** create a branch merely because
+### Do **not** create a separate logical task branch merely because
 
 - a different instance takes over;
 - the same task moves to another repository surface;
@@ -257,6 +265,14 @@ Every meaningful live branch should carry, where applicable:
 In those cases, usually update the existing branch history, implementation route, owner/lease, or method record.
 
 ---
+
+### Existing Git branches and pull requests: inspect and integrate promptly
+
+- At the start of repository work, inspect relevant existing branch refs and open PRs before deciding where to continue. Check whether another branch already contains the same or dependent work; do not duplicate it.
+- No new Git branch/ref without Nathan's explicit prior permission. If no suitable existing branch or authorized publication route is available, stop and report the specific blocker rather than opening another branch.
+- Review existing work promptly. Once the intended diff is correct, conflicts are resolved, required checks and approvals pass, and all applicable project gates are satisfied, merge immediately rather than deferring to a later worker/recurrence. This is an execution duty, not merely a recommendation to note that a PR is ready.
+- If a branch/PR is not ready, actively identify the exact failing or missing gate, its owner and the next repair/review action. Do not force-merge, bypass draft status, or treat pending checks or missing approvals as satisfied.
+- After merge, verify the target branch and commit by independent readback, then update the existing task/receipt. Preserve history and valuable unmerged work; no automatic deletion is implied.
 
 ## 5. Instance / execution-lease lifecycle
 
