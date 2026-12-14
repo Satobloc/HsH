@@ -203,9 +203,9 @@ noncomputable def quotient_readout_equiv_of_exact_kernel
     (L : Submodule K U) (F : U →ₗ[K] Y)
     (hker : LinearMap.ker F = L)
     (hsurj : Function.Surjective F) :
-    (U ⧸ L) ≃ₗ[K] Y := by
-  rw [← hker]
-  exact F.quotKerEquivOfSurjective hsurj
+    (U ⧸ L) ≃ₗ[K] Y :=
+  (Submodule.quotEquivOfEq L (LinearMap.ker F) hker.symm).trans
+    (F.quotKerEquivOfSurjective hsurj)
 
 /-- The induced equivalence agrees with the original readout on
 representatives. -/
@@ -215,7 +215,6 @@ representatives. -/
     (hsurj : Function.Surjective F) (x : U) :
     quotient_readout_equiv_of_exact_kernel L F hker hsurj
       (Submodule.Quotient.mk x) = F x := by
-  rw [quotient_readout_equiv_of_exact_kernel, ← hker]
-  simp
+  simp [quotient_readout_equiv_of_exact_kernel]
 
 end HsHVerification.TimesheetReadoutFactorization
