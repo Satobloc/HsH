@@ -128,5 +128,6 @@ theorem contained_core_decomposes_timesheet
 #print axioms core_normal_complement_has_zero_intersection
 #print axioms contained_core_and_normal_span
 #print axioms contained_core_selects_two_dimensional_normal_plane
+#print axioms contained_core_decomposes_timesheet
 
 end HsHVerification.AldusTimesheetIncidence
