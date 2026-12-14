@@ -192,4 +192,28 @@ theorem nested_quotient_equiv_mk_mk
 #print axioms nested_section_readout_invariant
 #print axioms quotient_readout_split_independent
 
+
+/-- If a readout is surjective and its kernel is exactly the collapsed
+submodule L, it induces a linear equivalence from U/L onto the readout
+space. This is the exact-kernel criterion for a quotient to represent the
+whole target sector, rather than merely admitting a possibly non-surjective
+factor readout. The result is a pointwise algebraic criterion; it does not
+supply a physical readout map. -/
+noncomputable def quotient_readout_equiv_of_exact_kernel
+    (L : Submodule K U) (F : U →ₗ[K] Y)
+    (hker : LinearMap.ker F = L)
+    (hsurj : Function.Surjective F) :
+    (U ⧸ L) ≃ₗ[K] Y := by
+  simpa [hker] using F.quotKerEquivOfSurjective hsurj
+
+/-- The induced equivalence agrees with the original readout on
+representatives. -/
+@[simp] theorem quotient_readout_equiv_of_exact_kernel_apply_mk
+    (L : Submodule K U) (F : U →ₗ[K] Y)
+    (hker : LinearMap.ker F = L)
+    (hsurj : Function.Surjective F) (x : U) :
+    quotient_readout_equiv_of_exact_kernel L F hker hsurj
+      (Submodule.Quotient.mk x) = F x := by
+  simp [quotient_readout_equiv_of_exact_kernel, hker]
+
 end HsHVerification.TimesheetReadoutFactorization
