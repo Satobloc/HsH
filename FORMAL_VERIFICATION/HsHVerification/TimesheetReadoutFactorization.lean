@@ -80,7 +80,6 @@ theorem composite_sections_compose
     {X Z : Type*}
     [AddCommGroup X] [Module K X]
     [AddCommGroup Z] [Module K Z]
-    [AddCommGroup W] [Module K W]
     (q₁ : U →ₗ[K] X) (q₂ : X →ₗ[K] Z)
     (s₁ : X →ₗ[K] U) (s₂ : Z →ₗ[K] X)
     (h₁ : q₁.comp s₁ = LinearMap.id)
