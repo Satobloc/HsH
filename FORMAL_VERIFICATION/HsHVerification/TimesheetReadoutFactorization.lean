@@ -16,6 +16,8 @@ smooth bundle, or define an empirical observable.
 
 namespace HsHVerification.TimesheetReadoutFactorization
 
+open Module
+
 variable {K U Y : Type*}
 variable [Field K] [AddCommGroup U] [Module K U]
 variable [AddCommGroup Y] [Module K Y]
