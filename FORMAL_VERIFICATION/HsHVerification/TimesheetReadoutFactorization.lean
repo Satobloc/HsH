@@ -113,6 +113,29 @@ theorem nested_section_readout_invariant
   rw [LinearMap.comp_assoc, composite_sections_compose q₁ q₂ s₁ s₂ h₁ h₂]
   simp
 
+/-- Noether's third isomorphism theorem, specialized to the nested
+quotient used by a two-stage timesheet/core collapse. For submodules
+L ≤ M ≤ U, the quotient of U/L by the image of M is canonically
+linearly equivalent to U/M. This identifies the exact intermediate
+submodule and both quotient spaces; it does not assert that any physical
+core or timesheet supplies these subspaces. -/
+noncomputable def nested_quotient_equiv
+    (L M : Submodule K U) (hLM : L ≤ M) :
+    ((U ⧸ L) ⧸ M.map L.mkQ) ≃ₗ[K] (U ⧸ M) :=
+  Submodule.quotientQuotientEquivQuotient L M hLM
+
+/-- The canonical nested quotient map sends a twice-quotiented
+representative to its direct class modulo M. -/
+theorem nested_quotient_equiv_mk_mk
+    (L M : Submodule K U) (hLM : L ≤ M) (x : U) :
+    nested_quotient_equiv L M hLM
+      (Submodule.Quotient.mk (Submodule.Quotient.mk x)) =
+        Submodule.Quotient.mk x := by
+  rfl
+
+#print axioms nested_quotient_equiv
+#print axioms nested_quotient_equiv_mk_mk
+
 #print axioms readout_factors_through_quotient_iff
 #print axioms composite_sections_compose
 #print axioms nested_section_readout_invariant
