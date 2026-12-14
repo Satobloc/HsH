@@ -71,7 +71,51 @@ theorem quotient_readout_split_independent
     _ = G (L.mkQ (s₂ (L.mkQ x))) := by rw [h₂q]
     _ = F (s₂ (L.mkQ x)) := hF₂
 
+
+
+/-- Two successive projections with chosen right-inverse sections compose
+to a section of the composite projection. This is the explicit map law
+needed before treating a nested quotient/splitting as one construction. -/
+theorem composite_sections_compose
+    {X Z W : Type*}
+    [AddCommGroup X] [Module K X]
+    [AddCommGroup Z] [Module K Z]
+    [AddCommGroup W] [Module K W]
+    (q₁ : U →ₗ[K] X) (q₂ : X →ₗ[K] Z)
+    (s₁ : X →ₗ[K] U) (s₂ : Z →ₗ[K] X)
+    (h₁ : q₁.comp s₁ = LinearMap.id)
+    (h₂ : q₂.comp s₂ = LinearMap.id) :
+    (q₂.comp q₁).comp (s₁.comp s₂) = LinearMap.id := by
+  ext z
+  have h₁z : q₁ (s₁ (s₂ z)) = s₂ z := by
+    have h := congrArg (fun f : X →ₗ[K] X => f (s₂ z)) h₁
+    simpa using h
+  have h₂z : q₂ (s₂ z) = z := by
+    have h := congrArg (fun f : Z →ₗ[K] Z => f z) h₂
+    simpa using h
+  simp only [LinearMap.comp_apply]
+  rw [h₁z, h₂z]
+
+/-- A readout defined on the final quotient is unchanged when pulled
+back through the composite of two section maps. The result is conditional
+on both section laws; it does not construct either section or assert that
+a physical geometry supplies one. -/
+theorem nested_section_readout_invariant
+    {X Z : Type*}
+    [AddCommGroup X] [Module K X]
+    [AddCommGroup Z] [Module K Z]
+    (q₁ : U →ₗ[K] X) (q₂ : X →ₗ[K] Z)
+    (s₁ : X →ₗ[K] U) (s₂ : Z →ₗ[K] X)
+    (H : Z →ₗ[K] Y)
+    (h₁ : q₁.comp s₁ = LinearMap.id)
+    (h₂ : q₂.comp s₂ = LinearMap.id) :
+    (H.comp (q₂.comp q₁)).comp (s₁.comp s₂) = H := by
+  rw [LinearMap.comp_assoc, composite_sections_compose q₁ q₂ s₁ s₂ h₁ h₂]
+  simp
+
 #print axioms readout_factors_through_quotient_iff
+#print axioms composite_sections_compose
+#print axioms nested_section_readout_invariant
 #print axioms quotient_readout_split_independent
 
 end HsHVerification.TimesheetReadoutFactorization
