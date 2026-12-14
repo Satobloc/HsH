@@ -113,6 +113,55 @@ theorem nested_section_readout_invariant
   rw [LinearMap.comp_assoc, composite_sections_compose q₁ q₂ s₁ s₂ h₁ h₂]
   simp
 
+/-- If two submodules are complementary, the left one cannot also
+be contained in the right one unless it is zero. -/
+theorem isCompl_left_le_right_forces_left_bot
+    (L W : Submodule K U) (hLW : IsCompl L W) (hLe : L ≤ W) :
+    L = ⊥ := by
+  apply le_antisymm
+  · intro x hx
+    have hxLW : x ∈ L ⊓ W := ⟨hx, hLe hx⟩
+    exact hLW.disjoint.le_bot hxLW
+  · exact bot_le
+
+/-- In the existing timesheet-contained-core construction, the core part
+and the selected complementary sector are complementary submodules of U.
+For a one-dimensional nonzero core, they therefore cannot be re-used as
+the nested pair L ≤ M required by a second quotient collapse. This rules
+out identifying M with the chosen complement; it does not rule out a
+different, source-defined intermediate submodule. -/
+theorem containedCoreChosenSector_not_nested
+    {V : Type*} [AddCommGroup V] [Module K V] [FiniteDimensional K V]
+    (L U W : Submodule K V)
+    (hLU : L ≤ U)
+    (hLW : IsCompl L W)
+    (hL : finrank K L = 1) :
+    ¬ HsHVerification.TimesheetQuotientComplement.corePart L U ≤
+      HsHVerification.TimesheetQuotientComplement.chosenSector U W := by
+  intro hNested
+  have hComplement :
+      IsCompl
+        (HsHVerification.TimesheetQuotientComplement.corePart L U)
+        (HsHVerification.TimesheetQuotientComplement.chosenSector U W) :=
+    HsHVerification.TimesheetQuotientComplement.containedCoreSectorIsCompl
+      L U W hLU hLW
+  have hBot :
+      HsHVerification.TimesheetQuotientComplement.corePart L U = ⊥ :=
+    isCompl_left_le_right_forces_left_bot
+      (HsHVerification.TimesheetQuotientComplement.corePart L U)
+      (HsHVerification.TimesheetQuotientComplement.chosenSector U W)
+      hComplement hNested
+  have hCoreRank :
+      finrank K (HsHVerification.TimesheetQuotientComplement.corePart L U) = 1 := by
+    change finrank K (L.comap U.subtype) = 1
+    rw [LinearEquiv.finrank_eq (Submodule.comapSubtypeEquivOfLe hLU)]
+    exact hL
+  rw [hBot] at hCoreRank
+  simp at hCoreRank
+
+#print axioms isCompl_left_le_right_forces_left_bot
+#print axioms containedCoreChosenSector_not_nested
+
 /-- Noether's third isomorphism theorem, specialized to the nested
 quotient used by a two-stage timesheet/core collapse. For submodules
 L ≤ M ≤ U, the quotient of U/L by the image of M is canonically
