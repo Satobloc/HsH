@@ -100,6 +100,31 @@ theorem contained_core_selects_two_dimensional_normal_plane
         U W hspan
     omega
 
+/-- Under the longitudinal incidence and complementary-normal hypotheses,
+the timesheet tangent splits as the core direction plus its intersection
+with the normal complement. This is an explicit pointwise decomposition:
+the addition map from L × (U ∩ W) onto U is surjective. -/
+theorem contained_core_decomposes_timesheet
+    (L U W : Submodule K V)
+    (hCoreInTimesheet : L ≤ U)
+    (hCorePlusNormal : L ⊔ W = ⊤) :
+    L ⊔ (U ⊓ W) = U := by
+  apply le_antisymm
+  · exact sup_le hCoreInTimesheet inf_le_left
+  · intro x hx
+    have hxLW : x ∈ L ⊔ W := by
+      rw [hCorePlusNormal]
+      simp
+    rcases Submodule.mem_sup.mp hxLW with ⟨l, hl, w, hw, hlw⟩
+    have hwU : w ∈ U := by
+      have hsub : x - l = w := by
+        rw [← hlw]
+        simp
+      rw [← hsub]
+      exact sub_mem hx (hCoreInTimesheet hl)
+    exact Submodule.mem_sup.mpr
+      ⟨l, hl, w, Submodule.mem_inf.mpr ⟨hwU, hw⟩, hlw⟩
+
 #print axioms core_normal_complement_has_zero_intersection
 #print axioms contained_core_and_normal_span
 #print axioms contained_core_selects_two_dimensional_normal_plane
