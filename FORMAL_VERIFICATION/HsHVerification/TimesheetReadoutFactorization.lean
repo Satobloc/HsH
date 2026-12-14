@@ -77,7 +77,7 @@ theorem quotient_readout_split_independent
 to a section of the composite projection. This is the explicit map law
 needed before treating a nested quotient/splitting as one construction. -/
 theorem composite_sections_compose
-    {X Z W : Type*}
+    {X Z : Type*}
     [AddCommGroup X] [Module K X]
     [AddCommGroup Z] [Module K Z]
     [AddCommGroup W] [Module K W]
@@ -95,6 +95,7 @@ theorem composite_sections_compose
     simpa using h
   simp only [LinearMap.comp_apply]
   rw [h₁z, h₂z]
+  simp
 
 /-- A readout defined on the final quotient is unchanged when pulled
 back through the composite of two section maps. The result is conditional
