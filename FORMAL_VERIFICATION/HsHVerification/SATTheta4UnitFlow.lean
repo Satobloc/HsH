@@ -92,6 +92,17 @@ theorem positiveDiagonalNormSq4_ne_neg_one
   rw [h] at hnonneg
   norm_num at hnonneg
 
+/-- The signature obstruction is not an artifact of diagonal coordinates:
+    in any real inner-product space, no vector has squared norm -1. -/
+theorem real_inner_self_ne_neg_one
+    {E : Type*} [SeminormedAddCommGroup E] [InnerProductSpace ℝ E]
+    (u : E) : inner ℝ u u ≠ -1 := by
+  have hnonneg : 0 ≤ inner ℝ u u := real_inner_self_nonneg
+  intro h
+  rw [h] at hnonneg
+  norm_num at hnonneg
+
+
 end HsHVerification.SATTheta4UnitFlow
 
 /-!
@@ -104,3 +115,4 @@ historical-to-Lean translation or the physical premises.
 #print axioms HsHVerification.SATTheta4UnitFlow.beta_coupling_vanishes_on_unit_constraint
 #print axioms HsHVerification.SATTheta4UnitFlow.beta_multiplier_redefinition
 #print axioms HsHVerification.SATTheta4UnitFlow.positiveDiagonalNormSq4_ne_neg_one
+#print axioms HsHVerification.SATTheta4UnitFlow.real_inner_self_ne_neg_one
