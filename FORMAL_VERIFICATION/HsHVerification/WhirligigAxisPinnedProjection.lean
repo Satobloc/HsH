@@ -107,6 +107,7 @@ theorem equatorial_projection_norm_sq_identity
     non-vanishing. -/
 theorem equatorial_projection_norm_sq_lower_bound
     (c x cg sg lam : ℝ)
+    (hc : 0 < c)
     (hc1 : c ≤ 1)
     (hxlo : -1 < x)
     (hxhi : x < 1)
