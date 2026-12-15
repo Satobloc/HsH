@@ -42,7 +42,7 @@ theorem correct_given_surfaced_is_one_half :
 
 /-- A correct outcome can occur outside the sufficient-information condition. -/
 theorem correct_outcome_exists_without_surface :
-    (correct \\ surfaced).Nonempty := by
+    (correct \ surfaced).Nonempty := by
   decide
 
 /-- The familiar two-factor product fails unless the missing outside-surface
