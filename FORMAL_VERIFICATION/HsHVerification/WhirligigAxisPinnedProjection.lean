@@ -89,7 +89,10 @@ theorem equatorial_projection_norm_sq_identity
     linarith [hlam]
   have hroot : lam ^ 2 + 2 * x * cg * lam = 1 - x ^ 2 := by
     have hsq := Real.sq_sqrt hrad
-    nlinarith [hsqrt, hsq]
+    have hsquare : (lam + x * cg) ^ 2 = (x * cg) ^ 2 + 1 - x ^ 2 := by
+      rw [hsqrt]
+      exact hsq
+    nlinarith [hsquare]
   have hsum : (x + lam * cg) ^ 2 + (lam * sg) ^ 2 = 1 := by
     calc
       (x + lam * cg) ^ 2 + (lam * sg) ^ 2
