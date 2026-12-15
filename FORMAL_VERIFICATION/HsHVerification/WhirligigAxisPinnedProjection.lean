@@ -69,4 +69,57 @@ theorem equatorial_projection_nonzero
 
 #print axioms HsHVerification.WhirligigAxisPinnedProjection.equatorial_projection_nonzero
 
+
+/-- Exact norm identity for the equatorial projection. The sphere-root
+    equation and the unit-angle identity collapse the two-coordinate norm
+    to c^2 + (1-c^2) * (lam*sin(gamma))^2. -/
+theorem equatorial_projection_norm_sq_identity
+    (c x cg sg lam : ℝ)
+    (hxlo : -1 < x)
+    (hxhi : x < 1)
+    (hunit : cg ^ 2 + sg ^ 2 = 1)
+    (hlam : lam = -x * cg + Real.sqrt ((x * cg) ^ 2 + 1 - x ^ 2)) :
+    c ^ 2 * (x + lam * cg) ^ 2 + (lam * sg) ^ 2 =
+      c ^ 2 + (1 - c ^ 2) * (lam * sg) ^ 2 := by
+  have hx2 : x ^ 2 < 1 := by nlinarith
+  have hrad : 0 ≤ (x * cg) ^ 2 + 1 - x ^ 2 := by
+    nlinarith [sq_nonneg (x * cg)]
+  have hsqrt : lam + x * cg =
+      Real.sqrt ((x * cg) ^ 2 + 1 - x ^ 2) := by
+    linarith [hlam]
+  have hroot : lam ^ 2 + 2 * x * cg * lam = 1 - x ^ 2 := by
+    have hsq := Real.sq_sqrt hrad
+    nlinarith [hsqrt, hsq]
+  have hsum : (x + lam * cg) ^ 2 + (lam * sg) ^ 2 = 1 := by
+    calc
+      (x + lam * cg) ^ 2 + (lam * sg) ^ 2
+          = x ^ 2 + 2 * x * lam * cg + lam ^ 2 * (cg ^ 2 + sg ^ 2) := by ring
+      _ = x ^ 2 + 2 * x * lam * cg + lam ^ 2 := by rw [hunit]; ring
+      _ = 1 := by nlinarith [hroot]
+  calc
+    c ^ 2 * (x + lam * cg) ^ 2 + (lam * sg) ^ 2
+        = c ^ 2 * ((x + lam * cg) ^ 2 + (lam * sg) ^ 2)
+            + (1 - c ^ 2) * (lam * sg) ^ 2 := by ring
+    _ = c ^ 2 + (1 - c ^ 2) * (lam * sg) ^ 2 := by rw [hsum]; ring
+
+/-- If 0 < c <= 1, the equatorial projection has norm at least c.
+    This is a uniform non-singularity margin, not merely pointwise
+    non-vanishing. -/
+theorem equatorial_projection_norm_sq_lower_bound
+    (c x cg sg lam : ℝ)
+    (hc1 : c ≤ 1)
+    (hxlo : -1 < x)
+    (hxhi : x < 1)
+    (hunit : cg ^ 2 + sg ^ 2 = 1)
+    (hlam : lam = -x * cg + Real.sqrt ((x * cg) ^ 2 + 1 - x ^ 2)) :
+    c ^ 2 ≤ c ^ 2 * (x + lam * cg) ^ 2 + (lam * sg) ^ 2 := by
+  rw [equatorial_projection_norm_sq_identity c x cg sg lam hxlo hxhi hunit hlam]
+  have hfactor : 0 ≤ 1 - c ^ 2 := by nlinarith
+  have hterm : 0 ≤ (1 - c ^ 2) * (lam * sg) ^ 2 :=
+    mul_nonneg hfactor (sq_nonneg (lam * sg))
+  linarith
+
+#print axioms HsHVerification.WhirligigAxisPinnedProjection.equatorial_projection_norm_sq_identity
+#print axioms HsHVerification.WhirligigAxisPinnedProjection.equatorial_projection_norm_sq_lower_bound
+
 end HsHVerification.WhirligigAxisPinnedProjection
