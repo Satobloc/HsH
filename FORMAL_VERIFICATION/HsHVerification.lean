@@ -32,6 +32,7 @@ import HsHVerification.OrsonCRTCEventEvidenceBridge
 import HsHVerification.OrsonReadoutSignatureIdentifiability
 import HsHVerification.OrsonDependenceIdentifiability
 import HsHVerification.OrsonHiddenProfilePredicate
+import HsHVerification.OrsonSurfaceIntegrationFactorization
 import Mathlib
 
 /-! Smoke test for the HsH formal-verification pipeline.
