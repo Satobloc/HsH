@@ -116,6 +116,20 @@ theorem global_sum_zero_does_not_imply_pointwise_zero :
   · norm_num [f]
 
 
+
+/-- After integrating the beta interaction by parts, its contribution
+    to the u-field variation is proportional to u and can be absorbed
+    into the local multiplier coefficient. This is only the algebraic
+    coefficient rewrite; the covariant variation and boundary argument
+    are not formalized by this theorem. -/
+theorem u_variation_beta_multiplier_shift
+    (alpha lambda beta boxTheta boxU u : ℝ) :
+    -2 * alpha * boxU + 2 * lambda * u - beta * boxTheta * u =
+      -2 * alpha * boxU + 2 * (lambda - (beta / 2) * boxTheta) * u := by
+  ring
+
+#print axioms HsHVerification.SATTheta4UnitFlow.u_variation_beta_multiplier_shift
+
 end HsHVerification.SATTheta4UnitFlow
 
 /-!
