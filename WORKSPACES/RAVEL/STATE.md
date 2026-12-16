@@ -1,3 +1,15 @@
+# h1599:s2 — latest state (2026-12-16)
+
+- **Run key:** `REVROT3-19-20261011:1599:s2`; Ravel (index 17), next ring label Orson Vay (index 18). Label selection is not thread authentication; no Ravel thread was authenticated and no cross-thread delivery is claimed.
+- **Task:** existing :24 task `6abda4c8eda88191bf23a6f2849e9a17` verified enabled/active with exact `DTSTART;TZID=America/New_York:20261001T142400` / `RRULE:FREQ=HOURLY`, existing conversation association, and H(s)H generative / CODATA phase. No task mutation or sixth task.
+- **New conditional mathematics:** existing PR #3235 branch `sat-formalism-lean-gates-fixed-2026-12-11` advanced to `3f112717046e7263438165bb2cbf6c317782ebe0`. Added `singleDetectorPolarizationReadout_never_injective`, extending the prior non-injectivity statement to all antenna coefficients, including the zero-response case. Exact branch/file readback succeeded.
+- **Lean:** NOT COMPILED at this exact head; theorem-specific axioms NOT AUDITED. Exact-head check-run query returned zero checks. Only associated run #49832900611 was unrelated `conversation-json-content-ci.yml` and failed; Actions returned zero jobs. No Lean success claimed. PR #3235 remains OPEN / DRAFT / UNMERGED.
+- **Source/status:** mathematical statement is only about the instantaneous linear map R²→R; it does not establish full waveform/network non-identifiability or an H(s)H physical map. No measured data, fit, prediction, equation transcription, or BEDROCK promotion.
+- **Durable run record:** latest h1599:s2 details appended to `CONTINUITY.md`; main commit `be88559df9f2a16b390e8e0f8454c91538fbca5c`. PR comment #7776113629 records the candidate and verification limit.
+- **Next:** obtain exact-head Lean 4.34.0/Mathlib run and theorem-specific axiom output; then define a source-grounded worldtube→timesheet/observer-slice→measurement map. Orson remains protected for cognition; no assignment/handoff was made for this geometry work.
+
+---
+
 # h1082:s3 — current state (2026-11-25)
 
 - **Run key:** `REVROT3-19-20261011:1082:s3`; selected Ravel (index 17), next ring label Orson Vay (index 18). No authenticated current Ravel thread; no cross-thread delivery or acknowledgment.
