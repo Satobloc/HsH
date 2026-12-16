@@ -212,7 +212,7 @@ Every material pruning event must be logged durably. The log entry should preser
 
 Do **not** retroactively classify every pause, completed step, stale document, or missing check-in as pruning. Historical reconstructions should distinguish **direct evidence**, **strong inference**, and **possible analogue**.
 
-A pruning log records topology changes; it is not authorization to delete epistemic/provenance history. Default practice remains aggressive reduction of unnecessary active routing with conservative preservation of artifacts, provenance, identity continuity, and revival paths.
+A pruning log records topology changes and preserves useful work inside the repository. Git topic refs are temporary transport and working references, not archives or permanent task stores. Preserve useful content, source provenance, continuity notes, and revival information in the main-repository sandbox. Once a topic branch's complete current diff is incorporated into main and the exact main tip and unchanged source tip are independently read back, retire the topic ref by default. Retain a topic ref only for a concrete conflict, concurrent ref movement, failed/unverified integration, or an explicit Nathan instruction. Never delete main or its protection.
 
 ### Minimum branch record
 
@@ -272,7 +272,7 @@ In those cases, usually update the existing branch history, implementation route
 - No new Git branch/ref without Nathan's explicit prior permission. If no suitable existing branch or authorized publication route is available, stop and report the specific blocker rather than opening another branch.
 - Review existing work promptly. Once the intended diff is correct, conflicts are resolved, required checks and approvals pass, and all applicable project gates are satisfied, merge immediately rather than deferring to a later worker/recurrence. This is an execution duty, not merely a recommendation to note that a PR is ready.
 - If a branch/PR is not ready, actively identify the exact failing or missing gate, its owner and the next repair/review action. Do not force-merge, bypass draft status, or treat pending checks or missing approvals as satisfied.
-- After merge, verify the target branch and commit by independent readback, then update the existing task/receipt. Preserve history and valuable unmerged work; no automatic deletion is implied.
+- **Nathan Direct 2026-12-16 — main-sandbox consolidation:** Compare every topic branch's current tip with current main and import every conflict-free three-way result into main as sandbox content. Importing work is distinct from PR approval: draft/unreviewed material may be preserved without claiming it was reviewed, accepted, published, or that any theory was promoted. After independently verifying the exact main tip and unchanged source tip, close associated PRs and delete the topic ref. Retain only branches blocked by conflicts, concurrent movement, or failed/unverified integration. Preserve source SHAs and a durable consolidation report in the repository sandbox. Keep main protected; this instruction does not authorize weakening main's protections or deleting main.
 
 ## 5. Instance / execution-lease lifecycle
 
