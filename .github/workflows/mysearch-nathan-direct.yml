@@ -1,6 +1,10 @@
 name: Mysearch Nathan Direct Fast Lane
 
 on:
+  push:
+    branches: [mysearch-independent-clone-20261210]
+    paths:
+      - '.github/workflows/mysearch-nathan-direct.yml'
   workflow_dispatch:
     inputs:
       request_id:
@@ -22,6 +26,12 @@ on:
 permissions:
   contents: write
 
+# Push-triggered query configuration. Change these values in this YAML to run
+# Mysearch again; the commit to this file triggers the search workflow.
+env:
+  MYSEARCH_PUSH_REQUEST_ID: my-hyperhelix-superhelix-20261216-01
+  MYSEARCH_PUSH_QUERY: '("hyperhelix" OR "hyperhelices" OR "hyper-helix" OR "hyper helix" OR "superhelix" OR "superhelices" OR "super-helix" OR "super helix")'
+
 # One active interactive search. Initial release is non-preemptive until
 # checkpoint/recovery acceptance tests are present. The Nathan-priority
 # preemption policy is specified in MYSEARCH_IMPLEMENTATION_PLAN.md.
@@ -41,8 +51,8 @@ jobs:
         id: request
         shell: bash
         env:
-          REQUEST_ID: ${{ inputs.request_id }}
-          QUERY: ${{ inputs.query }}
+          REQUEST_ID: ${{ inputs.request_id || env.MYSEARCH_PUSH_REQUEST_ID }}
+          QUERY: ${{ inputs.query || env.MYSEARCH_PUSH_QUERY }}
         run: |
           python - <<'PY'
           import os, re, hashlib, datetime
@@ -102,11 +112,11 @@ jobs:
           print(json.dumps(event))
           PY
         env:
-          REQUEST_ID: ${{ inputs.request_id }}
+          REQUEST_ID: ${{ inputs.request_id || env.MYSEARCH_PUSH_REQUEST_ID }}
       - name: Execute independent Mysearch 1.0 against all permitted repositories
         shell: bash
         env:
-          QUERY: ${{ inputs.query }}
+          QUERY: ${{ inputs.query || env.MYSEARCH_PUSH_QUERY }}
         run: |
           rm -rf /tmp/mysearch-results
           python hsh-main/tools/mysearch/search_archive_content.py archive hsh-main resources --expr "$QUERY" --sort date --exclude mersearch_requests --exclude mysearch_requests --out /tmp/mysearch-results
@@ -115,8 +125,8 @@ jobs:
       - name: Build compact receipt and provenance manifest
         shell: bash
         env:
-          REQUEST_ID: ${{ inputs.request_id }}
-          QUERY: ${{ inputs.query }}
+          REQUEST_ID: ${{ inputs.request_id || env.MYSEARCH_PUSH_REQUEST_ID }}
+          QUERY: ${{ inputs.query || env.MYSEARCH_PUSH_QUERY }}
           ACCEPTED_AT: ${{ steps.request.outputs.accepted_at }}
         run: |
           python hsh-main/tools/mysearch/test_compact_receipt.py
@@ -139,10 +149,21 @@ jobs:
               "SEARCH_RECEIPT.json":sha(out/"SEARCH_RECEIPT.json"),"SEARCH_RECEIPT.md":sha(out/"SEARCH_RECEIPT.md")}}
           (out/"RUN_MANIFEST.json").write_text(json.dumps(manifest,indent=2)+"\n")
           PY
+      - name: Upload safe compact receipt and provenance artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: mysearch-receipt-${{ steps.request.outputs.request_id }}
+          path: |
+            /tmp/mysearch-results/RUN_MANIFEST.json
+            /tmp/mysearch-results/SEARCH_RECEIPT.json
+            /tmp/mysearch-results/SEARCH_RECEIPT.md
+          if-no-files-found: error
+          retention-days: 14
+
       - name: Publish manifest and compact receipts only
         shell: bash
         env:
-          REQUEST_ID: ${{ inputs.request_id }}
+          REQUEST_ID: ${{ inputs.request_id || env.MYSEARCH_PUSH_REQUEST_ID }}
         run: |
           cd hsh-main
           git fetch origin main
