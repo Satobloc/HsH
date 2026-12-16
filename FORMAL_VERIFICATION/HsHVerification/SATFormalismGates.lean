@@ -55,3 +55,44 @@ theorem exactGradientCurvature_zero (alpha : ℝ)
 #print axioms exactGradientCurvature_zero
 
 end HsHVerification.SATFormalismGates
+
+
+/-!
+## Single-interferometer polarization readout
+
+The standard detector response at a fixed time and source geometry is a
+single scalar linear functional of the two tensor-polarization amplitudes:
+h_det = F_plus * h_plus + F_cross * h_cross. The following result is only
+about that pointwise algebraic map. It does not model the full time series,
+instrument transfer function, detector network, source dynamics, or noise.
+-/
+
+/-- The instantaneous two-polarization scalar response of one detector. -/
+def singleDetectorPolarizationReadout
+    (fPlus fCross hPlus hCross : ℝ) : ℝ :=
+  fPlus * hPlus + fCross * hCross
+
+/-- If at least one antenna coefficient is nonzero, a single scalar
+polarization readout is not injective on the two-dimensional polarization
+amplitude space. This is a conditional linear-algebraic identifiability
+result, not a claim that a detector network cannot reconstruct a waveform. -/
+theorem singleDetectorPolarizationReadout_not_injective
+    (fPlus fCross : ℝ)
+    (hF : fPlus ≠ 0 ∨ fCross ≠ 0) :
+    ∃ p q : ℝ × ℝ, p ≠ q ∧
+      singleDetectorPolarizationReadout fPlus fCross p.1 p.2 =
+      singleDetectorPolarizationReadout fPlus fCross q.1 q.2 := by
+  let p : ℝ × ℝ := (0, 0)
+  let q : ℝ × ℝ := (-fCross, fPlus)
+  refine ⟨p, q, ?_, ?_⟩
+  · intro hpq
+    have hfst := congrArg Prod.fst hpq
+    have hsnd := congrArg Prod.snd hpq
+    simp [p, q] at hfst hsnd
+    rcases hF with hPlus | hCross
+    · exact hPlus hsnd.symm
+    · exact hCross (by linarith)
+  · simp [singleDetectorPolarizationReadout, p, q]
+    ring
+
+#print axioms singleDetectorPolarizationReadout_not_injective
