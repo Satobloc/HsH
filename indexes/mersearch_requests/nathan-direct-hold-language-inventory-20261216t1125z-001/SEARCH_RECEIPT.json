@@ -1,0 +1,432 @@
+{
+  "schema": "mersearch-compact-receipt-v2",
+  "derived_from": "SEARCH_RESULTS.json; not an independent search or an exhaustive result listing",
+  "source_results_sha256": "d3aab6ebb4760194a3fff416e39bd972db0504a903e8492b6d1c9916e615f6e2",
+  "tool": "Mercer_Searcher_1.0",
+  "tool_version": "1.0",
+  "source_generated_at_utc": "2026-12-16T12:00:14.238402+00:00",
+  "query": "ext:md AND (hold OR \"on hold\" OR \"research hold\" OR P2_HOLD OR BLOCKED OR blocker OR \"permission gate\" OR \"approval required\" OR \"not authorized\")",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived output only; source files, hashes and matching unchanged"
+  },
+  "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.",
+  "roots": [
+    "archive",
+    "hsh-main",
+    "resources"
+  ],
+  "coverage": {
+    "files_scanned": 18334,
+    "records_scanned": 13728489,
+    "hits": 6185
+  },
+  "counted_hits": 6185,
+  "distinct_sources": 3558,
+  "results_by_root": {
+    "archive": 8,
+    "hsh-main": 6096,
+    "resources": 81
+  },
+  "redaction_policy": "No source excerpts from any root; no detailed resources/ paths or matched terms",
+  "most_common_terms": [
+    [
+      "ext:md",
+      6104
+    ],
+    [
+      "hold",
+      4182
+    ],
+    [
+      "BLOCKED",
+      1393
+    ],
+    [
+      "blocker",
+      229
+    ],
+    [
+      "P2_HOLD",
+      189
+    ],
+    [
+      "not authorized",
+      162
+    ],
+    [
+      "on hold",
+      78
+    ],
+    [
+      "permission gate",
+      54
+    ],
+    [
+      "research hold",
+      3
+    ]
+  ],
+  "ranking_note": "Displayed best-score ranking is a deterministic lexical navigation heuristic, NOT source authority or a semantic ranking",
+  "top_sources": [
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/STEERING_CHARTER_2026-10-26.md",
+      "title": "STEERING_CHARTER_2026-10-26",
+      "record_count": 10,
+      "best_score": 80,
+      "first_hit_index": 5895,
+      "sample_hit_index": 5896,
+      "locator": "line:14",
+      "matched_terms": [
+        "ext:md",
+        "hold",
+        "research hold",
+        "permission gate"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-10-29T2200Z_s0_elias_kern.md",
+      "title": "2026-10-29T2200Z_s0_elias_kern",
+      "record_count": 1,
+      "best_score": 55,
+      "first_hit_index": 3101,
+      "sample_hit_index": 3101,
+      "locator": "line:41",
+      "matched_terms": [
+        "ext:md",
+        "BLOCKED",
+        "permission gate"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/enheduanna-h1423-s2-lane24-hold-mersearch-fie-20261209-001.md",
+      "title": "enheduanna-h1423-s2-lane24-hold-mersearch-fie-20261209-001",
+      "record_count": 6,
+      "best_score": 51,
+      "first_hit_index": 962,
+      "sample_hit_index": 963,
+      "locator": "line:24",
+      "matched_terms": [
+        "ext:md",
+        "hold",
+        "not authorized"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/aster-h1022-s3-row-disjoint-holdout-admission-20261122t1436z-001.md",
+      "title": "aster-h1022-s3-row-disjoint-holdout-admission-20261122t1436z-001",
+      "record_count": 4,
+      "best_score": 51,
+      "first_hit_index": 653,
+      "sample_hit_index": 654,
+      "locator": "line:63",
+      "matched_terms": [
+        "ext:md",
+        "hold",
+        "on hold",
+        "BLOCKED"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/hale-h1430-s2-kelvin-data-boundary-lane24-hold-20261209t1424z-001.md",
+      "title": "hale-h1430-s2-kelvin-data-boundary-lane24-hold-20261209t1424z-001",
+      "record_count": 4,
+      "best_score": 51,
+      "first_hit_index": 1065,
+      "sample_hit_index": 1066,
+      "locator": "line:25",
+      "matched_terms": [
+        "ext:md",
+        "hold",
+        "not authorized"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/kestrel-h1226-s2-source-corrected-worldtube-generator-20261201t0224z-001.md",
+      "title": "kestrel-h1226-s2-source-corrected-worldtube-generator-20261201t0224z-001",
+      "record_count": 3,
+      "best_score": 51,
+      "first_hit_index": 1170,
+      "sample_hit_index": 1170,
+      "locator": "line:110",
+      "matched_terms": [
+        "ext:md",
+        "hold",
+        "not authorized"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/kestrel-h1416-s2-vortex-worldtube-crosswalk-20261209t0024z-001.md",
+      "title": "kestrel-h1416-s2-vortex-worldtube-crosswalk-20261209t0024z-001",
+      "record_count": 3,
+      "best_score": 51,
+      "first_hit_index": 1186,
+      "sample_hit_index": 1187,
+      "locator": "line:90",
+      "matched_terms": [
+        "ext:md",
+        "hold",
+        "not authorized"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/kestrel-h1435-s2-worldtube-slice-observable-composition-20261209t1924z-001.md",
+      "title": "kestrel-h1435-s2-worldtube-slice-observable-composition-20261209t1924z-001",
+      "record_count": 3,
+      "best_score": 51,
+      "first_hit_index": 1189,
+      "sample_hit_index": 1189,
+      "locator": "line:14",
+      "matched_terms": [
+        "ext:md",
+        "hold",
+        "not authorized"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/nadir-h1263-s3-nadir-witness-carrying-composition-lean-repair-20261202t1536z-001.md",
+      "title": "nadir-h1263-s3-nadir-witness-carrying-composition-lean-repair-20261202t1536z-001",
+      "record_count": 3,
+      "best_score": 51,
+      "first_hit_index": 1672,
+      "sample_hit_index": 1672,
+      "locator": "line:124",
+      "matched_terms": [
+        "ext:md",
+        "hold",
+        "not authorized"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/nadir-h1286-s2-affine-quotient-proof-audit-20261203t1422z-001.md",
+      "title": "nadir-h1286-s2-affine-quotient-proof-audit-20261203t1422z-001",
+      "record_count": 3,
+      "best_score": 51,
+      "first_hit_index": 1675,
+      "sample_hit_index": 1677,
+      "locator": "line:62",
+      "matched_terms": [
+        "ext:md",
+        "hold",
+        "not authorized"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/relay-h1262-s2-ravel-pr1133-exact-head-geometry-audit-20261202t1424z-001.md",
+      "title": "relay-h1262-s2-ravel-pr1133-exact-head-geometry-audit-20261202t1424z-001",
+      "record_count": 3,
+      "best_score": 51,
+      "first_hit_index": 2009,
+      "sample_hit_index": 2009,
+      "locator": "line:30",
+      "matched_terms": [
+        "ext:md",
+        "hold",
+        "not authorized"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/sable-h1181-s4-three-plane-mind-audit-20261129t0548z-001.md",
+      "title": "sable-h1181-s4-three-plane-mind-audit-20261129t0548z-001",
+      "record_count": 3,
+      "best_score": 51,
+      "first_hit_index": 2099,
+      "sample_hit_index": 2099,
+      "locator": "line:150",
+      "matched_terms": [
+        "ext:md",
+        "hold",
+        "not authorized"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/..BRAMWELL_WORKSPACE/TASKHEAD.md",
+      "title": "TASKHEAD",
+      "record_count": 2,
+      "best_score": 25,
+      "first_hit_index": 5,
+      "sample_hit_index": 5,
+      "locator": "line:117",
+      "matched_terms": [
+        "ext:md",
+        "BLOCKED"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/..BRAMWELL_WORKSPACE/BRAMWELL_TRAINING_BASELINE_2026-12-09.md",
+      "title": "BRAMWELL_TRAINING_BASELINE_2026-12-09",
+      "record_count": 1,
+      "best_score": 25,
+      "first_hit_index": 0,
+      "sample_hit_index": 0,
+      "locator": "line:83",
+      "matched_terms": [
+        "ext:md",
+        "blocker"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/..[🎛️_NATHAN_DASH]/!_DASHBOARD.md",
+      "title": "!_DASHBOARD",
+      "record_count": 1,
+      "best_score": 25,
+      "first_hit_index": 7,
+      "sample_hit_index": 7,
+      "locator": "line:47",
+      "matched_terms": [
+        "ext:md",
+        "blocker"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/..BRAMWELL_WORKSPACE/BRAM_CONVOS/3DEC26_START.md",
+      "title": "3DEC26_START",
+      "record_count": 2,
+      "best_score": 22,
+      "first_hit_index": 1,
+      "sample_hit_index": 1,
+      "locator": "line:1185",
+      "matched_terms": [
+        "ext:md",
+        "hold"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/..BRAMWELL_WORKSPACE/BRAM_CONVOS/Bram_3DEC26_CredenzaIntro.md",
+      "title": "Bram_3DEC26_CredenzaIntro",
+      "record_count": 2,
+      "best_score": 22,
+      "first_hit_index": 3,
+      "sample_hit_index": 3,
+      "locator": "line:1185",
+      "matched_terms": [
+        "ext:md",
+        "hold"
+      ],
+      "excerpt": ""
+    }
+  ],
+  "first_hits": [
+    {
+      "hit_index": 0,
+      "root": "archive",
+      "path": "archive/..BRAMWELL_WORKSPACE/BRAMWELL_TRAINING_BASELINE_2026-12-09.md",
+      "locator": "line:83",
+      "matched_terms": [
+        "ext:md",
+        "blocker"
+      ]
+    },
+    {
+      "hit_index": 1,
+      "root": "archive",
+      "path": "archive/..BRAMWELL_WORKSPACE/BRAM_CONVOS/3DEC26_START.md",
+      "locator": "line:1185",
+      "matched_terms": [
+        "ext:md",
+        "hold"
+      ]
+    },
+    {
+      "hit_index": 2,
+      "root": "archive",
+      "path": "archive/..BRAMWELL_WORKSPACE/BRAM_CONVOS/3DEC26_START.md",
+      "locator": "line:1200",
+      "matched_terms": [
+        "ext:md",
+        "hold"
+      ]
+    },
+    {
+      "hit_index": 3,
+      "root": "archive",
+      "path": "archive/..BRAMWELL_WORKSPACE/BRAM_CONVOS/Bram_3DEC26_CredenzaIntro.md",
+      "locator": "line:1185",
+      "matched_terms": [
+        "ext:md",
+        "hold"
+      ]
+    },
+    {
+      "hit_index": 4,
+      "root": "archive",
+      "path": "archive/..BRAMWELL_WORKSPACE/BRAM_CONVOS/Bram_3DEC26_CredenzaIntro.md",
+      "locator": "line:1200",
+      "matched_terms": [
+        "ext:md",
+        "hold"
+      ]
+    },
+    {
+      "hit_index": 5,
+      "root": "archive",
+      "path": "archive/..BRAMWELL_WORKSPACE/TASKHEAD.md",
+      "locator": "line:117",
+      "matched_terms": [
+        "ext:md",
+        "BLOCKED"
+      ]
+    },
+    {
+      "hit_index": 6,
+      "root": "archive",
+      "path": "archive/..BRAMWELL_WORKSPACE/TASKHEAD.md",
+      "locator": "line:282",
+      "matched_terms": [
+        "ext:md",
+        "blocker"
+      ]
+    },
+    {
+      "hit_index": 7,
+      "root": "archive",
+      "path": "archive/..[🎛️_NATHAN_DASH]/!_DASHBOARD.md",
+      "locator": "line:47",
+      "matched_terms": [
+        "ext:md",
+        "blocker"
+      ]
+    }
+  ],
+  "caveats": [
+    "Not a substitute for full SEARCH_RESULTS.json or primary sources",
+    "Input search may exclude files by size, extension or quarantine",
+    "Status, authorship and date fields are not independently verified",
+    "Only the full run manifest establishes input Git commit provenance",
+    "A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution"
+  ]
+}
