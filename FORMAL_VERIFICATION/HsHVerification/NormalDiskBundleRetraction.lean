@@ -166,10 +166,40 @@ theorem radialProjectionEndomap_idempotent {r s : B → ℝ}
   rw [radialRetraction_restrict_id (F := F) hr hrs
     (radialRetraction (F := F) hr hrs x)]
 
+/-- A concrete obstruction to treating a radial retraction as an
+equivalence: distinct points in the larger one-dimensional disk can
+collapse to the same point in the smaller disk. -/
+theorem radialProjection_not_injective_example :
+    ∃ x y :
+      DiskBundle (F := fun _ : Unit => ℝ) (fun _ => (3 : ℝ)),
+      x ≠ y ∧
+      radialProjectionEndomap (F := fun _ : Unit => ℝ)
+        (fun _ : Unit => (by norm_num : (0 : ℝ) ≤ 1))
+        (fun _ : Unit => (by norm_num : (1 : ℝ) ≤ 3)) x
+      =
+      radialProjectionEndomap (F := fun _ : Unit => ℝ)
+        (fun _ : Unit => (by norm_num : (0 : ℝ) ≤ 1))
+        (fun _ : Unit => (by norm_num : (1 : ℝ) ≤ 3)) y := by
+  let x : DiskBundle (F := fun _ : Unit => ℝ) (fun _ => (3 : ℝ)) :=
+    ⟨⟨(), 2⟩, by norm_num⟩
+  let y : DiskBundle (F := fun _ : Unit => ℝ) (fun _ => (3 : ℝ)) :=
+    ⟨⟨(), 3⟩, by norm_num⟩
+  refine ⟨x, y, ?_, ?_⟩
+  · intro h
+    have hv := congrArg (fun z : DiskBundle
+      (F := fun _ : Unit => ℝ) (fun _ => (3 : ℝ)) => z.1.2) h
+    norm_num [x, y] at hv
+  · unfold radialProjectionEndomap diskBundleInclusion radialRetraction
+    apply Subtype.ext
+    change (⟨(), radialClamp 1 2⟩ : Σ _ : Unit, ℝ)
+      = ⟨(), radialClamp 1 3⟩
+    norm_num [radialClamp]
+
 #print axioms radialClamp_norm
 #print axioms radialClamp_comp
 #print axioms radialRetraction_restrict_id
 #print axioms radialRetraction_comp
 #print axioms radialProjectionEndomap_idempotent
+#print axioms radialProjection_not_injective_example
 
 end HsHVerification.NormalDiskBundleRetraction
