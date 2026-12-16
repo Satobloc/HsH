@@ -168,7 +168,9 @@ theorem radialProjectionEndomap_idempotent {r s : B → ℝ}
 
 /-- A concrete obstruction to treating a radial retraction as an
 equivalence: distinct points in the larger one-dimensional disk can
-collapse to the same point in the smaller disk. -/
+collapse to the same point in the smaller disk. This is a map-theoretic
+counterexample in a normed fiber, not an identification of a physical H(s)H
+carrier or evidence that a physical worldtube admits this disk-bundle model. -/
 theorem radialProjection_not_injective_example :
     ∃ x y :
       DiskBundle (F := fun _ : Unit => ℝ) (fun _ => (3 : ℝ)),
