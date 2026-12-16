@@ -591,3 +591,91 @@ theorem perfect_detection_does_not_imply_failure_prediction :
 #print axioms perfect_detection_does_not_imply_failure_prediction
 
 end HsHVerification.OrsonDetectionFailureAUC
+
+
+/-!
+# Latent semantic-use identifiability (assistant reconstruction, 2026-12-16)
+
+Motivation: the retrieval-admissibility audit distinguishes record exposure,
+observable disclosure, latent semantic use, decision incorporation, and
+correctness. An exposure intervention can identify a change in disclosure
+under its assumptions without identifying whether the exposed record was
+internally used: an answer may also be available from parametric knowledge or
+another source, and an internal use may not be verbalized.
+
+This finite model supplies both positive-disclosure and silent-use witnesses.
+It is deliberately permissive, not an empirical causal model. The theorems
+show non-identifiability from the declared two-field readout (exposure,
+disclosure); they do not establish that any actual model uses or ignores a
+record. They do not modify P1 issue #564, its frozen protocol, dataset, trial,
+manuscript, or paper gate.
+-/
+
+namespace HsHVerification.OrsonLatentUseIdentifiability
+
+/-- A candidate world separates observed exposure, latent semantic use,
+    an alternative answer source, and whether the result is reported. -/
+structure LatentUseWorld where
+  exposed : Bool
+  semanticUse : Bool
+  alternativeSource : Bool
+  reportingChannel : Bool
+  deriving DecidableEq
+
+/-- Minimal disclosure rule: the record is exposed, some source supplies the
+    target content, and the reporting channel expresses it. -/
+def targetDisclosure (w : LatentUseWorld) : Bool :=
+  w.exposed && (w.semanticUse || w.alternativeSource) && w.reportingChannel
+
+/-- The observer sees exposure and target disclosure, but not latent use. -/
+abbrev ObservableReadout := Bool × Bool
+
+def observable (w : LatentUseWorld) : ObservableReadout :=
+  (w.exposed, targetDisclosure w)
+
+/-- Positive disclosure generated through semantic use. -/
+def usePositive : LatentUseWorld := ⟨true, true, false, true⟩
+
+/-- The same positive disclosure generated through an alternative source. -/
+def noUsePositive : LatentUseWorld := ⟨true, false, true, true⟩
+
+/-- Semantic use occurs but the reporting channel is silent. -/
+def useSilent : LatentUseWorld := ⟨true, true, false, false⟩
+
+/-- No semantic use and a silent reporting channel. -/
+def noUseSilent : LatentUseWorld := ⟨true, false, false, false⟩
+
+/-- Positive disclosure does not identify whether semantic use occurred. -/
+theorem positive_disclosure_does_not_identify_semantic_use :
+    observable usePositive = observable noUsePositive ∧
+    usePositive.semanticUse ≠ noUsePositive.semanticUse := by
+  decide
+
+/-- Absence of disclosure does not identify absence of semantic use. -/
+theorem silence_does_not_identify_absence_of_semantic_use :
+    observable useSilent = observable noUseSilent ∧
+    useSilent.semanticUse ≠ noUseSilent.semanticUse := by
+  decide
+
+/-- No total resolver from exposure/disclosure alone can recover semantic
+    use correctly in every world admitted by this model. -/
+theorem no_observation_only_semantic_use_resolver :
+    ¬ ∃ resolve : ObservableReadout → Bool,
+      ∀ world : LatentUseWorld,
+        resolve (observable world) = world.semanticUse := by
+  rintro ⟨resolve, hresolve⟩
+  have hleft := hresolve usePositive
+  have hright := hresolve noUsePositive
+  have hobs : observable usePositive = observable noUsePositive := by decide
+  rw [hobs] at hleft
+  have hneq : usePositive.semanticUse ≠ noUsePositive.semanticUse := by decide
+  exact hneq (hleft.symm.trans hright)
+
+#eval (observable usePositive, observable noUsePositive,
+  observable useSilent, observable noUseSilent)
+
+#print axioms positive_disclosure_does_not_identify_semantic_use
+#print axioms silence_does_not_identify_absence_of_semantic_use
+#print axioms no_observation_only_semantic_use_resolver
+
+end HsHVerification.OrsonLatentUseIdentifiability
