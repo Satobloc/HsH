@@ -1,31 +1,31 @@
 {
-  "request_id": "mersearch-canary-three-root-health-20261216t1115z-001",
-  "requester": "Nathan-directed Workshop Relay operational health check; authorization to recover an abandoned failed lane and verify Mersearch execution",
-  "requested_at": "2026-12-16T11:15:00Z",
+  "request_id": "nathan-direct-hold-language-inventory-20261216t1125z-001",
+  "requester": "Nathan-directed governance cleanup: inventory assistant-authored and unreviewed research holds for correction",
+  "requested_at": "2026-12-16T11:25:00Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "(name:*README* OR name:*readme*)",
-  "purpose": "Operational canary only. Verify the existing pinned Mersearch stable 1.0 bridge end to end across all three configured repositories: request trigger, source checkouts, stable implementation identity, query execution, manifest/receipt generation, output publication, SHA-256 integrity and independent readback. Do not perform substantive theory research or infer source authority from results.",
+  "query": "ext:md AND (hold OR \"on hold\" OR \"research hold\" OR P2_HOLD OR BLOCKED OR blocker OR \"permission gate\" OR \"approval required\" OR \"not authorized\")",
+  "purpose": "Mersearch-only inventory of markdown documentation across the three configured archive roots. Identify current operative hold/permission/block language, source paths and authority markers so unapproved assistant-authored holds can be removed or rewritten. Preserve original source records and signed Nathan Direct. Do not use GitHub code search to discover theory material. Treat claimed but unreviewed Nathan Direct as provisionally inactive.",
   "preferred_outputs": [
     "RUN_MANIFEST.json, SEARCH_RECEIPT.json and SEARCH_RECEIPT.md",
-    "exact Actions run, attempt, job and request commit binding",
-    "actual source checkout commits for all three repositories",
-    "stable implementation commit and runtime hotfix status",
-    "manifest-declared and independently recomputed output SHA-256 values",
-    "explicit success/failure diagnosis"
+    "exact input commits for all three roots and stable Mersearch commit",
+    "all result paths and locators for markdown documents containing hold/blocked/permission language, within receipt limits",
+    "distinguish [OWL] source occurrences, claimed Nathan Direct without [OWL], and assistant-authored policy",
+    "manifest-declared and independently recomputed output SHA-256 values"
   ],
   "exclusions": [
-    "No raw result excerpts in public output",
-    "Preserve default QUARANTINE and PRIOR_ART exclusions",
+    "No raw excerpts or source content in public output",
+    "Preserve QUARANTINE and PRIOR_ART exclusions",
     "Exclude mersearch_requests from search",
-    "No physical calculation, theory integration, source promotion or paper-gate advancement",
+    "Do not alter original conversation exports or source equations",
+    "No theory promotion or empirical claim",
     "No scheduler, task ID, cadence or phase changes"
   ],
   "status": "requested",
   "lane": 1,
-  "previous_request_id": "calder-angle-geometry-source-fidelity-20261102-1337",
-  "previous_request_disposition": "ABANDONED_BY_NATHAN_DIRECT_2026-12-16_FOR_OPERATIONAL_RECOVERY; prior matching workflow was cancelled during Mersearch execution and has no request-scoped manifest or receipts; preserve its historical record, do not claim completion"
+  "previous_request_id": "mersearch-canary-three-root-health-20261216t1115z-001",
+  "previous_request_disposition": "CANARY_TRIGGERED_AND_EXECUTING; this inventory request is queued behind the canary under the existing non-cancelling concurrency group"
 }
