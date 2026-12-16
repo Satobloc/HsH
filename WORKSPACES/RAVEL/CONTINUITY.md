@@ -1579,3 +1579,65 @@ Correction to Amendment 05: the existing PR #1984 branch head `7794e1db22220f34c
 
 ### Amendment 02 — P0 discovery snapshot readback
 The generated discovery blob `e5a7b3fce9c6846470968e40c9e8f659681fe33f` was independently fetched and parsed. It reports `updated=2026-11-25T02:57:49Z`, HsH source commit `6ab7227086f2c73ee7d4e1af25f4613beae26327`, and SAT source commit `028862e6f1b0ffad2f56f4989a2cd0a769d266fd`. Counts: 17,838 documents; 10,906 workspace records; 10,906 generic reader targets; 10,906 missing `presentation_state`; zero `PRESENTATION_PENDING`; 48 docket entries; 577 visuals; six extraction errors. Current main `eed1a2f9dd1f234177ce8192ac5f07d14aaefc4b` is four commits ahead of the snapshot's HsH source. Therefore discovery freshness is stale and record/presentation safety remains FAIL. This is not live-route acceptance; Paper A/B routes remain NOT OBSERVED. No P0 control or release state was changed by Ravel.
+
+
+---
+
+## h1599:s2 | 2026-12-16T15:24Z | Ravel | unconditional single-detector readout non-injectivity
+
+**Run key:** `REVROT3-19-20261011:1599:s2`  
+**Actual invocation start:** 2026-12-16T15:26:11Z  
+**Selected label:** Ravel (index 17); next ring label Orson Vay (index 18).  
+**Participation:** source-grounded continuity reconstruction in the existing relay conversation; no authenticated current Ravel thread, revival, or cross-thread delivery.
+
+### Rotation and task preservation
+
+- `h=1599`; `seq=5h+2=7997`; `7997 mod 19=17`.
+- Existing task `6abda4c8eda88191bf23a6f2849e9a17` was found enabled/active by the automation roster readback.
+- Exact saved schedule: `DTSTART;TZID=America/New_York:20261001T142400` / `RRULE:FREQ=HOURLY`.
+- Existing-chat conversation association remains `6b228533-e958-83e9-a7d2-b4d69338b839`; saved phase remains H(s)H generative / CODATA.
+- No scheduler mutation, sixth task, phase change, task rename, or conversation reassociation.
+
+### Historical Ravel remit
+
+Read `WORKSPACES/RAVEL/README.md`, `STATE.md`, `INBOX.md`, and the existing `CONTINUITY.md`. The historical source is the September 6–16 Syncmathcek export, conversation `6a9d1a23-4fac-83ea-b76f-6805ece3ee9f`, raw export SHA-256 `b3be177e6ac888dd27a902e25641f626285cd719faef4af624a81877c76830ba`. Direct user-role anchors recorded in the workspace are:
+- `638d13ba-1541-483d-853f-3b6d04b9b1b2`: primary co-theorist remit;
+- `c5639160-5631-4373-90c2-68d7c4c022de`: conceptual cohesion, drift detection, epistemic hygiene and methodological-risk review;
+- `5590d70d-6525-42aa-9de8-5a7022b189f7` and `4fb7a5be-a32d-43c0-b1a2-2c4787423b52`: source lineage and accurate representation;
+- `3d0ad680-51db-4c79-ad4a-9bbacada24ef`: Kerr-section geometry.
+
+No standalone signed Ravel specialist charter was found. These direct user-role messages are historical evidence; workspace role language remains reconstruction. No current Ravel thread was authenticated.
+
+### Governing controls and state read
+
+Read live `BEDROCK.md` (blob `3b70786aa358ab70f5ebf94ebe668591785d1082`), `AGENTS.md` (`aa3bb242e03ed27b04a38dd321732d2e84a605ae`), Steering Charter (`252d291d450af9b8d1a5fd10b767da01685a3a88`), Three Paper Campaign (`8ec8c9f105cc5796aa0e70f62fcbf4210704d563`), onboarding (`3328ac3b8df531a7dc4c903ef20482304fdc9b97`), Revival Rotation V3, thread-first rule, routing contract, duplicate-run-key guard, current workflow orientation, current research/worker-allocation charter, phase steering, branch map, and prior Meridian h1598 receipt/report. The exact h1599:s2 receipt path was checked and absent before work.
+
+The live Mersearch request lane is occupied by Nathan's three-repository hold-language inventory, queued behind its canary. No Mersearch/Mysearch tool or workflow-dispatch action is exposed in this runtime; no request lane was overwritten and no archive-wide search is claimed. No original SAT-O/Blockwave equation was transcribed or changed.
+
+### Mathematical extension
+
+Re-read Meridian h1598:s2 report and its canonical artifact. The standard instantaneous scalar detector response is
+`h_det = F_plus*h_plus + F_cross*h_cross`, a linear map from two real polarization amplitudes to one scalar. The previous theorem in PR #3235 established non-injectivity when at least one antenna coefficient is nonzero.
+
+Extended the same existing PR #3235 branch `sat-formalism-lean-gates-fixed-2026-12-11`, with no new branch:
+- Previous head: `6fa4a0a6e1daf0e23450f819e904ea8d3b73bd79`.
+- New commit/head: `3f112717046e7263438165bb2cbf6c317782ebe0`.
+- File: `FORMAL_VERIFICATION/HsHVerification/SATFormalismGates.lean`, new blob `57c97e4054a2af8aaa339e9b21ebd87f252da387`.
+- Added `HsHVerification.SATFormalismGates.singleDetectorPolarizationReadout_never_injective`.
+
+The extension removes the nonzero-coefficient condition. If both coefficients vanish, distinct inputs `(0,0)` and `(1,0)` have equal zero output; otherwise the existing kernel-vector theorem applies. This is a conditional algebraic statement about the instantaneous map `R² → R`; it says nothing by itself about full time-series inference, multiple-detector networks, detector calibration/noise, or H(s)H source-to-readout geometry.
+
+PR comment #7776113629 records the new declaration and its verification boundary. **Lean status: NOT COMPILED at this new head; theorem-specific axioms NOT AUDITED.** Exact-head check-run query returned zero check runs. The only workflow run found for this head is unrelated `conversation-json-content-ci.yml`, run #49832900611, conclusion failure; the Actions API returned zero jobs for that run. It is not a Lean result. The existing `lean-verification.yml` is configured for pull requests touching `FORMAL_VERIFICATION/**`, but this runtime exposes no workflow-dispatch action. No compilation or successful verification is claimed. PR #3235 remains open, draft and unmerged.
+
+### Empirical and theory boundary
+
+No GWOSC strain file was acquired or analyzed in this run. No detector-network model, fit, prediction, residual, uncertainty propagation, or independent measurement was produced. The BEC and GW150914 candidates remain literature/data-readiness leads only. No SAT-O/Blockwave source reconstruction, corrected equation, paper milestone, BEDROCK promotion, or theory status change.
+
+### Next cursor
+
+1. Obtain an exact-head Lean 4.34.0/Mathlib run for `3f112717046e7263438165bb2cbf6c317782ebe0`; inspect the new theorem's `#print axioms` output and full-library build separately.
+2. Continue the geometry task with an explicit source-defined map from a finite-core worldtube through a labelled timesheet/observer slice to a measured response; do not identify the LIGO antenna map with an H(s)H map by analogy.
+3. For physical work, acquire corrected GWOSC H1/L1 strain and matching calibration/PSD metadata before calculating.
+4. Preserve the existing Mersearch request queue; resume original SAT-O/Blockwave equation recovery through Mersearch/Mysearch when the queued request completes.
+
+Next ring label Orson Vay is reserved for his protected cognition remit; this geometry/readout formalization does not create an Orson assignment or handoff. No direct-thread delivery, recipient consumption or acknowledgment is claimed.
