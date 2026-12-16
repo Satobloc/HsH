@@ -96,3 +96,27 @@ theorem singleDetectorPolarizationReadout_not_injective
     ring
 
 #print axioms singleDetectorPolarizationReadout_not_injective
+
+
+/-- Even when both antenna coefficients vanish, the scalar readout remains
+non-injective. Thus the pointwise one-detector map from two polarization
+amplitudes to one scalar is never injective, without any nonzero-response
+assumption. This remains a statement about the instantaneous linear map only. -/
+theorem HsHVerification.SATFormalismGates.singleDetectorPolarizationReadout_never_injective
+    (fPlus fCross : ℝ) :
+    ∃ p q : ℝ × ℝ, p ≠ q ∧
+      HsHVerification.SATFormalismGates.singleDetectorPolarizationReadout
+        fPlus fCross p.1 p.2 =
+      HsHVerification.SATFormalismGates.singleDetectorPolarizationReadout
+        fPlus fCross q.1 q.2 := by
+  by_cases hf : fPlus = 0
+  · by_cases hc : fCross = 0
+    · refine ⟨(0, 0), (1, 0), ?_, ?_⟩
+      · norm_num
+      · simp [HsHVerification.SATFormalismGates.singleDetectorPolarizationReadout, hf, hc]
+    · exact HsHVerification.SATFormalismGates.singleDetectorPolarizationReadout_not_injective
+        fPlus fCross (Or.inr hc)
+  · exact HsHVerification.SATFormalismGates.singleDetectorPolarizationReadout_not_injective
+      fPlus fCross (Or.inl hf)
+
+#print axioms HsHVerification.SATFormalismGates.singleDetectorPolarizationReadout_never_injective
