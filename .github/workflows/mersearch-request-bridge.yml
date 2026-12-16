@@ -57,12 +57,78 @@ jobs:
           repository: Satobloc/SAT_THEORY_ARCHIVE_2023-25
           path: archive
           fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            /*.txt
+            /*.md
+            /*.csv
+            /*.tsv
+            /*.yaml
+            /*.yml
+            /*.py
+            /*.js
+            /*.html
+            /*.htm
+            /*.xml
+            /*.tex
+            /*.rst
+            /*.json
+            /*.pdf
+            **/*.txt
+            **/*.md
+            **/*.csv
+            **/*.tsv
+            **/*.yaml
+            **/*.yml
+            **/*.py
+            **/*.js
+            **/*.html
+            **/*.htm
+            **/*.xml
+            **/*.tex
+            **/*.rst
+            **/*.json
+            **/*.pdf
+          sparse-checkout-cone-mode: false
       - name: Checkout HSH_RESOURCES
         uses: actions/checkout@v4
         with:
           repository: Satobloc/HSH_RESOURCES
           path: resources
           fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            /*.txt
+            /*.md
+            /*.csv
+            /*.tsv
+            /*.yaml
+            /*.yml
+            /*.py
+            /*.js
+            /*.html
+            /*.htm
+            /*.xml
+            /*.tex
+            /*.rst
+            /*.json
+            /*.pdf
+            **/*.txt
+            **/*.md
+            **/*.csv
+            **/*.tsv
+            **/*.yaml
+            **/*.yml
+            **/*.py
+            **/*.js
+            **/*.html
+            **/*.htm
+            **/*.xml
+            **/*.tex
+            **/*.rst
+            **/*.json
+            **/*.pdf
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
