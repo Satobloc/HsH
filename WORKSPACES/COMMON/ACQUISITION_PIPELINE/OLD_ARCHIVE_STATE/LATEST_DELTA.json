@@ -1,62 +1,1896 @@
 {
-  "source_commit": "dc3513febabeb5e4e3804fc71e80d88bfa68ce0f",
-  "observed_utc": "2026-11-29T18:44:54.924685+00:00",
+  "source_commit": "10aab7de2c9c7082600fc57120c35b7d1caec0af",
+  "observed_utc": "2026-12-16T19:57:24.641737+00:00",
   "changes": [
     {
       "change": "ADDED",
-      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261128_195939.txt",
+      "path": "..BRAMWELL_WORKSPACE/BRAMWELL_TRAINING_BASELINE_2026-12-09.md",
       "old_blob_sha": "",
-      "new_blob_sha": "03e51f08a0343512381a6eb3c8dfc9cb7030aed3",
+      "new_blob_sha": "45c3913f7627b63d545f149f8f20a46a5af6c727",
+      "bytes": 15447
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/2025_DEBUG.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "06a3a4a660f02bf880bc81f4cfd72eb98229d26b",
+      "bytes": 5829
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/2025_PREDICTIONS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "8d95c965f05494db8ab98d8f534c082556be5e6a",
+      "bytes": 88635
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/2026_STREAMLINE.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "9ccd4ba5dd61f4b913479cfce6a6b1d130e59b58",
+      "bytes": 59228
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/3DEC26_START.md",
+      "old_blob_sha": "",
+      "new_blob_sha": "ed0e917479feeada626aecb46624d233683f83c0",
+      "bytes": 93628
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/4D_HISTORY.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "64a6d25a49598560c5d2b9a399a5aafe727811b7",
+      "bytes": 135103
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/4D_TIMEWAVE.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "c546705fdaa9cf061c66f6685f778cca67c6ea34",
+      "bytes": 4244
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/ACADAMIA_WHIRLIGIG_REVIEW.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "8c1083be1e367530844fd67f4c707ae84428dd9f",
+      "bytes": 72793
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/ACADAMIA_WHIRLIGIG_REVIEW_2.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "0d46f0a0aed6ba857688ff9e74f9329d8ef5e13b",
+      "bytes": 17992
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/ACADAMIA_WHIRLIGIG_REVIEW_3.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "f5e1ed1218dff40a4c95bde408c6a36be3cc9201",
+      "bytes": 38421
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/ADDITIONAL_IMPORTANT_TOOLS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "830d490eaa5ef1fd4a8f31d93fbb06f04aabe3d1",
+      "bytes": 2814
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/ALL_HELL.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "46e3f9f03892e466b6f44b65985752efa9466ffb",
+      "bytes": 20583
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/A_STANDALONE_VERSION.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "b800116b4b9efed00c1fcc495ec6c7acd0b8cf91",
+      "bytes": 5415
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/BACKTUG.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "a384a02e0f3333dae9d92313e73440a39103d76e",
+      "bytes": 25204
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/BIG_PUSH.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "d803320d4b761f19f76448e3dd43c192e0c6acac",
+      "bytes": 77531
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/BIG_PUSH_2.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "f468433e5bf2774924bd0c4826eafa51faa69383",
+      "bytes": 4389
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/BIOVISUALIZATION.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "724266821479fa352865f4c2518c6e18c3c37fd1",
+      "bytes": 30453
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/BLOCKWAVE_EQs.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "3428ee9a60c6303fe981a6dd4ec2b4dd311c5d3f",
+      "bytes": 5494
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/BOSONIC_TIME.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "3dc134b0a81c453346b891fdb51506f38a681f91",
+      "bytes": 307820
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/B_SCALING_FIXED.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "9b63e56983d141971b77a1f5f0c3b9ed2ec8b85e",
+      "bytes": 22938
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/Bram_3DEC26_CredenzaIntro.md",
+      "old_blob_sha": "",
+      "new_blob_sha": "dbb885468b356340bf1c8ea93301880a8720ba07",
+      "bytes": 111742
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/CLOSURES.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "93404215d8e66ffc2ebfbd5d706a2417bc31bc90",
+      "bytes": 104543
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/CONSCIOUSNESS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "916b2ca4c53fe475178e982284ba635136d8d595",
+      "bytes": 13892
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/CONSOLIDATION_BLOCKWAVE.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "c2f06d8ce8d9bb600e9923a8cc91e9d6efffef82",
+      "bytes": 82208
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/CONTINUITY_SETUP.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "46a5d386003e33e12f7f4396d6dd08dcc6442c84",
+      "bytes": 406865
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/DIMENSIONAL_NORMALIZATION.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "84b4f149d9f7b965c9bad4a023eaf9b9f349c93c",
+      "bytes": 20054
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/DISCOVERY_OF_MASS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "3b5e2332f3411893f3f093fe2cefb4dbdc5d5e76",
+      "bytes": 67639
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/DOMAIN_WALL.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "1ef4d05c2697b154a08e8be4aaeb2e34b264931f",
+      "bytes": 36146
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/EARLY_ANNEALING.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "8fcf3015224210d0b0ce90f659ca420fb0ba0601",
+      "bytes": 6620
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/EARLY_B_CALCULATIONS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "3bcae83c4b0cb1cbbf928e61902eb431a73d3749",
+      "bytes": 13950
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/EARLY_CLOSURES.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "6e0ababde6182fa57c77eb29c76962814398e081",
+      "bytes": 132327
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/EARLY_UNIFICATION.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "936c909d026c3bb3015bce6096631fc2b670c9b8",
+      "bytes": 132952
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/EQUATIONS_ROUNDUP.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "07655e5437bfea4a09490a50ea3a3cb3bd0b27a2",
+      "bytes": 23336
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/FAILURE_RIGIDITY.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "521314930d0ab9ecc8a87cc5276f06ce1f3085fa",
+      "bytes": 135103
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/FORMAL_STRUCTURAL_CLOSURE.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "8daf13f05a1c540de63822a40b4d1648020bf139",
+      "bytes": 117614
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/GR-QM.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "79b0128eb2734d9083f23db523e3f33052cb07da",
+      "bytes": 88921
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/GR-QM_HAGALAZ.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "b22d2a95bac139379906f282f87442846da136e2",
+      "bytes": 125518
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/GR_AND_QM.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "79b0128eb2734d9083f23db523e3f33052cb07da",
+      "bytes": 88921
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/HAGALAZ.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "676c469673a6663dc8fc81bc29106ce6fac1ce5c",
+      "bytes": 30316
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/HOLONOMIC_RECURRENCE.py",
+      "old_blob_sha": "",
+      "new_blob_sha": "059373555d86f6e24cb43ded0dafc3faed985977",
+      "bytes": 5367
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/HOLONOMIC_RECURRENCE.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "5fff5aedfb9cc8697c7db904dcb37922c7fa4d5c",
+      "bytes": 12078
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/HOLONOMIC_RECURRENCE_AUDIT.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "2bdf26932398e84e4e2174dbb4eeb1dcb2b92a8a",
+      "bytes": 9346
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/HOUSE_TOOLS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "f893f36cb7a6b82768e0e26dfbae1b44f09a4ca8",
+      "bytes": 135375
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/HOWTO.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "e455844096121821f517d0e4bb94795fe6d6f0ac",
+      "bytes": 4646
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/HUBBLE_TENSION_PREDICTION.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "b7236f647d07d8581394016c5ca5685199c4821b",
+      "bytes": 135103
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/HsH_BIGBOOK.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "8dc0ba0fe216701ded013606a5c2f8526bb20488",
+      "bytes": 405312
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/HsH_CONSOLIDATION.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "84337fe25df5da280f76e81ace15085ce08dc7d3",
+      "bytes": 135102
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/HsH_CONSOLIDATION_2.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "f03b3b99358de1d41914a6eae5bc6bf0be603ba1",
+      "bytes": 135103
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/HsH_DEV.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "192b09eaa19f6f96ae0bf407ca9532430f3dbc80",
+      "bytes": 135101
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/HsH_REVIEW_TOCKTICK.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "888875fd1f2c670beecad46726294d8506a7e899",
+      "bytes": 11236
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/IDEALIZED_QM.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "d64ab854935c679ccb04e35289ad5cf8241bbc92",
+      "bytes": 4802
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/INTERCONNECTED_FRAMEWORK.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "70bc3b192d2cfeddd72aa6a2126544fa4880d97d",
+      "bytes": 24420
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/INVERSE_REFRACTIVE_INDEX.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "334d0e6f08aa444a5ec68f985760dc368d5fe478",
+      "bytes": 17892
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/LAGRANGIAN_2025.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "f011961478cb0c80c139cc64e5dab7615ee45f13",
+      "bytes": 4227
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/LEAN_PROOFING.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "c0a298255894100bf3d9437f8c14a9f81b511226",
+      "bytes": 7140
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/LISSAJOUS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "f4c484c26d3c891945719f2d09439627ce4fe46b",
+      "bytes": 134669
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/LOOPING_PROTOCOL.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "200dfc658076001216e6cb10abfc6e46143c4fc0",
+      "bytes": 91642
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/MARCH_2026_INTERPRETATIONS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "d70d441d3959205f6ab16bb420e0f6627b92c378",
+      "bytes": 89502
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/MATH_ROUNDUP.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "0962b3e8a00f0ec34b065d54f245ac2232fcabcc",
+      "bytes": 134704
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/METHODOLOGY_ROUNDUP.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "b92885f666efe8ef58c67ae6f77198b89573d5b0",
+      "bytes": 134644
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/MINIMAL_SM_EMBEDDING.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "8a257a0b2020d2c2d47b622788304cb91ec99db6",
+      "bytes": 3662
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/MODES_MENUS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "79ae5ae02e9d7082649404c9e822f783cdb4f46d",
+      "bytes": 15245
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/MUON_G2_BIREFRINGENCE.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "c2a5fbbaad844f05d129f08ffe7e92480a52a417",
+      "bytes": 31530
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/OCT_2026_ROUNDUP.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "8e4e37735aa1e60cf27fef33d16001a5f7f43d8a",
+      "bytes": 134635
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/OFF_RAILS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "91fc251516fcdce392a4f4073a7171947854ea05",
+      "bytes": 105249
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/OLDER_REVIEW.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "f30284a8eb9c10a25914bef82ee9657233fafb96",
+      "bytes": 3847
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/ONE_FILE_VERSION2.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "78c16abaec7b2f0b9c828b978c80185f73783034",
+      "bytes": 36377
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/ORIGINAL_MASS_HIERARCHY_CALCULATION.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "099376e1952df1331116c378db37422c96e78527",
+      "bytes": 10217
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/PARTICLES_TOOLS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "31b4cb4f1deeab15654c9443d7adc98cb928a276",
+      "bytes": 3173
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/PARTICLE_GEOMETRIES_2025.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "047f1b5b6bfbeeb227a265e37548d6141ceee2c7",
+      "bytes": 54952
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/PARTICLE_LAGRANGIAN.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "3ace8b8496d7fd37b4e55c2324dfe5ca97b54622",
+      "bytes": 116363
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/PARTICLE_ZOO.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "f84a8294a339fa7f88af6010992142212679fd9e",
+      "bytes": 85832
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/PAST_PREDICTIONS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "93ea662e58c1ebb9456ba942329f2f47438c4631",
+      "bytes": 3295
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/PAST_WORKERS_SURVEY.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "2cafca8c08c3662cad71fd6e75680f5cdadefe5d",
+      "bytes": 231083
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/PHOTONS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "61b5d54b6b1381c062850d9f570fa56a38ecfbb0",
+      "bytes": 81689
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/PLANETARY_DYNAMICS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "1c403b9835aa4f6100dcde6880655f8e59669ca0",
+      "bytes": 62773
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/PRECISION_SCALING.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "b209c7370f8a90d1cee6bcb34eefc03a1ba05813",
+      "bytes": 3839
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/PROTON_ELECTRON_RATIO.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "581c627aae6fa3d370ee3623d2a07af04f5bfac9",
+      "bytes": 2336
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/QUANTUM_MASS_COUPLING.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "3f93430f8106a48858609b4a321164808e35f748",
+      "bytes": 23902
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/RADIX.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "dda344d006c953a0c82db97e23db13cadeea22aa",
+      "bytes": 28021
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/REVIEW.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "5129997c4f9d64909794d5c3b69e06947fec8b49",
+      "bytes": 30210
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/REVIEW_REREAD.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "90492a0f8822a72de5f5e2d5b0bd4cf037c91e7d",
+      "bytes": 270468
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/SATOBLOC_CALIBRATED.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "afa4f30a0c6db95061a2264f0200320074cef564",
+      "bytes": 29291
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/SATOBLOC_MASS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "cba6e5c590209fd74602f844bcb568bb9c1d6fae",
+      "bytes": 80398
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/SATO_BLOCKWAVE_CLOSURE.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "cf7e92b0ecd57df3b630d6eafaaed319a934a44e",
+      "bytes": 37585
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/SAT_2025_VERA_RUBIN_PREDICTIONS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "d0cd01d8999899aa7bece8dc6ae345370540bdda",
+      "bytes": 4530
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/SAT_BIGBOOK.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "745f29e1409eb8e1b21017471b7f4bf0676abe4a",
+      "bytes": 133862
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/SAT_EFT_VERSION.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "28cdb93a0e43062ab6c6178557b796925eab2c16",
+      "bytes": 132882
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/SAT_GIGAPACK.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "cb6acdb74549a202967227605b67dbbe3ae2fcaa",
+      "bytes": 17055
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/SCALING_POSTULATES.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "a03bde0dd314581850586136874ceaa6496b80a8",
+      "bytes": 135103
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/SECOND_ORDER_EFFECTS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "1f3ca184e007cd965b4264a3943593cc390e51ce",
+      "bytes": 33611
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/SEPTEMBER_2026_CALCULATIONS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "3f4f213b7ad773f0ae750f15b2dfa10697e6cceb",
+      "bytes": 132368
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/SINGLE_PHOTON_RECOIL.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "44a7bce8a0c744ab577823753a07a6d24b2e3169",
+      "bytes": 11792
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/SM_RECOVERY.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "24681eeae0a265669eb64ee71e72e2ee5a19fcee",
+      "bytes": 39103
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/SPECULATIVE_MODELING.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "af44e338e61486f0d5c11ed90c305ef62fd81f40",
+      "bytes": 134645
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/SPOOKY.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "4e53d00906367b5f568e246896f5b2a300c6c307",
+      "bytes": 16707
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/SPRING_WATER_MODEL.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "c638d165bd50e5d2141c2c0444a5f2b4fa729557",
+      "bytes": 60628
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/STRING_BRIDGE.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "b0f203bcfb120402e4537f49401209cfc402c38f",
+      "bytes": 23419
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/STRING_THEORY_DERIVATION.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "cfcbedf413e7a97e08cff7b47a32623ec95b1b8b",
+      "bytes": 197305
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/THE_BACK_HALLS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "f42321022dfc76516a7c9bb9315669af5eeed260",
+      "bytes": 47302
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/UNIFIED_BLOCKWAVE_ACTION.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "d6ade1aebb19af5edc0adb048c93c6a801985dc7",
+      "bytes": 132862
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/UNIVERSAL_INDICATRIX_REV.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "fea26092fbc27d3b4e40a868d6d64939dd4c6bef",
+      "bytes": 3292
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/VITAL_TOOLS.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "741eac73533c24827202d41b7ea7f6a3b0d3981c",
+      "bytes": 2112
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/WE_NOW_KNOW.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "448bd5ce648fe6926194ae94c4f6ee2e2814f4c1",
+      "bytes": 134604
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/WHIRLIGIG.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "2efbd467dbaa2e629d57870399265e8a8c4350b1",
+      "bytes": 119308
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/WHIRLIGIG_ROUNDUP.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "1c3e50457ccf06b19bcd0ae6af90977d39a3f0bf",
+      "bytes": 14044
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/WHIRLY_2.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "94ad52330ca13f6c6aa839b3f1931e2ad788d65d",
+      "bytes": 135099
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/WHIRLY_COMP.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "c9621fc2bbcfadc9216ea68adb3de2bad69a4fd5",
+      "bytes": 16606
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/WHIRLY_REBUILD.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "1d01f01e12d561706e99d440028e5508f34f7b31",
+      "bytes": 134224
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/WORLDTUBE_LAB.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "902e6455794031199f2940f0f447f38286f5f83c",
+      "bytes": 29883
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/CURRENT_CONTINUITY.md",
+      "old_blob_sha": "",
+      "new_blob_sha": "0d521083de82234788ea24174e1217fa539dc56e",
+      "bytes": 7666
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/HANDOFF_STATE.md",
+      "old_blob_sha": "",
+      "new_blob_sha": "19dd43a07628caf64410eb654d0bb92287016d3d",
+      "bytes": 2752
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/TASKHEAD.md",
+      "old_blob_sha": "",
+      "new_blob_sha": "c5ff1d1952b9c60b2121a56febcddb6c30da9709",
+      "bytes": 16728
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/WHIRLYGIG_FINALIZATION.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "a76144dd65aa38c7285c0696be81142e53fb217c",
+      "bytes": 956355
+    },
+    {
+      "change": "ADDED",
+      "path": "..BRAMWELL_WORKSPACE/WORKFLOW_EXAMPLE_RESEARCH_RELEASE.md",
+      "old_blob_sha": "",
+      "new_blob_sha": "38507154f86d20df3aec2692beb20b04a47eb464",
+      "bytes": 13955
+    },
+    {
+      "change": "CHANGED",
+      "path": "..[🎛️_NATHAN_DASH]/🗄️_ARCHIVE_INDEX.txt",
+      "old_blob_sha": "c3000a60661f7848923b442c6abbc5d272b13605",
+      "new_blob_sha": "f53e849bde9b64f307ef6bfc8250c5a594908325",
+      "bytes": 9514162
+    },
+    {
+      "change": "CHANGED",
+      "path": "..findex.txt",
+      "old_blob_sha": "e9e4c7a53256fb41dcc5065dfb3f3d96eeeecf0d",
+      "new_blob_sha": "9ad8d7e65c841086b05e917e814ecb0a81e5ac23",
+      "bytes": 226194
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/ARCHIVE_OPERATIONS_FIRST_READ.md",
+      "old_blob_sha": "",
+      "new_blob_sha": "148892077a2af2ce107cf3edfcea36098d2f7385",
+      "bytes": 6108
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/ARCHIVE_SEARCH_QUICKSTART.md",
+      "old_blob_sha": "",
+      "new_blob_sha": "e18da38a6b0c2fb43250b678ad8b259b5d8a86dc",
+      "bytes": 5696
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261203_031557.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "e1b5cd50d8dcc7821e13482c0b35aecb7860cbcb",
       "bytes": 1669
     },
     {
       "change": "ADDED",
-      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261128_201233.txt",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261203_031631.txt",
       "old_blob_sha": "",
-      "new_blob_sha": "307e0b4eab796cc392fc96c912fd6590384e4d92",
+      "new_blob_sha": "a1d38046b9684c786060579a6f5b20dcc9b97611",
       "bytes": 1669
     },
     {
       "change": "ADDED",
-      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261128_201319.txt",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261203_031703.txt",
       "old_blob_sha": "",
-      "new_blob_sha": "41786777e22773b0bf14f080689d48366a63ebe5",
+      "new_blob_sha": "c5c23c6908a3232b7bcd0aebf0a34521010d78bc",
       "bytes": 1669
     },
     {
       "change": "ADDED",
-      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261128_201654.txt",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261203_032112.txt",
       "old_blob_sha": "",
-      "new_blob_sha": "2cbaebbf366d65896acd0b81bb12db787aa2c5eb",
+      "new_blob_sha": "41213ecfd75e70d84456c3a8f02b9f3f819424ff",
       "bytes": 1669
     },
     {
       "change": "ADDED",
-      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261128_201851.txt",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261204_001205.txt",
       "old_blob_sha": "",
-      "new_blob_sha": "676129c5d69ab2d2b172bee437932bde4693cee8",
+      "new_blob_sha": "c3f2f4ab4023cf8b2751e743bbae2d96b57c9003",
       "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261204_010639.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "1453312589339d685aa70ec9bd7a70c5d29eb0eb",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261204_011310.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "01f8cb6a2ea656025cd247b6240080e42f5b0462",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261204_022240.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "27e85ee5891859503e38afad8923623766b0e8aa",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261206_071340.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "ac1c9541ff290b17a4bcc7dd9e487941bbbf47e8",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261206_071858.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "dd1291d8971476a4c1f41f95fd448e84c8d6d1cc",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261206_072108.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "cab6d4c6fceabc0a5672696eb5e420ccfdb033d5",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261206_072334.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "8d080c47d680df33e2c63bd3daa37ecff299d945",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261206_072451.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "0148f3a98cb44d564421d6a240cfee32f8f91c81",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261206_072611.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "5a75086ed2275f7e8aaeb362c3526790472c7064",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261206_072728.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "44ec8017bfeee326d1c53e85c360faeea523b0ec",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261206_072812.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "d6a3e06f1e59d355be4a392dbe56631a747e03c9",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261206_072939.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "cff3dc2dcfecb60b5a710f5f3fd39ef5a4fb4dbb",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261206_073100.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "718023aa02f27e1ea9f4e4f920bc05af25923be3",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261206_073244.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "92a447a1d50bb6d9af0dc4bd6a7857990d2b46fc",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261206_073403.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "4f8b4c996d1d58b95b37e12d4e9f16a745ffc789",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261206_073534.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "9079b3686c99a093737ef00205604fe29c8d2b5a",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261206_073622.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "20dd531ab197e1751f406bec3365c363f2e5644d",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261207_195240.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "63ed038f86d93140932daf6b3f1b040372df3133",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_064924.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "ebc8644f5fb86cdff3c732dc25095193b9e378c1",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_065137.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "8515b95546bd253e06ef032ed1bbd595fd88ac73",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_065219.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "35954394d04b454338ef796d72a82902c91e3cf6",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_090115.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "29760263842cb128dfa534628b32177df9b1f509",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_091034.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "bd85977c7864e9c123e35d18c06c71ca9a905e28",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_091133.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "ca7615e13fa65c7253b268c19246dac426b316dc",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_091409.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "0f80d7966559d70b747f1daf28a86688c6d6363c",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_091534.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "dbc7ca1925076d521606f03da615a5e3257cc058",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_091734.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "05b1364fecf00a8613906c6c69460d5d076c1b7c",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_091859.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "45478a28689ad83f365f40647f4537a46c79efcf",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_092045.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "20a1bef6208486fd871750f09fc5b3c698e24072",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_092423.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "94c45d4702d50604fd8e66de0307b01f71959652",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_092705.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "f8fabfefa4a9258dc53fb1c56d514c2d3cddab6d",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_092745.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "b534bb986605b7f64c81833c4ed202619a1c0fd3",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_093006.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "6ae84db4597e138c89422689fc7e1b5fa3af9f37",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_093043.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "6a9496340ba403a87eb38cd919d43d14f080aa29",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_093154.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "ee1c193fb14e92ecd5e5a932acf8600ed9242c37",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_093606.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "461252259b27b32cbfd85bec334521f36119f20a",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_093658.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "d5a25521a5ef845ead9470397e87218456aed602",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_093742.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "3cc0d53319c7e3f55d6ef4a1517d9f37ea1bdcff",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_093947.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "89419d5a37a6d04fd03800f9ede1d5c884eae111",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_094127.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "5accc1a55648b1dee0c4e4e644b64d124b9a6477",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_094354.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "3b1fa04cfe129b73540f639949a3be6a7c1afd0f",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_094525.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "2e96e9a4972f16a8362f325be7e46d45c95d6e41",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_094614.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "e7f6f3ed9879844a8e35169a725be89cd7aa4576",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_094811.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "0578ab0e936063cc3ec2f695a388712ec53d7b40",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_094857.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "b377ab09519e0f9c59213d68f8822640dfbe802d",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_094952.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "13298989bf73149bbe47e0495b4fd46697a074b6",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_095127.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "d0e0b70a3288866365fee2c892e6a864683bf507",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_095303.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "6a27e22c8a6642832e3f80d9e59e9f5ecbc0fcd3",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_095502.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "cf52c2b168053011179af365a8aceb0aa0cebebe",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_095727.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "6fd70a369c71af86c7e5af18b95954f26295d827",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_095828.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "b4d79d5b5a8e089a8c971e644e5eb0885dd76ddb",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_095932.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "8d4844b0decb94ffb0681ed7c04cd360dd275d4b",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_100008.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "4a2c9c9302be31ad40e44684b39155a47f5bb8c5",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_100117.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "bd764e496262002a414e2f240279be2d2458934f",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_100219.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "3bb6065afec342b20f7f2f99fd6fd5e906aa1bd9",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_100516.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "be4f15731c902f58b6a7131778beba4bcd503133",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_100647.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "18aee288508cded6194c37ca1d75d56ccb00dd47",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_100913.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "7370afe03cf3728bbff323c694c0407f3c91e048",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_101015.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "3b19e4b5a2b8624d18992e977129ebe3a9838ce1",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_101114.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "5f1af55f8ad59990db761ac03d476f1196334e0a",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_101151.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "66c6bd0e9ff1ca15c13a7ca6dd273ae097c181fd",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_101324.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "39b25527b1441483633a9d9ed16e4d21411e61e4",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_101540.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "3b0ab4efe9193a9b718bc798cb922d31f61f3d1b",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_101633.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "e4528a9abb59f7fd67a83362aa76d8fc42c44ccc",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_101837.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "e538584bf97636b4d7c68394d3213fd9ffd47469",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_101956.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "cd7dfe3c20e9926f2f1b51440de95f5209cc2fae",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_102113.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "be490dbbdf8b63dbb2008daa181f28c0dbe78895",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_102209.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "9f63e634b5d3b0947f4b68a5b6ae3828af3e4082",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_102311.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "58bb5e330f9f14d51980c6e78082a58c0f959013",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_102441.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "eff138308ffcf74121b2f770313707267199104d",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_102550.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "3cc81a7352f08aba9bab4a88940dc7911fd30f19",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_102804.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "306d7ae51b700189cdc302ed5ce67e5852cc239a",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_103321.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "00442cc62ba5960dd54a4fa11d111d7377ff95b4",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_103426.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "006662dd9ab9d6d12bf7fb417a84cbcc447db9f5",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_103533.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "125185e43641d398ca9fe2e16f9982cff9dcdab3",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_103626.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "20f8d80aa09f3649cdf2ef6573348b99ada50587",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_103708.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "2800242403e1cbc1ff606707b66a1eb76b3dc698",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_103815.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "c25f0679ca0f45ba4eb23324b72dcb4e95d3901f",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_103920.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "7b0231e8fb8ba72141e8e0805c827adcf0285fb8",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_104249.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "03ae957f71f92cb2d6dac2ec36330f95d52f70f9",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_104345.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "b8c0ab6fe8881b60ffee3432487233aa9797013c",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_104511.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "6fa206f278a1f4d3369a781ad076b4f173521972",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_104705.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "55e9d69e1e2d7f959c9a57aeecfe3591fedf11f0",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_104836.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "b251fbe56d80b51267db80f7c7200002e8501c7a",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_105054.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "b074c4b66ff48e35d99e168fe5591c07c3b4c410",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_105236.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "0e1b925a762cc542984aa0805d85847a62c0724f",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261209_174420.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "bae5d05c9aceba0f7fb7f2c89054fd56f21e67cc",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_004915.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "bb97347698759e877ac092ffdcc2f91c2a96226b",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_005015.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "164f7c4754409d2ba5f123f6b30f24f46e712d9f",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_010550.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "5f1daf2856b4b9f5ec3b60f0043591a01eec07dc",
+      "bytes": 1714
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_010704.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "348b142e15372016a3219ed39792536756191244",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_112020.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "e6a39305feb5286b5ecad07a047379457ff911df",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_112106.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "4867afa7c81657721155a4d609914c961052c813",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_120705.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "1d7738fb6c5cd29a4402dbfb0276a8c6c6003dbf",
+      "bytes": 2025
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_121114.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "89ac811d55234b43bb5a74d46c43cfb8b547bc97",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_121226.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "1b5592e88367da492f37306b50c931217f39a434",
+      "bytes": 2025
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_124155.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "6e934cf4628dd97a21abaa64aa2932051db21885",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_124223.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "8aa66e8019ef6ec502dfaf54670239501a57e8f5",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_183952.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "c1f6bfefc4c1e1c89db67f74c8d1d8c487899cc2",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_184023.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "0823870ae2d43cc11a6820d073196374a8ac250b",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_185150.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "1a7f8ee010657e3de3568008659e3c1e13257aa0",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_185225.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "fb1dd835732e4de2aa4e8f1bfb084be1ed735112",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_185259.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "5dacbcb750441a8227a0825bfdc4b43f8a68ffb1",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_185328.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "3418aacb271294be5e6cd3d9ec4b697477759251",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_185439.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "13638ca1f1108f4245846e5f9bd6622b9525399b",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_185601.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "ef8a897858d071c215ea4a8538049c6b66c9da72",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_185633.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "bb620916342f4cb137cbcde1e7365a1ac06e53d5",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_190158.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "412bc9aeed1d48bca7c9ece7bd1c541c19cd0c5c",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_190259.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "977f610b7e1293270ebd8c0e2531104292da194b",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_190325.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "fce6876ba61ac091fef3a28c8160bb9898d76aac",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_190430.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "6695964dbce69461b6449f56c24d4109d3c024a5",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_190638.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "3852f145356125858d79042b5169fe5d6bec0851",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_190715.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "666da7604f647a6cabe80947efa7c6776b9df842",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261211_190838.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "389573c436b7be9ff90cfeb77cb991a855cadbd6",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261213_012454.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "1a379b0f36fb1b6109758b0d8263db3335788f52",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261213_021252.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "06b816d1708949fbe3b6fd007061f997af399fa2",
+      "bytes": 1778
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261213_021353.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "83212e297c41758c8c8aecfcb79bd1f057464e93",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261213_022732.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "7c1ca56a2f27477959ff9599bcefdcfc661530d2",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261213_022825.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "ab07b0bdcf084962fdf9cd824efa8d3ca6ee00a9",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261213_022908.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "0d166d33a04126bdb9366f937a81d5f6d73d771e",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261213_023000.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "a58a022154cb7f2e5ffbaa59c00a354f2edf9468",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261213_030400.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "b53eabeff5747eb428ebaf8bb26cc93a58a26708",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261213_175803.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "c6f0add75239e561927cb70b095fdeb3e048cc4b",
+      "bytes": 1669
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/folder_indexer/folder_index_20261211_120705.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "cc227568daf91c2faf53bf23f4bf49431b56fe71",
+      "bytes": 4576
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/folder_indexer/folder_index_20261211_121226.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "f9d1f1adca76181316449b08905ad657d2371cbb",
+      "bytes": 4623
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/folder_indexer/folder_indexer_20261130_224354.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "a9eed1f9d31ba5a40337f26a250dff7a4bf04607",
+      "bytes": 301
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/folder_indexer/folder_indexer_20261203_114509.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "4f8dafde31e0ccf645aed1e95eea2452fabf89af",
+      "bytes": 301
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/folder_indexer/folder_indexer_20261204_180903.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "dd895a85d62a314d29df818fb52dc8c88b8b94d5",
+      "bytes": 301
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/folder_indexer/folder_indexer_20261207_230214.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "2e1c19c85bcd61c84ef28d0ebfe21ee4b6083a76",
+      "bytes": 301
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/folder_indexer/folder_indexer_20261210_001256.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "be4b4dd9b96413a0397c2f0f2d3fc3f55065e0ff",
+      "bytes": 301
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/folder_indexer/folder_indexer_20261212_023645.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "d4b16419b9f10fd99b9c7b1b2375e3580dc7febe",
+      "bytes": 301
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/folder_indexer/folder_indexer_20261215_064935.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "499b0a13ac552d38edee54a5b9e321f02e1123ea",
+      "bytes": 301
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/folder_indexer/folder_indexer_20261216_193128.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "8efae627a76cd92f4339254f5d62424cebc067ec",
+      "bytes": 301
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/pdf_extractor/pdf_extract_20261207_195815.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "ef4a847562a83dddf3a64191d51a37d1bd5a7e97",
+      "bytes": 479
     },
     {
       "change": "CHANGED",
       "path": ".[⚙️_AI_FILES]/LOGS/workflows/archive_admin_last_run.txt",
-      "old_blob_sha": "b15a8822a2cf0a568e8a021dbe077f573a5ebd27",
-      "new_blob_sha": "a4a8336bb0cad4b25bb56586ef1ccb8a357c0a45",
+      "old_blob_sha": "a4a8336bb0cad4b25bb56586ef1ccb8a357c0a45",
+      "new_blob_sha": "bbbdf1a0de57b6d5a9effb36e504e7bd4e3b0fc9",
       "bytes": 174
     },
     {
       "change": "CHANGED",
-      "path": "README.md",
-      "old_blob_sha": "a63ef793f938d9bc509f1261c536dea313a2a1e1",
-      "new_blob_sha": "a9089e3086b681242ceaa6d7d3f088b99183b752",
-      "bytes": 48186
+      "path": ".[⚙️_AI_FILES]/ORIENTATION.txt",
+      "old_blob_sha": "6a8dd474aa7c88e77fe8ea36caafda1803f5e6de",
+      "new_blob_sha": "fa68a36a8106da399d9a1cb3a832f86ba1eb80cd",
+      "bytes": 11519
     },
     {
       "change": "CHANGED",
-      "path": "SB2325_RESEARCH_COMMONS_LICENSE.md",
-      "old_blob_sha": "7f3d8d941ea23a07e7f657aede22fd2991245052",
-      "new_blob_sha": "c8647363efa67187ba7ff093860581c3f5f45610",
-      "bytes": 19842
+      "path": ".[⚙️_AI_FILES]/REQUESTS/archive_admin_task.txt",
+      "old_blob_sha": "aa3ac4fe9d375000d5000aee08377193049e5080",
+      "new_blob_sha": "7b3fae641fc4b921ab95ae9978ce352b3748f1fc",
+      "bytes": 288
+    },
+    {
+      "change": "CHANGED",
+      "path": ".[⚙️_AI_FILES]/🪧_WAYFINDING.txt",
+      "old_blob_sha": "be4256c244e9eb470272d0e8d1e4a0444ee63ebc",
+      "new_blob_sha": "aa7f7468ebac170296ca6a4bb890ba387aad6398",
+      "bytes": 7715
+    },
+    {
+      "change": "CHANGED",
+      "path": ".github/workflows/extract-pdf-text.yml",
+      "old_blob_sha": "a76f97b205c853cba5cf37c72542682a373a808c",
+      "new_blob_sha": "b471a1bce1996f226e2f3a4c818b6e6bc35deec6",
+      "bytes": 15887
+    },
+    {
+      "change": "ADDED",
+      "path": "ND Transcript summary.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "5fb2674d1ba0b4eb5647ff9c63ecc71ba91d2710",
+      "bytes": 154527
+    },
+    {
+      "change": "CHANGED",
+      "path": "README.md",
+      "old_blob_sha": "a9089e3086b681242ceaa6d7d3f088b99183b752",
+      "new_blob_sha": "0c068abd6a8a0e25904bdc666a6a69f3c6cb09ed",
+      "bytes": 48866
+    },
+    {
+      "change": "CHANGED",
+      "path": "_AI_REQUESTS/pdf_extract_request.json",
+      "old_blob_sha": "571b152cac38cb722753ea68172dc1b97d7ceb15",
+      "new_blob_sha": "166198c101a929c481840309d054c750cc299e91",
+      "bytes": 189
+    },
+    {
+      "change": "ADDED",
+      "path": "_AUTO_EXTRACTED_TEXT/_manifests/2026-12-07_root_read_newPAPER_pdf.json",
+      "old_blob_sha": "",
+      "new_blob_sha": "c8f3080d91d4887fb389743748aa50118802ef2d",
+      "bytes": 757
+    },
+    {
+      "change": "ADDED",
+      "path": "_AUTO_EXTRACTED_TEXT/newPAPER.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "7a4fffe23035c11d84764c52cfcf7addc7e354c9",
+      "bytes": 20527
+    },
+    {
+      "change": "CHANGED",
+      "path": "_CHATGPT_ACCESS_INSTRUCTIONS.txt",
+      "old_blob_sha": "744be2ecd15b519741214654e0db7c6073dee993",
+      "new_blob_sha": "c09595497bac283ad14836d406c5d97d7b6ad2cc",
+      "bytes": 14528
+    },
+    {
+      "change": "ADDED",
+      "path": "gitbook-docs.yaml",
+      "old_blob_sha": "",
+      "new_blob_sha": "a5fe087defbe46a16e21f94eb26bff27911ef8cd",
+      "bytes": 1696
     }
   ]
 }
