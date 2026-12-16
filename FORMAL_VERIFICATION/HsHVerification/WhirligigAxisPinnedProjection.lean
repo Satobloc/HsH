@@ -126,4 +126,35 @@ theorem equatorial_projection_norm_sq_lower_bound
 #print axioms HsHVerification.WhirligigAxisPinnedProjection.equatorial_projection_norm_sq_identity
 #print axioms HsHVerification.WhirligigAxisPinnedProjection.equatorial_projection_norm_sq_lower_bound
 
+
+/-- The quadratic sphere-intersection root is strictly positive throughout
+    the admissible midpoint homotopy |x| < 1. This discharges the "positive
+    ray" part of the geometric interpretation, rather than merely assuming
+    the root formula. -/
+theorem sphere_intersection_parameter_pos
+    (x cg lam : ℝ)
+    (hxlo : -1 < x)
+    (hxhi : x < 1)
+    (hlam : lam = -x * cg + Real.sqrt ((x * cg) ^ 2 + 1 - x ^ 2)) :
+    0 < lam := by
+  have hx2 : x ^ 2 < 1 := by nlinarith
+  have hrad : 0 ≤ (x * cg) ^ 2 + 1 - x ^ 2 := by
+    nlinarith [sq_nonneg (x * cg)]
+  have hsqrt_nonneg : 0 ≤ Real.sqrt ((x * cg) ^ 2 + 1 - x ^ 2) :=
+    Real.sqrt_nonneg _
+  have hsqrt_sq := Real.sq_sqrt hrad
+  by_contra hnot
+  have hlam_nonpos : lam ≤ 0 := le_of_not_gt hnot
+  have hle : Real.sqrt ((x * cg) ^ 2 + 1 - x ^ 2) ≤ x * cg := by
+    linarith [hlam]
+  have hxcg : 0 ≤ x * cg := le_trans hsqrt_nonneg hle
+  have hprod :
+      (Real.sqrt ((x * cg) ^ 2 + 1 - x ^ 2) - x * cg) *
+        (Real.sqrt ((x * cg) ^ 2 + 1 - x ^ 2) + x * cg) ≤ 0 :=
+    mul_nonpos_of_nonpos_of_nonneg (sub_nonpos.mpr hle)
+      (add_nonneg hsqrt_nonneg hxcg)
+  nlinarith [hsqrt_sq, hprod]
+
+#print axioms HsHVerification.WhirligigAxisPinnedProjection.sphere_intersection_parameter_pos
+
 end HsHVerification.WhirligigAxisPinnedProjection
