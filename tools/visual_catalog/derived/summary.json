@@ -1,10 +1,10 @@
 {
-  "total": 1986,
+  "total": 2023,
   "by_repo": {
     "HSH_RESOURCES": 115,
-    "HsH": 1272,
+    "HsH": 1309,
     "SAT_THEORY_ARCHIVE_2023-25": 599
   },
-  "exact_duplicate_families": 278,
-  "near_duplicate_families": 973
+  "exact_duplicate_families": 285,
+  "near_duplicate_families": 983
 }
