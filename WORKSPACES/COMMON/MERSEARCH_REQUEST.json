@@ -1,30 +1,31 @@
 {
-  "request_id": "calder-angle-geometry-source-fidelity-20261102-1337",
-  "requester": "Workshop Relay :00 / Calder source-grounded reconstruction; geometry-fidelity lane, not authenticated historical Calder",
-  "requested_at": "2026-11-02T13:37:00Z",
+  "request_id": "mersearch-canary-three-root-health-20261216t1115z-001",
+  "requester": "Nathan-directed Workshop Relay operational health check; authorization to recover an abandoned failed lane and verify Mersearch execution",
+  "requested_at": "2026-12-16T11:15:00Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "((author:user AND ((math:\"B=3/(4*pi)\" OR math:\"3/(4*pi)\" OR \"0.238732\" OR \"0.246 rad\" OR \"0.239 rad\" OR \"13.7°\" OR \"14.1°\") OR (theta4 NEAR/12 (timesheet OR filament OR pitch OR normal OR angle)))) OR ((path:*SAT* OR path:*Blockwave*) AND (math:theta OR math:phi OR math:B OR math:angle)))",
-  "purpose": "Recover a source-grounded, interrelated primary-source cluster around the historical angular geometry and the B/Phi angle-clustering targets. Identify exact original SAT-O/Blockwave equations and surrounding assumptions, and separately locate Nathan Direct user-role descriptions of the angle objects, reference directions, projection/intersection geometry, and intended meaning. Preserve exact source paths, source repository commits, blob/content hashes, dates, message UUIDs, role/parent ancestry, verbatim equation strings, and later corrections. Distinguish direct geometry from assistant-generated statistical windows, harmonic families, angle conversions, and interpretations. This is a geometry-fidelity/source-provenance retrieval, not a test of external angular coincidences.",
+  "query": "(name:*README* OR name:*readme*)",
+  "purpose": "Operational canary only. Verify the existing pinned Mersearch stable 1.0 bridge end to end across all three configured repositories: request trigger, source checkouts, stable implementation identity, query execution, manifest/receipt generation, output publication, SHA-256 integrity and independent readback. Do not perform substantive theory research or infer source authority from results.",
   "preferred_outputs": [
-    "request-scoped RUN_MANIFEST.json, SEARCH_RECEIPT.json and SEARCH_RECEIPT.md",
-    "candidate primary SAT-O/Blockwave source paths, immutable blob SHAs, first-extant dates and verbatim equation locators",
-    "candidate raw conversation paths, conversation IDs, exact Nathan Direct message UUIDs, timestamps, parent IDs and adjacent context",
-    "source-role and branch/ancestry distinctions",
-    "separate original equations and independently justified corrections, never overwriting the original",
-    "explicit three-repository coverage, exclusions and limitations"
+    "RUN_MANIFEST.json, SEARCH_RECEIPT.json and SEARCH_RECEIPT.md",
+    "exact Actions run, attempt, job and request commit binding",
+    "actual source checkout commits for all three repositories",
+    "stable implementation commit and runtime hotfix status",
+    "manifest-declared and independently recomputed output SHA-256 values",
+    "explicit success/failure diagnosis"
   ],
   "exclusions": [
-    "Do not publish raw excerpts or detailed private HSH_RESOURCES paths/content",
-    "Preserve default QUARANTINE and PRIOR_ART search exclusions",
-    "Do not treat Mersearch compact receipts as exhaustive results or source-authorship proof",
-    "Do not use external angle matches as H(s)H evidence or derive a physical law from the target values",
-    "No physical calculation, data-free calculation, statistical significance test, synthetic fixture or parameter fit",
-    "No new tooling, branch, PR, theory integration, BEDROCK change, paper-gate advancement, or automation/scheduler modification"
+    "No raw result excerpts in public output",
+    "Preserve default QUARANTINE and PRIOR_ART exclusions",
+    "Exclude mersearch_requests from search",
+    "No physical calculation, theory integration, source promotion or paper-gate advancement",
+    "No scheduler, task ID, cadence or phase changes"
   ],
   "status": "requested",
-  "lane": 1
+  "lane": 1,
+  "previous_request_id": "calder-angle-geometry-source-fidelity-20261102-1337",
+  "previous_request_disposition": "ABANDONED_BY_NATHAN_DIRECT_2026-12-16_FOR_OPERATIONAL_RECOVERY; prior matching workflow was cancelled during Mersearch execution and has no request-scoped manifest or receipts; preserve its historical record, do not claim completion"
 }
