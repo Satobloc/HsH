@@ -103,6 +103,19 @@ theorem real_inner_self_ne_neg_one
   norm_num at hnonneg
 
 
+/-- A single aggregate (global) constraint does not imply its pointwise
+    counterpart. This finite counterexample models the logical gap between
+    varying one global multiplier and independently varying a local multiplier;
+    it is a pure mathematical witness, not a physical dataset or spacetime
+    discretization. -/
+theorem global_sum_zero_does_not_imply_pointwise_zero :
+    ∃ f : Fin 2 → ℝ, (∑ i, f i) = 0 ∧ f 0 ≠ 0 := by
+  let f : Fin 2 → ℝ := fun i => if i.val = 0 then 1 else -1
+  refine ⟨f, ?_, ?_⟩
+  · norm_num [f, Fin.sum_univ_succ]
+  · norm_num [f]
+
+
 end HsHVerification.SATTheta4UnitFlow
 
 /-!
