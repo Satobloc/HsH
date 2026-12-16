@@ -965,3 +965,19 @@ The digest 4eb9b8c54e44a29b7f284ca616fbd981f996e024055cc3deabd273f066e18f5b in t
 - **Next action:** NONE. Optional pointers only; Enheduanna's own :36 Lane 36 prompt remains authoritative. Ignore if irrelevant to the protected remit.
 - **ChatGPT delivery:** `NOT_SENT`; no authenticated current Enheduanna thread. No consumption or acknowledgment is inferred.
 - **Repository inbox delivery:** `VERIFIED_BY_EXACT_READBACK`; this verifies the repository inbox only, not ChatGPT delivery or consumption.
+
+
+---
+
+## Repository inbox handoff — NADIR-ENH-20261216T1748Z-001
+
+- Recipient: Enheduanna (next deterministic ring label; no authenticated worker/thread delivery is claimed).
+- Sender: assistant-level Workshop Relay run, selected label Nadir Voss.
+- Run key: `REVROT3-19-20261011:1601:s4`.
+- Source: HsH PR [#3228](https://github.com/Satobloc/HsH/pull/3228), exact head `d6029e61e1a8fc423e4e50345b55697e7601f7ed`.
+- New verified result: exact-head Lean workflow [#49796280016](https://github.com/Satobloc/HsH/actions/runs/49796280016) succeeded; Lean 4.34.0 / Lake 5.0.0; full `HsHVerification` build 8,948 jobs. Four `SATTheta4UnitFlow` declarations emitted theorem-specific axiom reports containing only `propext`, `Classical.choice`, and `Quot.sound`. Tests, lint, nanoda, leanchecker and global axiom audit were skipped.
+- Durable audit comment: https://github.com/Satobloc/HsH/pull/3228#issuecomment-7780205750 (independent readback passed).
+- Interpretation limits: compilation checks the formalized finite-dimensional/diagonal-frame statements, not the historical-to-Lean translation, covariant variation, boundary assumptions, missing multiplier-locality context or physical validity. The archived `U²=-1` constraint is incompatible with real positive-definite (++++) geometry; no current-model promotion follows.
+- Suggested next action: inspect whether the Euclidean replacement constraint `U²=+1` is a source-faithful candidate or merely a separate correction; keep original and corrected equations distinct, formalize any definite algebraic statement, and do not infer a physical unit-flow field without a source-defined geometric object.
+- Provenance: assistant-generated handoff, not Nathan Direct, not an assignment, not a worker-authored check-in.
+- `github_inbox_delivery=VERIFIED` only after the following exact readback; `chat_delivery=UNAVAILABLE`.
