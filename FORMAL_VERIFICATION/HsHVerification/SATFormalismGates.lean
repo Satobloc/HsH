@@ -120,3 +120,44 @@ theorem HsHVerification.SATFormalismGates.singleDetectorPolarizationReadout_neve
       fPlus fCross (Or.inl hf)
 
 #print axioms HsHVerification.SATFormalismGates.singleDetectorPolarizationReadout_never_injective
+
+
+/-!
+## Historical Unodrop mass-ratio consequence (conditional algebra only)
+
+The archived Unodrop benchmark states
+  m_p = 3 m0 / (2 B)
+and, for a nucleus with mass number A and Q = 3 A,
+  m_A = Q m0 S / (2 B).
+
+The following theorem proves the consequence of using the same m0 and B
+in both expressions. It does not establish that either expression is a
+physical mass law, that S is independently derived, or that the archive's
+numerical inputs are correctly attributed.
+-/
+
+namespace HsHVerification.UnodropMassScale
+
+def protonMassScale (m0 B : ℝ) : ℝ := 3 * m0 / (2 * B)
+
+def nucleusMassScale (A m0 B S : ℝ) : ℝ := (3 * A) * m0 * S / (2 * B)
+
+/-- With a common nonzero m0 and B, the archived formulas force
+    m_A / m_p = A S; the dimensional anchor and projection cancel. -/
+theorem nucleus_to_proton_ratio
+    (A m0 B S : ℝ) (hB : B ≠ 0) (hm0 : m0 ≠ 0) :
+    nucleusMassScale A m0 B S / protonMassScale m0 B = A * S := by
+  unfold nucleusMassScale protonMassScale
+  field_simp [hB, hm0]
+  <;> ring
+
+/-- The archived Tc-98 inputs A = 98 and S = 0.2621 imply
+    a nucleus/proton mass ratio of exactly 25.6858. -/
+theorem tc98_ratio_from_archived_suppression :
+    (98 : ℝ) * (2621 / 10000 : ℝ) = 256858 / 10000 := by
+  norm_num
+
+#print axioms nucleus_to_proton_ratio
+#print axioms tc98_ratio_from_archived_suppression
+
+end HsHVerification.UnodropMassScale
