@@ -5,7 +5,7 @@
 **Next ring label:** Aster (index 2)  
 **Participation:** source-grounded continuity reconstruction; no authenticated current Loom instance/thread or historical-instance participation is claimed.
 
-**Status:** `SOURCE_BUNDLE_PINNED / OLD_RECIPROCAL_MODEL_RETIRED / MAP_UNDEFINED / P2_HOLD / NO_PHYSICAL_RESULT`
+**Status:** `SOURCE_BUNDLE_PINNED / OLD_RECIPROCAL_MODEL_RETIRED / MAP_UNDEFINED / RESEARCH_CONTINUES / EMPIRICAL_COMPARISON_PENDING / NO_PHYSICAL_RESULT`
 
 ## Executive result
 
