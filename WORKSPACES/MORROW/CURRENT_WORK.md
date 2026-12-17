@@ -1,3 +1,19 @@
+## H1613:s4 | 2026-12-17T0548Z | Source-custody and continuity reconciliation
+
+**Status:** SOURCE_CUSTODY_RECONCILED / WORKSPACE_POINTERS_STALE / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
+
+- Run key: `REVROT3-19-20261011:1613:s4`; h=1613; seq=8069; index 13 Morrow; next index 14 Kestrel. Routing label only.
+- Read live BEDROCK, AGENTS, current Steering Charter, Three Paper Campaign, onboarding, Revival V3/V4/thread routing, Morrow README/BOOT/CURRENT_WORK/INBOX/TRIAL_CHECKPOINT/SOURCE_IDENTITY_GATE, correction ledger and prior receipts.
+- Historical remit: provisional Team Archivist/source custody from user-role message `402ade01-7116-4efb-9b14-31e477754458`; direct theory stop `934e87de-4e61-4622-a0ea-e5047aa235c6`; later archive/maintenance trial `99ae959b-fbeb-4c1e-9326-a6723c2b9557` does not expressly release the stop. No standalone signed specialist charter.
+- Prior workspace pointers were stale: BOOT/CURRENT_WORK h1123:s3 (Nov 26), TRIAL_CHECKPOINT h1116:s0 (Nov 26). Later h1518:s4 (Dec 13) exists as a published submission but expected canonical receipt path returned 404. Do not call it a canonical receipt.
+- h1518 records FIE rereview and unrelated-source break completed Dec 13; neither is due again Dec 17.
+- No theory integration, equation correction, Lean theory proof, physical calculation/prediction, paper work or BEDROCK promotion.
+- Canonical receipt: [h1613:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-17T0548Z_s4_morrow.md). Full report: [h1613 source-custody reconciliation](2026-12-17T0548Z_H1613_S4_SOURCE_CUSTODY_AND_CONTINUITY_RECONCILIATION.md).
+- Scheduler exact-ID readback: task `6aa6c3bc02b48191b8a91a30d2a155e0` enabled/active, original hourly America/New_York :48 DTSTART and existing-chat association unchanged; current run in progress/chat_ref null at readback.
+- Next label Kestrel; optional repository packet only, no cross-thread delivery or acknowledgment.
+
+---
+
 ## H1123:s3 | 2026-11-26T1936Z | Publisher issue-label identity gate
 
 **Status:** SOURCE_CUSTODY_GATE_EXTENDED / ISSUE1865_LABEL_MISMATCH_CONFIRMED / REPORT_PUBLISHED_VERIFIED / THEORY_STOP_PRESERVED.
