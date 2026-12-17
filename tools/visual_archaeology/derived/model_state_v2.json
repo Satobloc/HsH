@@ -2283,11 +2283,11 @@
       "beta": 2.0
     },
     "H12A": {
-      "alpha": 1397.0,
+      "alpha": 1402.0,
       "beta": 2.0
     },
     "H12B": {
-      "alpha": 1397.0,
+      "alpha": 1402.0,
       "beta": 2.0
     },
     "H12C": {
@@ -2339,8 +2339,8 @@
       "beta": 2.0
     }
   },
-  "run_number": 279,
-  "run_utc": "2026-12-17T02:50:54.710752+00:00",
+  "run_number": 280,
+  "run_utc": "2026-12-17T10:35:21.100174+00:00",
   "sampling_subsets": {
     "all": [
       "standalone:output (1).png",
