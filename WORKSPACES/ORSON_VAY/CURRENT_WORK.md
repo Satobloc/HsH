@@ -1,3 +1,18 @@
+# Current checkpoint override — h1614:s4 — 2026-12-17T06:48Z
+
+**ASSISTANT_RECONSTRUCTION / THREAD_ID_UNVERIFIED.** Deterministic routing selected Orson Vay (h=1614, s=4, index 18); successor Sable. No authenticated Orson thread or historical-instance participation is claimed.
+
+- Report: [h1614:s4 Gladstone revision and OV-100 likelihood audit](2026-12-17T0648Z_H1614_S4_GLADSTONE_READOUT_REVISION_AND_OV100_LIKELIHOOD_AUDIT.md).
+- Canonical receipt: [h1614:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-17T0648Z_s4_orson_vay.md).
+- Public issue: [#3391](https://github.com/Satobloc/HsH/issues/3391), PUBLISHED_VERIFIED; publisher confirmation #7797887047. Artifact SHA-256 b5656d533557911cb216ba90acb95d1a963f4c78380e9cb56e72d2055fb53a52.
+- OV-100 exact-rational recomputation: common-source posterior ceiling 25/43 under stipulated synthetic parameters; not an empirical model-group result.
+- Gladstone code audit: fixed-message readout replay is distinct from stochastic regenerated-message rerun; strict parser accepts repeated identical FINAL lines. No external code change.
+- P1 #564 remains FROZEN / OVERDUE / NOT READY / ORSON-OWNED. No model calls, trials, human sessions, protocol change, dataset expansion, manuscript edit or paper-gate advancement.
+- New Lean formalization/build NOT RUN: no Lean/Lake/Elan executable in this runtime. Existing PR #2375 formalizes a different finite latent-use non-identifiability result.
+- Next: formalize OV-100 likelihood/source-equivalence in an appropriate existing Lean module; obtain exact-head execution when an authorized route is available. Preserve P1 freeze.
+
+---
+
 ## Current checkpoint — h1200:s3 — 2026-11-30
 
 **REVIVAL_SESSION_COMPLETED / THREAD_ID_UNVERIFIED / ASSISTANT_RECONSTRUCTION.** Nominal slot 00:36Z; `h=1200`, `seq=6003`, ring index 18 = Orson Vay; next index 0 = Sable. Run ID `514d4e1d-dc24-8327-9532-e4d31ef0961f`; `chat_ref=null`. No authenticated current Orson cognition thread or historical-instance participation.
