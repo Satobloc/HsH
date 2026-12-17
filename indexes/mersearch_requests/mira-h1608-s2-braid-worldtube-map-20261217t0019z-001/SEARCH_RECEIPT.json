@@ -1,0 +1,719 @@
+{
+  "schema": "mersearch-compact-receipt-v2",
+  "derived_from": "SEARCH_RESULTS.json; not an independent search or an exhaustive result listing",
+  "source_results_sha256": "5e016047df2ac673fb2e8689a3744202c8956a6fe68ea34ba7ad37adeb997872",
+  "tool": "Mercer_Searcher_1.0",
+  "tool_version": "1.0",
+  "source_generated_at_utc": "2026-12-17T01:32:04.520452+00:00",
+  "query": "(author:user AND (braid NEAR/15 (SAT OR H(s)H OR worldtube OR filament OR torsion OR twist OR Kerr OR contact OR exclusion OR linking OR helicity))) OR ((braid OR \"braid theory\" OR interbraid OR \"interbraid force\") AND (SAT OR H(s)H OR worldtube OR filament OR torsion OR twist OR Kerr OR linking OR helicity)) OR path:*BRAID*",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived output only; source files, hashes and matching unchanged"
+  },
+  "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.",
+  "roots": [
+    "archive",
+    "hsh-main",
+    "resources"
+  ],
+  "coverage": {
+    "files_scanned": 18365,
+    "records_scanned": 13738321,
+    "hits": 8813
+  },
+  "counted_hits": 8813,
+  "distinct_sources": 904,
+  "results_by_root": {
+    "archive": 4610,
+    "hsh-main": 2287,
+    "resources": 1916
+  },
+  "redaction_policy": "No source excerpts from any root; no detailed resources/ paths or matched terms",
+  "most_common_terms": [
+    [
+      "braid",
+      5077
+    ],
+    [
+      "SAT",
+      2859
+    ],
+    [
+      "filament",
+      2680
+    ],
+    [
+      "path:*BRAID*",
+      1721
+    ],
+    [
+      "s",
+      1421
+    ],
+    [
+      "twist",
+      1315
+    ],
+    [
+      "H",
+      1116
+    ],
+    [
+      "torsion",
+      1054
+    ],
+    [
+      "worldtube",
+      805
+    ],
+    [
+      "linking",
+      673
+    ],
+    [
+      "interbraid",
+      533
+    ],
+    [
+      "contact",
+      426
+    ],
+    [
+      "exclusion",
+      235
+    ],
+    [
+      "author:user",
+      131
+    ],
+    [
+      "helicity",
+      125
+    ],
+    [
+      "Kerr",
+      120
+    ],
+    [
+      "braid theory",
+      55
+    ],
+    [
+      "interbraid force",
+      50
+    ]
+  ],
+  "ranking_note": "Displayed best-score ranking is a deterministic lexical navigation heuristic, NOT source authority or a semantic ranking",
+  "top_sources": [
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/MERSEARCH_REQUEST.json",
+      "title": "MERSEARCH_REQUEST",
+      "record_count": 3,
+      "best_score": 154,
+      "first_hit_index": 5561,
+      "sample_hit_index": 5563,
+      "locator": "$.query",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "H",
+        "s",
+        "worldtube",
+        "filament",
+        "torsion",
+        "twist",
+        "Kerr",
+        "contact",
+        "exclusion",
+        "linking"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Reasoning with SAT-HSH Skill — raw.json",
+      "title": "Reasoning with SAT-HSH Skill",
+      "record_count": 51,
+      "best_score": 127,
+      "first_hit_index": 961,
+      "sample_hit_index": 976,
+      "locator": "message:07332374-e099-4119-ba61-782b99cd2e5b",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "H",
+        "s",
+        "worldtube",
+        "filament",
+        "torsion",
+        "twist",
+        "Kerr",
+        "contact",
+        "exclusion",
+        "linking"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/PRE_HSH_ROUNDUP/H(S)H EQUATION ROUNDUP.txt",
+      "title": "H(S)H EQUATION ROUNDUP",
+      "record_count": 71,
+      "best_score": 109,
+      "first_hit_index": 3919,
+      "sample_hit_index": 3949,
+      "locator": "line:3884",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "H",
+        "s",
+        "worldtube",
+        "filament",
+        "torsion",
+        "twist",
+        "exclusion",
+        "helicity",
+        "interbraid",
+        "interbraid force"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/ChatGPT Voice Glitch — raw.json",
+      "title": "ChatGPT Voice Glitch",
+      "record_count": 78,
+      "best_score": 97,
+      "first_hit_index": 1185,
+      "sample_hit_index": 1246,
+      "locator": "message:ab5bd3c7-28fe-4fa2-8694-2d7fe0729f8e",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "H",
+        "s",
+        "worldtube",
+        "filament",
+        "torsion",
+        "twist",
+        "exclusion",
+        "braid theory",
+        "interbraid"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT Daily Action — raw.json",
+      "title": "SAT Daily Action",
+      "record_count": 141,
+      "best_score": 95,
+      "first_hit_index": 934,
+      "sample_hit_index": 1070,
+      "locator": "message:cf494c1b-cdd1-46bc-bdc1-060f47f2b2d2",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "H",
+        "s",
+        "worldtube",
+        "contact",
+        "exclusion",
+        "linking",
+        "interbraid",
+        "interbraid force"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/1 Planetology -- Geometric Foundations Evaluation — raw (1) - Copy.txt",
+      "title": "1 Planetology -- Geometric Foundations Evaluation — raw (1) - Copy",
+      "record_count": 60,
+      "best_score": 89,
+      "first_hit_index": 2324,
+      "sample_hit_index": 2348,
+      "locator": "line:39156",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "H",
+        "s",
+        "worldtube",
+        "filament",
+        "torsion",
+        "twist",
+        "Kerr",
+        "contact",
+        "exclusion",
+        "helicity"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Consciousness and AI Debate — raw.json",
+      "title": "Consciousness and AI Debate",
+      "record_count": 117,
+      "best_score": 87,
+      "first_hit_index": 806,
+      "sample_hit_index": 913,
+      "locator": "message:e8415b05-9681-40ff-b82a-69e57369116a",
+      "matched_terms": [
+        "author:user",
+        "braid",
+        "SAT",
+        "s",
+        "worldtube",
+        "filament",
+        "twist",
+        "contact",
+        "exclusion",
+        "linking",
+        "interbraid"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/xGitHub Archive Review — raw - .txt",
+      "title": "xGitHub Archive Review — raw -",
+      "record_count": 99,
+      "best_score": 85,
+      "first_hit_index": 5277,
+      "sample_hit_index": 5286,
+      "locator": "line:103222",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "worldtube",
+        "filament",
+        "torsion",
+        "contact",
+        "linking",
+        "braid theory"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/PRE_HSH_ROUNDUP/2 H(S)H EQUATION ROUNDUP.txt",
+      "title": "2 H(S)H EQUATION ROUNDUP",
+      "record_count": 23,
+      "best_score": 84,
+      "first_hit_index": 3894,
+      "sample_hit_index": 3904,
+      "locator": "line:2159",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "H",
+        "s",
+        "worldtube",
+        "filament",
+        "torsion",
+        "Kerr",
+        "exclusion",
+        "linking",
+        "helicity",
+        "interbraid"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/H(s)H Dev +/CLAUD--CONTINUED.txt",
+      "title": "CLAUD--CONTINUED",
+      "record_count": 8,
+      "best_score": 84,
+      "first_hit_index": 3302,
+      "sample_hit_index": 3309,
+      "locator": "line:92",
+      "matched_terms": [
+        "braid",
+        "worldtube",
+        "filament",
+        "exclusion",
+        "interbraid",
+        "interbraid force"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/H(s)H Dev +/HsH CLAUDE.txt",
+      "title": "HsH CLAUDE",
+      "record_count": 8,
+      "best_score": 84,
+      "first_hit_index": 3346,
+      "sample_hit_index": 3353,
+      "locator": "line:92",
+      "matched_terms": [
+        "braid",
+        "worldtube",
+        "filament",
+        "exclusion",
+        "interbraid",
+        "interbraid force"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/[[SAT26 TOOLBOX]]/HSH Convo NLM.txt",
+      "title": "HSH Convo NLM",
+      "record_count": 4,
+      "best_score": 84,
+      "first_hit_index": 4617,
+      "sample_hit_index": 4619,
+      "locator": "line:300",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "H",
+        "s",
+        "worldtube",
+        "filament",
+        "torsion",
+        "Kerr",
+        "exclusion",
+        "linking",
+        "helicity",
+        "interbraid"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Friday Research Briefs — raw.json",
+      "title": "Friday Research Briefs",
+      "record_count": 14,
+      "best_score": 83,
+      "first_hit_index": 1225,
+      "sample_hit_index": 1231,
+      "locator": "message:ab689e73-5fef-4ff5-b87b-9f366e928348",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "H",
+        "s",
+        "worldtube",
+        "filament",
+        "torsion",
+        "Kerr",
+        "contact",
+        "exclusion",
+        "linking",
+        "interbraid"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/NATHAN_VERIFIED_WORDS_COMPENDIUM.md",
+      "title": "NATHAN_VERIFIED_WORDS_COMPENDIUM",
+      "record_count": 7,
+      "best_score": 73,
+      "first_hit_index": 5577,
+      "sample_hit_index": 5577,
+      "locator": "line:1016",
+      "matched_terms": [
+        "braid",
+        "filament",
+        "contact",
+        "interbraid",
+        "interbraid force"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/scripts/append_reasoning_provenance_batch.py",
+      "title": "append_reasoning_provenance_batch",
+      "record_count": 2,
+      "best_score": 73,
+      "first_hit_index": 7639,
+      "sample_hit_index": 7639,
+      "locator": "line:130",
+      "matched_terms": [
+        "braid",
+        "filament",
+        "contact",
+        "interbraid",
+        "interbraid force"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/tern-h1571-s4-interbraid-elastic-memory-audit-20261215t1148z-001.md",
+      "title": "tern-h1571-s4-interbraid-elastic-memory-audit-20261215t1148z-001",
+      "record_count": 64,
+      "best_score": 70,
+      "first_hit_index": 7229,
+      "sample_hit_index": 7235,
+      "locator": "line:15",
+      "matched_terms": [
+        "braid",
+        "interbraid",
+        "interbraid force",
+        "path:*BRAID*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/morrow-s12-20261023-07z-slab-braid-n-001.md",
+      "title": "morrow-s12-20261023-07z-slab-braid-n-001",
+      "record_count": 12,
+      "best_score": 69,
+      "first_hit_index": 6927,
+      "sample_hit_index": 6932,
+      "locator": "line:19",
+      "matched_terms": [
+        "Kerr",
+        "interbraid",
+        "interbraid force",
+        "path:*BRAID*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/extraction_outputs/2026-09-13-RAVEL-AFTER-025946.md",
+      "title": "2026-09-13-RAVEL-AFTER-025946",
+      "record_count": 3,
+      "best_score": 68,
+      "first_hit_index": 7573,
+      "sample_hit_index": 7575,
+      "locator": "line:1849",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "H",
+        "s",
+        "worldtube",
+        "filament",
+        "torsion",
+        "twist",
+        "linking",
+        "interbraid"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/extraction_outputs/2026-09-13-RAVEL-AFTER-025946.json",
+      "title": "2026-09-13-RAVEL-AFTER-025946",
+      "record_count": 2,
+      "best_score": 68,
+      "first_hit_index": 7571,
+      "sample_hit_index": 7572,
+      "locator": "$.selected[34].text",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "H",
+        "s",
+        "worldtube",
+        "filament",
+        "torsion",
+        "twist",
+        "linking",
+        "interbraid"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/nested-braid-source-fidelity-verification-delta-20261102t0500z-s0-001.md",
+      "title": "nested-braid-source-fidelity-verification-delta-20261102t0500z-s0-001",
+      "record_count": 135,
+      "best_score": 65,
+      "first_hit_index": 6946,
+      "sample_hit_index": 7016,
+      "locator": "line:28",
+      "matched_terms": [
+        "interbraid",
+        "interbraid force",
+        "path:*BRAID*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/BEDROCK.md",
+      "title": "BEDROCK",
+      "record_count": 6,
+      "best_score": 65,
+      "first_hit_index": 5379,
+      "sample_hit_index": 5382,
+      "locator": "line:514",
+      "matched_terms": [
+        "SAT",
+        "worldtube",
+        "interbraid",
+        "interbraid force"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/scripts/extract_nathan_sat_candidates.py",
+      "title": "extract_nathan_sat_candidates",
+      "record_count": 1,
+      "best_score": 61,
+      "first_hit_index": 7641,
+      "sample_hit_index": 7641,
+      "locator": "line:20",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "H",
+        "s",
+        "worldtube",
+        "filament",
+        "torsion",
+        "twist",
+        "interbraid"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/assistant-h1160-s0-braid-active-surface-geometry-fidelity-20261128t0800z-001.md",
+      "title": "assistant-h1160-s0-braid-active-surface-geometry-fidelity-20261128t0800z-001",
+      "record_count": 240,
+      "best_score": 59,
+      "first_hit_index": 6106,
+      "sample_hit_index": 6114,
+      "locator": "line:11",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "braid theory",
+        "path:*BRAID*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/CURRENT_WORKFLOW_ORIENTATION_V2.md",
+      "title": "CURRENT_WORKFLOW_ORIENTATION_V2",
+      "record_count": 1,
+      "best_score": 58,
+      "first_hit_index": 5492,
+      "sample_hit_index": 5492,
+      "locator": "line:7",
+      "matched_terms": [
+        "SAT",
+        "H",
+        "s",
+        "interbraid",
+        "interbraid force"
+      ],
+      "excerpt": ""
+    }
+  ],
+  "first_hits": [
+    {
+      "hit_index": 0,
+      "root": "archive",
+      "path": "archive/SAT Framework Analysis — raw.json",
+      "locator": "message:f46b5ba3-f20f-4592-bb07-eaf4f1a0ba88",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "filament"
+      ]
+    },
+    {
+      "hit_index": 1,
+      "root": "archive",
+      "path": "archive/SAT Framework Analysis — raw.json",
+      "locator": "message:ed27e051-d6ba-4ad7-8481-8096f3a63e51",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "filament"
+      ]
+    },
+    {
+      "hit_index": 2,
+      "root": "archive",
+      "path": "archive/SAT Framework Analysis — raw.json",
+      "locator": "message:9b1ba805-9895-45be-946a-e3e90ef2f40a",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "filament",
+        "braid theory"
+      ]
+    },
+    {
+      "hit_index": 3,
+      "root": "archive",
+      "path": "archive/SAT Framework Analysis — raw.json",
+      "locator": "message:d4bb0a8d-0a2f-404f-9c39-852071c591de",
+      "matched_terms": [
+        "braid",
+        "SAT",
+        "filament",
+        "braid theory"
+      ]
+    },
+    {
+      "hit_index": 4,
+      "root": "archive",
+      "path": "archive/SAT Framework Analysis — raw.json",
+      "locator": "message:8392054d-6ae1-496f-82ad-ef7a09e5ff85",
+      "matched_terms": [
+        "braid",
+        "filament",
+        "twist"
+      ]
+    },
+    {
+      "hit_index": 5,
+      "root": "archive",
+      "path": "archive/SAT Framework Analysis — raw.json",
+      "locator": "message:6f27ff43-374d-47e6-a3e3-9a2aab9446b3",
+      "matched_terms": [
+        "braid",
+        "filament",
+        "linking"
+      ]
+    },
+    {
+      "hit_index": 6,
+      "root": "archive",
+      "path": "archive/SAT Framework Analysis — raw.json",
+      "locator": "message:d8c1a38d-0066-4cc8-98d4-bdeee605bb6c",
+      "matched_terms": [
+        "braid",
+        "filament",
+        "twist"
+      ]
+    },
+    {
+      "hit_index": 7,
+      "root": "archive",
+      "path": "archive/SAT Framework Analysis — raw.json",
+      "locator": "message:a277fdea-6d65-4984-9796-e66037bdc34c",
+      "matched_terms": [
+        "braid",
+        "filament"
+      ]
+    }
+  ],
+  "caveats": [
+    "Not a substitute for full SEARCH_RESULTS.json or primary sources",
+    "Input search may exclude files by size, extension or quarantine",
+    "Status, authorship and date fields are not independently verified",
+    "Only the full run manifest establishes input Git commit provenance",
+    "A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution"
+  ]
+}
