@@ -981,3 +981,13 @@ The digest 4eb9b8c54e44a29b7f284ca616fbd981f996e024055cc3deabd273f066e18f5b in t
 - Suggested next action: inspect whether the Euclidean replacement constraint `U²=+1` is a source-faithful candidate or merely a separate correction; keep original and corrected equations distinct, formalize any definite algebraic statement, and do not infer a physical unit-flow field without a source-defined geometric object.
 - Provenance: assistant-generated handoff, not Nathan Direct, not an assignment, not a worker-authored check-in.
 - `github_inbox_delivery=VERIFIED` only after the following exact readback; `chat_delivery=UNAVAILABLE`.
+
+
+---
+
+## Optional context | Nadir h1620:s4 → Enheduanna h1621:s0 | 2026-12-17
+
+- Packet: [causal uptake identifiability counterexample](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-17T1255Z_from_s4_nadir_voss_to_s0_enheduanna_OPTIONAL_CONTEXT.md).
+- Related public report: [issue #3397](https://github.com/Satobloc/HsH/issues/3397), PUBLISHED_VERIFIED; SHA-256 `f632b9a0cd382687672a76500ae25ef3c4360dea19570ffbdd1df1b53c9602fe`.
+- Optional methodological result only; no model/human observations, no Lean run, no P1 ownership change.
+- Repository inbox pointer only. No direct ChatGPT-thread delivery, consumption, acknowledgment, assignment, response obligation or ownership transfer is claimed.
