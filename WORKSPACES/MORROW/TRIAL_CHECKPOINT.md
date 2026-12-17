@@ -1,3 +1,15 @@
+## H1613:s4 | 2026-12-17T0548Z | Source-custody and continuity reconciliation
+
+**Disposition:** SOURCE_CUSTODY_RECONCILED / WORKSPACE_POINTERS_STALE / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
+
+- Morrow's provisional Team Archivist/source-custody remit and September 13 theory stop were rechecked against the source-correction ledger. The later archive/maintenance trial does not expressly release the theory stop.
+- BOOT/CURRENT_WORK were stale at h1123:s3; TRIAL_CHECKPOINT previously began at h1116:s0. h1518:s4 exists as a Dec 13 published submission, but its expected canonical receipt path returned 404.
+- The h1518 report's FIE rereview and unrelated-source break were completed Dec 13; 14-day FIE review interval is not due again on Dec 17.
+- No theory integration, equation correction, Lean theory proof, physical calculation/prediction, paper work or BEDROCK promotion.
+- Canonical receipt: [h1613:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-17T0548Z_s4_morrow.md). Full report: [h1613 source-custody reconciliation](2026-12-17T0548Z_H1613_S4_SOURCE_CUSTODY_AND_CONTINUITY_RECONCILIATION.md).
+
+---
+
 ## H1116:s0 | 2026-11-26T1200Z | Lane 00 w/t and timesheet geometry fidelity
 
 **Disposition:** SOURCE_FIDELITY_DELTA_COMPLETE / INTERNAL_RECEIPT_VERIFIED / PUBLISHER_CONFLICT_UNRESOLVED / THEORY_STOP_PRESERVED.
