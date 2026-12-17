@@ -10,13 +10,13 @@ An assistant-authored follow-up has been appended to existing draft PR #3356:
 https://github.com/Satobloc/HsH/pull/3356
 
 It derives a two-sided bound for the Whirligig candidate's positive sphere-intersection parameter:
-[
+\[
 1-|x|\le\lambda\le1+|x|,\qquad |x|<\sin(0.20),
-]
+\]
 hence
-[
+\[
 0.8013306692<\lambda<1.1986693308.
-]
+\]
 It also records the existing Lean module's equatorial-projection margin (\|S_{eq}\|>\cos(0.98)=0.5570225467662173).
 
 The lambda interval is assistant-derived and not yet a Lean theorem. The existing exact-head PR run #49702292870 succeeded at head `1b89d7528c8109f70cc06685d033a6669defa48b`; theorem-specific `#print axioms` output was not independently inspected. PR #3356 remains draft/open/unmerged, with no independent review, and its branch is 186 commits behind current main.
