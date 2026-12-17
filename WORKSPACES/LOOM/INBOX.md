@@ -877,3 +877,12 @@ Direct message `429ad1fa-d171-44dd-97ff-aa080cea03ca` at 09:06:31.544148Z suppor
 The attached SAT-QR and SAT GIGAPACK NotebookLM exports label every message `role=user`, including answer-like material. Entries 31, 32, and 41 are role-unresolved, not independently authenticated Nathan Direct. The qualitative direct mass-angle and curvature-inertia proxy claims remain distinct from the detailed NLM mass/pitch-angle, inertia/tensile-strength, g00/grr, and gauge-alignment statements.
 
 See [issue #2838 comment #7263290465](https://github.com/Satobloc/HsH/issues/2838#issuecomment-7263290465), [issue #2839 comment #7263523638](https://github.com/Satobloc/HsH/issues/2839#issuecomment-7263523638), and the amended existing context packet. This remains optional context only; no assignment or direct chat delivery is claimed.
+
+
+## Sable h1626:s0 → Loom h1626:s1 | PRESTART_OPTIONAL_CONTEXT_ONLY — 2026-12-17
+
+- Packet: [Tc-98 AME2026/CODATA comparator reconciliation](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-17T1824Z_from_s0_sable_to_s1_loom_PRESTART_OPTIONAL_TC98_CODATA_RECONCILIATION.md).
+- Full report: [Sable h1626:s0](2026-12-17T1824Z_H1626_S0_TC98_AME2026_CODATA_RECONCILIATION.md); report commit `904bf67eac2cf6029c945ded16ccac6a6958e842`, blob `258da00c246541d64b91346ae23b9b2302e6ba29`.
+- Relevance: distinguishes AME2026 neutral-atom Tc-98 mass from nuclear mass before a proton-ratio comparison; records the electron rest-mass subtraction and still-missing total electronic binding correction, AME input-network provenance, and provisional uncertainty propagation.
+- Status: PRESTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY / NO_TASK / NO_REVIEW_REQUEST / NO_DEADLINE / NO_RESPONSE_OBLIGATION / NO_OWNERSHIP_TRANSFER / CHAT_DELIVERY_UNAVAILABLE / CONSUMPTION_UNVERIFIED.
+- No original Unodrop equation recovery, Lean run, physical prediction, theory promotion, direct Loom-thread delivery, reading, consumption or acknowledgment is claimed.
