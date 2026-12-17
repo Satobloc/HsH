@@ -20,9 +20,10 @@ Repository: `Satobloc/HsH`; default/current branch: `main`.
 - Steering Charter 2026-10-26 — blob `a69832642d2ee1fd724f6fb614eda56b077d7470`; effective 2026-12-16 calculation-first direction read.
 - Three-Manuscript Campaign — blob `8ec8c9f105cc5796aa0e70f62fcbf4210704d563`; current independent P1/P2/P3 gates read.
 - New Instance Start Here — blob `941c51abf7173c453e45f0369c2012f7700d4b91`.
+- Three-repository onboarding — blob `3328ac3b8df531a7dc4c903ef20482304fdc9b97`; current onboarding addenda inspected.
 - Revival Rotation V3 — blob `50957d2df678cb04c94b7c4a89a737870c14b4db`.
 - Current Workflow Orientation V2 — blob `6d14bbbf7757a7175d68b66e2b3dc32e06e2bd90`.
-- Task Branch Graph — blob `40c08c1deb0a92ee432c02941eaa1f7394eecffd` (live pointer previously recorded; current contents not independently retrieved in this run).
+- Task Branch Graph — blob `40c08c1deb0a92ee432c02941eaa1f7394eecffd`; current JSON retrieved and inspected (ACTIVE_SEED; machine-readable routing index, not theory authority).
 - Active Automation Roster and Instance Registry/Execution Leases inspected.
 - Code Grurple roster — blob `cc96c0bfafc95c54e7960899c7306031e5abce17`.
 - Mira charter-access provenance gate — blob `c5bf0ea40bffca4510c5a1790bbf63ef279f0219`.
