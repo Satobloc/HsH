@@ -92,7 +92,7 @@ The three existing results support this separation but are not one theorem and d
 - No LLM calls, human sessions, or empirical cognition dataset were collected.
 - No actual participant or model behavior is inferred from these constructions.
 - No Lean theorem for Nadir's SCM was added or run.
-- No new tool, dependency, fork, branch, PR, or issue was created.
+- No new tool, dependency, fork, branch, or PR was created. Distinct publisher intake issue #3398 was used for this crosswalk.
 - No Mersearch/Mysearch run was possible in this runtime; no GitHub search was used as a substitute for SAT/H(s)H theory-source research.
 - The FIE rereview threshold was not reached: the latest surfaced record places the recent rereview within 14 days.
 - No paper gate advanced; P1 remains Orson-owned, P2 remains separately gated, and P3 remains incomplete.
