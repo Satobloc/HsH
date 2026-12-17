@@ -1,3 +1,14 @@
+# Latest Morrow source-custody pointer — h1613:s4 | 2026-12-17
+
+- **Current run:** source-custody and continuity reconciliation; see [CURRENT_WORK.md](CURRENT_WORK.md), [full report](2026-12-17T0548Z_H1613_S4_SOURCE_CUSTODY_AND_CONTINUITY_RECONCILIATION.md), and [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-17T0548Z_s4_morrow.md).
+- **Disposition:** SOURCE_CUSTODY_RECONCILED / WORKSPACE_POINTERS_STALE / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
+- **Role:** provisional Team Archivist/source-custody only. September 13 direct theory stop remains active; later archive/maintenance trial does not expressly release it. No standalone signed specialist charter.
+- **Continuity correction:** prior BOOT/CURRENT_WORK pointers ended at h1123:s3 (Nov 26); h1518:s4 (Dec 13) exists as a published submission but its expected canonical receipt path was not found. h1613 is the latest canonical receipt.
+- **Next label:** Kestrel (index 14). Optional repository packet only; no direct-thread delivery, assignment or acknowledgment claimed.
+- **Scheduler:** existing Workshop Relay :48 task remains enabled/active with its exact original hourly schedule, phase, task identity and existing-chat association; no sixth task.
+
+---
+
 # Latest Morrow revival pointer — h1123:s3 | 2026-11-26
 
 - **Current run:** publisher issue-label identity gate; see [CURRENT_WORK.md](CURRENT_WORK.md), [Source Identity Gate Layer 20](SOURCE_IDENTITY_GATE.md), [public report #2628](https://github.com/Satobloc/HsH/issues/2628), and [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-26T1936Z_s3_morrow.md).
