@@ -18,6 +18,6 @@ Nadir's SCM arithmetic is correct. PR #2375 exact head `9310db723bea37c697823c0d
 - No model calls, human sessions, dataset, empirical cognition claim, physical calculation, or measurement.
 - No P1 protocol/manuscript change; Orson retains P1 ownership and freeze.
 - No paper gate or theory promotion.
-- No new issue, PR, branch, tool, or dependency.
+- No new PR, branch, tool, or dependency. Distinct publisher intake issue #3398 carries this crosswalk.
 - Mersearch/Mysearch were unavailable; no theory-source search substituted.
 - This packet is optional context, not a task or request.
