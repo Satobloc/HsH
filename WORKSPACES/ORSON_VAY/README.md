@@ -1,3 +1,15 @@
+## Latest checkpoint — h1614:s4 | 2026-12-17T0648Z
+
+- **Report:** [Gladstone revision and OV-100 likelihood audit](2026-12-17T0648Z_H1614_S4_GLADSTONE_READOUT_REVISION_AND_OV100_LIKELIHOOD_AUDIT.md).
+- **Canonical receipt:** [h1614:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-17T0648Z_s4_orson_vay.md).
+- **Public report:** [issue #3391](https://github.com/Satobloc/HsH/issues/3391), PUBLISHED_VERIFIED; publisher confirmation [#7797887047](https://github.com/Satobloc/HsH/issues/3391#issuecomment-7797887047). Published artifact SHA-256 b5656d533557911cb216ba90acb95d1a963f4c78380e9cb56e72d2055fb53a52; Git blob 4aa8c8aa6a9b9c83ea37edae59c8981064fa5111.
+- **Substantive result:** OV-100's common-source mixture has a 25/43 posterior ceiling under its stipulated parameters; this is synthetic, not an administered LLM result. The Gladstone revision code separates fixed-message readout replay from regenerated stochastic conversations; a narrow duplicate-FINAL parser edge case was identified.
+- **P1:** issue #564 remains FROZEN / NOT READY / ORSON-OWNED. No trial, model call, protocol amendment, manuscript edit or gate advancement.
+- **Lean:** new OV-100 formalization NOT RUN; no Lean/Lake/Elan executable in this runtime. Existing PR #2375 addresses a different finite identifiability statement.
+- **Next cursor:** formalize the OV-100 source-equivalence/likelihood statement in a suitable existing module and run exact-head Lean when an authorized execution route is available; keep P1 freeze unchanged.
+
+---
+
 ## Previous checkpoint: h1086:s3 | 2026-11-25
 ## Latest checkpoint — h1090:s2 (2026-11-25)
 
