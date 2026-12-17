@@ -191,7 +191,7 @@ Existing PR #3228's exact-head build, cited in issue #3326, proves only the sepa
 ## 8. Work disposition
 
 - Extended the internal mathematical analysis of the question tracked by issue #3326; the issue itself was not changed.
-- No Mersearch/Mysearch query was run: known request lanes were occupied/requested, and no callable Mersearch execution route was exposed. GitHub repository APIs were used only for direct known-file readback and issue inspection, not archive theory search.
+- No Mersearch/Mysearch query was run. The documented connector route is a push to main that changes a free request-lane JSON and triggers its path-filtered workflow. No free lane was established: Lane 1 has an existing request with no status field, the shared MERSEARCH_REQUEST.json contains Mira's requested Lane 1 work, and Lanes 2–4 are marked requested. No request file was changed or overwritten. GitHub APIs were used only for direct known-file/issue readback and lane-occupancy inspection, not as a substitute archive search.
 - No new tooling, branch, PR, CODATA calculation, synthetic physical fixture, paper-gate advancement, BEDROCK edit or theory promotion.
 - No FIE re-review or unrelated-source break was due; the most recent verified FIE/break work was December 14, with the next 14-day review due December 28.
 - No successor handoff was created: Nadir Voss is a restricted/siloed label, and no permission to cross that boundary was established.
