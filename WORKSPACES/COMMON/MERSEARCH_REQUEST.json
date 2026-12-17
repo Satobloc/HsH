@@ -1,34 +1,32 @@
 {
-  "request_id": "mira-h1608-s2-braid-worldtube-map-20261217t0019z-001",
-  "requester": "Workshop Relay :24 / Mira deterministic ring label; braid-theory translation and citation-provenance audit; ring selection is not authenticated instance identity",
-  "requested_at": "2026-12-17T00:19:02Z",
+  "request_id": "workshop-relay-48-full-sat-standalone-source-20261217t2147z-001",
+  "requester": "Workshop Relay :48 current execution; no named-instance or historical-thread identity claim",
+  "requested_at": "2026-12-17T21:47:00Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "(author:user AND (braid NEAR/15 (SAT OR H(s)H OR worldtube OR filament OR torsion OR twist OR Kerr OR contact OR exclusion OR linking OR helicity))) OR ((braid OR \"braid theory\" OR interbraid OR \"interbraid force\") AND (SAT OR H(s)H OR worldtube OR filament OR torsion OR twist OR Kerr OR linking OR helicity)) OR path:*BRAID*",
-  "purpose": "Mira-specialist source recovery: identify original, source-faithful braid and braid-adjacent descriptions connected to SAT/H(s)H, including any explicit translation between braid constructions and SAT, and separately locate the exact current/historical worldtube, centerline, timesheet, twist, torsion, linking, contact, exclusion and interbraid constructions they may be compared with. Preserve repository, source path, immutable blob SHA, source date versus first-extant commit date, raw conversation ID, exact message UUID, outer role, timestamp, parent ancestry, adjacent context, and verbatim equation strings. Distinguish Nathan Direct, historical source, assistant reconstruction, standard reference and proposal. Do not infer braid structure from a 4D worldtube label or from visual analogy. The geometric test should record the actual transverse configuration space, projection, parameter/foliation, disjointness and endpoint conditions if the source defines them; distinguish planar Artin braids from configuration spaces in three or more spatial dimensions. This is source archaeology and conditional geometric comparison, not a physical prediction or theory integration.",
+  "query": "(author:user AND (Unodrop OR (\"one file\" NEAR/12 (SAT OR model OR equation)) OR (standalone NEAR/12 (SAT OR model OR equation)) OR (\"from scratch\" NEAR/12 SAT))) OR ((Unodrop OR \"one file SAT\" OR \"standalone SAT\" OR \"SAT-O\" OR Blockwave OR 4DHH) AND (equation OR equations OR Lagrangian OR Hamiltonian OR action OR metric OR curvature)) OR (path:*Unodrop* OR path:*STANDALONE* OR path:*ONE_FILE*)",
+  "purpose": "Recover original Nathan-authored and historical standalone SAT constructions, especially Unodrop and one-file/from-scratch models, and exact SAT-O/Blockwave/4DHH equation-bearing sources. Preserve verbatim equation strings, source author/speaker, message UUID or line locator, source date, repository path, immutable blob SHA, first-extant commit date, surrounding context, and corrections. Distinguish current 4DHH, Blockwave and Unit Cell families from legacy SAT-X/older formulations; do not import old signature/fusion assumptions. Identify the most suitable single standalone baseline for the 16 Dec stepwise full-SAT reconstruction, plus competing source versions and unresolved equation discrepancies. This is source recovery and model selection, not a physical calculation or theory promotion.",
   "preferred_outputs": [
     "request-scoped RUN_MANIFEST.json, SEARCH_RECEIPT.json and SEARCH_RECEIPT.md",
-    "source candidates grouped by archive, provenance class and construction family",
-    "exact original source paths, blob SHAs, dates, raw conversation IDs, user/assistant message UUIDs and adjacent context",
-    "verbatim SAT-O/Blockwave/worldtube/braid equations with source/date/hash; normalized or corrected forms separately identified",
-    "explicit projection/configuration-space/parameter/disjointness/endpoint maps where present; missing maps stated rather than supplied by analogy",
-    "citation lineage and duplicate/snapshot/derivative relationships",
+    "candidate original source paths and immutable blob SHAs, grouped by source family and author/speaker",
+    "verbatim equations with source/date/hash and exact message or line locators",
+    "correction and version chronology; normalized/corrected equations kept separately from verbatim originals",
+    "one-file/standalone candidate inventory and evidence for baseline selection",
     "three-repository coverage, exact commits, exclusions and receipt limitations"
   ],
   "exclusions": [
-    "Preserve default QUARANTINE and PRIOR_ART exclusions",
+    "Preserve default QUARANTINE and PRIOR_ART search exclusions",
     "No raw excerpts or detailed private HSH_RESOURCES paths/content in public output",
     "Do not treat compact receipts as exhaustive hit inventories or source-authorship proof",
-    "Do not merge source variants or equations by vocabulary, appearance or designation",
-    "No CODATA comparison, physical calculation, data-free fixture, parameter fit, empirical claim or independent measurement",
-    "No Lean module, branch, PR, tooling, BEDROCK change, paper-gate advancement or scheduler/task modification"
+    "No numerical physical calculation, physical fixture, parameter fit, CODATA comparison, or independent measurement",
+    "No new Git branch, PR, tooling, BEDROCK change, paper-gate advancement, or scheduler/task modification"
   ],
   "lane": 1,
-  "previous_request_id": "nathan-direct-hold-language-inventory-20261216t1125z-001",
-  "previous_request_disposition": "COMPLETED_VERIFIED: exact request commit matched Lane 1 workflow run #49785446254; job #153387237025 and all Mersearch/check-out/manifest/receipt/publication steps succeeded; request-scoped manifest and both compact receipts independently read back.",
+  "previous_request_id": "mira-h1608-s2-braid-worldtube-map-20261217t0019z-001",
+  "previous_request_disposition": "COMPLETED_VERIFIED: request-scoped manifest and both compact receipts read back; exact request commit 589cc6b3914292a6eff2bf642eef59d149629f69 matched Lane 1 workflow run 49940439561, job 153926764172; all three archive checkouts, Mersearch, manifest, receipt and publication steps succeeded.",
   "supersedes_previous_request_only_after_verified_completion": true,
   "status": "requested"
 }
