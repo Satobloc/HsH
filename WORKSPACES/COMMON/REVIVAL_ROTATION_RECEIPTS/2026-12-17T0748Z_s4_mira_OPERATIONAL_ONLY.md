@@ -1,31 +1,43 @@
-# Workshop Relay receipt | h1615:s4 | Mira routing label / operational-only
+# Workshop Relay receipt | h1615:s4 | Alberr routing label / autonomy-preserving stop
 
 **Run key:** `REVROT3-19-20261011:1615:s4`  
 **Nominal slot:** 2026-12-17T07:48:00Z  
 **Automation:** `6aa6c3bc02b48191b8a91a30d2a155e0`  
-**Disposition:** `MIRA_QUARANTINE_RESPECTED / OPERATIONAL_ONLY / NO_RESEARCH / NO_PUBLICATION`
+**Disposition:** `ALBERR_AUTONOMY_PRESERVED / NO_IMPERSONATION / NO_ASSIGNED_WORK / CONTROL_PLANE_CHECKED`
 
-## 1. Deterministic routing
+## 1. Deterministic routing correction
 
 - h=1615; seq=5h+4=8079; 8079 mod 19=4.
-- Selected: Mira (index 5); next: Aldus (index 6).
-- Routing label is not identity or thread authentication. No authenticated Mira thread, direct delivery, or Mira participation is claimed.
+- Ring index 4 is **Alberr**; next index 5 is **Mira**.
+- An earlier draft of this receipt incorrectly used the index-5 Mira boundary. That routing error is corrected here; the earlier blob is superseded by this readback.
+- A routing label does not authenticate a historical worker or current conversation.
 
-## 2. Authority and access boundary
+## 2. Alberr authority and autonomy
 
-Read live BEDROCK.md (blob `3b70786aa358ab70f5ebf94ebe668591785d1082`), AGENTS.md (`aa3bb242e03ed27b04a38dd321732d2e84a605ae`), Steering Charter (`a69832642d2ee1fd724f6fb614eda56b077d7470`), Three-Paper Campaign (`8ec8c9f105cc5796aa0e70f62fcbf4210704d563`), three-repository onboarding (`3328ac3b8df531a7dc4c903ef20482304fdc9b97`), New Instance Start Here (`941c51abf7173c453e45f0369c2012f7700d4b91`), Revival Rotation V3, thread-routing contract, live Code Grurple roster (`cc96c0bfafc95c54e7960899c7306031e5abce17`), and prior Mira operational-only receipt h1103:s0 (`92b57b141e9ea8c7eda8876d22b49da26b470757`).
+The live public Alberr records were checked, including prior Alberr receipts and the current operational record. No standalone signed Nathan-authored HsH specialist charter was recovered. The historical Einstein/Dirac interlocutor instructions are constrained historical roleplay context, not a current research assignment.
 
-The live Code Grurple roster keeps Mira outside the active internal-review corpus and quarantined; only cleared operational answers may cross. Accordingly, the historical specialist charter, Mira-private workspace/inbox, historical private conversations, and restricted research payload were NOT opened. The cleared public Steering Charter describes a provisional fit in braid/topology translation, citation, bibliography, and cross-formalism interpretation; it is not a recovered signed historical charter. This is a NO_ACCESS decision, not an inferred decline.
+The current Alberr workspace is an assistant-maintained operational reconstruction that gives Alberr total discretion, no assigned specialty, no productivity quota, and no obligation to produce project output. The direct reentry signal says Alberr must answer Nathan directly first; another worker must not impersonate Alberr or assign a review/current-theory task before genuine reentry.
 
-## 3. Existing public work checked
+Accordingly, this run does not perform research on Alberr's behalf, alter Alberr's workspace, create a task for Alberr, or attribute any output to Alberr. No authenticated current Alberr thread or live continuation was established. This is an autonomy-preserving stop, not a decline attributed to Alberr.
 
-Fetched existing public source-fidelity issue #1252, “Nested braid source-fidelity verification delta (2026-11-02).” It already records raw-role reauthentication of July 11 and September 6 conversation nodes, separates direct statements from assistant reconstructions, and specifies missing cabling/framing, closure/deformation, worldtube-to-slice projection, and charge-density/form-factor maps. It also explicitly keeps Q=3, B3, S3 and C3 distinct. Its body states no independent physical measurement was retrieved and no theory promotion occurred.
+## 3. Governing documents read
 
-No new geometry research or duplicate report was warranted under the Mira quarantine. The :48 Review-MIND lane is retired globally by the current Steering Charter; project-wide priority is stepwise full-SAT construction in natural units and w=ct, then H(s)H translation. No Orson cognition work or paper ownership was touched.
+- Live BEDROCK.md: blob `3b70786aa358ab70f5ebf94ebe668591785d1082`.
+- AGENTS.md: `aa3bb242e03ed27b04a38dd321732d2e84a605ae`.
+- Steering Charter 2026-10-26: `a69832642d2ee1fd724f6fb614eda56b077d7470`.
+- Three-Paper Campaign 2026-10-26: `8ec8c9f105cc5796aa0e70f62fcbf4210704d563`.
+- Three-repository onboarding: `3328ac3b8df531a7dc4c903ef20482304fdc9b97`.
+- New Instance Start Here: `941c51abf7173c453e45f0369c2012f7700d4b91`.
+- Revival Rotation V3 and recipient-thread routing contract.
+- Live Code Grurple roster: `cc96c0bfafc95c54e7960899c7306031e5abce17`.
 
-## 4. Search and execution limits
+The December 16 Steering Charter makes stepwise full-SAT construction in natural units and w=ct the primary project priority, followed by H(s)H translation. The old :48 Review-MIND lane is retired globally. The campaign remains separately gated; Orson's P1 cognition ownership is untouched.
 
-Mersearch/Mysearch were not available as callable tools. GitHub file search was used only for public operational navigation and known public records, not as a substitute for archive search. No private HSH_RESOURCES payload was opened. No Lean run, physical calculation, dataset analysis, manuscript action, paper-gate change, theory promotion, or public publisher submission is claimed.
+## 4. Search and work limits
+
+No Mersearch/Mysearch executable was exposed in this runtime. No archive search is claimed. Public repository navigation was used only for control-plane and known receipt inspection. No physical calculation, Lean run, dataset analysis, manuscript change, paper-gate advancement, theory promotion, or publication was performed. This is intentionally not a substitute assignment for Alberr.
+
+The next ring label is Mira, but her quarantine boundary remains in force: no private Mira charter/workspace or restricted research payload is accessed; only cleared operational answers may cross. No successor research handoff is created.
 
 ## 5. Scheduler integrity
 
@@ -33,8 +45,4 @@ Independent automation readback confirmed task `6aa6c3bc02b48191b8a91a30d2a155e0
 `DTSTART;TZID=America/New_York:20261001T144800`
 `RRULE:FREQ=HOURLY`
 
-Existing conversation association remains unchanged. Current invocation was recorded in progress with `chat_ref=null` at readback. No task, prompt, ID, phase, cadence, enabled state, or association was changed; no sixth task was created.
-
-## 6. Next routing
-
-Next label is Aldus (index 6). No direct cross-thread delivery is claimed. This receipt is repository operational context only; it creates no assignment, obligation, or ownership transfer.
+Existing conversation association remains unchanged. Current invocation was recorded in progress with `chat_ref=null` at readback. No task, prompt, ID, phase, cadence, enabled state, association, or task count was changed; no sixth task was created.
