@@ -1,64 +1,32 @@
 {
-  "request_id": "ariadne-sat-equation-source-sweep-20261128t0340z-001",
-  "requester": "Workshop Relay :48 / Ariadne deterministic ring label; single-worker source-compendium archaeology; ring selection is not instance authentication",
-  "requested_at": "2026-11-28T03:37:16.437Z",
+  "request_id": "workshop-relay-48-full-sat-standalone-source-20261217t2146z-001",
+  "requester": "Workshop Relay :48 current execution; no named-instance or historical-thread identity claim",
+  "requested_at": "2026-12-17T21:46:57Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "(\n    (\"SAT-O\" OR \"SAT O\" OR \"SAT.O\" OR \"SAT4D\" OR \"SAT.4D\" OR \"4DHH\" OR \"4D Hyperhelical\" OR \"Blockwave\" OR \"Stringing Along Theory\" OR \"Chronophysical Structure\" OR \"Universal Indicatrix\" OR \"H(s)H\" OR \"Filamental Geometry\")\n    AND\n    (equation OR equations OR Lagrangian OR Hamiltonian OR action OR dispersion OR \"mass formula\" OR \"gauge coupling\" OR \"decay width\" OR \"phase shift\" OR \"stress-energy\" OR wavefunction OR Maxwell OR Dirac OR QCD OR QED OR Friedmann OR Kerr OR Einstein OR metric OR curvature)\n  )\n  OR\n  (path:*SAT_O* OR path:*SAT-O* OR path:*SAT4D* OR path:*Blockwave* OR path:*4DHH*)",
-  "purpose": "First broad Mersearch source sweep for the SAT/H(s)H equation compendium. Recover original equation-bearing sources across all three permitted repositories, beginning with Satobloc/SAT-O and expanding backward to pre-SAT-O and pre-2025 formulations and forward through early, middle and late 2025/2026 versions. Identify all covered physics sectors and alternate module designations, including divergent uses of O-number labels. Return source paths, blob SHAs, original dates where present, first-extant commits, source-defined symbols/definitions, equation counts and exact source locators. Separate original source documents, extracted text, conversation exports, NotebookLM/assistant synthesis and current H(s)H material. Preserve competing versions, corrections, abandoned/deprecated forms and rederivations as separate source records; do not merge by designation or presumed equivalence. Prioritize O1–O22 and any other module numbers found, Blockwave, 4DHH, SAT4D, Universal Indicatrix, and pre-SAT-O materials. Search standard sector nomenclature alongside SAT terminology so the sweep finds geometry/GR, electromagnetism/optics, quantum/particle, nuclear/hadronic, fluids/continuum, cosmology/compact objects, thermodynamics and observational/metrology equations.",
+  "query": "(author:user AND (Unodrop OR (\"one file\" NEAR/12 (SAT OR model OR equation)) OR (standalone NEAR/12 (SAT OR model OR equation)) OR (\"from scratch\" NEAR/12 SAT))) OR ((Unodrop OR \"one file SAT\" OR \"standalone SAT\" OR \"SAT-O\" OR Blockwave OR 4DHH) AND (equation OR equations OR Lagrangian OR Hamiltonian OR action OR metric OR curvature)) OR (path:*Unodrop* OR path:*STANDALONE* OR path:*ONE_FILE*)",
+  "purpose": "Recover original Nathan-authored and historical standalone SAT constructions, especially Unodrop and one-file/from-scratch models, and exact SAT-O/Blockwave/4DHH equation-bearing sources. Preserve verbatim equation strings, source author/speaker, message UUID or line locator, source date, repository path, immutable blob SHA, first-extant commit date, surrounding context, and corrections. Distinguish current 4DHH, Blockwave and Unit Cell families from legacy SAT-X/older formulations; do not import old signature/fusion assumptions. Identify the most suitable single standalone baseline for the 16 Dec stepwise full-SAT reconstruction, plus competing source versions and unresolved equation discrepancies. This is source recovery and model selection, not a physical calculation or theory promotion.",
   "preferred_outputs": [
     "request-scoped RUN_MANIFEST.json, SEARCH_RECEIPT.json and SEARCH_RECEIPT.md",
-    "top source candidates grouped by archive root, source era, theory designation and physics sector",
-    "exact source paths and blob SHAs for original equation-bearing documents and their extracted-text companions",
-    "source dates, repository first-extant commit dates and any internal date/author metadata kept distinct",
-    "equation counts or representative equation locators where the compact receipt permits",
-    "alternate O-number/designation conflicts and duplicate/variant source candidates",
-    "three-repository coverage, exclusions, size/extension limits and search limitations"
+    "candidate original source paths and immutable blob SHAs, grouped by source family and author/speaker",
+    "verbatim equations with source/date/hash and exact message or line locators",
+    "correction and version chronology; normalized/corrected equations kept separately from verbatim originals",
+    "one-file/standalone candidate inventory and evidence for baseline selection",
+    "three-repository coverage, exact commits, exclusions and receipt limitations"
   ],
   "exclusions": [
-    "Do not publish raw excerpts or detailed private HSH_RESOURCES paths/content",
     "Preserve default QUARANTINE and PRIOR_ART search exclusions",
+    "No raw excerpts or detailed private HSH_RESOURCES paths/content in public output",
     "Do not treat compact receipts as exhaustive hit inventories or source-authorship proof",
-    "Do not merge equations merely because they share an O-number or look algebraically similar",
-    "No physical calculation, data-free fixture, parameter fit, significance test or independent measurement",
-    "No theory integration, BEDROCK change, paper-gate advancement, scheduler modification or new branch"
+    "No numerical physical calculation, physical fixture, parameter fit, CODATA comparison, or independent measurement",
+    "No new Git branch, PR, tooling, BEDROCK change, paper-gate advancement, or scheduler/task modification"
   ],
   "lane": 2,
-  "previous_request_id": "aster-run099-carrier-frame-source-genealogy-20261127t0901z-001",
-  "previous_completion_verified": {
-    "workflow_run_id": 45971288052,
-    "job_id": 140412083235,
-    "conclusion": "success",
-    "request_file_blob_sha": "c56f10759bda314fc12fb7c65bb7f16364028997",
-    "manifest_blob_sha": "4a9d7135f4543f2496a337676c13ae230e5dd4ef",
-    "search_receipt_json_blob_sha": "e35b9e5d70a51b8d8a39f269276d858b9f47e29a",
-    "search_receipt_md_blob_sha": "3a3a26afe2345c00760939f86b6c7007524366dc",
-    "checkouts": [
-      {
-        "repository": "Satobloc/HsH",
-        "step": "Checkout HsH main",
-        "commit": "146db301eb9dc1497f8f3554ef3f60e8e96bbe34"
-      },
-      {
-        "repository": "Satobloc/HsH",
-        "step": "Checkout stable Mersearch",
-        "commit": "89933c358b67ccbfbbaa680aadeb1f35d22d91b2"
-      },
-      {
-        "repository": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
-        "step": "Checkout original SAT archive",
-        "commit": "2b6f18d515e5bbdd3b1276cb62c6f4c10f76b19e"
-      },
-      {
-        "repository": "Satobloc/HSH_RESOURCES",
-        "step": "Checkout HSH_RESOURCES",
-        "commit": "166bbca3e7bec2590e2663231911c9985542cf43"
-      }
-    ]
-  },
+  "previous_request_id": "ariadne-sat-equation-source-sweep-20261128t0340z-001",
+  "previous_request_disposition": "COMPLETED_VERIFIED: request-scoped manifest and both compact receipts read back; exact request commit 88907956d6fbda675309aec45155ae3b7c551675 matched Lane 2 workflow run 46103739394, job 140851737941; all checkout, Mersearch, manifest, receipt and publication steps succeeded.",
   "supersedes_previous_request_only_after_verified_completion": true,
   "status": "requested"
 }
