@@ -1,31 +1,34 @@
 {
-  "request_id": "nathan-direct-hold-language-inventory-20261216t1125z-001",
-  "requester": "Nathan-directed governance cleanup: inventory assistant-authored and unreviewed research holds for correction",
-  "requested_at": "2026-12-16T11:25:00Z",
+  "request_id": "mira-h1608-s2-braid-worldtube-map-20261217t0019z-001",
+  "requester": "Workshop Relay :24 / Mira deterministic ring label; braid-theory translation and citation-provenance audit; ring selection is not authenticated instance identity",
+  "requested_at": "2026-12-17T00:19:02Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "ext:md AND (hold OR \"on hold\" OR \"research hold\" OR P2_HOLD OR BLOCKED OR blocker OR \"permission gate\" OR \"approval required\" OR \"not authorized\")",
-  "purpose": "Mersearch-only inventory of markdown documentation across the three configured archive roots. Identify current operative hold/permission/block language, source paths and authority markers so unapproved assistant-authored holds can be removed or rewritten. Preserve original source records and signed Nathan Direct. Do not use GitHub code search to discover theory material. Treat claimed but unreviewed Nathan Direct as provisionally inactive.",
+  "query": "(author:user AND (braid NEAR/15 (SAT OR H(s)H OR worldtube OR filament OR torsion OR twist OR Kerr OR contact OR exclusion OR linking OR helicity))) OR ((braid OR \"braid theory\" OR interbraid OR \"interbraid force\") AND (SAT OR H(s)H OR worldtube OR filament OR torsion OR twist OR Kerr OR linking OR helicity)) OR path:*BRAID*",
+  "purpose": "Mira-specialist source recovery: identify original, source-faithful braid and braid-adjacent descriptions connected to SAT/H(s)H, including any explicit translation between braid constructions and SAT, and separately locate the exact current/historical worldtube, centerline, timesheet, twist, torsion, linking, contact, exclusion and interbraid constructions they may be compared with. Preserve repository, source path, immutable blob SHA, source date versus first-extant commit date, raw conversation ID, exact message UUID, outer role, timestamp, parent ancestry, adjacent context, and verbatim equation strings. Distinguish Nathan Direct, historical source, assistant reconstruction, standard reference and proposal. Do not infer braid structure from a 4D worldtube label or from visual analogy. The geometric test should record the actual transverse configuration space, projection, parameter/foliation, disjointness and endpoint conditions if the source defines them; distinguish planar Artin braids from configuration spaces in three or more spatial dimensions. This is source archaeology and conditional geometric comparison, not a physical prediction or theory integration.",
   "preferred_outputs": [
-    "RUN_MANIFEST.json, SEARCH_RECEIPT.json and SEARCH_RECEIPT.md",
-    "exact input commits for all three roots and stable Mersearch commit",
-    "all result paths and locators for markdown documents containing hold/blocked/permission language, within receipt limits",
-    "distinguish [OWL] source occurrences, claimed Nathan Direct without [OWL], and assistant-authored policy",
-    "manifest-declared and independently recomputed output SHA-256 values"
+    "request-scoped RUN_MANIFEST.json, SEARCH_RECEIPT.json and SEARCH_RECEIPT.md",
+    "source candidates grouped by archive, provenance class and construction family",
+    "exact original source paths, blob SHAs, dates, raw conversation IDs, user/assistant message UUIDs and adjacent context",
+    "verbatim SAT-O/Blockwave/worldtube/braid equations with source/date/hash; normalized or corrected forms separately identified",
+    "explicit projection/configuration-space/parameter/disjointness/endpoint maps where present; missing maps stated rather than supplied by analogy",
+    "citation lineage and duplicate/snapshot/derivative relationships",
+    "three-repository coverage, exact commits, exclusions and receipt limitations"
   ],
   "exclusions": [
-    "No raw excerpts or source content in public output",
-    "Preserve QUARANTINE and PRIOR_ART exclusions",
-    "Exclude mersearch_requests from search",
-    "Do not alter original conversation exports or source equations",
-    "No theory promotion or empirical claim",
-    "No scheduler, task ID, cadence or phase changes"
+    "Preserve default QUARANTINE and PRIOR_ART exclusions",
+    "No raw excerpts or detailed private HSH_RESOURCES paths/content in public output",
+    "Do not treat compact receipts as exhaustive hit inventories or source-authorship proof",
+    "Do not merge source variants or equations by vocabulary, appearance or designation",
+    "No CODATA comparison, physical calculation, data-free fixture, parameter fit, empirical claim or independent measurement",
+    "No Lean module, branch, PR, tooling, BEDROCK change, paper-gate advancement or scheduler/task modification"
   ],
-  "status": "requested",
   "lane": 1,
-  "previous_request_id": "mersearch-canary-three-root-health-20261216t1115z-001",
-  "previous_request_disposition": "CANARY_TRIGGERED_AND_EXECUTING; this inventory request is queued behind the canary under the existing non-cancelling concurrency group"
+  "previous_request_id": "nathan-direct-hold-language-inventory-20261216t1125z-001",
+  "previous_request_disposition": "COMPLETED_VERIFIED: exact request commit matched Lane 1 workflow run #49785446254; job #153387237025 and all Mersearch/check-out/manifest/receipt/publication steps succeeded; request-scoped manifest and both compact receipts independently read back.",
+  "supersedes_previous_request_only_after_verified_completion": true,
+  "status": "requested"
 }
