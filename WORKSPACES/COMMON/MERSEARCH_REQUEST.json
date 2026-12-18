@@ -1,32 +1,31 @@
 {
-  "request_id": "workshop-relay-48-full-sat-standalone-source-20261217t2147z-001",
-  "requester": "Workshop Relay :48 current execution; no named-instance or historical-thread identity claim",
-  "requested_at": "2026-12-17T21:47:00Z",
+  "request_id": "workshop-relay-24-fie-full-rereview-20261218t2119z-001",
+  "requester": "Workshop Relay :24 / Aster deterministic ring label; source-grounded assistant execution, not authenticated historical Aster",
+  "requested_at": "2026-12-18T21:19:05Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "(author:user AND (Unodrop OR (\"one file\" NEAR/12 (SAT OR model OR equation)) OR (standalone NEAR/12 (SAT OR model OR equation)) OR (\"from scratch\" NEAR/12 SAT))) OR ((Unodrop OR \"one file SAT\" OR \"standalone SAT\" OR \"SAT-O\" OR Blockwave OR 4DHH) AND (equation OR equations OR Lagrangian OR Hamiltonian OR action OR metric OR curvature)) OR (path:*Unodrop* OR path:*STANDALONE* OR path:*ONE_FILE*)",
-  "purpose": "Recover original Nathan-authored and historical standalone SAT constructions, especially Unodrop and one-file/from-scratch models, and exact SAT-O/Blockwave/4DHH equation-bearing sources. Preserve verbatim equation strings, source author/speaker, message UUID or line locator, source date, repository path, immutable blob SHA, first-extant commit date, surrounding context, and corrections. Distinguish current 4DHH, Blockwave and Unit Cell families from legacy SAT-X/older formulations; do not import old signature/fusion assumptions. Identify the most suitable single standalone baseline for the 16 Dec stepwise full-SAT reconstruction, plus competing source versions and unresolved equation discrepancies. This is source recovery and model selection, not a physical calculation or theory promotion.",
+  "query": "(author:user AND (\"FIE Proposition E\" OR (\"Fundamental Intuitions\" NEAR/12 Evaluation) OR (\"theta_4\" NEAR/12 \"Proposition E\"))) OR (path:*FIE* AND (Intuitions OR Proposition OR theta_4 OR Evaluation)) OR (path:*Fundamental*Intuitions* AND (Evaluation OR Proposition OR theta_4))",
+  "purpose": "Locate the exact primary FIE source object and its extracted text for the overdue full rereview. Recover repository/path, immutable blob SHA, PDF SHA-256, source date/version, and exact source passages/locators for Proposition E and theta_4. Find adjacent original user-role source witnesses and preserve authorship/chronology/corrections separately from assistant reconstructions. This is source retrieval and epistemic rereview, not a physical calculation or theory promotion.",
   "preferred_outputs": [
     "request-scoped RUN_MANIFEST.json, SEARCH_RECEIPT.json and SEARCH_RECEIPT.md",
-    "candidate original source paths and immutable blob SHAs, grouped by source family and author/speaker",
-    "verbatim equations with source/date/hash and exact message or line locators",
-    "correction and version chronology; normalized/corrected equations kept separately from verbatim originals",
-    "one-file/standalone candidate inventory and evidence for baseline selection",
-    "three-repository coverage, exact commits, exclusions and receipt limitations"
+    "candidate FIE PDF and extracted-text paths with immutable blob SHAs and source PDF SHA-256",
+    "source date/version and exact proposition/line/page locators",
+    "adjacent user-role source witness IDs and timestamps where surfaced",
+    "three-repository coverage, exact commits, exclusions and compact-receipt limitations"
   ],
   "exclusions": [
     "Preserve default QUARANTINE and PRIOR_ART search exclusions",
     "No raw excerpts or detailed private HSH_RESOURCES paths/content in public output",
     "Do not treat compact receipts as exhaustive hit inventories or source-authorship proof",
-    "No numerical physical calculation, physical fixture, parameter fit, CODATA comparison, or independent measurement",
-    "No new Git branch, PR, tooling, BEDROCK change, paper-gate advancement, or scheduler/task modification"
+    "No physical fixture, physical calculation, CODATA comparison, fit, prediction, or independent measurement",
+    "No new branch, PR, tooling, BEDROCK change, paper-gate advancement, or scheduler/task modification"
   ],
   "lane": 1,
-  "previous_request_id": "mira-h1608-s2-braid-worldtube-map-20261217t0019z-001",
-  "previous_request_disposition": "COMPLETED_VERIFIED: request-scoped manifest and both compact receipts read back; exact request commit 589cc6b3914292a6eff2bf642eef59d149629f69 matched Lane 1 workflow run 49940439561, job 153926764172; all three archive checkouts, Mersearch, manifest, receipt and publication steps succeeded.",
+  "previous_request_id": "workshop-relay-48-full-sat-standalone-source-20261217t2147z-001",
+  "previous_request_disposition": "COMPLETED_VERIFIED: exact request commit e5759466a6d7d163e7ee7c5a222ed7eb6533e01f matched Lane 1 workflow run 50165954489; job 154701094244 and all required search/manifest/receipt/publication steps succeeded; request-scoped manifest and both compact receipts independently read back.",
   "supersedes_previous_request_only_after_verified_completion": true,
   "status": "requested"
 }
