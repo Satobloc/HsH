@@ -1,0 +1,838 @@
+{
+  "schema": "mersearch-compact-receipt-v2",
+  "derived_from": "SEARCH_RESULTS.json; not an independent search or an exhaustive result listing",
+  "source_results_sha256": "92101227ddf2a0979c31022daffd9e7a6df10d95e6faf15fb397afeca3f6fbbb",
+  "tool": "Mercer_Searcher_1.0",
+  "tool_version": "1.0",
+  "source_generated_at_utc": "2026-12-18T01:42:45.675874+00:00",
+  "query": "(author:user AND (Unodrop OR (\"one file\" NEAR/12 (SAT OR model OR equation)) OR (standalone NEAR/12 (SAT OR model OR equation)) OR (\"from scratch\" NEAR/12 SAT))) OR ((Unodrop OR \"one file SAT\" OR \"standalone SAT\" OR \"SAT-O\" OR Blockwave OR 4DHH) AND (equation OR equations OR Lagrangian OR Hamiltonian OR action OR metric OR curvature)) OR (path:*Unodrop* OR path:*STANDALONE* OR path:*ONE_FILE*)",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived output only; source files, hashes and matching unchanged"
+  },
+  "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.",
+  "roots": [
+    "archive",
+    "hsh-main",
+    "resources"
+  ],
+  "coverage": {
+    "files_scanned": 25857,
+    "records_scanned": 24829078,
+    "hits": 51924
+  },
+  "counted_hits": 51924,
+  "distinct_sources": 4703,
+  "results_by_root": {
+    "archive": 21725,
+    "hsh-main": 29547,
+    "resources": 652
+  },
+  "redaction_policy": "No source excerpts from any root; no detailed resources/ paths or matched terms",
+  "most_common_terms": [
+    [
+      "path:*STANDALONE*",
+      21047
+    ],
+    [
+      "Blockwave",
+      17372
+    ],
+    [
+      "SAT",
+      13499
+    ],
+    [
+      "action",
+      11588
+    ],
+    [
+      "Lagrangian",
+      9508
+    ],
+    [
+      "equation",
+      8629
+    ],
+    [
+      "equations",
+      7092
+    ],
+    [
+      "path:*Unodrop*",
+      6890
+    ],
+    [
+      "model",
+      6347
+    ],
+    [
+      "SAT-O",
+      5674
+    ],
+    [
+      "metric",
+      5415
+    ],
+    [
+      "4DHH",
+      5400
+    ],
+    [
+      "curvature",
+      4573
+    ],
+    [
+      "Hamiltonian",
+      1030
+    ],
+    [
+      "standalone",
+      995
+    ],
+    [
+      "path:*ONE_FILE*",
+      569
+    ],
+    [
+      "author:user",
+      534
+    ],
+    [
+      "from scratch",
+      349
+    ],
+    [
+      "one file",
+      221
+    ],
+    [
+      "standalone SAT",
+      194
+    ],
+    [
+      "Unodrop",
+      167
+    ],
+    [
+      "one file SAT",
+      119
+    ]
+  ],
+  "ranking_note": "Displayed best-score ranking is a deterministic lexical navigation heuristic, NOT source authority or a semantic ranking",
+  "top_sources": [
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/MERSEARCH_REQUEST_LANE_2.json",
+      "title": "MERSEARCH_REQUEST_LANE_2",
+      "record_count": 2,
+      "best_score": 220,
+      "first_hit_index": 46858,
+      "sample_hit_index": 46859,
+      "locator": "$.query",
+      "matched_terms": [
+        "Unodrop",
+        "one file",
+        "SAT",
+        "model",
+        "equation",
+        "standalone",
+        "from scratch",
+        "one file SAT",
+        "standalone SAT",
+        "SAT-O",
+        "Blockwave",
+        "4DHH"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT Overview — raw.json",
+      "title": "SAT Overview",
+      "record_count": 34,
+      "best_score": 175,
+      "first_hit_index": 5238,
+      "sample_hit_index": 5769,
+      "locator": "message:c400c024-ca4d-4917-9ef5-072b9716ea53",
+      "matched_terms": [
+        "one file",
+        "SAT",
+        "model",
+        "equation",
+        "standalone",
+        "from scratch",
+        "one file SAT",
+        "Blockwave",
+        "equations",
+        "Lagrangian",
+        "Hamiltonian",
+        "action"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/LONG_CONVOS/26.06.23•26.07.05•SAT Overview — raw.json",
+      "title": "SAT Overview",
+      "record_count": 34,
+      "best_score": 175,
+      "first_hit_index": 5239,
+      "sample_hit_index": 5770,
+      "locator": "message:c400c024-ca4d-4917-9ef5-072b9716ea53",
+      "matched_terms": [
+        "one file",
+        "SAT",
+        "model",
+        "equation",
+        "standalone",
+        "from scratch",
+        "one file SAT",
+        "Blockwave",
+        "equations",
+        "Lagrangian",
+        "Hamiltonian",
+        "action"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/MOSTLY_EARLY_NLM/26.06.23•26.07.05•SAT Overview — raw.json",
+      "title": "SAT Overview",
+      "record_count": 31,
+      "best_score": 170,
+      "first_hit_index": 5240,
+      "sample_hit_index": 5284,
+      "locator": "message:f0ee695d-7a5f-401f-8cc3-30c020e08d0c",
+      "matched_terms": [
+        "one file",
+        "SAT",
+        "model",
+        "equation",
+        "standalone",
+        "from scratch",
+        "one file SAT",
+        "4DHH",
+        "equations",
+        "Lagrangian",
+        "Hamiltonian",
+        "action"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_26/ND Workshop Relay _48 _ Review (2).txt",
+      "title": "ND Workshop Relay _48 _ Review (2)",
+      "record_count": 59,
+      "best_score": 143,
+      "first_hit_index": 43998,
+      "sample_hit_index": 44040,
+      "locator": "line:7253",
+      "matched_terms": [
+        "Unodrop",
+        "one file",
+        "SAT",
+        "model",
+        "equation",
+        "one file SAT",
+        "SAT-O",
+        "Blockwave",
+        "4DHH",
+        "equations",
+        "Lagrangian",
+        "action"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/LONG_CONVOS/26.07.05•26.07.18•Mathematical Tool Exploration — raw.json",
+      "title": "Mathematical Tool Exploration",
+      "record_count": 37,
+      "best_score": 139,
+      "first_hit_index": 5771,
+      "sample_hit_index": 5781,
+      "locator": "message:846f0b7b-8b09-4989-b63b-b453ebfa9a8c",
+      "matched_terms": [
+        "one file",
+        "SAT",
+        "model",
+        "equation",
+        "standalone",
+        "one file SAT",
+        "equations",
+        "Lagrangian",
+        "Hamiltonian",
+        "action",
+        "metric",
+        "curvature"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_8/SAT_THEORY_ARCHIVE_2023-25.htm",
+      "title": "SAT_THEORY_ARCHIVE_2023-25",
+      "record_count": 4,
+      "best_score": 136,
+      "first_hit_index": 44482,
+      "sample_hit_index": 44485,
+      "locator": "line:508",
+      "matched_terms": [
+        "one file",
+        "SAT",
+        "model",
+        "equation",
+        "one file SAT",
+        "SAT-O",
+        "Blockwave",
+        "4DHH",
+        "equations",
+        "Lagrangian",
+        "action",
+        "metric"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_4/26.07.08•26.07.30•SAT Daily Action — raw.json",
+      "title": "SAT Daily Action",
+      "record_count": 19,
+      "best_score": 134,
+      "first_hit_index": 5819,
+      "sample_hit_index": 5917,
+      "locator": "message:e44776a1-82be-46f9-84be-dd6225aadf19",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "equation",
+        "standalone",
+        "from scratch",
+        "SAT-O",
+        "Blockwave",
+        "4DHH",
+        "equations",
+        "Lagrangian",
+        "Hamiltonian",
+        "action"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/LIVE CONVOS/26.07.08•26.07.30•SAT Daily Action — raw.json",
+      "title": "SAT Daily Action",
+      "record_count": 19,
+      "best_score": 134,
+      "first_hit_index": 5820,
+      "sample_hit_index": 5918,
+      "locator": "message:e44776a1-82be-46f9-84be-dd6225aadf19",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "equation",
+        "standalone",
+        "from scratch",
+        "SAT-O",
+        "Blockwave",
+        "4DHH",
+        "equations",
+        "Lagrangian",
+        "Hamiltonian",
+        "action"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/7OCT26_A_GRADE_MINEABLES/26.07.23•26.09.12•[B] Geometric Polynomial Solution — raw.json",
+      "title": "[B] Geometric Polynomial Solution",
+      "record_count": 3,
+      "best_score": 133,
+      "first_hit_index": 7007,
+      "sample_hit_index": 7010,
+      "locator": "message:2584e012-4a5e-4cc4-b404-8b9c4b735884",
+      "matched_terms": [
+        "one file",
+        "SAT",
+        "model",
+        "equation",
+        "standalone",
+        "from scratch",
+        "SAT-O",
+        "equations",
+        "Lagrangian",
+        "action",
+        "metric",
+        "curvature"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/7OCT26_A_GRADE_MINEABLES/26.07.11•26.09.12•[B] Scientific Presentation Critique — raw.json",
+      "title": "[B] Scientific Presentation Critique",
+      "record_count": 3,
+      "best_score": 133,
+      "first_hit_index": 7009,
+      "sample_hit_index": 7016,
+      "locator": "message:8692c1c5-c852-445d-8267-c846c0434b8d",
+      "matched_terms": [
+        "one file",
+        "SAT",
+        "model",
+        "equation",
+        "standalone",
+        "from scratch",
+        "SAT-O",
+        "equations",
+        "Lagrangian",
+        "action",
+        "metric",
+        "curvature"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/7OCT26_A_GRADE_MINEABLES/26.07.09•26.09.12•[B] Missing function error — raw.json",
+      "title": "[B] Missing function error",
+      "record_count": 3,
+      "best_score": 133,
+      "first_hit_index": 7013,
+      "sample_hit_index": 7014,
+      "locator": "message:5464bec0-ba32-42ed-8f78-043d3b6a700d",
+      "matched_terms": [
+        "one file",
+        "SAT",
+        "model",
+        "equation",
+        "standalone",
+        "from scratch",
+        "SAT-O",
+        "equations",
+        "Lagrangian",
+        "action",
+        "metric",
+        "curvature"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_22/26.07.13•26.09.12•Brownian motion and molecular mass — raw.json",
+      "title": "Brownian motion and molecular mass",
+      "record_count": 2,
+      "best_score": 133,
+      "first_hit_index": 7012,
+      "sample_hit_index": 7012,
+      "locator": "message:c517fc19-d261-4fd3-8c70-891dc51a38b5",
+      "matched_terms": [
+        "one file",
+        "SAT",
+        "model",
+        "equation",
+        "standalone",
+        "from scratch",
+        "SAT-O",
+        "equations",
+        "Lagrangian",
+        "action",
+        "metric",
+        "curvature"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Geometry in Physics — raw.json",
+      "title": "Geometry in Physics",
+      "record_count": 119,
+      "best_score": 122,
+      "first_hit_index": 4572,
+      "sample_hit_index": 4850,
+      "locator": "message:722fc462-5ba2-499b-93eb-7af1e4ade6c2",
+      "matched_terms": [
+        "one file",
+        "SAT",
+        "model",
+        "equation",
+        "one file SAT",
+        "4DHH",
+        "equations",
+        "Lagrangian",
+        "action",
+        "metric",
+        "curvature"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Reasoning with SAT-HSH Skill — raw.json",
+      "title": "Reasoning with SAT-HSH Skill",
+      "record_count": 10,
+      "best_score": 113,
+      "first_hit_index": 5837,
+      "sample_hit_index": 5939,
+      "locator": "message:4ee128f1-5fc3-4da5-be53-6b4ffc83804f",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "equation",
+        "from scratch",
+        "SAT-O",
+        "Blockwave",
+        "4DHH",
+        "equations",
+        "Lagrangian",
+        "action",
+        "metric",
+        "curvature"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT Daily Action — raw.json",
+      "title": "SAT Daily Action",
+      "record_count": 16,
+      "best_score": 108,
+      "first_hit_index": 5821,
+      "sample_hit_index": 5854,
+      "locator": "message:0fc6634e-0b53-497e-bee5-1efe858cf0e2",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "equation",
+        "from scratch",
+        "Blockwave",
+        "4DHH",
+        "equations",
+        "Lagrangian",
+        "action",
+        "metric",
+        "curvature"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Freeze SAT Object Hierarchy — raw.json",
+      "title": "Freeze SAT Object Hierarchy",
+      "record_count": 1,
+      "best_score": 108,
+      "first_hit_index": 5826,
+      "sample_hit_index": 5826,
+      "locator": "message:0d4f398f-4ddc-4253-b49e-584c854208f4",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "equation",
+        "from scratch",
+        "Blockwave",
+        "4DHH",
+        "equations",
+        "Lagrangian",
+        "action",
+        "metric",
+        "curvature"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Geometric Foundations Evaluation2 — raw.json",
+      "title": "Geometric Foundations Evaluation",
+      "record_count": 1,
+      "best_score": 108,
+      "first_hit_index": 5975,
+      "sample_hit_index": 5975,
+      "locator": "message:3b6ef4bf-965e-42f8-a040-dc5eca39378b",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "equation",
+        "from scratch",
+        "Blockwave",
+        "4DHH",
+        "equations",
+        "Lagrangian",
+        "action",
+        "metric",
+        "curvature"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/🪡 The Tourist Tailor [e-] — raw.json",
+      "title": "🪡 The Tourist Tailor [e-]",
+      "record_count": 442,
+      "best_score": 107,
+      "first_hit_index": 1586,
+      "sample_hit_index": 1722,
+      "locator": "message:7656691e-af13-4375-b0b4-6f47197112f5",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "equation",
+        "standalone",
+        "standalone SAT",
+        "Blockwave",
+        "equations",
+        "Lagrangian",
+        "action",
+        "metric"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Homes in Cardinal Order — raw.json",
+      "title": "Homes in Cardinal Order",
+      "record_count": 47,
+      "best_score": 104,
+      "first_hit_index": 5121,
+      "sample_hit_index": 5138,
+      "locator": "message:33c62a2d-c646-468b-95e0-f3c3a4c3b21a",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "equation",
+        "from scratch",
+        "Blockwave",
+        "equations",
+        "Lagrangian",
+        "action",
+        "metric",
+        "curvature"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT_H(s)H Skill Development — raw - .TXT",
+      "title": "SAT_H(s)H Skill Development — raw -",
+      "record_count": 2,
+      "best_score": 100,
+      "first_hit_index": 28091,
+      "sample_hit_index": 28091,
+      "locator": "line:1445",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "equation",
+        "from scratch",
+        "SAT-O",
+        "equations",
+        "Lagrangian",
+        "action",
+        "metric",
+        "curvature"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT_H(s)H Skill Development — raw.json",
+      "title": "SAT/H(s)H Skill Development",
+      "record_count": 1,
+      "best_score": 100,
+      "first_hit_index": 5836,
+      "sample_hit_index": 5836,
+      "locator": "message:46079dec-f141-419a-b23d-e1f7f2476b53",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "equation",
+        "from scratch",
+        "SAT-O",
+        "equations",
+        "Lagrangian",
+        "action",
+        "metric",
+        "curvature"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/PRE_HSH_ROUNDUP/H(S)H EQUATION ROUNDUP.txt",
+      "title": "H(S)H EQUATION ROUNDUP",
+      "record_count": 13,
+      "best_score": 99,
+      "first_hit_index": 12302,
+      "sample_hit_index": 12306,
+      "locator": "line:2209",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "equation",
+        "from scratch",
+        "4DHH",
+        "equations",
+        "Lagrangian",
+        "action",
+        "metric",
+        "curvature"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Consciousness and AI Debate — raw.json",
+      "title": "Consciousness and AI Debate",
+      "record_count": 72,
+      "best_score": 96,
+      "first_hit_index": 5317,
+      "sample_hit_index": 5727,
+      "locator": "message:1c1f1d58-e17e-4cec-8cfc-6fb62760e74f",
+      "matched_terms": [
+        "author:user",
+        "SAT",
+        "model",
+        "SAT-O",
+        "Blockwave",
+        "equations",
+        "Lagrangian",
+        "Hamiltonian",
+        "action",
+        "metric",
+        "curvature"
+      ],
+      "excerpt": ""
+    }
+  ],
+  "first_hits": [
+    {
+      "hit_index": 0,
+      "root": "hsh-main",
+      "path": "hsh-main/ROOT_ARCHIVE/[+] Ret--SAT Model Readiness Check - raw.json",
+      "locator": "message:eb92ba85-6cfa-49bd-a6b7-09788862725a",
+      "matched_terms": [
+        "SAT",
+        "equation",
+        "standalone",
+        "standalone SAT",
+        "Lagrangian",
+        "action"
+      ]
+    },
+    {
+      "hit_index": 1,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_23/25.05.31•25.06.01•Activator Modes List - raw.json",
+      "locator": "message:a92795ca-a3a4-4dd1-a560-410a2cd39e50",
+      "matched_terms": [
+        "author:user",
+        "SAT",
+        "model",
+        "standalone"
+      ]
+    },
+    {
+      "hit_index": 2,
+      "root": "hsh-main",
+      "path": "hsh-main/SAT_THEORY_DOCS/COMPENDIUM_1/Activator Modes List - raw.json",
+      "locator": "message:a92795ca-a3a4-4dd1-a560-410a2cd39e50",
+      "matched_terms": [
+        "author:user",
+        "SAT",
+        "model",
+        "standalone"
+      ]
+    },
+    {
+      "hit_index": 3,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/MOSTLY_EARLY_NLM/25.06.01•25.06.01•SAT Theory Progress Update — raw.json",
+      "locator": "message:9e7de60c-4979-4601-ad0f-f294988e044f",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "standalone",
+        "standalone SAT",
+        "equations",
+        "Lagrangian",
+        "Hamiltonian",
+        "action"
+      ]
+    },
+    {
+      "hit_index": 4,
+      "root": "hsh-main",
+      "path": "hsh-main/ROOT_ARCHIVE/[+] SAT Theory Progress Update - raw.json",
+      "locator": "message:9e7de60c-4979-4601-ad0f-f294988e044f",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "standalone",
+        "standalone SAT",
+        "equations",
+        "Lagrangian",
+        "Hamiltonian",
+        "action"
+      ]
+    },
+    {
+      "hit_index": 5,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/CONVO_HAUL_2NOV2026/25.06.01•25.06.01•[+] Next task execution - raw.json",
+      "locator": "message:4e99bc84-b7dd-41fa-9fe2-5dff1afc83cb",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "standalone",
+        "standalone SAT",
+        "equations",
+        "Lagrangian",
+        "Hamiltonian",
+        "action"
+      ]
+    },
+    {
+      "hit_index": 6,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/CONVO_HAUL_2NOV2026/25.06.01•25.06.01•[+] Next task execution - raw.json",
+      "locator": "message:8d075e71-8f2a-4a5c-85e7-8aa3a1bbf025",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "standalone",
+        "standalone SAT",
+        "equations",
+        "Lagrangian",
+        "Hamiltonian",
+        "action"
+      ]
+    },
+    {
+      "hit_index": 7,
+      "root": "hsh-main",
+      "path": "hsh-main/ROOT_ARCHIVE/[+] SAT First Principles Opportunities - raw.json",
+      "locator": "message:79cf2200-a774-45b2-bd85-54586e4a5cb3",
+      "matched_terms": [
+        "SAT",
+        "model",
+        "standalone",
+        "standalone SAT",
+        "equations",
+        "Lagrangian",
+        "Hamiltonian",
+        "action"
+      ]
+    }
+  ],
+  "caveats": [
+    "Not a substitute for full SEARCH_RESULTS.json or primary sources",
+    "Input search may exclude files by size, extension or quarantine",
+    "Status, authorship and date fields are not independently verified",
+    "Only the full run manifest establishes input Git commit provenance",
+    "A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution"
+  ]
+}
