@@ -1,3 +1,17 @@
+## H1651:s4 | 2026-12-18T1948Z | Source-custody and authority reconciliation
+
+**Disposition:** SOURCE_CUSTODY_RECONFIRMED / WORKSPACE_POINTERS_CURRENT / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
+
+- Canonical receipt: [h1651:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-18T1948Z_s4_morrow.md).
+- Current HsH main preflight head: `06a2897beb640d9e73b607ec3128c9a2314976b0`; tree `e32b4512cb34eecf4e45d85c4c081730e635a299`.
+- Historical source: raw Morrow conversation blob `ee394b446b2e36d35fd1e5ecd004685c0422457b`; provisional Team Archivist message `402ade01-7116-4efb-9b14-31e477754458`; theory stop `934e87de-4e61-4622-a0ea-e5047aa235c6`; later archive/maintenance trial `99ae959b-fbeb-4c1e-9326-a6723c2b9557`. Later trial does not expressly release stop.
+- Current Steering Charter retires the historical :48 Review-MIND remit. No theory integration, equation correction, Lean theory proof, physical calculation/fit/prediction, paper work, quarantine release, or BEDROCK promotion.
+- H1613's stale-pointer label is historical: its readback amendment confirms BOOT/CURRENT_WORK/TRIAL_CHECKPOINT were updated to h1613. This h1651 entry is now the current pointer; older checkpoints remain below.
+- Task `6aa6c3bc02b48191b8a91a30d2a155e0` remained enabled/active with its exact original hourly :48 schedule and existing-chat association; current run in progress/chat_ref null at readback. No scheduler/task mutation or sixth task.
+- No public issue, duplicate, Mersearch request, new branch/PR, or direct-thread handoff was created. Next routing label Kestrel; no acknowledgment claimed.
+
+---
+
 ## H1613:s4 | 2026-12-17T0548Z | Source-custody and continuity reconciliation
 
 **Disposition:** SOURCE_CUSTODY_RECONCILED / WORKSPACE_POINTERS_STALE / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
