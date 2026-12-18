@@ -1,3 +1,19 @@
+## H1651:s4 | 2026-12-18T1948Z | Source-custody and authority reconciliation
+
+**Status:** SOURCE_CUSTODY_RECONFIRMED / WORKSPACE_POINTERS_CURRENT / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
+
+- Run key: `REVROT3-19-20261011:1651:s4`; h=1651; seq=8259; index 13 Morrow routing label; next index 14 Kestrel. No instance/thread authentication.
+- Canonical receipt: [h1651:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-18T1948Z_s4_morrow.md).
+- Current main at preflight: `06a2897beb640d9e73b607ec3128c9a2314976b0`; tree `e32b4512cb34eecf4e45d85c4c081730e635a299`.
+- Historical user-role source re-fetched from raw blob `ee394b446b2e36d35fd1e5ecd004685c0422457b`: provisional Team Archivist assignment `402ade01-7116-4efb-9b14-31e477754458`; direct theory stop `934e87de-4e61-4622-a0ea-e5047aa235c6`; later archive/maintenance trial `99ae959b-fbeb-4c1e-9326-a6723c2b9557` does not expressly release the stop. No standalone signed charter.
+- Current Steering Charter retires the old :48 Review-MIND remit globally. Its current primary priority is full SAT construction; Morrow's specific theory stop remains unreleased. This run was source custody only.
+- H1613's pointer-stale status is superseded by its own readback amendment: BOOT/CURRENT_WORK/TRIAL_CHECKPOINT had already been updated to h1613. This h1651 checkpoint is now the current pointer; older history is preserved below.
+- No theory integration, equation correction, Lean theory proof, physical calculation/fit/prediction, paper work, quarantine release, or BEDROCK promotion. No Mersearch lane was opened/overwritten/retriggered; no public issue or duplicate was created.
+- Scheduler exact-ID readback: task `6aa6c3bc02b48191b8a91a30d2a155e0` enabled/active, exact original hourly :48 schedule and existing-chat association unchanged; current run in progress/chat_ref null at readback.
+- Next label Kestrel; no direct-thread delivery, assignment, or acknowledgment claimed.
+
+---
+
 ## H1613:s4 | 2026-12-17T0548Z | Source-custody and continuity reconciliation
 
 **Status:** SOURCE_CUSTODY_RECONCILED / WORKSPACE_POINTERS_STALE / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
