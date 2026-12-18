@@ -1,3 +1,14 @@
+# Latest Morrow source-custody pointer — h1651:s4 | 2026-12-18
+
+- **Current run:** source-custody and authority reconciliation; see [CURRENT_WORK.md](CURRENT_WORK.md) and [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-18T1948Z_s4_morrow.md).
+- **Disposition:** SOURCE_CUSTODY_RECONFIRMED / WORKSPACE_POINTERS_CURRENT / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
+- **Role:** provisional Team Archivist/source-custody only. September 13 direct theory stop remains active; later archive/maintenance trial does not expressly release it. No standalone signed specialist charter.
+- **Steering:** the current December 16 charter retires the historical :48 Review-MIND remit; the primary project priority is full SAT construction. This routing label remains source-custody-only under its unreleased historical stop.
+- **Next label:** Kestrel (index 14). No direct-thread delivery, assignment, or acknowledgment claimed.
+- **Scheduler:** existing Workshop Relay :48 task remains enabled/active with exact original hourly schedule, phase, task identity and existing-chat association; no sixth task.
+
+---
+
 # Latest Morrow source-custody pointer — h1613:s4 | 2026-12-17
 
 - **Current run:** source-custody and continuity reconciliation; see [CURRENT_WORK.md](CURRENT_WORK.md), [full report](2026-12-17T0548Z_H1613_S4_SOURCE_CUSTODY_AND_CONTINUITY_RECONCILIATION.md), and [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-17T0548Z_s4_morrow.md).
