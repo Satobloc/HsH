@@ -17,6 +17,12 @@ PRIORITY_RANK = {"P0": 0, "P1": 1, "P2": 2, "P3": 3, "P4": 4, "UNCLASSIFIED": 5}
 ACTIVE_STATES = {"active", "blocked", "handoff_pending", "candidate"}
 
 
+def child_ids(task: dict[str, Any]) -> list[Any]:
+    """Return only structurally valid child-edge lists."""
+    children = task.get("children")
+    return children if isinstance(children, list) else []
+
+
 def parse_date(value: Any) -> date | None:
     if not isinstance(value, str) or not value.strip():
         return None
@@ -160,8 +166,7 @@ def child_edge_cycle_witnesses(by_id: dict[str, dict[str, Any]]) -> list[list[st
     witnesses: dict[tuple[str, ...], list[str]] = {}
 
     def children_for(task_id: str) -> list[Any]:
-        children = by_id[task_id].get("children") or []
-        return children if isinstance(children, list) else []
+        return child_ids(by_id[task_id])
 
     for root in sorted(by_id):
         if state.get(root, 0) != 0:
@@ -242,17 +247,22 @@ def audit_graph(graph: dict[str, Any]) -> dict[str, Any]:
             parent_pointer_count += 1
             if parent not in known:
                 dangling_parents.append({"id": task_id, "parent": parent})
-            elif task_id not in (by_id[parent].get("children") or []):
-                asymmetries.append({
-                    "kind": "parent_pointer_without_child_edge",
-                    "id": task_id,
-                    "parent": parent,
-                })
+            else:
+                if task_id not in child_ids(by_id[parent]):
+                    asymmetries.append({
+                        "kind": "parent_pointer_without_child_edge",
+                        "id": task_id,
+                        "parent": parent,
+                    })
         else:
             roots.append(task_id)
 
-        children = task.get("children") or []
-        if not isinstance(children, list):
+        raw_children = task.get("children")
+        if raw_children is None:
+            children = []
+        elif isinstance(raw_children, list):
+            children = raw_children
+        else:
             malformed_children.append(str(task_id))
             children = []
         for child in children:
@@ -282,7 +292,7 @@ def audit_graph(graph: dict[str, Any]) -> dict[str, Any]:
     stack = [item for item in roots if item in by_id]
     while stack:
         current = stack.pop()
-        for child in by_id[current].get("children") or []:
+        for child in child_ids(by_id[current]):
             if child in by_id and child not in reachable:
                 reachable.add(child)
                 stack.append(child)
@@ -421,6 +431,26 @@ def self_test() -> None:
     assert ("orphan", "orphan") in cycle_witnesses
     assert audit["dependency_entries_matching_graph_ids"] == 1
     assert audit["dependency_entries_free_text_or_external"] == 1
+
+    malformed_fixture = {"branch_count": 6, "branches": [
+        {"id": "root-str", "status": "active", "children": "c"},
+        {"id": "c", "status": "active", "parent": "root-str", "children": []},
+        {"id": "root-map", "status": "active", "children": {"d": True}},
+        {"id": "d", "status": "active", "parent": "root-map", "children": []},
+        {"id": "root-empty-str", "status": "active", "children": ""},
+        {"id": "root-empty-map", "status": "active", "children": {}},
+    ]}
+    malformed_audit = audit_graph(malformed_fixture)
+    assert malformed_audit["malformed_children_fields"] == [
+        "root-str", "root-map", "root-empty-str", "root-empty-map"
+    ]
+    assert malformed_audit["reachable_via_child_edges"] == [
+        "root-empty-map", "root-empty-str", "root-map", "root-str"
+    ]
+    assert malformed_audit["unreachable_ids"] == ["c", "d"]
+    assert malformed_audit["child_edge_cycle_audit_complete"] is False
+    assert sum(item["kind"] == "parent_pointer_without_child_edge"
+               for item in malformed_audit["parent_child_asymmetries"]) == 2
     root_row = next(row for row in build_report(fixture, date(2026, 11, 5)) if row["id"] == "root")
     assert root_row["blockers"] == ["awaiting source"]
     assert root_row["dependencies"] == ["child", "external note"]
