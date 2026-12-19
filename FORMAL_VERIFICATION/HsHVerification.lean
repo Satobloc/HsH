@@ -1,5 +1,4 @@
 import HsHVerification.SATTheta4UnitFlow
-import HsHVerification.SATTheta4KinkProfile
 import HsHVerification.ArchiveEQ0001
 import HsHVerification.ArchiveEQ0002
 import HsHVerification.ArchiveEQ0003
