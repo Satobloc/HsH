@@ -154,6 +154,8 @@ theorem fama_when_lambda_zero
 
 #print axioms fama_zero_when_mpa_zero
 #print axioms fama_when_lambda_zero
+#print axioms question_macro_fama_ne_pooled_fama
+#eval (fama 1 1 (1 / 2), fama 0 0 (1 / 10), fama (1 / 10) (1 / 2) (1 / 6))
 
 
 
