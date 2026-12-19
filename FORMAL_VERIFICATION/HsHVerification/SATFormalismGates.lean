@@ -160,4 +160,27 @@ theorem tc98_ratio_from_archived_suppression :
 #print axioms nucleus_to_proton_ratio
 #print axioms tc98_ratio_from_archived_suppression
 
+
+/-- The Unodrop evaluation file prints B ≈ 0.24177 and uses
+    mu = 3/(2*B^5) (the electron-gear formula with Q=1). Treating the
+    displayed five-decimal B as the exact rational 24177/100000, the
+    formula is below 1816, not the separately printed 1836.152673. -/
+theorem printed_B_mass_ratio_below_1816 :
+    (3 : ℚ) / (2 * ((24177 : ℚ) / 100000) ^ 5) < 1816 := by
+  norm_num
+
+/-- The exact rational calculation from the displayed B is not the
+    evaluation file's claimed 1836.152673. This is arithmetic only; it
+    does not compare with a CODATA release or establish a physical mass law. -/
+theorem printed_B_mass_ratio_not_claimed :
+    (3 : ℚ) / (2 * ((24177 : ℚ) / 100000) ^ 5) ≠
+      (1836152673 : ℚ) / 1000000 := by
+  norm_num
+
+/-- The printed intermediate B^5 ≈ 0.00081688 is not the fifth power
+    of the displayed B=0.24177. -/
+theorem printed_B_fifth_power_mismatch :
+    ((24177 : ℚ) / 100000) ^ 5 ≠ (81688 : ℚ) / 100000000 := by
+  norm_num
+
 end HsHVerification.UnodropMassScale
