@@ -679,3 +679,82 @@ theorem no_observation_only_semantic_use_resolver :
 #print axioms no_observation_only_semantic_use_resolver
 
 end HsHVerification.OrsonLatentUseIdentifiability
+
+
+/-!
+# Binary versus three-way intervention-design identifiability
+(assistant reconstruction, 2026-12-19)
+
+Motivation: Singh, Linzen & Ravfogel, "Can LLMs Introspect? A Reality Check"
+(COLM 2026), distinguish an activation intervention from a matched
+input-level intervention ("gaslight"). In a binary control/activation
+design, an introspection-specific detector and a generic anomaly detector
+can agree on every observed condition. Adding the input-level condition
+makes their predictions diverge.
+
+The response functions below are idealized competing hypotheses, not
+measured model outputs. This finite witness formalizes a design property:
+the binary condition set does not identify which hypothesis generated the
+responses, while the three-way condition set separates these two specified
+hypotheses. It does not establish that any real model implements either
+mechanism, nor that the introspection-specific hypothesis constitutes a
+second-order meta-representation.
+
+Comparator: Macar et al., "Mechanisms of Introspective Awareness,"
+ICML 2026, PMLR 306, pp. 85403–85429. Their distributed MLP gate/evidence-
+carrier findings provide mechanistic evidence for activation-perturbation
+detection; they do not by themselves settle the stronger second-order
+construct criterion.
+-/
+
+namespace HsHVerification.OrsonInterventionDesignIdentifiability
+
+inductive InterventionCondition where
+  | control
+  | activation
+  | input
+  deriving DecidableEq, Repr
+
+/-- Idealized detector that responds specifically to activation intervention. -/
+def introspectionSpecificResponse : InterventionCondition → Bool
+  | .control => false
+  | .activation => true
+  | .input => false
+
+/-- Idealized detector that flags either activation- or input-level anomaly. -/
+def genericAnomalyResponse : InterventionCondition → Bool
+  | .control => false
+  | .activation => true
+  | .input => true
+
+/-- The original two-way protocol observes only control and activation trials. -/
+def binaryReadout (f : InterventionCondition → Bool) : Bool × Bool :=
+  (f .control, f .activation)
+
+/-- The three-way protocol adds an input-only intervention condition. -/
+def threeWayReadout (f : InterventionCondition → Bool) : Bool × Bool × Bool :=
+  (f .control, f .activation, f .input)
+
+/-- Binary agreement cannot identify which of these two mechanisms is present. -/
+theorem binary_design_does_not_identify_mechanism :
+    binaryReadout introspectionSpecificResponse =
+      binaryReadout genericAnomalyResponse := by
+  rfl
+
+/-- The matched input-level condition separates the two specified mechanisms. -/
+theorem three_way_design_separates_mechanism :
+    threeWayReadout introspectionSpecificResponse ≠
+      threeWayReadout genericAnomalyResponse := by
+  decide
+
+#eval (
+  binaryReadout introspectionSpecificResponse,
+  binaryReadout genericAnomalyResponse,
+  threeWayReadout introspectionSpecificResponse,
+  threeWayReadout genericAnomalyResponse
+)
+
+#print axioms binary_design_does_not_identify_mechanism
+#print axioms three_way_design_separates_mechanism
+
+end HsHVerification.OrsonInterventionDesignIdentifiability
