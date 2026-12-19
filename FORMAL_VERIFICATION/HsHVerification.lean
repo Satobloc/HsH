@@ -37,6 +37,8 @@ import HsHVerification.RavelFilamentScaleDimensionAudit
 import HsHVerification.RavelDirectedSliceChainComposition
 import HsHVerification.RavelHeterogeneousProjectionErrorTransfer
 import HsHVerification.RavelProjectedObservableIdentifiability
+-- Finite-view identifiability for a restricted ellipsoidal core family.
+import HsHVerification.RavelFiniteEllipsoidProjectionIdentifiability
 import Mathlib
 
 /-! Smoke test for the HsH formal-verification pipeline.
