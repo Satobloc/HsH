@@ -67,7 +67,12 @@ theorem three_views_injective
     have hD' := congrFun hD 2
     simp [viewDiagonal] at hD'
     rw [h0, h4] at hD'
-    nlinarith
+    have hmul : (2 : ℝ) * q 5 = 2 * r 5 := by
+      calc
+        2 * q 5 = (r 0 + r 4) - (r 0 + r 4 - 2 * q 5) := by ring
+        _ = (r 0 + r 4) - (r 0 + r 4 - 2 * r 5) := by rw [hD']
+        _ = 2 * r 5 := by ring
+    exact mul_left_cancel₀ (by norm_num : (2 : ℝ) ≠ 0) hmul
 
 /-- A one-parameter family of symmetric shape matrices whose only varying
     entry is Qxz. -/
@@ -99,7 +104,7 @@ theorem diagonal_view_recovers_rho (rho : ℝ) :
 /-- Variance objective for recovering the hidden cross-term from a tilted
     third view. A and C are the variances of the two endpoint-minus-diagonal
     error channels; K is their covariance. The parameter t is tan²(theta). -/
-def crossTermVarianceObjective (A C K t : ℝ) : ℝ :=
+noncomputable def crossTermVarianceObjective (A C K t : ℝ) : ℝ :=
   (A / t + 2 * K + C * t) / 4
 
 /-- Exact square-completion identity. If C*tStar²=A, the excess variance
@@ -141,7 +146,11 @@ theorem crossTermVariance_minimizer
   have hnonneg :
       0 ≤ C * (t - Real.sqrt A / Real.sqrt C) ^ 2 / (4 * t) := by
     positivity
-  rw [hdiff]
-  linarith
+  have hvar :
+      0 ≤ crossTermVarianceObjective A C K t -
+        crossTermVarianceObjective A C K (Real.sqrt A / Real.sqrt C) := by
+    rw [hdiff]
+    exact hnonneg
+  exact sub_nonneg.mp hvar
 
 end HsHVerification.RavelFiniteEllipsoidProjectionIdentifiability
