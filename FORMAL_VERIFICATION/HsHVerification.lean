@@ -21,6 +21,7 @@ import HsHVerification.MovingPlaneTraceGeometry
 import HsHVerification.ScreenedExteriorMassGate
 import HsHVerification.UIRadialAngularIdentity
 import HsHVerification.SATFormalismGates
+import HsHVerification.SATO1PhaseLocking
 import HsHVerification.NormalDiskBundleRetraction
 import Mathlib
 
