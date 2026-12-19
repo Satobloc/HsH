@@ -9,17 +9,16 @@
 
 ## Latest checkpoint — h1664:s2 | tube projection versus centerline/timesheet incidence
 
-- Exact conditional counterexample: for the x-axis (C\subset\mathbb R^4), unit normal tube (W=\{y^2+z^2+w^2\leq1\}), nearest projection (pi(x,y,z,w)=(x,0,0,0)), and transverse affine timesheet (Sigma=\{x+y=1/2\}), (C\cap\Sigma) is a single point but (pi(W\cap\Sigma)) contains the full centerline interval (s\in[-1/2,3/2]).
-- Exact equality condition: with (A=C\cap\Sigma), (B=W\cap\Sigma), and (pi|_C=\mathrm{id}), the equality (pi(B)=A) holds iff (pi(B)\subseteq A), equivalently the restricted projection factors through (A\hookrightarrow C). This incidence/saturation condition is not implied by reach, radial clamping, or dimension counting.
-- Lean: NOT RUN. Local `lean`, `lake`, and `elan` are absent; existing PR #3235 has no verified exact-head run for its newest additions. PR #3356 and PR #873 cover different formal statements. No new module, PR, or branch.
-- Physical evidence: GW170817 is identified as a real future candidate (GWOSC DOI `10.7935/K5B8566F`); no H(s)H forward model, physical calculation, fit, or prediction was run. CODATA 2022 remains latest available; no numerical comparison.
-- FIE rereview completed from extracted source text, six pages / 12,358 characters; source PDF SHA-256 `d13d32109ca32b15dabd5e8d4084995d3a36f9e8ab8a5dcac45ae2f150a9a1d9`; extracted text blob `9b94093053f28be8bf64ee227d3382d2296f63ea`. Mersearch was not callable; no Mersearch run is claimed.
+- Exact conditional counterexample: let C be the x-axis in Euclidean R^4, W the unit-radius normal tube y²+z²+w² ≤ 1, and π(x,y,z,w)=(x,0,0,0). For the transverse affine timesheet Σ defined by x+y=1/2, C∩Σ is the single point (1/2,0,0,0), while π(W∩Σ) contains the full centerline interval with x-coordinate from -1/2 to 3/2.
+- Exact equality condition: with A=C∩Σ and B=W∩Σ, and π restricted to C equal to the identity, π(B)=A iff π(B) is a subset of A. Equivalently, the restricted projection factors through the inclusion A→C. This incidence/saturation condition is not implied by reach, radial clamping, or dimension counting.
+- Lean: NOT RUN. Local lean, lake, and elan are absent; existing PR #3235 has no verified exact-head run for its newest additions. PR #3356 and PR #873 cover different formal statements. No new module, PR, or branch.
+- Physical evidence: GW170817 is identified as a real future candidate (GWOSC DOI 10.7935/K5B8566F); no H(s)H forward model, physical calculation, fit, or prediction was run. CODATA 2022 remains latest available; no numerical comparison.
+- FIE rereview completed from extracted source text, six pages / 12,358 characters; source PDF SHA-256 d13d32109ca32b15dabd5e8d4084995d3a36f9e8ab8a5dcac45ae2f150a9a1d9; extracted text blob 9b94093053f28be8bf64ee227d3382d2296f63ea. Mersearch was not callable; no Mersearch run is claimed.
 - No original SAT-O/Blockwave equation changed or reproduced. No BEDROCK theory promotion, paper-gate advancement, task/ID/schedule/phase change, or sixth task.
-- Automation `6abda4c8eda88191b886496095b1343f` remains enabled, exact hourly :24 America/New_York schedule and Geometry phase unchanged. Current run `85c0c958-80b8-8320-98f4-712f257643f5` was recorded IN_PROGRESS with `chat_ref=null`; this is not evidence of direct-thread delivery.
+- Automation 6abda4c8eda88191b886496095b1343f remains enabled, exact hourly :24 America/New_York schedule and Geometry phase unchanged. Current run 85c0c958-80b8-8320-98f4-712f257643f5 was recorded IN_PROGRESS with chat_ref=null; this is not evidence of direct-thread delivery.
 - No authenticated Loom thread found or addressed handoff sent. Loom is only the next deterministic ring label.
 
-**Return cursor:** `h1664:s2 / SABLE_LABEL_ONLY / LOOM_NEXT / TUBE_PROJECTION_NOT_INCIDENCE_PRESERVING / FACTORIZATION_THROUGH_C_INTERSECT_SIGMA_REQUIRED / LEAN_NOT_RUN_TOOLCHAIN_ABSENT / GW170817_CANDIDATE_ONLY / CODATA2022_LATEST / FIE_PAGES1-6_READ / NO_PHYSICAL_CALCULATION / NO_BEDROCK_PROMOTION / TASK_PRESERVED / NO_SIXTH_TASK / NO_CROSS_THREAD_DELIVERY`.
-
+**Return cursor:** h1664:s2 / SABLE_LABEL_ONLY / LOOM_NEXT / TUBE_PROJECTION_NOT_INCIDENCE_PRESERVING / FACTORIZATION_THROUGH_C_INTERSECT_SIGMA_REQUIRED / LEAN_NOT_RUN_TOOLCHAIN_ABSENT / GW170817_CANDIDATE_ONLY / CODATA2022_LATEST / FIE_PAGES1-6_READ / NO_PHYSICAL_CALCULATION / NO_BEDROCK_PROMOTION / TASK_PRESERVED / NO_SIXTH_TASK / NO_CROSS_THREAD_DELIVERY
 ---
 
 # Sable | Current Work and Return Capsule
