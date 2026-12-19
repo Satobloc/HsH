@@ -5,7 +5,7 @@
 - Artifact SHA-256: `56ac439c28116a33a41852bba6aa7bbfbf1fe1e4f97670427c97ef8b4969d4ed`; publisher run [#50465540855](https://github.com/Satobloc/HsH/actions/runs/50465540855) SUCCESS; exact artifact readback verified.
 - New conditional geometric finding: normal projection of a finite tube/timesheet intersection does not generally recover the centerline/timesheet intersection. Equality requires the restricted projection to factor through the centerline/timesheet inclusion.
 - Lean for this new statement was NOT RUN: no local Lean/Lake/Elan; existing PRs cover different statements or lack exact-head CI.
-- GW170817 identified as a future real-data candidate; no H(s)H physical calculation or prediction. CODATA 2022 remains latest available; no numerical comparison.
+- GW170817 identified as a real inspiral candidate; no H(s)H calculation or prediction. A 2025/2026 aramid three-strand rope study supplies measured twist/contact-pressure/contact-width evidence, but raw data are available only on reasonable request and its 0.74 helix-angle correction is fitted. It is a contact-mechanics analogue, not a worldtube equivalence. CODATA 2022 remains latest; no numerical comparison.
 - FIE rereview completed, pages 1–6 of extracted text. Mersearch was not callable; no Mersearch run is claimed.
 - No theory promotion, paper-gate advancement, task/ID/schedule/phase change, or sixth task. Existing :24 task remains enabled with its original hourly America/New_York schedule.
 - Next deterministic label: Loom; no authenticated Loom thread, assignment, acknowledgment, or cross-thread delivery is claimed.
