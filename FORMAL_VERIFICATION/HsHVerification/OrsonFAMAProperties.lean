@@ -120,3 +120,39 @@ theorem fama_antitone_lambda
 #print axioms fama_antitone_lambda
 
 end HsHVerification.OrsonFAMAProperties
+
+
+/-! ## Boundary cases supplied by later evaluator implementations
+
+The ACL 2026 source gives the ratio formula but does not define either component
+ratio when its criterion denominator is zero. Later implementation work
+(SLICE-Mem, arXiv:2610.33015, Appendix B.2) supplies explicit conventions:
+MPA := 0 when there are no presence criteria; FAA := 1 when there are no
+forgetting criteria; and lambda := 0 when both counts are zero. The following
+theorems formalize consequences of those score-level boundary values without
+claiming that the later convention was part of the earlier paper.
+-/
+
+/-- If no presence criterion is satisfied (MPA = 0), a valid FAA score and
+    nonnegative forgetting weight force the clipped FAMA score to zero. -/
+theorem fama_zero_when_mpa_zero
+    (faa lambda : ℚ)
+    (hFaa : faa ≤ 1)
+    (hLambda : 0 ≤ lambda) :
+    fama 0 faa lambda = 0 := by
+  unfold fama
+  have hPenalty : 0 ≤ lambda * (1 - faa) :=
+    mul_nonneg hLambda (sub_nonneg.mpr hFaa)
+  have hRaw : (0 : ℚ) - lambda * (1 - faa) ≤ 0 := by
+    linarith
+  rw [max_eq_left hRaw]
+
+/-- When the forgetting penalty weight is zero, the score is exactly the
+    nonnegative-clipped memory-presence accuracy. -/
+theorem fama_when_lambda_zero
+    (mpa faa : ℚ) :
+    fama mpa faa 0 = max 0 mpa := by
+  simp [fama]
+
+#print axioms fama_zero_when_mpa_zero
+#print axioms fama_when_lambda_zero
