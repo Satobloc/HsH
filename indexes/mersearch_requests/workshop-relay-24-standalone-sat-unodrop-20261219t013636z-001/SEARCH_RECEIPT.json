@@ -1,0 +1,285 @@
+{
+  "schema": "mersearch-compact-receipt-v2",
+  "derived_from": "SEARCH_RESULTS.json; not an independent search or an exhaustive result listing",
+  "source_results_sha256": "bec1ba22221af66f0194756c6c7bab4487a33670456c6d0abbf2ed0883b67634",
+  "tool": "Mercer_Searcher_1.0",
+  "tool_version": "1.0",
+  "source_generated_at_utc": "2026-12-19T03:03:15.484485+00:00",
+  "query": "((author:user AND (Unodrop OR \"one file SAT\" OR \"one-file SAT\" OR \"standalone SAT model\" OR \"full SAT\") AND (equation OR equations OR action OR Lagrangian OR Hamiltonian OR \"natural units\" OR \"w=ct\" OR 4DHH OR worldtube)) OR (path:*Unodrop* OR path:*UNODROP* OR path:*SAT*ONE*FILE* OR path:*STANDALONE*SAT*)) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived output only; source files, hashes and matching unchanged"
+  },
+  "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.",
+  "roots": [
+    "archive",
+    "hsh-main",
+    "resources"
+  ],
+  "coverage": {
+    "files_scanned": 18461,
+    "records_scanned": 13747156,
+    "hits": 3273
+  },
+  "counted_hits": 3273,
+  "distinct_sources": 6,
+  "results_by_root": {
+    "archive": 3273
+  },
+  "redaction_policy": "No source excerpts from any root; no detailed resources/ paths or matched terms",
+  "most_common_terms": [
+    [
+      "path:*UNODROP*",
+      3268
+    ],
+    [
+      "path:*Unodrop*",
+      3268
+    ],
+    [
+      "equations",
+      26
+    ],
+    [
+      "equation",
+      21
+    ],
+    [
+      "Lagrangian",
+      19
+    ],
+    [
+      "action",
+      14
+    ],
+    [
+      "full SAT",
+      5
+    ],
+    [
+      "author:user",
+      5
+    ],
+    [
+      "Hamiltonian",
+      1
+    ]
+  ],
+  "ranking_note": "Displayed best-score ranking is a deterministic lexical navigation heuristic, NOT source authority or a semantic ranking",
+  "top_sources": [
+    {
+      "root": "archive",
+      "path": "archive/🪡 The Tourist Tailor [e-] — raw.json",
+      "title": "🪡 The Tourist Tailor [e-]",
+      "record_count": 1,
+      "best_score": 79,
+      "first_hit_index": 2,
+      "sample_hit_index": 2,
+      "locator": "message:fac8b8c5-fea9-40b4-8e92-3988cdc68a20",
+      "matched_terms": [
+        "author:user",
+        "full SAT",
+        "equation",
+        "equations",
+        "action",
+        "Lagrangian"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Switching to English — raw.json",
+      "title": "Switching to English",
+      "record_count": 1,
+      "best_score": 79,
+      "first_hit_index": 3,
+      "sample_hit_index": 3,
+      "locator": "message:f11275ae-5ca5-4834-a4d7-d861b85cec43",
+      "matched_terms": [
+        "author:user",
+        "full SAT",
+        "equation",
+        "equations",
+        "action",
+        "Lagrangian"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Ontology and Math Check — raw.json",
+      "title": "Ontology and Math Check",
+      "record_count": 1,
+      "best_score": 79,
+      "first_hit_index": 4,
+      "sample_hit_index": 4,
+      "locator": "message:0b46ef8d-967d-491a-a98b-36c7a44a4105",
+      "matched_terms": [
+        "author:user",
+        "full SAT",
+        "equation",
+        "equations",
+        "action",
+        "Lagrangian"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT ACTIVE EDGE vNext — raw.json",
+      "title": "SAT ACTIVE EDGE vNext",
+      "record_count": 2,
+      "best_score": 73,
+      "first_hit_index": 0,
+      "sample_hit_index": 0,
+      "locator": "message:83fb76d5-e4ba-4a3b-b67b-42bc92fb249b",
+      "matched_terms": [
+        "author:user",
+        "full SAT",
+        "action",
+        "Lagrangian",
+        "Hamiltonian"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT UNODROP.txt",
+      "title": "SAT UNODROP",
+      "record_count": 1634,
+      "best_score": 50,
+      "first_hit_index": 5,
+      "sample_hit_index": 25,
+      "locator": "line:102",
+      "matched_terms": [
+        "Lagrangian",
+        "path:*Unodrop*",
+        "path:*UNODROP*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/[[SAT26 TOOLBOX]]/SAT UNODROP.txt",
+      "title": "SAT UNODROP",
+      "record_count": 1634,
+      "best_score": 50,
+      "first_hit_index": 1639,
+      "sample_hit_index": 1659,
+      "locator": "line:102",
+      "matched_terms": [
+        "Lagrangian",
+        "path:*Unodrop*",
+        "path:*UNODROP*"
+      ],
+      "excerpt": ""
+    }
+  ],
+  "first_hits": [
+    {
+      "hit_index": 0,
+      "root": "archive",
+      "path": "archive/SAT ACTIVE EDGE vNext — raw.json",
+      "locator": "message:83fb76d5-e4ba-4a3b-b67b-42bc92fb249b",
+      "matched_terms": [
+        "author:user",
+        "full SAT",
+        "action",
+        "Lagrangian",
+        "Hamiltonian"
+      ]
+    },
+    {
+      "hit_index": 1,
+      "root": "archive",
+      "path": "archive/SAT ACTIVE EDGE vNext — raw.json",
+      "locator": "message:cd4774e8-a0f0-40a9-9486-380e7df9bc6b",
+      "matched_terms": [
+        "author:user",
+        "full SAT",
+        "equations",
+        "Lagrangian"
+      ]
+    },
+    {
+      "hit_index": 2,
+      "root": "archive",
+      "path": "archive/🪡 The Tourist Tailor [e-] — raw.json",
+      "locator": "message:fac8b8c5-fea9-40b4-8e92-3988cdc68a20",
+      "matched_terms": [
+        "author:user",
+        "full SAT",
+        "equation",
+        "equations",
+        "action",
+        "Lagrangian"
+      ]
+    },
+    {
+      "hit_index": 3,
+      "root": "archive",
+      "path": "archive/Switching to English — raw.json",
+      "locator": "message:f11275ae-5ca5-4834-a4d7-d861b85cec43",
+      "matched_terms": [
+        "author:user",
+        "full SAT",
+        "equation",
+        "equations",
+        "action",
+        "Lagrangian"
+      ]
+    },
+    {
+      "hit_index": 4,
+      "root": "archive",
+      "path": "archive/Ontology and Math Check — raw.json",
+      "locator": "message:0b46ef8d-967d-491a-a98b-36c7a44a4105",
+      "matched_terms": [
+        "author:user",
+        "full SAT",
+        "equation",
+        "equations",
+        "action",
+        "Lagrangian"
+      ]
+    },
+    {
+      "hit_index": 5,
+      "root": "archive",
+      "path": "archive/SAT UNODROP.txt",
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*Unodrop*",
+        "path:*UNODROP*"
+      ]
+    },
+    {
+      "hit_index": 6,
+      "root": "archive",
+      "path": "archive/SAT UNODROP.txt",
+      "locator": "line:10",
+      "matched_terms": [
+        "path:*Unodrop*",
+        "path:*UNODROP*"
+      ]
+    },
+    {
+      "hit_index": 7,
+      "root": "archive",
+      "path": "archive/SAT UNODROP.txt",
+      "locator": "line:100",
+      "matched_terms": [
+        "path:*Unodrop*",
+        "path:*UNODROP*"
+      ]
+    }
+  ],
+  "caveats": [
+    "Not a substitute for full SEARCH_RESULTS.json or primary sources",
+    "Input search may exclude files by size, extension or quarantine",
+    "Status, authorship and date fields are not independently verified",
+    "Only the full run manifest establishes input Git commit provenance",
+    "A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution"
+  ]
+}
