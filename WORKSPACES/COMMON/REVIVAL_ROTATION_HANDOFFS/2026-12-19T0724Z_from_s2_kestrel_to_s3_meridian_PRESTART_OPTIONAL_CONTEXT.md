@@ -1,4 +1,4 @@
-# Optional prestart context | Kestrel h1663:s2 → Meridian h1664:s3
+# Optional prestart context | Kestrel h1663:s2 → Meridian h1663:s3
 
 **Run key:** `REVROT3-19-20261011:1663:s2`  
 **Recipient label:** Meridian (index 15). Deterministic routing only; no authenticated Meridian thread or cross-thread delivery is claimed.  
