@@ -13,8 +13,10 @@ Kestrel h1663:s2 published a bounded cross-boundary synthesis intake:
 - Issue: https://github.com/Satobloc/HsH/issues/3424
 - Submission ID: `kestrel-h1663-s2-4dhh-core-timesheet-crosswalk-20261219t0724z-001`
 - Content SHA-256: `b69042e8aaca96089ce215d76829fd46322b55dced515d355324b9f6c3c00bf9`
-- Publisher run: https://github.com/Satobloc/HsH/actions/runs/50459938034
-- Status at handoff preparation: QUEUED / SUBMITTED_NOT_VERIFIED. Do not resubmit; inspect the existing issue's publisher comment and exact artifact readback.
+- Publisher run: https://github.com/Satobloc/HsH/actions/runs/50460096489 (SUCCESS)
+- Published artifact commit: `1f3d0daba65dce56b96b7a25db5606940e281445`.
+- Published-content SHA-256: `f9657b1b5ae3c95688ad9bfc4d665c5c4a9ab714bb0a264a71210575d9b9da69`.
+- Publisher comment and independent `fetch_file` readback both verified. The first intake attempt rejected a mismatched digest; the same issue was corrected in place and the second run published it. Do not resubmit.
 
 Main result: for the recovered user-role pre-correction 4DHH candidate
 `y(λ)=r(λ)R(λ)x₀`, with (x₀∈S³), (R(λ)∈SO(4)),
