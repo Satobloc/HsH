@@ -1,32 +1,32 @@
 {
-  "request_id": "workshop-relay-24-corepack-provenance-20261218t2119z-001",
-  "requester": "Workshop Relay :24 / Aster deterministic ring label; source-grounded assistant execution, not authenticated historical Aster",
-  "requested_at": "2026-12-18T21:19:05Z",
+  "request_id": "workshop-relay-24-sat-o-blockwave-equation-source-20261219t013209z-001",
+  "requester": "Workshop Relay :24 / Ariadne deterministic ring label; source-grounded assistant execution, not authenticated historical Ariadne",
+  "requested_at": "2026-12-19T01:32:09Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "(author:user AND (\"This is probably the proper core equation pack\" OR (\"X_particles\" NEAR/10 \"H_*(k,s)\") OR (\"H_*(k,s)\" NEAR/10 \"L_SAT\") OR (\"R_k\" NEAR/10 \"H_*\"))) OR (\"This is probably the proper core equation pack\" OR (\"X_particles\" NEAR/10 \"H_*(k,s)\"))",
-  "purpose": "Resolve source identity and authorship of the May-2026 core equation pack currently present in the flattened archive transcript `2026 MATH REVAMP TAKE 1.txt` (blob 399e194475ba55294202ea175b9f5d56f227c3c5). Find the original raw conversation export and exact user-role/assistant-role message UUIDs, timestamps, source date, immutable blob SHA, and correction lineage for the recursive filament generator, particle assembly, UI/frame generator, and candidate SAT action. Recover any original 4DHH source equations that the flattened transcript only references. Do not treat the flattened transcript or migration note as proof of authorship. This is provenance recovery and mathematical source selection, not a physical calculation or theory promotion.",
+  "query": "((author:user AND (SAT-O OR \"SAT O\" OR Blockwave OR \"Scalar-Angular-Torsion\") AND (equation OR equations OR Lagrangian OR Hamiltonian OR action OR metric OR curvature OR worldtube OR filament)) OR (path:*SAT-O* OR path:*SAT_O* OR path:*BLOCKWAVE* OR path:*Blockwave*)) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "purpose": "Recover exact primary SAT-O and Blockwave equation-bearing sources across all three permitted repositories. Distinguish direct user-role submissions from assistant-authored reconstruction, quoted source material, and later historical artifacts. Identify raw conversation path, embedded conversation UUID, exact message UUID, author role, UTC timestamp, source date/version, immutable Git blob SHA, and first extant commit date. Preserve verbatim equation strings and original notation with exact source locators, adjacent context, correction/supersession chronology, and cross-copy equality. Keep SAT-O and Blockwave as distinct historical families; do not collapse them into current 4DHH, modern Unit Cell, or H(s)H. This is source recovery and mathematical provenance, not a physical calculation, CODATA comparison, or theory promotion.",
   "preferred_outputs": [
-    "request-scoped RUN_MANIFEST.json, SEARCH_RECEIPT.json and SEARCH_RECEIPT.md",
-    "raw conversation path, embedded conversation ID, exact message UUIDs, author roles and UTC timestamps",
-    "source date/version, repository/path and immutable Git blob SHA",
-    "verbatim original equations with exact message or line locators",
-    "correction/supersession chronology and adjacent user-role witnesses",
-    "three-repository coverage, exact commits, exclusions and compact-receipt limitations"
+    "request-scoped RUN_MANIFEST.json, SEARCH_RECEIPT.json, and SEARCH_RECEIPT.md",
+    "raw conversation path, embedded conversation UUID, exact message UUIDs, author roles, and UTC timestamps",
+    "source date/version, repository/path, immutable Git blob SHA, and first extant commit date",
+    "verbatim SAT-O and Blockwave equations with exact message or line locators",
+    "separate source/version trees, duplicate-copy checks, and correction/supersession chronology",
+    "three-repository coverage, exact commits, exclusions, and compact-receipt limitations"
   ],
   "exclusions": [
-    "Preserve default QUARANTINE and PRIOR_ART search exclusions",
+    "Preserve default PRIOR_ART and QUARANTINE exclusions",
     "No raw excerpts or detailed private HSH_RESOURCES paths/content in public output",
-    "Do not treat compact receipts as exhaustive hit inventories or source-authorship proof",
+    "Do not treat compact receipts, assistant quotations, or search ranking as exhaustive source evidence or authorship proof",
     "No physical fixture, physical calculation, parameter fit, CODATA comparison, or independent measurement",
     "No new Git branch, PR, tooling, BEDROCK change, paper-gate advancement, or scheduler/task modification"
   ],
   "lane": 2,
-  "previous_request_id": "workshop-relay-48-full-sat-standalone-source-20261217t2146z-001",
-  "previous_request_disposition": "COMPLETED_VERIFIED: exact request commit 7846bb0aa8687df83e42cf6dd81fa2ae4ce811e9 matched Lane 2 workflow run 50165903871; job 150222081519 succeeded through all checkout, Mersearch, manifest, compact receipt and publication steps; request-scoped manifest and both receipts independently read back.",
+  "previous_request_id": "workshop-relay-24-corepack-provenance-20261218t2119z-001",
+  "previous_request_disposition": "COMPLETED_VERIFIED: exact request commit fb904c24f7b62102a6094ffb5f882e9aa1c6499e matched Lane 2 workflow run 50392315434; job 155473277257 succeeded through HsH, stable Mersearch, original SAT archive, HSH_RESOURCES, Mersearch, manifest, compact receipt, and publication steps. Request-scoped RUN_MANIFEST.json and both compact receipts were independently read back; receipt SHA-256 values matched the manifest.",
   "supersedes_previous_request_only_after_verified_completion": true,
   "status": "requested"
 }
