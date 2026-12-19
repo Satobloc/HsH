@@ -119,8 +119,6 @@ theorem fama_antitone_lambda
 #print axioms fama_mono_faa
 #print axioms fama_antitone_lambda
 
-end HsHVerification.OrsonFAMAProperties
-
 
 /-! ## Boundary cases supplied by later evaluator implementations
 
@@ -156,3 +154,6 @@ theorem fama_when_lambda_zero
 
 #print axioms fama_zero_when_mpa_zero
 #print axioms fama_when_lambda_zero
+
+
+end HsHVerification.OrsonFAMAProperties
