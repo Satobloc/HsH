@@ -136,7 +136,7 @@ theorem u_variation_beta_multiplier_shift
     3*mu^2*sin(3*theta) = -3*mu^2 are derived outside Lean.
     This theorem checks only that their difference is nonzero for mu != 0;
     it does not formalize the differentiation or source-to-model translation. -/
-def tanhProfileResidual (mu : ℝ) : ℝ :=
+noncomputable def tanhProfileResidual (mu : ℝ) : ℝ :=
   (Real.pi / 4 - 3) * mu ^ 2
 
 theorem tanh_profile_residual_ne_zero (mu : ℝ) (hmu : mu ≠ 0) :
