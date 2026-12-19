@@ -66,7 +66,8 @@ theorem three_views_injective
       simpa [viewX] using h
     have hD' := congrFun hD 2
     simp [viewDiagonal] at hD'
-    linarith
+    rw [h0, h4] at hD'
+    nlinarith
 
 /-- A one-parameter family of symmetric shape matrices whose only varying
     entry is Qxz. -/
@@ -94,5 +95,53 @@ theorem qRho_distinct_from_zero (rho : ℝ) (hRho : rho ≠ 0) :
 theorem diagonal_view_recovers_rho (rho : ℝ) :
     viewDiagonal (qRho rho) 2 = 2 - 2 * rho := by
   norm_num [viewDiagonal, qRho]
+
+/-- Variance objective for recovering the hidden cross-term from a tilted
+    third view. A and C are the variances of the two endpoint-minus-diagonal
+    error channels; K is their covariance. The parameter t is tan²(theta). -/
+def crossTermVarianceObjective (A C K t : ℝ) : ℝ :=
+  (A / t + 2 * K + C * t) / 4
+
+/-- Exact square-completion identity. If C*tStar²=A, the excess variance
+    at t over the value at tStar is C*(t-tStar)²/(4*t). The covariance K
+    cancels from the comparison. -/
+theorem crossTermVarianceDifference
+    (A C K t tStar : ℝ)
+    (ht : 0 < t)
+    (htStar : 0 < tStar)
+    (hstar : C * tStar ^ 2 = A) :
+    crossTermVarianceObjective A C K t -
+      crossTermVarianceObjective A C K tStar =
+      C * (t - tStar) ^ 2 / (4 * t) := by
+  unfold crossTermVarianceObjective
+  have ht0 : t ≠ 0 := ne_of_gt ht
+  have htStar0 : tStar ≠ 0 := ne_of_gt htStar
+  field_simp [ht0, htStar0]
+  nlinarith [hstar]
+
+/-- The covariance-aware view-design objective is globally minimized at
+    tStar = sqrt(A)/sqrt(C), equivalently tan²(thetaStar)=sqrt(A/C),
+    whenever A and C are strictly positive. -/
+theorem crossTermVariance_minimizer
+    (A C K t : ℝ)
+    (hA : 0 < A)
+    (hC : 0 < C)
+    (ht : 0 < t) :
+    crossTermVarianceObjective A C K (Real.sqrt A / Real.sqrt C) ≤
+      crossTermVarianceObjective A C K t := by
+  have hsqrtA : 0 < Real.sqrt A := Real.sqrt_pos.2 hA
+  have hsqrtC : 0 < Real.sqrt C := Real.sqrt_pos.2 hC
+  have hstarPos : 0 < Real.sqrt A / Real.sqrt C :=
+    div_pos hsqrtA hsqrtC
+  have hstarSq : C * (Real.sqrt A / Real.sqrt C) ^ 2 = A := by
+    rw [div_pow, Real.sq_sqrt (le_of_lt hA), Real.sq_sqrt (le_of_lt hC)]
+    field_simp [ne_of_gt hC]
+  have hdiff := crossTermVarianceDifference A C K t
+    (Real.sqrt A / Real.sqrt C) ht hstarPos hstarSq
+  have hnonneg :
+      0 ≤ C * (t - Real.sqrt A / Real.sqrt C) ^ 2 / (4 * t) := by
+    positivity
+  rw [hdiff]
+  linarith
 
 end HsHVerification.RavelFiniteEllipsoidProjectionIdentifiability
