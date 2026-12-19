@@ -130,6 +130,26 @@ theorem u_variation_beta_multiplier_shift
 
 #print axioms HsHVerification.SATTheta4UnitFlow.u_variation_beta_multiplier_shift
 
+
+/-- Algebraic residual at the exact test point for the archived tanh profile.
+    The analytic evaluations theta'' = -(pi/4) * mu^2 and
+    3*mu^2*sin(3*theta) = -3*mu^2 are derived outside Lean.
+    This theorem checks only that their difference is nonzero for mu != 0;
+    it does not formalize the differentiation or source-to-model translation. -/
+def tanhProfileResidual (mu : ℝ) : ℝ :=
+  (Real.pi / 4 - 3) * mu ^ 2
+
+theorem tanh_profile_residual_ne_zero (mu : ℝ) (hmu : mu ≠ 0) :
+    tanhProfileResidual mu ≠ 0 := by
+  unfold tanhProfileResidual
+  apply mul_ne_zero
+  · have hpi : Real.pi < 4 := Real.pi_lt_four
+    have hquarter : Real.pi / 4 < 1 := by nlinarith
+    linarith
+  · exact pow_ne_zero 2 hmu
+
+#print axioms HsHVerification.SATTheta4UnitFlow.tanh_profile_residual_ne_zero
+
 end HsHVerification.SATTheta4UnitFlow
 
 /-!
