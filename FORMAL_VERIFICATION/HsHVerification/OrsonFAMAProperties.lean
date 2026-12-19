@@ -156,4 +156,24 @@ theorem fama_when_lambda_zero
 #print axioms fama_when_lambda_zero
 
 
+
+/-! ## Aggregation-order counterexample
+
+SLICE-Mem Appendix B.2 specifies averaging question-level FAMA within persona,
+then averaging persona scores. It separately pools presence/forgetting
+criteria for diagnostic MPA and FAA. These operations are not interchangeable:
+the score is nonlinear (clipping) and the question-specific forgetting weight
+varies with criterion counts.
+-/
+
+/-- Exact two-question witness: question-level macro FAMA differs from
+    recomputing FAMA after pooling the underlying criterion proportions.
+    The question inputs correspond to counts (Np,Nf,Cp,Cf) = (1,1,1,1)
+    and (9,1,0,0); pooled counts are (10,2,1,1). -/
+theorem question_macro_fama_ne_pooled_fama :
+    (fama 1 1 (1 / 2) + fama 0 0 (1 / 10)) / 2
+      ≠ fama (1 / 10) (1 / 2) (1 / 6) := by
+  norm_num [fama]
+
+
 end HsHVerification.OrsonFAMAProperties
