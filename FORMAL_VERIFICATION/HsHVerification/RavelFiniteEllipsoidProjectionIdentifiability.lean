@@ -88,7 +88,7 @@ theorem qRho_distinct_from_zero (rho : ℝ) (hRho : rho ≠ 0) :
   intro h
   have h5 := congrFun h 5
   simp [qRho] at h5
-  exact hRho h5.symm
+  exact hRho h5
 
 /-- The diagonal view detects the previously invisible Qxz coordinate. -/
 theorem diagonal_view_recovers_rho (rho : ℝ) :
