@@ -1,32 +1,32 @@
 {
-  "request_id": "workshop-relay-24-standalone-sat-unodrop-20261219t013636z-001",
-  "requester": "Workshop Relay :24 / Ariadne deterministic ring label; source-grounded assistant execution, not authenticated historical Ariadne",
-  "requested_at": "2026-12-19T01:36:36Z",
+  "request_id": "workshop-relay-48-4dhh-source-first-20261219t0644z-001",
+  "requester": "Workshop Relay :48 / Enheduanna deterministic routing label; source-grounded assistant execution, not authenticated historical Enheduanna",
+  "requested_at": "2026-12-19T06:44:27Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "((author:user AND (Unodrop OR \"one file SAT\" OR \"one-file SAT\" OR \"standalone SAT model\" OR \"full SAT\") AND (equation OR equations OR action OR Lagrangian OR Hamiltonian OR \"natural units\" OR \"w=ct\" OR 4DHH OR worldtube)) OR (path:*Unodrop* OR path:*UNODROP* OR path:*SAT*ONE*FILE* OR path:*STANDALONE*SAT*)) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
-  "purpose": "Locate the source-faithful standalone SAT model required by the live 2026-12-16 Steering Charter, including Unodrop and one-file SAT candidates. Recover exact original user-role equation-bearing messages and source files, raw conversation IDs, message UUIDs, UTC timestamps, repository/path, immutable blob SHA, first extant commit dates, and version/correction lineage. Determine which candidate actually supplies a coherent full action, field/evolution equations, units and w=ct definitions, and which symbols/relations remain incomplete. Preserve verbatim equations separately from assistant rewrites. This is model-source selection and provenance, not a physical fixture or empirical calculation.",
+  "query": "((author:user AND (\"4DHH\" OR \"4D hypersphere\" OR \"four-dimensional hypersphere\" OR \"Universal Indicatrix\") AND (equation OR equations OR action OR Lagrangian OR Hamiltonian OR rotation OR projection OR \"w=ct\") AND \"🦉\") OR (author:user AND (\"4DHH\" OR \"4D hypersphere\" OR \"Universal Indicatrix\") AND (equation OR equations OR action OR Lagrangian OR Hamiltonian OR rotation OR projection OR \"w=ct\")) OR (path:*4DHH* OR path:*4D_HH* OR path:*HYPERSPHERE* OR path:*INDICATRIX*)) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "purpose": "Recover the first modern 4DHH construction from exact original source context, prioritizing user-role messages carrying Nathan's source signet while retaining separate candidates without the signet. Identify raw conversation path, conversation UUID, exact message UUID, author role, timestamp, source date/version, immutable blob SHA and first extant commit date. Preserve verbatim equations and adjacent context; distinguish direct-authored equations from pasted assistant output, assistant reconstructions, NotebookLM compendia and later corrections. Determine the construction's primitives, domains/codomains, Euclidean (++++) metric, rotation/scale/projection maps, action, evolution parameter, w=ct relation, dimensions and missing definitions. Compare with Blockwave and Unit Cell only as separate candidate families; no assumed lattice, Lorentzian signature or Z3 fusion gate. This is source selection and mathematical reconstruction, not physical-data calculation.",
   "preferred_outputs": [
-    "request-scoped RUN_MANIFEST.json, SEARCH_RECEIPT.json and SEARCH_RECEIPT.md",
-    "candidate Unodrop and one-file SAT raw source paths, conversation IDs, exact user-role message UUIDs, timestamps and adjacent context",
-    "source repository/path, immutable Git blob SHA, source date/version and first extant commit",
-    "verbatim equation blocks with exact locators and separate assistant-correction chronology",
-    "candidate model completeness matrix: action, variables, domains, units, w=ct, field equations, boundary conditions, constants, missing definitions",
+    "request-scoped RUN_MANIFEST.json and compact receipts",
+    "exact original user-role equation-bearing message locators with role, timestamp and surrounding context",
+    "source repository/path, immutable blob SHA and first extant commit",
+    "verbatim equations separated from assistant corrections",
+    "typed construction map with domains/codomains and explicit missing definitions",
     "three-repository coverage, exact commits, exclusions and compact-receipt limitations"
   ],
   "exclusions": [
     "Preserve default PRIOR_ART and QUARANTINE exclusions",
     "No raw excerpts or detailed private HSH_RESOURCES paths/content in public output",
-    "Do not treat compact receipts, assistant summaries or search ranking as exhaustive source evidence or authorship proof",
-    "No invented physical fixture, numerical physical calculation, parameter fit, CODATA comparison or independent measurement",
+    "Do not treat author:user alone as proof of Nathan authorship; inspect parent/child context and signet provenance",
+    "No invented physical fixture, numerical physical calculation, fit, CODATA comparison or independent measurement",
     "No new Git branch, PR, tooling, BEDROCK change, paper-gate advancement, or scheduler/task modification"
   ],
   "lane": 1,
-  "previous_request_id": "workshop-relay-24-fie-full-rereview-20261218t2119z-001",
-  "previous_request_disposition": "COMPLETED_VERIFIED: exact request commit 958e724780715b9d8a975d1a59c44c4dd7deddc9 matched Lane 1 workflow run 50391306350; job 155469709291 succeeded through all three repository checkouts, stable Mersearch, manifest, compact receipt and publication steps. Request-scoped RUN_MANIFEST.json and both compact receipts were independently read back; actual receipt SHA-256 values matched the manifest.",
+  "previous_request_id": "workshop-relay-24-standalone-sat-unodrop-20261219t013636z-001",
+  "previous_request_disposition": "COMPLETED_VERIFIED: request commit a5a675b4bb7d77f49e82952debed7ebb405fc721; Lane 1 workflow run 50426375447; job 155588847444 succeeded through all three repository checkouts, stable Mersearch, manifest, compact receipt and publication; request-scoped manifest and both compact receipts independently read back.",
   "supersedes_previous_request_only_after_verified_completion": true,
   "status": "requested"
 }
