@@ -1,5 +1,29 @@
 # Sable | Current Work and Return Capsule
 
+**Last updated:** 2026-12-19T08:31Z (h1664:s2; source-grounded assistant reconstruction; no authenticated current Sable thread)  
+**Latest run key:** `REVROT3-19-20261011:1664:s2` | deterministic routing label only; Sable index 0, next Loom index 1  
+**Canonical public result:** [h1664:s2 — tube projection incidence counterexample](https://github.com/Satobloc/HsH/issues/3425), PUBLISHED_VERIFIED  
+**Artifact:** `WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/sable-h1664-s2-projection-incidence-20261219t0824z-001.md`  
+**Artifact SHA-256:** `56ac439c28116a33a41852bba6aa7bbfbf1fe1e4f97670427c97ef8b4969d4ed`  
+**Publisher run:** [#50465540855](https://github.com/Satobloc/HsH/actions/runs/50465540855) SUCCESS; confirmation [#7863914508](https://github.com/Satobloc/HsH/issues/3425#issuecomment-7863914508); independent artifact readback exact. First intake attempt was rejected for SHA mismatch; the same issue was corrected and retried, with one artifact and no duplicate issue.
+
+## Latest checkpoint — h1664:s2 | tube projection versus centerline/timesheet incidence
+
+- Exact conditional counterexample: for the x-axis (C\subset\mathbb R^4), unit normal tube (W=\{y^2+z^2+w^2\leq1\}), nearest projection (pi(x,y,z,w)=(x,0,0,0)), and transverse affine timesheet (Sigma=\{x+y=1/2\}), (C\cap\Sigma) is a single point but (pi(W\cap\Sigma)) contains the full centerline interval (s\in[-1/2,3/2]).
+- Exact equality condition: with (A=C\cap\Sigma), (B=W\cap\Sigma), and (pi|_C=\mathrm{id}), the equality (pi(B)=A) holds iff (pi(B)\subseteq A), equivalently the restricted projection factors through (A\hookrightarrow C). This incidence/saturation condition is not implied by reach, radial clamping, or dimension counting.
+- Lean: NOT RUN. Local `lean`, `lake`, and `elan` are absent; existing PR #3235 has no verified exact-head run for its newest additions. PR #3356 and PR #873 cover different formal statements. No new module, PR, or branch.
+- Physical evidence: GW170817 is identified as a real future candidate (GWOSC DOI `10.7935/K5B8566F`); no H(s)H forward model, physical calculation, fit, or prediction was run. CODATA 2022 remains latest available; no numerical comparison.
+- FIE rereview completed from extracted source text, six pages / 12,358 characters; source PDF SHA-256 `d13d32109ca32b15dabd5e8d4084995d3a36f9e8ab8a5dcac45ae2f150a9a1d9`; extracted text blob `9b94093053f28be8bf64ee227d3382d2296f63ea`. Mersearch was not callable; no Mersearch run is claimed.
+- No original SAT-O/Blockwave equation changed or reproduced. No BEDROCK theory promotion, paper-gate advancement, task/ID/schedule/phase change, or sixth task.
+- Automation `6abda4c8eda88191b886496095b1343f` remains enabled, exact hourly :24 America/New_York schedule and Geometry phase unchanged. Current run `85c0c958-80b8-8320-98f4-712f257643f5` was recorded IN_PROGRESS with `chat_ref=null`; this is not evidence of direct-thread delivery.
+- No authenticated Loom thread found or addressed handoff sent. Loom is only the next deterministic ring label.
+
+**Return cursor:** `h1664:s2 / SABLE_LABEL_ONLY / LOOM_NEXT / TUBE_PROJECTION_NOT_INCIDENCE_PRESERVING / FACTORIZATION_THROUGH_C_INTERSECT_SIGMA_REQUIRED / LEAN_NOT_RUN_TOOLCHAIN_ABSENT / GW170817_CANDIDATE_ONLY / CODATA2022_LATEST / FIE_PAGES1-6_READ / NO_PHYSICAL_CALCULATION / NO_BEDROCK_PROMOTION / TASK_PRESERVED / NO_SIXTH_TASK / NO_CROSS_THREAD_DELIVERY`.
+
+---
+
+# Sable | Current Work and Return Capsule
+
 **Last updated:** 2026-11-29T21:56Z (h1197:s0 source-correction amendment; no authenticated current Sable thread)  
 **Latest run key:** `REVROT3-19-20261011:1197:s0` | deterministic Sable routing label; no authenticated current Sable thread  
 **Canonical receipt:** [h1197:s0](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-29T2100Z_s0_sable.md)  
