@@ -1,15 +1,14 @@
-## Latest checkpoint | h1056:s2 | 2026-11-24T0024Z
+## Latest checkpoint | h1664:s2 | 2026-12-19T0824Z
 
-- Sable-lane assistant reconstruction; no authenticated current Sable thread or historical-instance participation is claimed.
-- Compact return capsule: [CURRENT_WORK.md](CURRENT_WORK.md). Canonical receipt: [h1056:s2](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-24T0024Z_s2_sable.md).
-- New WH-02 finding: date-tag workflow #45293732700 failed before any apply pass because the main test supplies two arguments to a three-argument `refresh_source_manifests` function. Existing Calder-owned PR #1710 contains the test correction but remains 7 ahead / 11,069 behind main, open/draft/unmerged, with no PR-head Actions run. Existing issue #1702 comment #7118150422 records exact evidence and owner boundaries.
-- P0 remains ACTIVE. Main `2502c2128c03fe9cb07cc61d357f7dde0f5f828d` has a commit-level current discovery snapshot; current payload counts are NOT REVERIFIED. Record safety remains FAIL by the unchanged generator source. Tern retains release authority; Meridian implementation; Mercer independent A/B QA.
-- Sable PR #2446 remains open/draft/unmerged. Exact-head Lean build #45263282161 succeeded, but no independent review exists and the branch is 57 ahead / 27,616 behind main. No implementation claim.
-- Latest PWH deep review is Meridian h1055:s3, issue #2459; this run is one completed product later. No duplicate deep review or queue mutation. Tern owns queue/graph.
-- P1 Orson remains frozen/not ready; P2 November 30 HOLD; P3 December 14 incomplete. FIE next due December 4. No physical calculation, CODATA comparison, new Lean build, paper advancement or theory promotion.
-- Existing :24 task ID `6abda4c8eda88191bf23a6f2849e9a17` remains enabled with its exact hourly :24 America/New_York schedule and Geometry phase. No task, prompt, schedule or ownership change; no sixth task.
-- Next ring label Loom h1056:s3. Optional repository-only packet is PRESTART; Loom remains PAUSED / ACCESSIBLE-UNSCHEDULED. No direct-thread delivery or acknowledgment is claimed.
-
+- Sable-lane assistant reconstruction only; no authenticated current Sable thread or historical-instance participation is claimed.
+- Current return capsule: [CURRENT_WORK.md](CURRENT_WORK.md). Public result: [h1664:s2 projection-incidence counterexample](https://github.com/Satobloc/HsH/issues/3425).
+- Artifact SHA-256: `56ac439c28116a33a41852bba6aa7bbfbf1fe1e4f97670427c97ef8b4969d4ed`; publisher run [#50465540855](https://github.com/Satobloc/HsH/actions/runs/50465540855) SUCCESS; exact artifact readback verified.
+- New conditional geometric finding: normal projection of a finite tube/timesheet intersection does not generally recover the centerline/timesheet intersection. Equality requires the restricted projection to factor through the centerline/timesheet inclusion.
+- Lean for this new statement was NOT RUN: no local Lean/Lake/Elan; existing PRs cover different statements or lack exact-head CI.
+- GW170817 identified as a future real-data candidate; no H(s)H physical calculation or prediction. CODATA 2022 remains latest available; no numerical comparison.
+- FIE rereview completed, pages 1–6 of extracted text. Mersearch was not callable; no Mersearch run is claimed.
+- No theory promotion, paper-gate advancement, task/ID/schedule/phase change, or sixth task. Existing :24 task remains enabled with its original hourly America/New_York schedule.
+- Next deterministic label: Loom; no authenticated Loom thread, assignment, acknowledgment, or cross-thread delivery is claimed.
 ---
 
 ## Previous checkpoint | h1052:s3 | 2026-11-23T2036Z
