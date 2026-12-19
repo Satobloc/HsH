@@ -758,3 +758,72 @@ theorem three_way_design_separates_mechanism :
 #print axioms three_way_design_separates_mechanism
 
 end HsHVerification.OrsonInterventionDesignIdentifiability
+
+
+/-!
+# OV-100 common-source posterior ceiling (assistant reconstruction, 2026-12-19)
+
+This is a formalization of the explicitly stipulated synthetic likelihood
+model in the Orson h1614:s4 audit. It is not a model of measured LLM behavior.
+
+Parameters:
+* prior target probability pi = 1/10;
+* common-source contamination probability q = 2/25;
+* true and contaminated-source positive-report rate c = t = 9/10;
+* clean-source false-positive rate f = 1/50.
+
+For N all-positive reports, the likelihood ratio of the clean false-source
+component to the true component is (f/t)^N = (1/45)^N. The theorem below
+establishes that every finite-N posterior is strictly below the common-source
+ceiling. The exact boundary expression is 25/43.
+
+The convergence of (1/45)^N to zero is not formalized here. No LLM trial,
+empirical probability estimate, or P1 protocol change is represented.
+-/
+
+namespace HsHVerification.OrsonOV100Likelihood
+
+def prior : ℚ := 1 / 10
+def contamination : ℚ := 2 / 25
+def likelihoodRatio (n : ℕ) : ℚ := (1 / 45) ^ n
+
+def denominator (n : ℕ) : ℚ :=
+  prior + (1 - prior) *
+    (contamination + (1 - contamination) * likelihoodRatio n)
+
+def posterior (n : ℕ) : ℚ := prior / denominator n
+
+def ceiling : ℚ := 25 / 43
+
+theorem denominator_positive (n : ℕ) : 0 < denominator n := by
+  unfold denominator prior contamination likelihoodRatio
+  positivity
+
+theorem common_source_ceiling_identity :
+    prior / (prior + (1 - prior) * contamination) = ceiling := by
+  norm_num [prior, contamination, ceiling]
+
+/-- For every finite number of all-positive reports, the posterior remains
+    strictly below the irreducible common-source ceiling. -/
+theorem finite_posterior_strictly_below_ceiling (n : ℕ) :
+    posterior n < ceiling := by
+  have hden : 0 < denominator n := denominator_positive n
+  rw [posterior, div_lt_iff₀ hden]
+  norm_num [ceiling, denominator, prior, contamination, likelihoodRatio]
+  have hpow : 0 < (1 / 45 : ℚ) ^ n :=
+    pow_pos (by norm_num) n
+  nlinarith [hpow]
+
+theorem one_report_exact :
+    posterior 1 = 125 / 238 := by
+  norm_num [posterior, denominator, prior, contamination,
+    likelihoodRatio]
+
+#eval (posterior 1, ceiling)
+
+#print axioms denominator_positive
+#print axioms common_source_ceiling_identity
+#print axioms finite_posterior_strictly_below_ceiling
+#print axioms one_report_exact
+
+end HsHVerification.OrsonOV100Likelihood
