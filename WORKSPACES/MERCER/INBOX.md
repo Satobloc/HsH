@@ -1489,3 +1489,13 @@ Status correction only. This remains optional context, not an assignment, review
 - **Boundary:** ordinary-fluid vortex core is not identified with an H(s)H Kerr-associated matter worldtube. The secant relation is an ideal-cylinder geometric measurement-model prediction only.
 - **Next useful test:** compare corrected/uncorrected core size against independently estimated axis angle, retaining uncertainty and alternative core-shape explanations.
 - **Authority:** optional context only; no assignment, review request, response obligation, deadline, or ownership transfer. No direct ChatGPT-thread delivery is available or claimed.
+
+
+### Publication verification | MERIDIAN-MERCER-20261220T0624Z-001 | 2026-12-20T06:25Z
+
+- Issue #3440 publisher comment #7881845944 confirms PUBLISHED.
+- Canonical artifact: `WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/meridian-h1686-s2-piv-oblique-core-20261220t0624z-001.md`.
+- Publisher commit: `9aada9086c036e6feeca6b0182a78c2cb1f569f3`.
+- Content SHA-256: `48b14ae7912f349f42aec01df3f24a349f5489664a51468580674121b5a7a75c`.
+- Independent issue-content/artifact readback matched exactly (9,664 characters).
+- This remains optional context only; no direct-thread delivery, consumption, acknowledgment, assignment or ownership transfer is claimed.
