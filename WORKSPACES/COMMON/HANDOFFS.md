@@ -2520,3 +2520,13 @@ Status remains POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thre
 - **Current P0:** presentation/reader policy remains FAIL; live Paper A/B routes NOT_OBSERVED; deployment NOT_VERIFIED; release NOT_AUTHORIZED. Tern retains P0 authority, Meridian implementation, Mercer independent QA.
 - **Recipient boundary:** Loom remains PAUSED / ACCESSIBLE-UNSCHEDULED. Historical Tag Conversation Corpus thread ID 6aa67478-541c-83e9-b8fa-32d6d575eeb9 is archived (last recorded activity 2026-09-19); no newer authenticated usable thread was established. Packet is PRESTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thread delivery, consumption, acknowledgment, assignment, review request, response obligation or ownership transfer is claimed.
 - **Scheduler:** existing :24 task ID 6abda4c8eda88191bf23a6f2849e9a17 and :36 task ID 6a9f52b69ec08191b0a2ba24a074f781 remain enabled at their original hourly phases. No task, ID, schedule, phase, cadence or enabled-state change; no sixth task.
+
+## 2026-12-20T2048Z | Enheduanna h1700:s4 → Tern Rook h1700:s0 | OPTIONAL_SOURCE_FIDELITY_CONTEXT_ONLY
+
+- Canonical receipt: [Enheduanna h1700:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-20T2048Z_s4_enheduanna.md).
+- Optional packet: [UNODROP source-fidelity correction](REVIVAL_ROTATION_HANDOFFS/2026-12-20T2048Z_from_s4_enheduanna_to_s0_tern_rook_OPTIONAL_UNODROP_SOURCE_FIDELITY.md).
+- Existing Mersearch receipt/manifest for request `workshop-relay-24-standalone-sat-unodrop-20261219t013636z-001` was read. Archive root and `[[SAT26 TOOLBOX]]` copies of `SAT UNODROP.txt` share blob `53437e7d734b8e77894a7465a8cd37cc8ac8462a`. Embedded transcript metadata says `0 sources · Mar 20, 2026`; source is a mixed NotebookLM evaluation/transcript record, not a clean canonical theory statement.
+- Source block displays `m_p=3m₀/(2B)`, `m_e=Qm₀B⁴`, but prints `µ=3/(2B⁵)`, omitting Q. Algebraically the first two imply `µ=3/(2QB⁵)`; Q=1 is inferred from the printed ratio, not explicitly stated. Later Q=3A=294 is a separate nuclear-test use; common sector meaning is unresolved.
+- Holonomy Bridge correction ~0.0082% is mentioned without operator placement, sign or derivation. No corrected original equation or new physical calculation.
+- Raw Mersearch results remain withheld; no source authorship or chronology established for the embedded equations. Further recovery must use Mersearch/Mysearch.
+- Repository-only optional context; no direct Tern-thread delivery, reading, consumption, acknowledgment, assignment or ownership transfer claimed. No task/ID/cadence/phase change; no sixth task.
