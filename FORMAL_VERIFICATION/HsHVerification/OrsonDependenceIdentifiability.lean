@@ -827,3 +827,87 @@ theorem one_report_exact :
 #print axioms one_report_exact
 
 end HsHVerification.OrsonOV100Likelihood
+
+
+/-!
+# Behavioral equivalence does not identify second-order mechanism
+Assistant reconstruction, 2026-12-20.
+
+This finite witness encodes the distinction made explicitly by Singh,
+Linzen & Ravfogel (COLM 2026, section 4.3 and footnote 4): source-specific
+reports can arise through first-order signature detection, and source
+discrimination is not definitionally equivalent to second-order
+meta-representation.
+
+The two mechanism classes below are intentionally distinct but are assigned
+the same observable report function. This is a logical counterexample to
+behavior-only mechanism identification, not a claim that either mechanism
+exists in a real model and not an empirical result.
+-/
+
+namespace HsHVerification.OrsonSecondOrderMechanismIdentifiability
+
+inductive InterventionSource where
+  | control
+  | activation
+  | input
+  deriving DecidableEq, Repr
+
+inductive ReportLabel where
+  | noIntervention
+  | activationIntervention
+  | inputIntervention
+  deriving DecidableEq, Repr
+
+inductive MechanismClass where
+  | firstOrderSignatureDetector
+  | secondOrderMetaRepresentation
+  deriving DecidableEq, Repr
+
+/-- A first-order signature detector can learn a distinct cue for each source. -/
+def firstOrderSignatureReport : InterventionSource → ReportLabel
+  | .control => .noIntervention
+  | .activation => .activationIntervention
+  | .input => .inputIntervention
+
+/-- A second-order monitor may produce the same reports on the tested design. -/
+def secondOrderMonitorReport : InterventionSource → ReportLabel :=
+  firstOrderSignatureReport
+
+theorem report_functions_are_observationally_equal :
+    firstOrderSignatureReport = secondOrderMonitorReport := by
+  rfl
+
+theorem mechanism_classes_are_distinct :
+    MechanismClass.firstOrderSignatureDetector ≠
+      MechanismClass.secondOrderMetaRepresentation := by
+  decide
+
+/-- No resolver using only this report function can identify both distinct
+    mechanism classes when their observable functions are identical. -/
+theorem behavior_only_cannot_identify_mechanism :
+    ¬ ∃ resolver : (InterventionSource → ReportLabel) → MechanismClass,
+      resolver firstOrderSignatureReport =
+        MechanismClass.firstOrderSignatureDetector ∧
+      resolver secondOrderMonitorReport =
+        MechanismClass.secondOrderMetaRepresentation := by
+  intro h
+  rcases h with ⟨resolver, hFirst, hSecond⟩
+  rw [report_functions_are_observationally_equal] at hSecond
+  have hEq :
+      MechanismClass.firstOrderSignatureDetector =
+        MechanismClass.secondOrderMetaRepresentation :=
+    hFirst.symm.trans hSecond
+  exact MechanismClass.noConfusion hEq
+
+#eval (
+  firstOrderSignatureReport .control,
+  firstOrderSignatureReport .activation,
+  firstOrderSignatureReport .input
+)
+
+#print axioms report_functions_are_observationally_equal
+#print axioms mechanism_classes_are_distinct
+#print axioms behavior_only_cannot_identify_mechanism
+
+end HsHVerification.OrsonSecondOrderMechanismIdentifiability
