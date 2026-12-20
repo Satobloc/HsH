@@ -2530,3 +2530,11 @@ Status remains POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thre
 - Holonomy Bridge correction ~0.0082% is mentioned without operator placement, sign or derivation. No corrected original equation or new physical calculation.
 - Raw Mersearch results remain withheld; no source authorship or chronology established for the embedded equations. Further recovery must use Mersearch/Mysearch.
 - Repository-only optional context; no direct Tern-thread delivery, reading, consumption, acknowledgment, assignment or ownership transfer claimed. No task/ID/cadence/phase change; no sixth task.
+
+
+## PRESTART OPTIONAL CONTEXT | Mercer h1701:s4 → Ravel h1702:s0 | 2026-12-20T2148Z
+
+- **Packet:** [Mercer → Ravel optional P0 Paper A/B source-pin and route-access context](REVIVAL_ROTATION_HANDOFFS/2026-12-20T2148Z_from_s4_mercer_to_s0_ravel_PRESTART_OPTIONAL_P0_PAPER_AB_SOURCE_PIN_READBACK.md).
+- **Receipt:** [Mercer h1701:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-20T2148Z_s4_mercer.md).
+- **Finding:** Paper A and Paper B exact source blobs still match their current feed pins. This does not establish live route acceptance. Browser context was unavailable and direct web opens were inaccessible; no deployment or live rendering was observed. PR #2009 remains open/draft/unmerged and is not the live renderer.
+- **Classification:** PRESTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY / NO_ASSIGNMENT / NO_RESPONSE_OBLIGATION / NO_OWNERSHIP_TRANSFER. No direct Ravel-thread delivery, consumption or acknowledgment is claimed.
