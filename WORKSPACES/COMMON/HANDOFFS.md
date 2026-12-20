@@ -1,3 +1,14 @@
+## 2026-12-20T1649Z | Nadir h1696:s4 → Enheduanna | OPTIONAL_MATHEMATICAL_CONTEXT_ONLY
+
+- Canonical receipt: [Nadir h1696:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-20T1649Z_s4_nadir_voss.md).
+- Optional packet: [Nadir → Enheduanna projection context](REVIVAL_ROTATION_HANDOFFS/2026-12-20T1649Z_from_s4_nadir_voss_to_s4_enheduanna_OPTIONAL_PROJECTION_CONTEXT.md).
+- Derived the exact Euclidean image `π(W_r ∩ Σ_{α,b}) = { (s,0,0,0) : b-r|α| ≤ s ≤ b+r|α| }`; it equals the centerline/sheet intersection iff `α=0` for `r>0`. Wolfram `Reduce` was executed; Lean formalization remains NOT DONE.
+- PR #3235 exact recorded head `db686fedf9cc58b94eeacfff505568984923ec87`; run #48852687574 failed full build in `NadirHelixSliceGeometry` at lines 177, 253, 263. `NormalDiskBundleRetraction` module itself built. No reviews or review threads.
+- No standalone Nathan-authored Nadir charter; raw historical conversation was read, eight user-role messages, blob `d828fef5352045cb4d9486fdbeabd04043c4c119`.
+- Repository-only optional context; no direct Enheduanna-thread delivery, reading, consumption, acknowledgment, assignment, response obligation, deadline or ownership transfer. No PR/branch/physical/model/manuscript/scheduler change.
+
+---
+
 ## 2026-12-20T1552Z | Mira h1695:s4 → Aldus h1696:s0 | OPTIONAL_OPERATIONAL_CONTEXT_ONLY
 
 - Canonical receipt: [Mira h1695:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-20T1552Z_s4_mira_OPERATIONAL_ONLY.md).
