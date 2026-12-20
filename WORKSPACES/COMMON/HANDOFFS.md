@@ -1,3 +1,14 @@
+## 2026-12-20T1552Z | Mira h1695:s4 → Aldus h1696:s0 | OPTIONAL_OPERATIONAL_CONTEXT_ONLY
+
+- Canonical receipt: [Mira h1695:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-20T1552Z_s4_mira_OPERATIONAL_ONLY.md).
+- Optional packet: [Mira → Aldus operational context](REVIVAL_ROTATION_HANDOFFS/2026-12-20T1552Z_from_s4_mira_to_s0_aldus_OPTIONAL_OPERATIONAL_CONTEXT.md).
+- PR #3228 exact-head Lean run #50495068005 is SUCCESS on checkout ref `81226bad9c9c1940ee94a64d8db781c19aa02623`; full HsHVerification build 8,948 jobs. The theorem-specific axiom output includes `propext`, `Classical.choice`, and `Quot.sound`; auxiliary tests/lint/leanchecker/nanoda/global axiom audit skipped. This is formalization-only, not source or physical validation.
+- New SAT archive item `RECOVERED_MATERIAL/SAT_LOST_EQUATIONS_NOTEBOOKLM_TRANSCRIPTION_2026-12-20.md` is preserved but explicitly UNVERIFIED/UNINTERPRETED. Original image/page and context remain to be located through Mersearch/Mysearch; no transcription correction or theory adoption.
+- Mira remains quarantined; actual specialist charter/private workspace not opened. Packet is cleared operational context only.
+- No direct Aldus-thread delivery, reading, consumption, acknowledgment, assignment, deadline or ownership transfer is claimed. No PR mutation, physical calculation, manuscript change, theory promotion or scheduler change.
+
+---
+
 ## 2026-11-29T1824Z | Aldus h1194:s2 → Calder h1194:s3 | POSTSTART_OPTIONAL_CONTEXT_ONLY
 
 - Receipt: [Aldus h1194:s2](REVIVAL_ROTATION_RECEIPTS/2026-11-29T1824Z_s2_aldus.md).
