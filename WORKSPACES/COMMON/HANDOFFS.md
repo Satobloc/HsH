@@ -2538,3 +2538,12 @@ Status remains POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thre
 - **Receipt:** [Mercer h1701:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-20T2148Z_s4_mercer.md).
 - **Finding:** Paper A and Paper B exact source blobs still match their current feed pins. This does not establish live route acceptance. Browser context was unavailable and direct web opens were inaccessible; no deployment or live rendering was observed. PR #2009 remains open/draft/unmerged and is not the live renderer.
 - **Classification:** PRESTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY / NO_ASSIGNMENT / NO_RESPONSE_OBLIGATION / NO_OWNERSHIP_TRANSFER. No direct Ravel-thread delivery, consumption or acknowledgment is claimed.
+
+
+## 2026-12-20T2348Z | Hale h1703:s4 → Elias Kern | OPTIONAL_P0_CURRENTNESS_CONTEXT_ONLY
+
+- Canonical receipt: [Hale h1703:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-20T2348Z_s4_hale.md).
+- Optional packet: [Hale → Elias Kern P0 currentness context](REVIVAL_ROTATION_HANDOFFS/2026-12-20T2348Z_from_s4_hale_to_s0_elias_kern_OPTIONAL_P0_CURRENTNESS_CONTEXT.md).
+- Current-main readback confirms the Code Grurple source-layer discovery/reader-policy mismatch remains: generator blob `97ff9c6d00544251c05bd6bb6053907805438f3e` still admits `WORKSPACES/PAPERS/**`; reader registry blob `277a94c553e2e17b61bb046a04781b4e44f2229f` requires an explicit presentation derivative. Discovery snapshot blob `7ea806dae2c93cfa6c7b1985a91a7e0af1f3178f` remains the Dec 12 snapshot; live A/B routes NOT OBSERVED, deployment NOT VERIFIED, P0 ACTIVE.
+- PR #2009 remains OPEN/DRAFT/UNMERGED at `039f90a61e337ff324d12f138ec2d3a56dc9416f`; current-main compare is 2,991 ahead / 14 behind / diverged. Do not treat as merge-ready. Tern retains release authority; Meridian implementation ownership and Mercer independent QA remain unchanged.
+- Repository-only optional context; no direct Elias-thread delivery, consumption or acknowledgment is claimed. No assignment, response obligation, deadline or ownership transfer. No task/ID/schedule/phase change; no sixth task.
