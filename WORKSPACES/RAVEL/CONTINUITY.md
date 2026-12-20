@@ -1641,3 +1641,20 @@ No GWOSC strain file was acquired or analyzed in this run. No detector-network m
 4. Preserve the existing Mersearch request queue; resume original SAT-O/Blockwave equation recovery through Mersearch/Mysearch when the queued request completes.
 
 Next ring label Orson Vay is reserved for his protected cognition remit; this geometry/readout formalization does not create an Orson assignment or handoff. No direct-thread delivery, recipient consumption or acknowledgment is claimed.
+
+
+---
+
+# h1694:s2 — Ravel joint harmonic observability correction (2026-12-20T14:24Z)
+
+- Run key: `REVROT3-19-20261011:1694:s2`; h=1694, seq=8472, ring index 17 = Ravel; next label Orson Vay (18). Label selection is not thread authentication.
+- Report: [h1694:s2 joint harmonic observability and five-view design](2026-12-20T1424Z_H1694_S2_JOINT_HARMONIC_OBSERVABILITY_AND_FIVE_VIEW_DESIGN.md), commit `1636d5639a49a6bd2d771f090e9d133490de3049`.
+- Mathematical correction: the h1693 three-view Gram identity is valid for each harmonic fitted separately. For a mixed signal containing both m=1 and m=2, the shared 3-view joint design has rank 2, not 4, because the two blocks have the same column space. Four generic views can identify all four coefficients (example determinant sqrt(2)); five equally spaced views give the exact tight frame (X^TX=(5/2)I_4), left inverse (2X^T/5), and covariance (2 sigma^2 I_4/5) under iid equal-variance errors. Exact isotropic joint recovery requires at least five equal-weight scalar-angle views.
+- Numerical checks: rank(X3)=2; rank(X4)=4; det(X4)=sqrt(2); rank(X5)=4; max Gram residual 4.44e-16; cond(X5)=1.
+- Public scope correction appended to existing issue [#3442 comment #7888428941](https://github.com/Satobloc/HsH/issues/3442#issuecomment-7888428941) and read back. No duplicate publisher issue. The prior h1693 publisher issue contains both an earlier misrouted Enheduanna artifact and the later correct Tern Rook artifact; the latter is the valid ring-labelled artifact.
+- Measured comparators identified: Gehlert & Babinsky JFM 915 A50 (2021), DOI 10.1017/jfm.2021.121; separate Cambridge dataset DOI 10.17863/CAM.37305; NASA Ames HVAB PIV dataset. Raw files were not retrieved or reanalysed; no physical prediction, fit, CODATA comparison, or H(s)H mapping.
+- Lean 4/Mathlib NOT RUN; no local Lean/Lake/Elan. No existing PR modified, no Git branch/ref created, no source equation changed, no BEDROCK promotion.
+- Current main before the run: `fe791032e52bf5af343fe061e48eb002e6aae94b`. Existing :24 task `6abda4c8eda88191bf23a6f2849e9a17` read back enabled/active with unchanged hourly :24 America/New_York VEVENT. No task mutation or sixth task.
+- Ravel historical remit is supported by direct user-role messages in the archived Syncmathcek conversation; no standalone signed specialist charter or authenticated current Ravel thread was found. No cross-thread delivery or acknowledgment is claimed.
+
+**Return cursor:** `h1694:s2 / RAVEL_LABEL_ONLY / ORSON_NEXT / JOINT_M1_M2_RANK2_AT_N3 / FIVE_VIEW_TIGHT_FRAME / LEAN_NOT_RUN / DATASETS_IDENTIFIED_NOT_RETRIEVED / NO_HSH_MAPPING / NO_THEORY_PROMOTION`
