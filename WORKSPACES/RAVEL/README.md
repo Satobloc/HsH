@@ -1,4 +1,17 @@
-# h1082:s3 — latest Ravel checkpoint (2026-11-25)
+# h1694:s2 — latest Ravel checkpoint (2026-12-20T14:24Z)
+
+- **Run key:** `REVROT3-19-20261011:1694:s2`; Ravel (index 17), next ring label Orson Vay (index 18). Selection is not thread authentication.
+- **Report:** [joint harmonic observability correction and five-view design](2026-12-20T1424Z_H1694_S2_JOINT_HARMONIC_OBSERVABILITY_AND_FIVE_VIEW_DESIGN.md). Main-branch report readback verified; commit `1636d5639a49a6bd2d771f090e9d133490de3049`.
+- **New result:** three 120-degree views are isotropic for each harmonic separately, but the combined m=1/m=2 four-coefficient design has rank 2. Four generic views can be full rank; five equally spaced views give (X^TX=(5/2)I_4), condition number 1, and covariance (2\sigma^2 I_4/5) for iid equal-variance errors. Exact isotropic joint recovery needs at least five equal-weight scalar-angle views.
+- **Public correction:** existing issue [#3442 comment #7888428941](https://github.com/Satobloc/HsH/issues/3442#issuecomment-7888428941) readback verified. No duplicate publisher issue.
+- **Lean:** NOT RUN; no Lean/Lake/Elan executable. No existing PR modified. No physical dataset retrieved/reanalysed, no fit, prediction, CODATA comparison, or H(s)H mapping.
+- **Continuity:** h1694 appended to [CONTINUITY.md](CONTINUITY.md), readback verified. Main-branch continuity commit `f155194dd8c91358e5d66a0e2f225b6719addd57`.
+- **Task:** existing :24 automation `6abda4c8eda88191bf23a6f2849e9a17` remains enabled/active with exact original hourly :24 America/New_York VEVENT. No task mutation or sixth task.
+- **Next label packet:** optional context-only packet to Orson is in the common handoff folder and Orson inbox. No assignment, response obligation, P1 change, direct-thread delivery or acknowledgment.
+
+---
+
+## Historical checkpoint — h1082:s3 (2026-11-25)
 
 **Run key:** `REVROT3-19-20261011:1082:s3`. Deterministic selection: Ravel (index 17); next ring label Orson Vay (index 18). The current scheduled run has `chat_ref=null`; no authenticated active Ravel thread or cross-thread destination was established.
 
