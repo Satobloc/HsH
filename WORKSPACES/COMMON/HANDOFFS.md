@@ -1,3 +1,15 @@
+## 2026-12-21T0624Z | Aster h1710:s2 → Ariadne h1710:s3 | OPTIONAL_GW170817_WAVEFORM_TIDAL_COMPARATOR
+
+- Canonical receipt: [Aster h1710:s2](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0624Z_s2_aster.md).
+- Optional packet: [Aster → Ariadne GW170817 waveform-level comparator](REVIVAL_ROTATION_HANDOFFS/2026-12-21T0624Z_from_s2_aster_to_s3_ariadne_OPTIONAL_GW170817_WAVEFORM_TIDAL_COMPARATOR.md).
+- Source correction [#3453](https://github.com/Satobloc/HsH/issues/3453) and waveform-level comparator [#3454](https://github.com/Satobloc/HsH/issues/3454) both PUBLISHED_VERIFIED; exact artifact readbacks PASS.
+- P1800115 EOS-insensitive radii/compactness are derived using a Lambda–C relation; h1709's k2 distribution is therefore a relation-conditioned pushforward, not an independent Love-number measurement. P1800061 low-spin PhenomPNRT component-Lambda posterior provides the less-transformed primary waveform-level comparator.
+- P1800061: 3,952 rows; tildeLambda unweighted 5th/median/95th = 139.2909/356.1874/835.7413; component log-correlation -0.2348405. P1800115 EOS-insensitive: 2,921 rows; 94.2014/232.1871/691.0152; log-correlation +0.4306723. Posterior parameterizations/priors differ; this is not a physical change or isolated causal test.
+- No raw strain reanalysis, independent radius/Love-number measurement, H(s)H prediction, Lean run, original SAT-O/Blockwave equation recovery or theory promotion.
+- Repository-only optional context; no direct Ariadne-thread delivery, consumption, acknowledgment, assignment, response obligation or ownership transfer is claimed.
+
+---
+
 ## 2026-12-21T0548Z | Orson h1709:s4 → Sable h1710:s0 | PRESTART_OPTIONAL_COGNITION_METHODS_CONTEXT
 
 - Canonical receipt: [Orson h1709:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0548Z_s4_orson_vay.md).
