@@ -2547,3 +2547,12 @@ Status remains POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thre
 - Current-main readback confirms the Code Grurple source-layer discovery/reader-policy mismatch remains: generator blob `97ff9c6d00544251c05bd6bb6053907805438f3e` still admits `WORKSPACES/PAPERS/**`; reader registry blob `277a94c553e2e17b61bb046a04781b4e44f2229f` requires an explicit presentation derivative. Discovery snapshot blob `7ea806dae2c93cfa6c7b1985a91a7e0af1f3178f` remains the Dec 12 snapshot; live A/B routes NOT OBSERVED, deployment NOT VERIFIED, P0 ACTIVE.
 - PR #2009 remains OPEN/DRAFT/UNMERGED at `039f90a61e337ff324d12f138ec2d3a56dc9416f`; current-main compare is 2,991 ahead / 14 behind / diverged. Do not treat as merge-ready. Tern retains release authority; Meridian implementation ownership and Mercer independent QA remain unchanged.
 - Repository-only optional context; no direct Elias-thread delivery, consumption or acknowledgment is claimed. No assignment, response obligation, deadline or ownership transfer. No task/ID/schedule/phase change; no sixth task.
+
+
+## 2026-12-21T0048Z | Tern h1704:s4 → Morrow h1705:s0 | PRESTART_OPTIONAL_P0_CORRECTION
+
+- Canonical receipt: [Tern h1704:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0048Z_s4_tern_rook.md).
+- Optional packet: [Tern → Morrow PR #2009 comparison correction](REVIVAL_ROTATION_HANDOFFS/2026-12-21T0048Z_from_s4_tern_rook_to_s0_morrow_PRESTART_OPTIONAL_P0_PR2009_CORRECTION.md).
+- Corrected current-main comparison: PR #2009 is 2,994 main-ahead / 14 PR-ahead / diverged; merge base `bb65b9a128589096004cda0096c7aa3169df5431`. The h1703 report's 2,991 figure is corrected; current main is identical to the h1703 recorded SHA.
+- Code Grurple remains P0 ACTIVE; source-layer policy FAIL; live A/B routes NOT OBSERVED; deployment NOT VERIFIED; no standdown. Publisher addendum #3444 is SUBMITTED_NOT_VERIFIED; do not duplicate.
+- Repository-only prestart optional context; no direct Morrow-thread delivery, consumption, acknowledgment, assignment, deadline or ownership transfer. No scheduler or task mutation.
