@@ -1,6 +1,6 @@
 # Nadir h1715:s4 — Degenerate SO(4) translation-closure correction
 
-**Run key:** \`REVROT3-19-20261011:1715:s4\`  
+**Run key:** `REVROT3-19-20261011:1715:s4`  
 **Nominal UTC:** 2026-12-21T11:48Z  
 **Status:** PLAYGROUND / SANDBOX; assistant-level derivation from an existing assistant-authored sandbox construction. Not BEDROCK, not a physical result, and not an authenticated Nadir-thread contribution.
 
@@ -8,9 +8,9 @@
 
 The routing label is Nadir Voss (index 10); next is Enheduanna (index 11). No authenticated Nadir instance/thread is established.
 
-The historical source is the raw *Quantum Gravity and Experiments* conversation, conversation ID \`6a3a2037-3698-83ea-924d-2cb8c4ac7701\`, blob \`d828fef5352045cb4d9486fdbeabd04043c4c119\`. Direct user messages on 2026-10-01 authorized an independent mathematical playground, source/invention separation, no target-fitting of old magic numbers or particle labels, and a trial H(s)H Lagrangian. They did not establish a standalone Nadir-authored specialist charter. “Nadir Voss” remains an assistant-generated routing/workspace label.
+The historical source is the raw *Quantum Gravity and Experiments* conversation, conversation ID `6a3a2037-3698-83ea-924d-2cb8c4ac7701`, blob `d828fef5352045cb4d9486fdbeabd04043c4c119`. Direct user messages on 2026-10-01 authorized an independent mathematical playground, source/invention separation, no target-fitting of old magic numbers or particle labels, and a trial H(s)H Lagrangian. They did not establish a standalone Nadir-authored specialist charter. “Nadir Voss” remains an assistant-generated routing/workspace label.
 
-The present derivation starts from assistant-authored \`PLAYGROUND_004_30SEP_RECOVERY_COLLISION.md\`, blob \`e56b9cfffc4aa7a76b7302d6f1a66ad2ac2d4e4f\`, especially its zero-dilation constant double-rotation calculation. It is not a recovered verbatim SAT-O or Blockwave equation.
+The present derivation starts from assistant-authored `PLAYGROUND_004_30SEP_RECOVERY_COLLISION.md`, blob `e56b9cfffc4aa7a76b7302d6f1a66ad2ac2d4e4f`, especially its zero-dilation constant double-rotation calculation. It is not a recovered verbatim SAT-O or Blockwave equation.
 
 The live BEDROCK/AGENTS/Steering controls were read. Native geometry remains Euclidean (++++) and the calculation below is purely mathematical. It does not assert a physical finite-core mechanism.
 
@@ -97,9 +97,9 @@ These are mathematical test vectors, not measured physical data or physical fixt
 
 ## 6. Lean and existing-tool status
 
-A local check found no \`lean\`, \`lake\`, or \`elan\` executable. No Lean formalization was compiled or run; the required Lean/Mathlib verification remains OPEN.
+A local check found no `lean`, `lake`, or `elan` executable. No Lean formalization was compiled or run; the required Lean/Mathlib verification remains OPEN.
 
-Existing PR #1189 was inspected: OPEN / DRAFT / UNMERGED, head \`9edbe0044f571b37174dd0b1d7e703e3fd45d7ad\`, title “Nadir: formalize Hagalaz composition and affine translation quotient.” Its declared scope is framed-sphere composition and affine translation quotient; it does not formalize this constant-generator integral identity. No edit, branch, PR, or workflow run was added. Existing \`stacked_holonomy_commutator_probe.py\` was inspected; it checks a BCH commutator, not this translation integral. No new tooling was built.
+Existing PR #1189 was inspected: OPEN / DRAFT / UNMERGED, head `9edbe0044f571b37174dd0b1d7e703e3fd45d7ad`, title “Nadir: formalize Hagalaz composition and affine translation quotient.” Its declared scope is framed-sphere composition and affine translation quotient; it does not formalize this constant-generator integral identity. No edit, branch, PR, or workflow run was added. Existing `stacked_holonomy_commutator_probe.py` was inspected; it checks a BCH commutator, not this translation integral. No new tooling was built.
 
 A suitable Lean follow-up should formalize the finite-dimensional skew-adjoint decomposition and the endpoint integral identity, or a finite-dimensional block-matrix specialization. It must retain the assumptions \(L>0\), skew-adjoint \(\Omega\), and \(e^{L\Omega}=I\), and report the exact theorem/build. Compilation alone would not validate the translation from the sandbox construction.
 
@@ -116,4 +116,4 @@ A suitable Lean follow-up should formalize the finite-dimensional skew-adjoint d
 
 ## Return cursor
 
-\`H1715:S4 / NADIR_LABEL_ONLY / ENHEDUANNA_NEXT / SANDBOX_ONLY / RAW_OCT01_AUTHORIZATION_RETRIEVED / NO_STANDALONE_NADIR_CHARTER / PLAYGROUND004_SOURCE_ASSISTANT_AUTHORED / SO4_KERNEL_PROJECTION_CLOSURE_IDENTITY_DERIVED / SYMPY_SYMBOLIC_PASS / NUMERICAL_QUADRATURE_PASS / LEAN_UNAVAILABLE_NOT_RUN / PR1189_OPEN_DRAFT_UNMODIFIED / NO_NEW_BRANCH_OR_TOOL / NO_PHYSICAL_CALCULATION / LANE24_CYCLE08_HOLD_PRESERVED / NO_THEORY_PROMOTION\`
+`H1715:S4 / NADIR_LABEL_ONLY / ENHEDUANNA_NEXT / SANDBOX_ONLY / RAW_OCT01_AUTHORIZATION_RETRIEVED / NO_STANDALONE_NADIR_CHARTER / PLAYGROUND004_SOURCE_ASSISTANT_AUTHORED / SO4_KERNEL_PROJECTION_CLOSURE_IDENTITY_DERIVED / SYMPY_SYMBOLIC_PASS / NUMERICAL_QUADRATURE_PASS / LEAN_UNAVAILABLE_NOT_RUN / PR1189_OPEN_DRAFT_UNMODIFIED / NO_NEW_BRANCH_OR_TOOL / NO_PHYSICAL_CALCULATION / LANE24_CYCLE08_HOLD_PRESERVED / NO_THEORY_PROMOTION`
