@@ -23,7 +23,7 @@ Read current HsH main sources and relevant continuity:
 
 ## 2. Historical role and access boundary
 
-Mira remains quarantined under the live Code Grurple roster. Only cleared operational answers may cross. The actual historical specialist charter and Mira-specific private workspace/inbox were not opened. The cleared shared role witness referenced by the access gate is not a standalone signed specialist charter and is not promoted to one. No Mira research assignment or participation is claimed.
+Mira remains quarantined under the live Code Grurple roster. Only cleared operational answers may cross. The actual historical specialist charter and Mira-specific private workspace/inbox were not opened. The cleared shared role witness `DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/STAT.txt`, blob `531f41f33b75fdc76db4045b80d4439290b67906`, was directly read. It describes Mira as a braid-theory guide/translator between braid-related mathematics and SAT, with comparative questions and bibliography/resource work. The access gate classifies it as a CLEARED_SHARED_ROLE_WITNESS, not a standalone signed specialist charter; it does not clear private workspace access or authorize research payload transfer. No Mira research assignment or participation is claimed.
 
 No incoming handoff addressed to `REVROT3-19-20261011:1714:s4` was found in the current handoff index or exact run-key search.
 
