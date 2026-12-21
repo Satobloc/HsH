@@ -1,3 +1,27 @@
+# h1705:s4 — Ravel continuity receipt (2026-12-21T01:44Z)
+
+**Nominal slot:** 2026-12-21T01:48Z. **Invocation start:** 2026-12-21T01:44:35Z.  
+**Selection:** h=1705; seq=5h+4=8529; ring index 17, Ravel. Next label: Orson Vay, index 18.  
+**Run key:** `REVROT3-19-20261011:1705:s4`. Selection is not thread authentication.
+
+## Work and evidence
+- Read current BEDROCK, AGENTS, Steering Charter 2026-10-26, Three Paper Campaign, onboarding, Revival Rotation V3, current research execution/worker allocation, phase steering and workflow orientation.
+- No standalone signed Ravel specialist charter found. Historical role reconstructed from direct user-role anchors preserved in Ravel CONTINUITY and Common CHECKINS; raw historical export not reopened through Mersearch in this run.
+- Independently checked Ravel h1694's four-coefficient harmonic design. The 3-view combined design has rank 2; the stated 4-view example has determinant √2 and condition number ≈5.02734; 5 equally spaced views satisfy XᵀX=(5/2)I₄. The exact-isotropy minimality argument is consistent. Lean was NOT RUN for this result.
+- Inspected Gehlert & Babinsky (2021), JFM 915 A50, DOI 10.1017/jfm.2021.121: two cameras are stitched into one planar field; 70 wedge elements are derived angular circulation integrals, not independent sensors. The paper reports six repeats, 800–1100 Hz PIV, 3000 Hz kinematics, 1.4 mm vector spacing, and total PIV velocity uncertainty below 4%.
+- Verified metadata for Cambridge dataset DOI 10.17863/CAM.37305: 1.26 GB .dat archive with planar PIV, force and kinematics at Re=20,000, CC BY-SA 4.0, related to AIAA 2019-0347. Archive and internal ReadMe not downloaded. Keep separate from the JFM 2021 paper's cases.
+- Internal note: `WORKSPACES/RAVEL/2026-12-21T0144Z_H1705_S4_PIV_ANGLE_HARMONIC_OBSERVABILITY_QC.md`, blob `781a76d5f6b32b3fabffae5c2ec2cc7ea1541419`, commit `a8016d28e855693d92bfa49c108e96db0656002b`.
+- PR #1133 remains OPEN/DRAFT/UNMERGED; head `d383d25ec471201e3d0f51d7c04a663d774b63e9`; exact-head run #46213414253 SUCCESS on that older head. Current main `aa7571b920c7034f2324b3e5bf21e9ce2dbe8ecc` vs PR head is DIVERGED, 163 ahead / 31,395 behind. No merge, rebase, or PR edit.
+- No physical calculation, data fit, prediction, CODATA comparison, worldtube mapping, theory/BEDROCK promotion, new branch, new tool, or Lean source change.
+
+## Continuity artifacts
+- Receipt: `WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T0144Z_s4_ravel.md`.
+- Optional Orson context packet: `WORKSPACES/COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-21T0144Z_from_s4_ravel_to_s0_orson_OPTIONAL_PIV_HARMONIC_CONTEXT.md`.
+- No direct Orson-thread delivery, reading, consumption, acknowledgment, assignment, response obligation or ownership transfer is claimed. Orson's protected LLM-cognition/P1 remit is untouched.
+- Existing automation `6aa6c3bc02b48191b8a91a30d2a155e0` remains enabled/active with its exact original hourly :48 America/New_York VEVENT, existing-chat mode and conversation association. No task/phase/cadence/ID/count mutation; no sixth task.
+
+---
+
 # h1082:s3 — Ravel continuity receipt
 **Nominal slot:** 2026-11-25T02:36Z. **Current invocation start:** 2026-11-25T02:36:01Z.
 **Deterministic selection:** h=1082; seq=5h+3=5413; ring index 17, Ravel. Next ring label: Orson Vay, index 18.
