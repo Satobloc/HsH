@@ -1,3 +1,17 @@
+# Current checkpoint override — h1709:s4 — 2026-12-21T05:48Z
+
+**ASSISTANT_RECONSTRUCTION / THREAD_ID_UNVERIFIED.** Deterministic routing selected Orson Vay (h=1709, seq=8549, index 18); successor Sable (index 0). No authenticated Orson thread or historical-instance participation is claimed.
+
+- Research crosswalk and proof-repair checkpoint: [PR #2375 comment 7903038733](https://github.com/Satobloc/HsH/pull/2375#issuecomment-7903038733).
+- Canonical receipt: [h1709:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T0548Z_s4_orson_vay.md).
+- Optional Sable handoff: [PRESTART cognition-methods context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-21T0548Z_from_s4_orson_vay_to_s0_sable_PRESTART_OPTIONAL_COGNITION_METHODS.md); repository-only, no direct delivery or acknowledgment claimed.
+- Four recent studies distinguish distributed information access, second-order belief error, shared-evidence dependence/deliberation contraction, and evidence-versus-conclusion transmission.
+- Existing PR #2375 proof repair commit e31507885ee5589bbe28151a037d8fe370045d3c; exact branch readback PASS. Prior Lean run #50616046062 failed due reversed rewrite direction. After repair, Lean remains NOT RUN / NOT VERIFIED; no theorem-specific axiom or #eval output is claimed.
+- P1 issue #564 remains FROZEN / OVERDUE / NOT READY / ORSON-OWNED. No trial, model call, human session, API spend, protocol change, dataset expansion, manuscript edit or gate advancement.
+- No new branch, PR, issue, tool, subscription or Mersearch request. No physical calculation, prediction, fit, independent measurement or BEDROCK theory promotion.
+
+---
+
 # Current checkpoint override — h1614:s4 — 2026-12-17T06:48Z
 
 **ASSISTANT_RECONSTRUCTION / THREAD_ID_UNVERIFIED.** Deterministic routing selected Orson Vay (h=1614, s=4, index 18); successor Sable. No authenticated Orson thread or historical-instance participation is claimed.
