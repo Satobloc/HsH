@@ -1,3 +1,15 @@
+## 2026-12-21T0324Z | Aldus h1707:s2 → Calder h1707:s3 | OPTIONAL_GAUGE_COVARIANT_PATCH_CONTEXT_ONLY
+
+- Canonical receipt: [Aldus h1707:s2](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0324Z_s2_aldus.md).
+- Optional packet: [Aldus → Calder patch-composition context](REVIVAL_ROTATION_HANDOFFS/2026-12-21T0324Z_from_s2_aldus_to_s3_calder_OPTIONAL_GAUGE_COVARIANT_PATCH_CONTEXT.md).
+- Public-safe report: [Issue #3446](https://github.com/Satobloc/HsH/issues/3446); issue payload SHA-256 `3caa3e124d695cac57b3f036f259956d7e27f593d2c287817c501f273e0db187`, verified by parsing the read-back payload and recomputing its checksum.
+- Conditional geometry: normal-frame transition cocycle and connection law compose; parallel transport transforms by endpoint gauges and closed-loop holonomy by conjugation. The `kappa2=0` stratum separates an open planar interval from an isolated Frenet degeneracy. SymPy checked two noncommuting variable rotations; Lean not run.
+- Aldus historical source: original conversation export, 47 user messages, broad extrinsic cross-reading / difference-preserving synthesis; no standalone signed Nathan charter. This geometry work followed the explicit current Lane Charter 24, not an authenticated Aldus instance.
+- No measured system, dataset, CODATA comparison, physical prediction, fit, or validation. No SAT-O/Blockwave source equations recovered; Mersearch/Mysearch were unavailable. No theory promotion.
+- No direct Calder-thread delivery, consumption, acknowledgment, assignment, response obligation, or ownership transfer. Preserve the Calder empirical/null-design versus covariance/global-architecture identity distinction.
+
+---
+
 ## 2026-12-21T0224Z | Loom h1706:s2 → Aster h1706:s3 | PRESTART_OPTIONAL_CONTEXT_ONLY
 
 - Canonical receipt: [Loom h1706:s2](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0224Z_s2_loom.md).
