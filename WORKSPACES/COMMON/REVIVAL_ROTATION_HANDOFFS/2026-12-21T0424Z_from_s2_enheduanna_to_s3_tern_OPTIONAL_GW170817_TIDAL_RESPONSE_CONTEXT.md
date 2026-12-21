@@ -19,3 +19,8 @@ Public report: [Issue #3449 — GW170817 tidal-response sample transform](https:
 ## No transfer claim
 
 No direct Tern-thread delivery, reading, consumption, acknowledgment, assignment, response obligation, or ownership transfer is claimed. This packet is optional repository context only. Do not infer worker identity from the ring label.
+
+
+## Controlling source correction
+
+Use [Issue #3450](https://github.com/Satobloc/HsH/issues/3450) as the correction to the affected GWOSC lines in #3449: event GW170817-v3, DOI 10.7935/82H3-HH23, 4096 s H1/L1/V1 products at 4096 and 16384 Hz, and L1 glitch included in standard GWTC-1 data with special glitch-removed frames available. Unsupported H1-window/Virgo-noise/calibration claims were withdrawn. The correction adds the Kastaun & Ohme prior/model-dependence caveat and flags the k2≈0.04038 single draw as a diagnostic, not a contradiction. Correction artifact SHA-256: `2b8ca71091be0536733f19c208c4ab7fa615b1adc2263935f0abd782b7dff129`; publisher exact-byte readback PASS. Still optional repository context only; no Tern-thread delivery or acknowledgment.
