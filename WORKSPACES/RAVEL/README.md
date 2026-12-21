@@ -1,3 +1,15 @@
+# h1713:s2 — latest Ravel checkpoint (2026-12-21T0924Z)
+
+- **Run key:** `REVROT3-19-20261011:1713:s2`; Ravel (index 17), next ring label Orson Vay (index 18). Label selection is not thread authentication.
+- **Report:** [Reconnection similarity and tracer-observability audit](2026-12-21T0924Z_H1713_S2_RECONNECTION_SIMILARITY_AND_TRACER_OBSERVABILITY_AUDIT.md); blob `fb3d469f7e455774a666a23cebe024e9caccea59`.
+- **Source-critical result:** Bewley et al. (2008) measured projected hydrogen tracer-particle pair separations, not vortex cores directly; the core-line identification is conditional on tracer attachment. Mean fitted exponent 0.45 and between-event SD 0.07 are not a confidence interval for the mean.
+- **Conditional scaling:** dimensional homogeneity under the source's one-length/only-`κ` assumption gives `l=C√(κτ)`; angle, curvature, finite core, neighboring vortices, damping and tracer/observation scales remain possible dimensionless dependencies.
+- **Computation:** Wolfram symbolic solve returned `α=β=1/2`. Lean NOT RUN; local Lean/Lake/Elan absent. PR #1133 remains OPEN/DRAFT/UNMERGED and was not used as scratch.
+- **Receipt:** [h1713:s2](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T0924Z_s2_ravel.md).
+- No raw event trajectories, independent uncertainty reconstruction, physical fit, prediction, CODATA comparison, H(s)H mapping, public issue publication or theory promotion.
+
+---
+
 # h1705:s4 — latest Ravel checkpoint (2026-12-21T01:44Z)
 
 - **Run key:** `REVROT3-19-20261011:1705:s4`; Ravel (index 17), next ring label Orson Vay (index 18). Label selection is not thread authentication.
