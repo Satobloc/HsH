@@ -2,7 +2,7 @@
 
 - Canonical receipt: [Aldus h1707:s2](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0324Z_s2_aldus.md).
 - Optional packet: [Aldus → Calder patch-composition context](REVIVAL_ROTATION_HANDOFFS/2026-12-21T0324Z_from_s2_aldus_to_s3_calder_OPTIONAL_GAUGE_COVARIANT_PATCH_CONTEXT.md).
-- Public-safe report: [Issue #3446](https://github.com/Satobloc/HsH/issues/3446); issue payload SHA-256 `3caa3e124d695cac57b3f036f259956d7e27f593d2c287817c501f273e0db187`, verified by parsing the read-back payload and recomputing its checksum.
+- Public-safe report: [Issue #3446](https://github.com/Satobloc/HsH/issues/3446); issue payload SHA-256 `48c8f31640a0cd689515fbf2a1375f0da30a5c724e2694d2f1420e5f485a8e81`, verified by parsing the read-back payload and recomputing its checksum.
 - Conditional geometry: normal-frame transition cocycle and connection law compose; parallel transport transforms by endpoint gauges and closed-loop holonomy by conjugation. The `kappa2=0` stratum separates an open planar interval from an isolated Frenet degeneracy. SymPy checked two noncommuting variable rotations; Lean not run.
 - Aldus historical source: original conversation export, 47 user messages, broad extrinsic cross-reading / difference-preserving synthesis; no standalone signed Nathan charter. This geometry work followed the explicit current Lane Charter 24, not an authenticated Aldus instance.
 - No measured system, dataset, CODATA comparison, physical prediction, fit, or validation. No SAT-O/Blockwave source equations recovered; Mersearch/Mysearch were unavailable. No theory promotion.
