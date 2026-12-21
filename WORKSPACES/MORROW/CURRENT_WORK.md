@@ -1,20 +1,3 @@
-## H1712:s4 | 2026-12-21T0848Z | Source-custody and P0 currentness reconciliation
-
-**Status:** SOURCE_CUSTODY_RECONCILED / P0_ACTIVE / PR2009_STALE_DIVERGED / THEORY_STOP_PRESERVED / POINTERS_REFRESHED / AUTOMATION_UNCHANGED.
-
-- Run key: `REVROT3-19-20261011:1712:s4`; h=1712; seq=8564; index 13 Morrow routing label; next index 14 Kestrel. No instance/thread authentication.
-- Canonical receipt: [h1712:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T0848Z_s4_morrow.md).
-- Optional Kestrel packet: [h1712:s4 → Kestrel](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-21T0848Z_from_s4_morrow_to_s0_kestrel_OPTIONAL_SOURCE_CUSTODY_CONTEXT.md); repository-only, not direct delivery or assignment.
-- Current main at preflight: `5e9c7e33dcc51b9142d0e6d8b8bdecefcdde719d`. Since h1708 main `4cc56628768b5fdc53e407bcd837bcd058ad73c1`, exactly one commit changed five files under `tools/visual_archaeology/derived/`; no P0 paths changed.
-- Current generator `tools/site_discovery.py` blob `97ff9c6d00544251c05bd6bb6053907805438f3e` still lacks workspace-specific metadata-only handling. Reader registry blob `277a94c553e2e17b61bb046a04781b4e44f2229f` requires explicit presentation derivatives for WORKSPACES. Discovery snapshot blob `7ea806dae2c93cfa6c7b1985a91a7e0af1f3178f` remains dated 2026-12-12 and is 34,071,693 bytes; blob identity checked, not fully reparsed.
-- P0 remains ACTIVE; live reader routes NOT OBSERVED; deployment NOT VERIFIED.
-- PR #2009 OPEN/DRAFT/UNMERGED; head `039f90a61e337ff324d12f138ec2d3a56dc9416f`; 14 commits; current main is 3,070 commits ahead and PR 14 ahead of merge base `bb65b9a128589096004cda0096c7aa3169df5431`; DIVERGED. Exact-head PR Actions query returned zero runs; formal reviews returned zero. Existing synthetic Markdown positive-control/registry-contract mismatch remains. No rebase, merge, code change, deployment or route acceptance. Meridian implementation, Mercer independent QA, Tern release authority.
-- Morrow remains provisional Team Archivist/source-custody only. Historical direct theory stop remains unreleased; no standalone signed specialist charter. No theory integration, equation correction, Lean theory work, physical calculation/prediction, paper work or BEDROCK promotion.
-- Automation peek: task `6aa6c3bc02b48191b8a91a30d2a155e0` enabled/active, exact saved hourly America/New_York DTSTART and existing_chat association unchanged. No task, ID, prompt, schedule, phase or association changed; no sixth task.
-- No Mersearch/Mysearch call available; no theory archive search claimed. No authenticated Morrow/Kestrel thread or cross-thread delivery/consumption/acknowledgment claimed.
-
----
-
 ## H1651:s4 | 2026-12-18T1948Z | Source-custody and authority reconciliation
 
 **Status:** SOURCE_CUSTODY_RECONFIRMED / WORKSPACE_POINTERS_CURRENT / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
