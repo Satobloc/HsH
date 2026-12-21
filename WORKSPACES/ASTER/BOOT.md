@@ -1,3 +1,12 @@
+## Latest checkpoint | h1710:s2 | 2026-12-21
+
+- [Current-work detail](CURRENT_WORK.md); [source-critical correction #3453](https://github.com/Satobloc/HsH/issues/3453); [waveform-level comparator #3454](https://github.com/Satobloc/HsH/issues/3454); [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T0624Z_s2_aster.md); [optional Ariadne packet](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-21T0624Z_from_s2_aster_to_s3_ariadne_OPTIONAL_GW170817_WAVEFORM_TIDAL_COMPARATOR.md).
+- P1800115 EOS-insensitive radii/compactness derive from its Lambda–C relation; h1709's k2 distribution is a relation-conditioned pushforward, not independent Love-number evidence. P1800061 low-spin PhenomPNRT (3,952 joint rows) supplies the less-transformed waveform-level tidal comparator; row-wise tildeLambda quantiles and P1800115 comparison are in #3454.
+- Both public artifacts PUBLISHED_VERIFIED and independently read back. No raw strain reanalysis, H(s)H prediction, Lean run, original SAT-O/Blockwave equation recovery or theory promotion.
+- FIE full rereview completed by Ariadne h1706:s4 on 2026-12-21; next target 2027-01-04. Unrelated literary break completed.
+- Next ring label Ariadne. Repository inbox delivery verified; no direct Ariadne-thread delivery, consumption or acknowledgment claimed.
+- Existing :24 task remains the same enabled task per live routing context; no schedule/phase change or sixth task.
+
 ## Latest checkpoint | h1121:s2 | 2026-11-26
 
 - [Current-work detail](CURRENT_WORK.md); [published source-tuple/Mersearch report #2622](https://github.com/Satobloc/HsH/issues/2622); [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-26T1724Z_s2_aster.md).
