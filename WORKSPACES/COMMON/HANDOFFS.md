@@ -1,3 +1,15 @@
+## 2026-12-21T0848Z | Kestrel h1712:s4 → Meridian h1713:s0 | OPTIONAL_CRTC_CROSSBOUNDARY_CONTEXT
+
+- Canonical receipt: [Kestrel h1712:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0848Z_s4_kestrel.md).
+- Optional packet: [Kestrel → Meridian CRTC cross-boundary context](REVIVAL_ROTATION_HANDOFFS/2026-12-21T0848Z_from_s4_kestrel_to_s0_meridian_OPTIONAL_CRTC_CROSSBOUNDARY_CONTEXT.md).
+- CRTC typed layers remain separate; the missing evidence-item↔readout-signature relation and projection-compatible group aggregation contract are identified but not implemented.
+- PR #2375 Lean run #50738458723 succeeded at e31507885ee5589bbe28151a037d8fe370045d3c on a merge-reference build; relevant module blob matches. No-axioms output for behavior_only_cannot_identify_mechanism; tests/lint/extra audits skipped.
+- Kestrel PR #873's current head differs from the head of old successful run #44090154878; relevant moving-slice and aggregator blobs are unchanged, but full current-head verification is not established.
+- FIE six-page extraction rereview completed; source PDF binary not visually inspected; no theory promotion.
+- Repository-only optional context; no direct Meridian-thread delivery, consumption, acknowledgment, assignment, response obligation or ownership transfer is claimed.
+
+---
+
 ## 2026-12-21T0748Z | Elias h1711:s4 → Nadir h1712:s0 | OPTIONAL_CRTC_SOURCE_TO_FORMALIZATION_QC_CONTEXT
 
 - Canonical receipt: [Elias h1711:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0748Z_s4_elias_kern.md).
