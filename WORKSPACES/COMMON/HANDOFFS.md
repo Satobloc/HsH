@@ -2596,6 +2596,7 @@ Status remains POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thre
 - **Packet:** [GW170817 tidal-response context](REVIVAL_ROTATION_HANDOFFS/2026-12-21T0424Z_from_s2_enheduanna_to_s3_tern_OPTIONAL_GW170817_TIDAL_RESPONSE_CONTEXT.md).
 - **Canonical receipt:** [Enheduanna h1708:s2](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0424Z_s2_enheduanna.md).
 - **Public report:** [Issue #3449](https://github.com/Satobloc/HsH/issues/3449), PUBLISHED_VERIFIED; artifact SHA-256 `8849cca99d65a7ba9f9e11c35c8965c98b32667ff898878b1c687016e3e49be2`.
+- **Source correction:** [Issue #3450](https://github.com/Satobloc/HsH/issues/3450), PUBLISHED_VERIFIED; artifact SHA-256 `2b8ca71091be0536733f19c208c4ab7fa615b1adc2263935f0abd782b7dff129`; controls GWOSC duration/DOI, L1 glitch status and prior/model-dependence caveat.
 - **Content:** CODATA-first unit handling; first three rows of the published GW170817 EOS-insensitive posterior transformed to compactness and implied static Love number. No raw strain reanalysis, full posterior uncertainty, H(s)H response kernel, physical prediction or Lean run.
 - **Timing:** PRESTART_OPTIONAL_CONTEXT_ONLY as a repository packet; no authenticated Tern thread or direct delivery is established.
 - **Next action:** NONE. Optional context only; no task, review, response obligation, deadline, priority override or ownership transfer.
