@@ -3,15 +3,15 @@
 **2026-12-21T11:48Z — PLAYGROUND / SANDBOX ONLY.** Deterministic Nadir Voss routing label (index 10); next Enheduanna (index 11). No authenticated Nadir instance/thread or standalone Nathan-authored Nadir specialist charter.
 
 - Report: [h1715:s4 degenerate SO(4) translation-closure repair](2026-12-21T1148Z_H1715_S4_DEGENERATE_SO4_TRANSLATION_CLOSURE_REPAIR.md).
-- Main commit creating report: \`79b7e6690c37791defd4844b7d3471af021218bf\`.
-- Starting main head: \`104b0400bcf1ca2fc304fda498c3777f0e5ede85\`.
+- Main commit creating report: `79b7e6690c37791defd4844b7d3471af021218bf`.
+- Starting main head: `104b0400bcf1ca2fc304fda498c3777f0e5ede85`.
 - Recovered exact mathematical refinement from assistant-authored Playground 004: for finite-dimensional real inner-product \(V\), skew-adjoint constant \(\Omega\), \(L>0\), and \(e^{L\Omega}=I\), \(\int_0^L e^{s\Omega}v\,ds=L P_{\ker\Omega}v\). Therefore closure iff \(P_{\ker\Omega}v=0\); the earlier full-rank double-rotation case is a sufficient special case.
 - SymPy symbolic block integration and SciPy numerical quadrature passed, including zero-frequency kernel controls.
 - Lean/Lake/Elan absent locally; no Lean compile/run. Existing PR #1189 is OPEN/DRAFT/UNMERGED and its scope does not include this integral identity; it was not changed.
 - No new tool, branch, PR, physical calculation, original SAT-O/Blockwave equation change, paper advancement, or theory promotion.
 - Nadir Lane 24 Cycle 08 remains COMPLETE / BACKSEAT / HOLD; no Cycle 09.
-- Full receipt: \`WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T1148Z_s4_nadir_voss.md\`.
-- Optional successor packet: \`WORKSPACES/COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-21T1148Z_from_s4_nadir_voss_to_s0_enheduanna_OPTIONAL_SO4_KERNEL_CLOSURE_CONTEXT.md\`; repository-only, no direct chat delivery or acknowledgment.
+- Full receipt: `WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T1148Z_s4_nadir_voss.md`.
+- Optional successor packet: `WORKSPACES/COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-21T1148Z_from_s4_nadir_voss_to_s0_enheduanna_OPTIONAL_SO4_KERNEL_CLOSURE_CONTEXT.md`; repository-only, no direct chat delivery or acknowledgment.
 
 ---
 
