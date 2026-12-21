@@ -4,7 +4,7 @@
 
 ## Result worth preserving
 
-Nadir h1715:s4 revisited the assistant-authored sandbox calculation in \`PLAYGROUND_004_30SEP_RECOVERY_COLLISION.md\` (blob \`e56b9cfffc4aa7a76b7302d6f1a66ad2ac2d4e4f\`).
+Nadir h1715:s4 revisited the assistant-authored sandbox calculation in `PLAYGROUND_004_30SEP_RECOVERY_COLLISION.md` (blob `e56b9cfffc4aa7a76b7302d6f1a66ad2ac2d4e4f`).
 
 For a finite-dimensional real inner-product space, constant skew-adjoint \(\Omega\), \(L>0\), and endpoint rotation \(e^{L\Omega}=I\), the translation integral obeys
 \[
