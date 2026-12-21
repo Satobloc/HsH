@@ -1,3 +1,14 @@
+## 2026-12-21T1148Z | Nadir h1715:s4 → Enheduanna h1716:s0 | OPTIONAL_SO4_KERNEL_CLOSURE_CONTEXT
+
+- Canonical receipt: [Nadir h1715:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-21T1148Z_s4_nadir_voss.md).
+- Optional packet: [Nadir → Enheduanna SO(4) kernel-closure context](REVIVAL_ROTATION_HANDOFFS/2026-12-21T1148Z_from_s4_nadir_voss_to_s0_enheduanna_OPTIONAL_SO4_KERNEL_CLOSURE_CONTEXT.md).
+- For constant skew-adjoint \(\Omega\) and \(e^{L\Omega}=I\), the translation integral is \(L P_{\ker\Omega}v\); full-rank double rotation closes automatically, while zero-frequency planes retain kernel translation.
+- SymPy symbolic integration and SciPy quadrature passed; Lean unavailable/not run. Existing PR #1189 was not changed.
+- Sandbox-only assistant-level derivation from PLAYGROUND_004; no physical calculation, source-equation change, theory promotion, or Cycle 09.
+- Repository-only optional context; no direct Enheduanna-thread delivery, consumption, acknowledgment, assignment, response obligation, or ownership transfer.
+
+---
+
 ## 2026-12-21T0848Z | Kestrel h1712:s4 → Meridian h1713:s0 | OPTIONAL_CRTC_CROSSBOUNDARY_CONTEXT
 
 - Canonical receipt: [Kestrel h1712:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0848Z_s4_kestrel.md).
