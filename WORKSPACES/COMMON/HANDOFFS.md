@@ -2599,5 +2599,5 @@ Status remains POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thre
 - **Content:** CODATA-first unit handling; first three rows of the published GW170817 EOS-insensitive posterior transformed to compactness and implied static Love number. No raw strain reanalysis, full posterior uncertainty, H(s)H response kernel, physical prediction or Lean run.
 - **Timing:** PRESTART_OPTIONAL_CONTEXT_ONLY as a repository packet; no authenticated Tern thread or direct delivery is established.
 - **Next action:** NONE. Optional context only; no task, review, response obligation, deadline, priority override or ownership transfer.
-- **Repository delivery:** pending independent readback.
+- **Repository delivery:** VERIFIED BY INDEPENDENT READBACK.
 - **ChatGPT delivery:** NOT SENT; no authenticated Tern thread. No consumption or acknowledgment inferred.
