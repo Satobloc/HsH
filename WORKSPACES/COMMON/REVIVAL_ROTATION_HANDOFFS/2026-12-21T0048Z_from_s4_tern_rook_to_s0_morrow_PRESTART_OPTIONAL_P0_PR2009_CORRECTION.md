@@ -6,3 +6,11 @@
 - **P0:** Code Grurple remains ACTIVE. Source-layer discovery/reader policy mismatch remains; current discovery snapshot is the 2026-12-12 blob `7ea806dae2c93cfa6c7b1985a91a7e0af1f3178f`. Live A/B routes NOT OBSERVED; deployment NOT VERIFIED. No standdown.
 - **Ownership:** Tern retains signalbox/release authority; Meridian implementation and Mercer independent A/B QA remain unchanged.
 - **Classification:** PRESTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY / NO_ASSIGNMENT / NO_RESPONSE_OBLIGATION / NO_DEADLINE / NO_OWNERSHIP_TRANSFER. No direct Morrow-thread delivery, consumption or acknowledgment is claimed.
+
+
+## Publisher amendment — 2026-12-21T0052Z
+
+- Issue #3444 was rejected by the publisher for SHA-256 mismatch; no canonical artifact resulted.
+- Corrected retry: [issue #3445](https://github.com/Satobloc/HsH/issues/3445), submission `tern-h1704-s4-pr2009-compare-count-correction-retry-20261221t0048z-002`, SHA-256 `8a8a5cdf611af361986153748b9f0347667f745da4b4f394727bb6fd7a3a10ec`. Exact issue envelope read back; publisher confirmation still pending at last check. Do not duplicate.
+- The 2,994/14 comparison is the pre-continuity-write measurement. After three continuity commits, postwrite compare was 2,997 main-ahead / 14 PR-ahead; PR remains diverged.
+- Repository-only optional context. No direct Morrow-thread delivery, consumption or acknowledgment.
