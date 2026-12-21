@@ -551,7 +551,7 @@
           {
             "family": "path_metadata",
             "rule": "H12B",
-            "weight": 4.1962
+            "weight": 4.1963
           },
           {
             "family": "pseudo-correlation",
@@ -616,7 +616,7 @@
           {
             "family": "path_metadata",
             "rule": "H12B",
-            "weight": 4.1962
+            "weight": 4.1963
           },
           {
             "family": "pseudo-correlation",
@@ -681,7 +681,7 @@
           {
             "family": "path_metadata",
             "rule": "H12B",
-            "weight": 4.1962
+            "weight": 4.1963
           },
           {
             "family": "pseudo-correlation",
@@ -746,7 +746,7 @@
           {
             "family": "path_metadata",
             "rule": "H12B",
-            "weight": 4.1962
+            "weight": 4.1963
           },
           {
             "family": "pseudo-correlation",
@@ -811,7 +811,7 @@
           {
             "family": "path_metadata",
             "rule": "H12B",
-            "weight": 4.1962
+            "weight": 4.1963
           },
           {
             "family": "pseudo-correlation",
@@ -2283,11 +2283,11 @@
       "beta": 2.0
     },
     "H12A": {
-      "alpha": 1487.0,
+      "alpha": 1492.0,
       "beta": 2.0
     },
     "H12B": {
-      "alpha": 1487.0,
+      "alpha": 1492.0,
       "beta": 2.0
     },
     "H12C": {
@@ -2339,8 +2339,8 @@
       "beta": 2.0
     }
   },
-  "run_number": 297,
-  "run_utc": "2026-12-20T21:56:58.451398+00:00",
+  "run_number": 298,
+  "run_utc": "2026-12-21T01:35:04.513403+00:00",
   "sampling_subsets": {
     "all": [
       "standalone:output (1).png",
