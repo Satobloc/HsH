@@ -1869,3 +1869,21 @@ Immediate predecessor Tern h1134:s4 receipt/handoff was not found in the current
 - The report confirms Tern h1138:s3 → Morrow h1138:s4, PWH queue/graph read-only under P0 interlock, all four Mersearch lanes occupied, and no direct Morrow-thread handoff. No separate Tern→Morrow receipt/handoff was found; no missed check-in inferred.
 - Existing PR #2241 exact-head Actions run #45976418083 was independently checked: head bff28d9e44cbcfc5ff50c54d7554e14724c2669d; one completed verify job, SUCCESS. This is an existing formal build, not Morrow's proof and not physical validation.
 - Receipt amendment: \`../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-27T1048Z_s4_morrow_AMENDMENT_01_predecessor_readback.md\`, SHA-256 e0f202c65f292a0c64ed2d72597ac4adb41a0ee579e6b275f002338b36805fc2, blob d5242af09bf115510f5f5e71798204dd79467e45. No change to MIND note, Kestrel packet, Orson P1, task graph, queue, schedule or ownership.
+
+
+---
+
+## H1708:s4 | 2026-12-21T0448Z | Source-custody and P0 currentness reconciliation
+
+**Status:** SOURCE_CUSTODY_RECONCILED / P0_ACTIVE / PR2009_STALE_DIVERGED / HALE_3448_REJECTED_SHA_MISMATCH / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
+
+- Run key REVROT3-19-20261011:1708:s4; seq 8544; Morrow routing label; next Kestrel. No identity/thread authentication.
+- Read current BEDROCK, AGENTS, Phase Steering, Steering Charter, Three Paper Campaign, onboarding, Revival Rotation V3, main branch, latest Hale receipt/handoff, and Morrow BOOT/CURRENT_WORK/README.
+- Historical role remains provisional Team Archivist/source custody. Direct September 13 theory stop remains unreleased; later archive/maintenance trial does not expressly release it. No standalone signed specialist charter. :48 Review-MIND is retired by current Steering. No theory integration, equation correction, Lean theory work, physical calculation/prediction, paper work or BEDROCK promotion.
+- Main 4cc56628768b5fdc53e407bcd837bcd058ad73c1; 13-commit delta since Hale h1707 touched HANDOFFS and Enheduanna GW170817 records only, no PUBLIC_SITE/discovery paths.
+- tools/site_discovery.py remains blob 97ff9c6d00544251c05bd6bb6053907805438f3e; Reader Routing Registry remains 277a94c553e2e17b61bb046a04781b4e44f2229f; discovery snapshot remains 7ea806dae2c93cfa6c7b1985a91a7e0af1f3178f (Dec 12 source snapshot; blob identity checked, no fresh full parse).
+- PR #2009 remains OPEN/DRAFT/UNMERGED, head 039f90a61e337ff324d12f138ec2d3a56dc9416f, 14 ahead / 3,039 behind, diverged. Patch is materially relevant but stale; no formal reviews or exact-head workflow run returned. No rebase/merge/PR mutation/deployment.
+- Issue #3448's sole publisher response is REJECTED: SHA-256 mismatch; not pending and not published. No duplicate/retry.
+- Canonical receipt: [h1708:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T0448Z_s4_morrow.md). Optional Kestrel packet: [h1708 handoff](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-21T0448Z_from_s4_morrow_to_s0_kestrel_OPTIONAL_SOURCE_CUSTODY_CONTEXT.md).
+- Automation peek: task 6aa6c3bc02b48191b8a91a30d2a155e0 enabled/active; original hourly America/New_York :48 DTSTART and existing-chat association preserved; current run chat_ref null. No task/ID/prompt/schedule/phase change and no sixth task.
+- No direct Kestrel-thread delivery, consumption or acknowledgment claimed.
