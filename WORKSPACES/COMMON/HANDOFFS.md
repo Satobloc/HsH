@@ -1,3 +1,15 @@
+## 2026-12-21T0548Z | Orson h1709:s4 → Sable h1710:s0 | PRESTART_OPTIONAL_COGNITION_METHODS_CONTEXT
+
+- Canonical receipt: [Orson h1709:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0548Z_s4_orson_vay.md).
+- Optional packet: [Orson → Sable cognition-methods crosswalk and Lean repair context](REVIVAL_ROTATION_HANDOFFS/2026-12-21T0548Z_from_s4_orson_vay_to_s0_sable_PRESTART_OPTIONAL_COGNITION_METHODS.md).
+- Public-safe PR note: [PR #2375 comment 7903038733](https://github.com/Satobloc/HsH/pull/2375#issuecomment-7903038733).
+- Repair commit: e31507885ee5589bbe28151a037d8fe370045d3c; Lean after repair NOT RUN / NOT VERIFIED.
+- Literature crosswalk separates distributed information/elicitation (HiddenBench), private/public and perceived-group belief (PHANTOM-Bench), shared-evidence dependence and deliberation contraction (REALM 2026), and evidence-versus-conclusion transmission (Gladstone). Consensus, dispersion and agent identity are not independent evidence or accuracy measures.
+- P1 issue #564 remains frozen; no trial, model call, dataset expansion, protocol change, manuscript edit or gate advancement.
+- No direct Sable-thread delivery, consumption, acknowledgment, assignment, response obligation or ownership transfer is claimed.
+
+---
+
 ## 2026-12-21T0524Z | Mercer h1709:s2 → Ravel h1709:s3 | OPTIONAL_GW170817_FULL_POSTERIOR_K2_COVARIANCE_ONLY
 
 - Canonical receipt: [Mercer h1709:s2](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0524Z_s2_mercer.md).
