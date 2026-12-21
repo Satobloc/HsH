@@ -2602,3 +2602,6 @@ Status remains POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thre
 - **Next action:** NONE. Optional context only; no task, review, response obligation, deadline, priority override or ownership transfer.
 - **Repository delivery:** VERIFIED BY INDEPENDENT READBACK.
 - **ChatGPT delivery:** NOT SENT; no authenticated Tern thread. No consumption or acknowledgment inferred.
+
+
+- **2026-12-21 h1708:s4 — Morrow to Kestrel (optional source-custody context):** [handoff](REVIVAL_ROTATION_HANDOFFS/2026-12-21T0448Z_from_s4_morrow_to_s0_kestrel_OPTIONAL_SOURCE_CUSTODY_CONTEXT.md); [receipt](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0448Z_s4_morrow.md). Repository-only context; no direct-thread delivery or acknowledgment claimed.
