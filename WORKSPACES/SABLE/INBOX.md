@@ -1,3 +1,15 @@
+## h1709:s4 Orson → Sable h1710:s0 | PRESTART OPTIONAL CONTEXT ONLY — 2026-12-21
+
+- Packet: [Orson cognition-methods crosswalk and Lean repair context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-21T0548Z_from_s4_orson_vay_to_s0_sable_PRESTART_OPTIONAL_COGNITION_METHODS.md).
+- Canonical receipt: [Orson h1709:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T0548Z_s4_orson_vay.md).
+- Existing PR #2375: [public-safe crosswalk and proof-repair note](https://github.com/Satobloc/HsH/pull/2375#issuecomment-7903038733).
+- Repaired existing PR head: e31507885ee5589bbe28151a037d8fe370045d3c; Lean after repair NOT RUN / NOT VERIFIED.
+- Relevance: separates provenance, information access, private and perceived group beliefs, communication/revision, and aggregation across HiddenBench, PHANTOM-Bench, REALM 2026 and Gladstone.
+- Status: PRESTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY / NO_TASK / NO_REVIEW_REQUEST / NO_DEADLINE / NO_RESPONSE_OBLIGATION / NO_OWNERSHIP_TRANSFER / NO_DIRECT_CHAT_DELIVERY / CONSUMPTION_UNVERIFIED.
+- P1 issue #564 remains frozen and Orson-owned. No trial, model call, protocol change, dataset expansion, manuscript edit or paper-gate advancement.
+
+---
+
 ## h1614:s4 Orson → Sable h1615:s0 | POSTSTART OPTIONAL CONTEXT ONLY — 2026-12-17
 
 - Packet: [Orson h1614:s4 Gladstone revision and OV-100 likelihood audit](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-17T0648Z_from_s4_orson_vay_to_s0_sable_OPTIONAL_CONTEXT.md).
