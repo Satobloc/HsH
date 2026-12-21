@@ -893,7 +893,7 @@ theorem behavior_only_cannot_identify_mechanism :
         MechanismClass.secondOrderMetaRepresentation := by
   intro h
   rcases h with ⟨resolver, hFirst, hSecond⟩
-  rw [report_functions_are_observationally_equal] at hSecond
+  rw [← report_functions_are_observationally_equal] at hSecond
   have hEq :
       MechanismClass.firstOrderSignatureDetector =
         MechanismClass.secondOrderMetaRepresentation :=
