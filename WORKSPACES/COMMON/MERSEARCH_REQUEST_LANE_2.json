@@ -1,32 +1,31 @@
 {
-  "request_id": "workshop-relay-24-sat-o-blockwave-equation-source-20261219t013209z-001",
-  "requester": "Workshop Relay :24 / Ariadne deterministic ring label; source-grounded assistant execution, not authenticated historical Ariadne",
-  "requested_at": "2026-12-19T01:32:09Z",
+  "request_id": "workshop-relay-24-vortex-worldtube-source-crosswalk-20261221t1533z-001",
+  "requester": "Workshop Relay :24 / Elias Kern deterministic routing label; source-grounded assistant execution, not authenticated historical Elias Kern",
+  "requested_at": "2026-12-21T15:33:00Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "((author:user AND (SAT-O OR \"SAT O\" OR Blockwave OR \"Scalar-Angular-Torsion\") AND (equation OR equations OR Lagrangian OR Hamiltonian OR action OR metric OR curvature OR worldtube OR filament)) OR (path:*SAT-O* OR path:*SAT_O* OR path:*BLOCKWAVE* OR path:*Blockwave*)) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
-  "purpose": "Recover exact primary SAT-O and Blockwave equation-bearing sources across all three permitted repositories. Distinguish direct user-role submissions from assistant-authored reconstruction, quoted source material, and later historical artifacts. Identify raw conversation path, embedded conversation UUID, exact message UUID, author role, UTC timestamp, source date/version, immutable Git blob SHA, and first extant commit date. Preserve verbatim equation strings and original notation with exact source locators, adjacent context, correction/supersession chronology, and cross-copy equality. Keep SAT-O and Blockwave as distinct historical families; do not collapse them into current 4DHH, modern Unit Cell, or H(s)H. This is source recovery and mathematical provenance, not a physical calculation, CODATA comparison, or theory promotion.",
+  "query": "(((author:user AND (worldtube OR \"finite core\" OR \"finite-core\" OR timesheet OR \"time surface\" OR filament) AND (vortex OR rotation OR helix OR contact OR braid OR tension OR \"climbing rope\" OR tube)) OR ((path:*BLOCKWAVE* OR path:*SAT*O* OR path:*SAT4D*) AND (worldtube OR timesheet OR \"finite core\" OR vortex OR helix OR rope OR tube))) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "purpose": "Internal-first source recovery for the Lane 24 empirical comparator audit. Locate exact original SAT-O/Blockwave and direct user-role material that defines or discusses finite cores, worldtubes, timesheets, filament rotation, contact/reconnection, rope-like constraints, and medium coupling. Preserve verbatim equation strings, raw conversation path, conversation UUID, exact message UUID, role, UTC timestamp, source version/date, immutable blob SHA and first extant commit. Distinguish direct Nathan source from assistant reconstruction, historical source, standard reference and later correction. Specifically test whether the source ever defines a physical material-rope equivalence or only uses rope imagery as an intuition. Do not infer a map from vocabulary overlap. This is source attribution and geometry crosswalk, not a physical calculation.",
   "preferred_outputs": [
-    "request-scoped RUN_MANIFEST.json, SEARCH_RECEIPT.json, and SEARCH_RECEIPT.md",
-    "raw conversation path, embedded conversation UUID, exact message UUIDs, author roles, and UTC timestamps",
-    "source date/version, repository/path, immutable Git blob SHA, and first extant commit date",
-    "verbatim SAT-O and Blockwave equations with exact message or line locators",
-    "separate source/version trees, duplicate-copy checks, and correction/supersession chronology",
-    "three-repository coverage, exact commits, exclusions, and compact-receipt limitations"
+    "request-scoped RUN_MANIFEST.json, SEARCH_RECEIPT.json and SEARCH_RECEIPT.md",
+    "exact source locators, conversation/message UUIDs, roles, timestamps, source dates and immutable blob hashes",
+    "verbatim SAT-O and Blockwave equations separated from assistant corrections",
+    "source-to-modern-worldtube/timesheet map with explicit undefined maps and non-equivalences",
+    "three-repository coverage, exact commits, exclusions and compact-receipt limitations"
   ],
   "exclusions": [
     "Preserve default PRIOR_ART and QUARANTINE exclusions",
     "No raw excerpts or detailed private HSH_RESOURCES paths/content in public output",
-    "Do not treat compact receipts, assistant quotations, or search ranking as exhaustive source evidence or authorship proof",
-    "No physical fixture, physical calculation, parameter fit, CODATA comparison, or independent measurement",
-    "No new Git branch, PR, tooling, BEDROCK change, paper-gate advancement, or scheduler/task modification"
+    "Do not treat author:user, search ranking or compact receipts as authorship proof or exhaustive evidence",
+    "No invented physical fixture, numerical calculation, fit, CODATA comparison or independent measurement",
+    "No new branch, PR, tooling, BEDROCK change, paper-gate advancement or scheduler/task modification"
   ],
   "lane": 2,
-  "previous_request_id": "workshop-relay-24-corepack-provenance-20261218t2119z-001",
-  "previous_request_disposition": "COMPLETED_VERIFIED: exact request commit fb904c24f7b62102a6094ffb5f882e9aa1c6499e matched Lane 2 workflow run 50392315434; job 155473277257 succeeded through HsH, stable Mersearch, original SAT archive, HSH_RESOURCES, Mersearch, manifest, compact receipt, and publication steps. Request-scoped RUN_MANIFEST.json and both compact receipts were independently read back; receipt SHA-256 values matched the manifest.",
+  "previous_request_id": "workshop-relay-24-sat-o-blockwave-equation-source-20261219t013209z-001",
+  "previous_request_disposition": "COMPLETED_VERIFIED: request commit 085f57b3055bc4842df7a40f5c47ce0e6aa01cd8 matched Lane 2 workflow run 50425918302; search job succeeded through all three repository checkouts, stable Mersearch execution, manifest, compact receipts and publication. Request-scoped manifest and both compact receipts independently read back.",
   "supersedes_previous_request_only_after_verified_completion": true,
   "status": "requested"
 }
