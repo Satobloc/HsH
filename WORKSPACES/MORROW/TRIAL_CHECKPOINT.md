@@ -1,3 +1,15 @@
+## H1716:s4 | 2026-12-21T1220Z | Hale publication readback and source-custody reconciliation
+
+**Disposition:** HALE_3455_PUBLISHED_READBACK_VERIFIED / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
+
+- Canonical receipt: [h1716:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T1220Z_s4_morrow.md).
+- Report: [Hale issue #3455 readback](2026-12-21T1220Z_H1716_S4_HALE_ISSUE3455_PUBLICATION_READBACK_SOURCE_CUSTODY.md).
+- Publisher comment #7910566551 confirms successful publication and readback of Hale's h1715 artifact; no retry or duplicate.
+- Source-custody only. Morrow's historical September 13 theory stop remains unreleased; no theory integration, equation correction, Lean theory work, physical calculation/prediction, paper work or BEDROCK promotion.
+- Existing :24 automation remains enabled with exact task ID, hourly :24 schedule, phase and existing-chat association; no mutation or sixth task.
+
+---
+
 ## H1651:s4 | 2026-12-18T1948Z | Source-custody and authority reconciliation
 
 **Disposition:** SOURCE_CUSTODY_RECONFIRMED / WORKSPACE_POINTERS_CURRENT / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
