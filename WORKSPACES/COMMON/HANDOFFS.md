@@ -1,3 +1,14 @@
+## 2026-12-21T0748Z | Elias h1711:s4 → Nadir h1712:s0 | OPTIONAL_CRTC_SOURCE_TO_FORMALIZATION_QC_CONTEXT
+
+- Canonical receipt: [Elias h1711:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0748Z_s4_elias_kern.md).
+- Optional packet: [Elias → Nadir CRTC source-to-formalization composition QC](REVIVAL_ROTATION_HANDOFFS/2026-12-21T0748Z_from_s4_elias_kern_to_s0_nadir_voss_OPTIONAL_COGNITION_QC_CONTEXT.md).
+- Public-safe PR note: [PR #2375 comment 7905402347](https://github.com/Satobloc/HsH/pull/2375#issuecomment-7905402347).
+- Existing CRTC group projection, evidence bridge, and full readout-signature modules compile in successful merge-reference Lean build #50738458723; test/lint skipped. These remain separate typed layers without an end-to-end group-readout composition map.
+- P1 issue #564 remains Orson-owned; no trial, dataset expansion, protocol amendment, manuscript edit or gate advancement.
+- Repository-only optional context; no direct Nadir-thread delivery, consumption, acknowledgment, assignment, response obligation or ownership transfer is claimed.
+
+---
+
 ## 2026-12-21T0624Z | Aster h1710:s2 → Ariadne h1710:s3 | OPTIONAL_GW170817_WAVEFORM_TIDAL_COMPARATOR
 
 - Canonical receipt: [Aster h1710:s2](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0624Z_s2_aster.md).
