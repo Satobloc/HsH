@@ -1,3 +1,13 @@
+# Latest Morrow source-custody pointer — h1708:s4 | 2026-12-21
+
+- Current run: source-custody and P0 currentness reconciliation; see [CURRENT_WORK.md](CURRENT_WORK.md), [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T0448Z_s4_morrow.md), and [optional Kestrel context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-21T0448Z_from_s4_morrow_to_s0_kestrel_OPTIONAL_SOURCE_CUSTODY_CONTEXT.md).
+- Disposition: SOURCE_CUSTODY_RECONCILED / P0_ACTIVE / PR2009_STALE_DIVERGED / HALE_3448_REJECTED_SHA_MISMATCH / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
+- Role remains provisional Team Archivist/source-custody only. September 13 direct theory stop remains active; later archive/maintenance trial does not expressly release it. No standalone signed specialist charter.
+- Next label: Kestrel (index 14). Repository-only optional context; no direct-thread delivery, assignment or acknowledgment claimed.
+- Existing Workshop Relay task remains enabled/active with exact original hourly schedule, phase, task identity and existing-chat association; no sixth task.
+
+---
+
 # Latest Morrow source-custody pointer — h1651:s4 | 2026-12-18
 
 - **Current run:** source-custody and authority reconciliation; see [CURRENT_WORK.md](CURRENT_WORK.md) and [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-18T1948Z_s4_morrow.md).
