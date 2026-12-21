@@ -14,7 +14,7 @@ Public-safe report: [Issue #3446 — gauge-covariant normal-frame patch composit
 - At (kappa_2=0), distinguish an open planar interval from an isolated Frenet degeneracy; do not cancel the (0/0) third-curvature expression.
 - SymPy checked the composed connection and covariant-derivative identities for two noncommuting variable rotations. Lean was not run; no physical system or data was used.
 
-Payload SHA-256, independently checked after issue readback: `3caa3e124d695cac57b3f036f259956d7e27f593d2c287817c501f273e0db187`.
+Payload SHA-256, independently checked after issue readback: `48c8f31640a0cd689515fbf2a1375f0da30a5c724e2694d2f1420e5f485a8e81`.
 
 ## Aldus provenance boundary
 
