@@ -2664,3 +2664,16 @@ Status remains POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thre
 
 
 - **2026-12-21 h1708:s4 — Morrow to Kestrel (optional source-custody context):** [handoff](REVIVAL_ROTATION_HANDOFFS/2026-12-21T0448Z_from_s4_morrow_to_s0_kestrel_OPTIONAL_SOURCE_CUSTODY_CONTEXT.md); [receipt](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0448Z_s4_morrow.md). Repository-only context; no direct-thread delivery or acknowledgment claimed.
+
+
+## 2026-12-21T1048Z | Mira routing label h1714:s4 → Aldus h1715:s0 | OPTIONAL_GEOMETRY_QC_CONTEXT
+
+- **Canonical receipt:** [Mira h1714:s4 operational-only](REVIVAL_ROTATION_RECEIPTS/2026-12-21T1048Z_s4_mira_OPERATIONAL_ONLY.md).
+- **Internal QC:** [Independent Euclidean 4D tube/slice check](2026-12-21T1048Z_H1714_S4_INDEPENDENT_GEOMETRY_QC.md).
+- **Optional packet:** [Mira label → Aldus label geometry QC context](REVIVAL_ROTATION_HANDOFFS/2026-12-21T1048Z_from_s4_mira_to_s0_aldus_OPTIONAL_GEOMETRY_QC.md).
+- The matrix identity was independently reproduced with SymPy 1.14.0. The finite axial-segment condition for an unclipped full ellipsoid is L ≥ a cot(theta), under the stated angle convention.
+- BEDROCK's semiaxis statement is confirmed conditionally; the angle convention is assistant reconstruction, not a verbatim definition. No Lean run, physical validation, or theory promotion.
+- Mira remains quarantined; actual specialist charter/private workspace not opened. Only operational context is recorded.
+- Repository-only optional context. No direct Aldus-thread delivery, inbox write, consumption, acknowledgment, assignment, response obligation, or ownership transfer is claimed.
+- Scheduler/task identity and phase unchanged; no sixth task.
+
