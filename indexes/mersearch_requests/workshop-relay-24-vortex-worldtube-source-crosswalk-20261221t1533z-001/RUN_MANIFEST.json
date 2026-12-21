@@ -1,0 +1,85 @@
+{
+  "request_id": "workshop-relay-24-vortex-worldtube-source-crosswalk-20261221t1533z-001",
+  "query": "(((author:user AND (worldtube OR \"finite core\" OR \"finite-core\" OR timesheet OR \"time surface\" OR filament) AND (vortex OR rotation OR helix OR contact OR braid OR tension OR \"climbing rope\" OR tube)) OR ((path:*BLOCKWAVE* OR path:*SAT*O* OR path:*SAT4D*) AND (worldtube OR timesheet OR \"finite core\" OR vortex OR helix OR rope OR tube))) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*)",
+  "tool": "Mercer_Searcher_1.0",
+  "mersearch_ref": "mersearch-stable-1.0",
+  "mersearch_commit": "14ecd4c60a6b2a514759a8575982bd62c529b48f",
+  "source_repository": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+  "source_repositories": [
+    {
+      "repository": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+      "commit": "2782e4dd4d7f53e85788e529d1aa6e9ef96e730b",
+      "root": "archive/"
+    },
+    {
+      "repository": "Satobloc/HsH",
+      "commit": "8fe4e24ced18facf6842e8e57258141b36eb525d",
+      "root": "hsh-main/"
+    },
+    {
+      "repository": "Satobloc/HSH_RESOURCES",
+      "commit": "97fac74da50d1c363d4878426a212a4410f3ae5d",
+      "root": "resources/"
+    }
+  ],
+  "archives_requested": [
+    "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+    "Satobloc/HsH",
+    "Satobloc/HSH_RESOURCES"
+  ],
+  "scope_note": "All three checked-out repositories searched; extension, size and policy exclusions still apply.",
+  "source_commit": "2782e4dd4d7f53e85788e529d1aa6e9ef96e730b",
+  "request_repository": "Satobloc/HsH",
+  "request_commit": "8fe4e24ced18facf6842e8e57258141b36eb525d",
+  "read_root": "archive/ hsh-main/ resources/",
+  "read_roots": [
+    "archive/",
+    "hsh-main/",
+    "resources/"
+  ],
+  "write_root": "indexes/mersearch_requests/<request_id>/",
+  "write_class": "derived/generated output",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived search output only; source files, hashes and search matching unchanged",
+    "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct."
+  },
+  "publication_policy": {
+    "public_files": [
+      "RUN_MANIFEST.json",
+      "SEARCH_RECEIPT.json",
+      "SEARCH_RECEIPT.md"
+    ],
+    "withheld_raw_files": [
+      "SEARCH_RESULTS.json",
+      "SEARCH_RESULTS.md"
+    ],
+    "reason": "unreviewed excerpts/source-class boundary and blob-size risk",
+    "raw_retention": "temporary Actions job workspace only"
+  },
+  "default_exclusions": [
+    "QUARANTINE",
+    "PRIOR_ART"
+  ],
+  "bridge_exclusions": [
+    "mersearch_requests"
+  ],
+  "bridge_runtime_hotfix": {
+    "applied": true,
+    "reason": "mersearch-stable-1.0 references TOOL_NAME/TOOL_VERSION when writing its manifest but does not define them",
+    "scope": "runtime copy only; mersearch-stable-1.0 branch is unchanged",
+    "injected_definitions": {
+      "TOOL_NAME": "Mercer_Searcher_1.0",
+      "TOOL_VERSION": "1.0"
+    },
+    "stable_script_sha256": "af4d3a9d50935b7d7ee4be0b1fcdc4f56e880a9b6fe028c2fc1a48f28bd22529",
+    "runtime_script_sha256": "a691251d887e7d5904d12915e19e6264d7dded918815019dcb3d0fda3da71878"
+  },
+  "outputs": {
+    "SEARCH_RESULTS.json": "a25ae71a525cd6384f549f0ae7c1ec99e1d4224d9d55fe237662b79fe5338c46",
+    "SEARCH_RESULTS.md": "9defd63cfffd82d7747149ed96ad3d065a24fee0ef81c268e0f6dd098ee88499",
+    "SEARCH_RECEIPT.json": "b1d386e893df3c4e6357773bf1993c4d33e808d3dc0e0c3876ebea627da08dec",
+    "SEARCH_RECEIPT.md": "cd0b0b91a14aa54d2a56d909964b258463edcdd5630b317c55df9500fd289a0f"
+  }
+}
