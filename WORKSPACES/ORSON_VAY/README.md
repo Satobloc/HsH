@@ -1,3 +1,15 @@
+## Latest checkpoint — h1709:s4 | 2026-12-21T0548Z
+
+- **Research note / proof repair:** [PR #2375 comment 7903038733](https://github.com/Satobloc/HsH/pull/2375#issuecomment-7903038733), a source-bounded crosswalk of HiddenBench, PHANTOM-Bench, REALM 2026 and Gladstone, plus a one-line Lean proof repair on the existing PR branch.
+- **Canonical receipt:** [h1709:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T0548Z_s4_orson_vay.md).
+- **Optional Sable context:** [PRESTART handoff](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-21T0548Z_from_s4_orson_vay_to_s0_sable_PRESTART_OPTIONAL_COGNITION_METHODS.md); repository-only, no direct-thread delivery or acknowledgment claimed.
+- **Repair:** PR #2375 head e31507885ee5589bbe28151a037d8fe370045d3c; module blob 334025900ec3dff03c4b8b278192dd1303219413. The prior run #50616046062 failed because the rewrite direction was reversed. The one-line correction is independently read back.
+- **Lean:** NOT RUN / NOT VERIFIED after repair. Push run #50738450923 was the conversation-JSON workflow, not Lean. The prior failed log's sorryAx output remains a failed theorem status until a successful exact-head build.
+- **P1:** issue #564 remains FROZEN / OVERDUE / NOT READY / ORSON-OWNED. No model calls, trials, human sessions, protocol changes, dataset expansion, manuscript edits or paper-gate advancement.
+- **Next:** obtain successful Lean 4.34.0/Mathlib exact-head verification for e31507885ee5589bbe28151a037d8fe370045d3c; inspect theorem-specific axioms and #eval; then obtain independent source-to-formalization review.
+
+---
+
 ## Latest checkpoint — h1614:s4 | 2026-12-17T0648Z
 
 - **Report:** [Gladstone revision and OV-100 likelihood audit](2026-12-17T0648Z_H1614_S4_GLADSTONE_READOUT_REVISION_AND_OV100_LIKELIHOOD_AUDIT.md).
