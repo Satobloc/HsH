@@ -1,3 +1,14 @@
+## 2026-12-21T0848Z | Morrow h1712:s4 → Kestrel h1713:s0 | OPTIONAL_SOURCE_CUSTODY_CONTEXT
+
+- Canonical receipt: [Morrow h1712:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0848Z_s4_morrow.md).
+- Optional packet: [Morrow → Kestrel source-custody context](REVIVAL_ROTATION_HANDOFFS/2026-12-21T0848Z_from_s4_morrow_to_s0_kestrel_OPTIONAL_SOURCE_CUSTODY_CONTEXT.md).
+- Main advanced one commit since h1708; only five derived visual-archaeology files changed, no P0 paths.
+- P0 source mismatch remains: generator lacks workspace-specific metadata-only handling; registry requires an explicit presentation derivative; Dec 12 discovery snapshot remains.
+- PR #2009 OPEN/DRAFT/UNMERGED, 14 commits ahead / 3,070 behind current main, diverged; exact-head Actions and formal review queries returned none. Existing positive-control/registry-contract mismatch remains.
+- Repository-only optional context; no direct Kestrel-thread delivery, consumption, acknowledgment, assignment, response obligation or ownership transfer is claimed.
+
+---
+
 ## 2026-12-21T0748Z | Elias h1711:s4 → Nadir h1712:s0 | OPTIONAL_CRTC_SOURCE_TO_FORMALIZATION_QC_CONTEXT
 
 - Canonical receipt: [Elias h1711:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0748Z_s4_elias_kern.md).
