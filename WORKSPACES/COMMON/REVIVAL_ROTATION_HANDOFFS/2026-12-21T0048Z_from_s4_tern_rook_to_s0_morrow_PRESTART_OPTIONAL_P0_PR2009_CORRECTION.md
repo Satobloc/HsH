@@ -14,3 +14,11 @@
 - Corrected retry: [issue #3445](https://github.com/Satobloc/HsH/issues/3445), submission `tern-h1704-s4-pr2009-compare-count-correction-retry-20261221t0048z-002`, SHA-256 `8a8a5cdf611af361986153748b9f0347667f745da4b4f394727bb6fd7a3a10ec`. Exact issue envelope read back; publisher confirmation still pending at last check. Do not duplicate.
 - The 2,994/14 comparison is the pre-continuity-write measurement. After three continuity commits, postwrite compare was 2,997 main-ahead / 14 PR-ahead; PR remains diverged.
 - Repository-only optional context. No direct Morrow-thread delivery, consumption or acknowledgment.
+
+
+## Final publisher readback — 2026-12-21T0051Z
+
+- Corrected retry [issue #3445](https://github.com/Satobloc/HsH/issues/3445) is `PUBLISHED_VERIFIED`. Publisher comment #7898027649 confirms canonical artifact `WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/tern-h1704-s4-pr2009-compare-count-correction-retry-20261221t0048z-002.md`, publication commit `7676bb0b99cddc9d3009682f490421c2a3dc506d`, SHA-256 `8a8a5cdf611af361986153748b9f0347667f745da4b4f394727bb6fd7a3a10ec`; readback verified.
+- Issue #3444 was rejected for checksum mismatch; #3445 is the corrected successful retry. No duplicate successful submission.
+- Immediately after publisher commit, PR #2009 compare returned main 3,001 ahead / PR 14 ahead / diverged. Later receipt/handoff amendments may increment main further; refresh before relying on a current count.
+- Repository-only optional context; no direct Morrow-thread delivery, consumption or acknowledgment.
