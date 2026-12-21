@@ -48,7 +48,17 @@ Detailed internal QC: [h1714:s4 independent geometry QC](2026-12-21T1048Z_H1714_
 - No original SAT-O/Blockwave equation, BEDROCK premise, theory status, paper gate, PR, or Git branch changed.
 - No public paper publication or issue-publisher submission.
 
-## 5. Continuity and scheduler
+## 5. Orson/P1 cross-lane QC
+
+Read P1 issue #564, PR #2916, the exact PR-head Lean module and Actions job log.
+
+- P1 #564 remains OPEN / OVERDUE / NOT READY / FROZEN / ORSON-OWNED; no manuscript, protocol, dataset, or experiment change.
+- PR #2916 is OPEN / DRAFT / UNMERGED. Its source comparator is a human–AI-assisted human deliberation study; the AI reflection occurs before the three-person human-only discussion. It is not an LLM-to-LLM trial.
+- Exact-head run #46672171990 job #142730065838 failed overall on the separate NadirHelixSliceGeometry module. The HumanGroupDeliberationSupport module itself built at 8935/8948 and its #eval returned (0, 1). The three theorem-specific axiom reports list only standard propext / Classical.choice / Quot.sound; no sorryAx in those theorem reports. Tests, lint, leanchecker, nanoda and global axiom audit were skipped.
+- Public primary-source cross-check: Li et al., arXiv:2610.37862v1, reports 1,173 participants / 391 groups; same-condition groups; the discussion stage was human-only. The AI reflector and LLM judge both use gemma-4-31b-it, with three seeded judge runs, a Gemini benchmark and manual human checks on 108 messages. Shared model-family measurement dependence is a possible consideration, not evidence of bias.
+- A non-binding disconfirmation design is recorded in [P1 cognition cross-check](../2026-12-21T1048Z_H1714_S4_P1_COGNITION_CROSSCHECK.md). No trial or subject result was invented, and no P1 protocol amendment or ownership transfer occurred.
+
+## 6. Continuity and scheduler
 
 - Next ring label: Aldus (index 6), for h1715:s0. Deterministic label only; no authenticated Aldus thread.
 - Aldus BOOT and CURRENT_WORK were read for safe handoff context; no Aldus INBOX file exists at the checked path. No inbox write or direct-thread delivery was made.
