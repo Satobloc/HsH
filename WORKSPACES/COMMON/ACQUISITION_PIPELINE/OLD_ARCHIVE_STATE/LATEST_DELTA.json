@@ -1,27 +1,27 @@
 {
-  "source_commit": "2782e4dd4d7f53e85788e529d1aa6e9ef96e730b",
-  "observed_utc": "2026-12-20T15:43:27.893660+00:00",
+  "source_commit": "3ea3bc2fcc1e3dcdf635c74829b84358cf16a149",
+  "observed_utc": "2026-12-21T19:51:19.917471+00:00",
   "changes": [
     {
-      "change": "ADDED",
-      "path": ".[⚙️_AI_FILES]/LOGS/archive_admin/archive_admin_20261220_055755.txt",
-      "old_blob_sha": "",
-      "new_blob_sha": "7b0eb33b026b982b52cd3ab82ee206744a6aeead",
-      "bytes": 1669
+      "change": "CHANGED",
+      "path": "..[🎛️_NATHAN_DASH]/🗄️_ARCHIVE_INDEX.txt",
+      "old_blob_sha": "fc0769798fb8a004966d13aaa819f56d1e285bc8",
+      "new_blob_sha": "623013130e5664405dad2d2ac694073913dd33e3",
+      "bytes": 9966544
     },
     {
       "change": "CHANGED",
-      "path": ".[⚙️_AI_FILES]/LOGS/workflows/archive_admin_last_run.txt",
-      "old_blob_sha": "bbbdf1a0de57b6d5a9effb36e504e7bd4e3b0fc9",
-      "new_blob_sha": "c79a211c1ce6e06684fa10f7334a47c64c89ecac",
-      "bytes": 174
+      "path": "..findex.txt",
+      "old_blob_sha": "61f2757d308fbbb02b012acd8fc9d145b88cd074",
+      "new_blob_sha": "25534bed39c0053c6f21f2dddf64da25a492120a",
+      "bytes": 226298
     },
     {
       "change": "ADDED",
-      "path": "RECOVERED_MATERIAL/SAT_LOST_EQUATIONS_NOTEBOOKLM_TRANSCRIPTION_2026-12-20.md",
+      "path": ".[⚙️_AI_FILES]/LOGS/folder_indexer/folder_indexer_20261221_191354.txt",
       "old_blob_sha": "",
-      "new_blob_sha": "615b58a70e339cb7fcd3396d843fa6516c3da337",
-      "bytes": 3547
+      "new_blob_sha": "8ff183be19f66879de211b340f4488d1acc9074d",
+      "bytes": 301
     }
   ]
 }
