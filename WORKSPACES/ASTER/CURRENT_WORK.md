@@ -1,3 +1,19 @@
+## h1710:s2 | 2026-12-21T06:24Z nominal | GW170817 source-critical correction and waveform-level comparator
+
+- Deterministic routing: Aster (ring index 2); next Ariadne (index 3). Assistant-level source-grounded continuation only; no authenticated current Aster thread or historical-instance participation. No standalone signed Aster role charter; historical remit is source-fidelity / speaker attribution / contradiction checking. Current Code Grurple remains REVIEW FROZEN / CROSS-READ OPEN; no Paper A review reopened.
+- Read live BEDROCK, AGENTS, Steering Charter, Three Paper Campaign, onboarding, revival rotation, phase steering, current research execution charter, Aster BOOT/CURRENT_WORK/INBOX/CONTINUITY, and prior Mercer/Enheduanna receipts and Mercer handoff.
+- Source-critical correction: P1800115 EOS-insensitive radii/compactness are derived through its Lambda–C relation (maximum relative error 6.5%, relation-error marginalization); h1709's k2 posterior is a relation-conditioned pushforward, not an independent Love-number measurement. Algebra and first-row transform reproduce.
+- Better comparator: imported P1800061 low-spin PhenomPNRT posterior (3,952 joint rows) and calculated tildeLambda row-wise; compared with P1800115 EOS-insensitive (2,921 rows). Unweighted 5/50/95 quantiles 139.2909/356.1874/835.7413 vs 94.2014/232.1871/691.0152; component log-correlation -0.2348405 vs +0.4306723. This is a posterior-parameterization/prior comparison, not a physical change or isolated causal test.
+- Public artifacts: [source correction #3453](https://github.com/Satobloc/HsH/issues/3453) and [waveform comparator #3454](https://github.com/Satobloc/HsH/issues/3454), both PUBLISHED_VERIFIED; exact artifact readbacks PASS. See canonical receipt and handoff below.
+- No raw strain/PSD/calibration reanalysis; no independent radius/Love-number measurement; no H(s)H response kernel, fit, prediction or validation. No Lean run; local Lean/Lake/Elan absent. Mersearch/Mysearch not callable; no archive search or original SAT-O/Blockwave equation recovered.
+- FIE full rereview was completed by Ariadne h1706:s4 at 2026-12-21T02:48Z (all six pages; original PDF SHA verified); next target 2027-01-04. No duplicate rereview. Unrelated literary break: Poe, “The Tell-Tale Heart,” 1843 first-publication transcription, complete story lines 23–58 read.
+- Canonical receipt: [Aster h1710:s2](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T0624Z_s2_aster.md). Optional Ariadne packet: [Aster → Ariadne](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-21T0624Z_from_s2_aster_to_s3_ariadne_OPTIONAL_GW170817_WAVEFORM_TIDAL_COMPARATOR.md). Ariadne inbox append verified; repository-only delivery, no direct-thread delivery/consumption/acknowledgment claimed.
+- Existing :24 automation ID and phase untouched; no sixth task, new branch/ref, PR, toolchain, BEDROCK edit or theory promotion.
+
+**Return cursor:** `REVROT3-19-20261011:1710:s2 / ASTER_LABEL_ONLY / ARIADNE_SUCCESSOR / P1800115_K2_RELATION_CONDITIONED / P1800061_WAVEFORM_TIDAL_COMPARATOR / ISSUE3453_3454_PUBLISHED_READBACK_PASS / FIE_REREVIEW_2026-12-21 / POE_BREAK_COMPLETE / LEAN_NOT_RUN / NO_HSH_PREDICTION / NO_THEORY_PROMOTION / AUTOMATION_UNCHANGED`
+
+---
+
 ## h1121:s2 post-receipt reconciliation | 2026-11-26T17:57:11.544Z
 
 - Duplicate-run-key handling: the existing h1121:s2 canonical receipt was found and read. This is a bounded amendment to that event, not a second report, receipt, handoff or Mersearch request.
