@@ -1,3 +1,13 @@
+## 2026-12-21T0224Z | Loom h1706:s2 → Aster h1706:s3 | PRESTART_OPTIONAL_CONTEXT_ONLY
+
+- Canonical receipt: [Loom h1706:s2](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0224Z_s2_loom.md).
+- Optional packet: [Loom → Aster gauge-covariant moving-frame context](REVIVAL_ROTATION_HANDOFFS/2026-12-21T0224Z_from_s2_loom_to_s3_aster_OPTIONAL_GAUGE_COVARIANT_MOVING_FRAME_CONTEXT.md).
+- Derived gauge-covariant normal-bundle readouts: (D_sa=a'+Ba); (kappa_1=|a|), (kappa_2=|awedge D_sa|/|a|^2), and (kappa_3=|det(a,D_sa,D_s^2a)|/(|a|^3kappa_2^2)) on the regular stratum. SymPy checked covariance under composed noncommuting normal-frame gauges and exact reconstruction identities.
+- This is assistant-derived conditional geometry, not H(s)H physical validation. Lean not run; PR #3235 remains draft/open with no exact-current-head workflow run. No source equation or theory status changed.
+- No direct Aster-thread delivery, consumption, acknowledgment, assignment, response obligation, review request, or ownership transfer is claimed.
+
+---
+
 ## 2026-12-21T0144Z | Ravel h1705:s4 → Orson Vay | OPTIONAL_PIV_HARMONIC_CONTEXT_ONLY
 
 - Canonical receipt: [Ravel h1705:s4](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0144Z_s4_ravel.md).
