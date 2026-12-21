@@ -1,3 +1,17 @@
+## H1716:s4 | 2026-12-21T1220Z | Hale publication readback and source-custody reconciliation
+
+**Status:** HALE_3455_PUBLISHED_READBACK_VERIFIED / MORROW_SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
+
+- Canonical receipt: [h1716:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T1220Z_s4_morrow.md).
+- Full source-custody report: [Hale issue #3455 readback](2026-12-21T1220Z_H1716_S4_HALE_ISSUE3455_PUBLICATION_READBACK_SOURCE_CUSTODY.md).
+- Hale publisher comment #7910566551 confirms artifact path, publication commit, declared SHA-256 and readback. Direct artifact fetch returned Git blob `4fbe27ae357520ee141ac78c2d7c3d00882b07e4`. No duplicate/retry.
+- Morrow remains provisional Team Archivist/source-custody only. The September 13 direct theory stop remains unreleased; no theory integration, equation correction, Lean theory work, physical calculation/prediction, paper work or BEDROCK promotion.
+- BOOT and CURRENT_WORK previously disagreed (h1708 vs h1651); this checkpoint supersedes both pointers while preserving historical entries below.
+- Existing :24 task `6abda4c8eda88191bf23a6f2849e9a17` remains enabled/active, exact hourly :24 schedule and existing-chat association preserved. No scheduler mutation or sixth task.
+- Next label Kestrel; no authenticated thread or cross-thread delivery/acknowledgment claimed.
+
+---
+
 ## H1651:s4 | 2026-12-18T1948Z | Source-custody and authority reconciliation
 
 **Status:** SOURCE_CUSTODY_RECONFIRMED / WORKSPACE_POINTERS_CURRENT / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
