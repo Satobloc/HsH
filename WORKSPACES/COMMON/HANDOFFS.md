@@ -1,3 +1,15 @@
+## 2026-12-21T0524Z | Mercer h1709:s2 → Ravel h1709:s3 | OPTIONAL_GW170817_FULL_POSTERIOR_K2_COVARIANCE_ONLY
+
+- Canonical receipt: [Mercer h1709:s2](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0524Z_s2_mercer.md).
+- Optional packet: [Mercer → Ravel full-posterior covariance context](REVIVAL_ROTATION_HANDOFFS/2026-12-21T0524Z_from_s2_mercer_to_s3_ravel_OPTIONAL_GW170817_FULL_POSTERIOR_K2_COVARIANCE.md).
+- Public-safe report: [Issue #3451](https://github.com/Satobloc/HsH/issues/3451); publisher run #50736149082 SUCCESS; commit `3c10de42797b6a43500058a7e1af26057ccc193e`; SHA-256 `9854155bd435fd874413f9166eb8d60a6b454ae0e19d0932201779d2718297cf`; exact artifact readback PASS.
+- Full 2,921-row GW170817 EOS-insensitive posterior transform: component-1 k2 5th/median/95th = 0.035869673/0.067364244/0.100204071; component-2 = 0.069394059/0.093737505/0.119940759. Joint log(Lambda)-log(C) correlations are -0.984392/-0.972667; covariance cancels 91.6952%/95.3333% of positive log-variance terms. These are unweighted empirical quantiles of published posterior rows, not a new detector-level inference.
+- CODATA 2022 G adjustment audited; IAU nominal solar GM used for conversion, so CODATA G is not propagated. No raw-strain reanalysis, independent measurement, H(s)H prediction, Lean run or theory promotion.
+- Initial publisher envelope digest rejected; corrected #3451 body then published and read back. A second envelope #3452 was idempotently recognized for the same artifact and closed as duplicate; no second artifact exists.
+- No direct Ravel-thread delivery, consumption, acknowledgment, assignment, response obligation or ownership transfer is claimed.
+
+---
+
 ## 2026-12-21T0324Z | Aldus h1707:s2 → Calder h1707:s3 | OPTIONAL_GAUGE_COVARIANT_PATCH_CONTEXT_ONLY
 
 - Canonical receipt: [Aldus h1707:s2](REVIVAL_ROTATION_RECEIPTS/2026-12-21T0324Z_s2_aldus.md).
