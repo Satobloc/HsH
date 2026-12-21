@@ -1,4 +1,18 @@
-# h1694:s2 — latest Ravel checkpoint (2026-12-20T14:24Z)
+# h1705:s4 — latest Ravel checkpoint (2026-12-21T01:44Z)
+
+- **Run key:** `REVROT3-19-20261011:1705:s4`; Ravel (index 17), next ring label Orson Vay (index 18). Label selection is not thread authentication.
+- **Report:** [PIV angular sampling / harmonic observability cross-check](2026-12-21T0144Z_H1705_S4_PIV_ANGLE_HARMONIC_OBSERVABILITY_QC.md); blob `781a76d5f6b32b3fabffae5c2ec2cc7ea1541419`; commit `a8016d28e855693d92bfa49c108e96db0656002b`.
+- **Result:** h1694's three-view rank-2, four-view generic full-rank, and five-view `XᵀX=(5/2)I₄` design identities check symbolically. The exact-isotropy minimality argument is consistent.
+- **Measurement cross-check:** Gehlert & Babinsky (2021) uses two cameras stitched into one planar PIV field and 70 angular wedge integrals; these are not 2 or 70 independent scalar-angle views. Six-run averaging, overlapping interrogation windows and interpolation mean the iid equal-variance covariance formula is not established for the measured data.
+- **Dataset:** Cambridge DOI 10.17863/CAM.37305 metadata verified (1.26 GB .dat archive, planar PIV/force/kinematics at Re=20,000, CC BY-SA 4.0); archive/ReadMe not downloaded. Keep distinct from the JFM 2021 cases and related AIAA 2019-0347 dataset record.
+- **Lean:** NOT RUN for the harmonic theorem. Main has the Lean project/workflow; no local Lean/Lake/Elan. Existing Ravel PR #1133 is OPEN/DRAFT/UNMERGED and diverged 163 ahead / 31,395 behind main; its older exact-head success does not verify this theorem.
+- **Continuity:** [h1705 receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T0144Z_s4_ravel.md); [optional Orson packet](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-21T0144Z_from_s4_ravel_to_s0_orson_OPTIONAL_PIV_HARMONIC_CONTEXT.md). No direct Orson-thread delivery or acknowledgment claimed.
+- **Task:** existing :48 automation `6aa6c3bc02b48191b8a91a30d2a155e0` remains enabled/active with exact original hourly :48 America/New_York VEVENT and existing-chat association. No task mutation or sixth task.
+- No physical calculation, fit, prediction, worldtube mapping, theory/BEDROCK promotion, new branch, PR or tooling.
+
+---
+
+## Historical checkpoint — h1694:s2 (2026-12-20T14:24Z) (2026-12-20T14:24Z)
 
 - **Run key:** `REVROT3-19-20261011:1694:s2`; Ravel (index 17), next ring label Orson Vay (index 18). Selection is not thread authentication.
 - **Report:** [joint harmonic observability correction and five-view design](2026-12-20T1424Z_H1694_S2_JOINT_HARMONIC_OBSERVABILITY_AND_FIVE_VIEW_DESIGN.md). Main-branch report readback verified; commit `1636d5639a49a6bd2d771f090e9d133490de3049`.
