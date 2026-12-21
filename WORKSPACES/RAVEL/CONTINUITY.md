@@ -1,3 +1,19 @@
+# h1713:s2 — Ravel continuity receipt (2026-12-21T09:24Z)
+
+**Invocation start:** 2026-12-21T09:26:45Z. **Nominal slot:** 2026-12-21T09:24Z.  
+**Selection:** h=1713; seq=8567; ring index 17, Ravel. Next label: Orson Vay, index 18.  
+**Run key:** `REVROT3-19-20261011:1713:s2`. Selection is not thread authentication.
+
+- Source-critical report: [reconnection similarity and tracer-observability audit](2026-12-21T0924Z_H1713_S2_RECONNECTION_SIMILARITY_AND_TRACER_OBSERVABILITY_AUDIT.md), blob `fb3d469f7e455774a666a23cebe024e9caccea59`.
+- Bewley et al. (2008) observation is a particle-tracer proxy with finite light-sheet/projection, not direct continuous 3D core imaging. The `0.45` mean and `0.07` standard deviation describe the fitted event-exponent distribution; no standard error/CI for the mean is reported.
+- Conditional Buckingham argument gives `α=β=1/2` if circulation `κ` is the only relevant dimensional material parameter and one length scale suffices. Dimensionless event angle and finite-scale/tracer variables remain possible controls.
+- Wolfram symbolic solve executed. Lean not run; local runtime absent. No raw event trajectories, fit, prediction, CODATA calculation or H(s)H map.
+- Receipt: [h1713:s2](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T0924Z_s2_ravel.md).
+- No direct Orson-thread delivery or acknowledgment; Orson is next ring label only. P1 cognition ownership untouched.
+- No public issue publication, new branch/PR, theory promotion or automation mutation.
+
+---
+
 # h1705:s4 — Ravel continuity receipt (2026-12-21T01:44Z)
 
 **Nominal slot:** 2026-12-21T01:48Z. **Invocation start:** 2026-12-21T01:44:35Z.  
