@@ -92,10 +92,22 @@ theorem mean_brier_decomposition
       meanIndividualBrier p y - disagreementBenefit p := by
   have hnq : (n : ℚ) ≠ 0 := by
     exact_mod_cast (Nat.ne_of_gt hn)
-  have h := brier_decomposition_sum hn p y
-  dsimp [meanIndividualBrier, disagreementBenefit]
-  apply (div_eq_iff hnq).2
-  linarith
+  have hsum := brier_decomposition_sum hn p y
+  have hdiff :
+      (∑ i : Fin n, (p i - y)^2) -
+        (∑ i : Fin n, (p i - meanForecast p)^2) =
+          (n : ℚ) * (meanForecast p - y)^2 := by
+    linarith [hsum]
+  calc
+    (meanForecast p - y)^2 =
+        ((n : ℚ) * (meanForecast p - y)^2) / (n : ℚ) := by
+          field_simp [hnq]
+    _ = ((∑ i : Fin n, (p i - y)^2) -
+          (∑ i : Fin n, (p i - meanForecast p)^2)) / (n : ℚ) := by
+          rw [hdiff]
+    _ = meanIndividualBrier p y - disagreementBenefit p := by
+          simp [meanIndividualBrier, disagreementBenefit]
+          field_simp [hnq]
 
 /-- The disagreement term is nonnegative, but need not improve prediction. -/
 theorem disagreement_benefit_nonneg
@@ -104,9 +116,12 @@ theorem disagreement_benefit_nonneg
   unfold disagreementBenefit
   positivity
 
-#eval (meanForecast (fun i : Fin 3 => ([1/5, 1/2, 4/5] : Fin 3 → ℚ) i),
-  meanIndividualBrier (fun i : Fin 3 => ([1/5, 1/2, 4/5] : Fin 3 → ℚ) i) 1,
-  disagreementBenefit (fun i : Fin 3 => ([1/5, 1/2, 4/5] : Fin 3 → ℚ) i))
+def sampleForecast : Fin 3 → ℚ :=
+  fun i => if i.val = 0 then 1/5 else if i.val = 1 then 1/2 else 4/5
+
+#eval (meanForecast sampleForecast,
+  meanIndividualBrier sampleForecast 1,
+  disagreementBenefit sampleForecast)
 
 #print axioms centered_forecast_sum_zero
 #print axioms brier_decomposition_sum
