@@ -36,3 +36,7 @@ Current same-branch PR #2375 head: 1039797a22c5572ef316118ee4985427853afad2. Mod
 ## Latest run progress — 2026-12-22T20:12Z
 
 Exact-head Lean run #51157094380 remains IN_PROGRESS. Checkout completed; Lake dependency-manifest generation is still in progress; the Lean compilation step has not started. The current source module blob remains 9abbc8ad886095403bfa0d014e5c04f339258cb9 and contains no sorry/admit. This is source inspection only, not proof verification.
+
+## Brier-domain boundary
+
+The Lean theorem is an algebraic squared-error identity over arbitrary rationals. Interpreting it as the binary Brier decomposition additionally requires forecasts in [0,1] and outcome in {0,1}; those domain constraints are not encoded in the current module. Do not infer calibration, independence or empirical predictive value.
