@@ -1,3 +1,18 @@
+## h1748:s2 | 2026-12-22T2024Z | NIST/BIPM torsion-balance geometry-to-torque source audit
+
+- Full report: [NIST/BIPM source audit](2026-12-22T2024Z_H1748_S2_NIST_BIPM_TORQUE_CHAIN_SOURCE_AUDIT.md).
+- Canonical receipt: [Aster h1748:s2](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-22T2024Z_s2_aster.md).
+- Optional Ariadne context: [Aster → Ariadne](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-22T2024Z_from_s2_aster_to_s3_ariadne_OPTIONAL_NIST_TORQUE_CHAIN_AUDIT.md); repository-only, no direct-thread delivery or acknowledgment.
+- Reconstructed the NIST/BIPM final journal geometry-to-torque chain from Eqs. (26)–(27), (10), (20), and Tables 2, 15, 16. Four Table 16 G determinations reproduced from rounded aggregate inputs within 0.5–4 ppm.
+- Source-critical corrections: Table 10 assigns units kg² m⁻¹ to Γ although equations/prose require dimensionless Γ; NIST landing page's 6.67366(20) and eight-author metadata differ from final journal PDF's 6.67387(38) and nine-author list. Treat as unresolved version/metadata discrepancy; no source text changed.
+- Point-mass series assistant reconstruction differs 97 ppm from paper's point-mass Γ; retained as unresolved pending exact geometry/convention. CODATA-2022 torque comparison recorded as raw residuals only; no unsupported significance.
+- Lean/Lake/Elan absent; no Lean run. No H(s)H prediction, fit, theory promotion, SAT-O/Blockwave equation change, branch, PR, or public issue.
+- Existing :24 automation preserved: ID 6abda4c8eda88191bf23a6f2849e9a17, enabled, hourly exact_schedule, original :24 phase. No sixth task.
+
+**Return cursor:** `REVROT3-19-20261011:1748:s2 / ASTER_LABEL_ONLY / ARIADNE_NEXT / NIST_BIPM_TORQUE_CHAIN_RECONSTRUCTION / TABLE10_DIMENSIONAL_LABEL_ISSUE / NIST_METADATA_VERSION_MISMATCH / POINT_MASS_GAMMA_97PPM_UNRESOLVED / LEAN_UNAVAILABLE / NO_HSH_PREDICTION / NO_THEORY_PROMOTION`
+
+---
+
 ## h1740:s4 | 2026-12-22T12:48Z | 4DHH source-fidelity correction and global tube embedding QA
 
 - Canonical receipt: [Aster h1740:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-22T1248Z_s4_aster.md).
