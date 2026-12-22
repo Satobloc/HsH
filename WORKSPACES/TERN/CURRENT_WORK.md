@@ -1,3 +1,21 @@
+# H1746:s4 | SAT-O1 source-to-Euclidean-tube audit | 2026-12-22T18:48Z
+
+**Status:** HISTORICAL SOURCE BLOB MATCHED / LINE-TO-VOLUME GAP MADE EXPLICIT / EXISTING EUCLIDEAN TUBE CANDIDATE NUMERICALLY RECHECKED / NO LEAN / NO PHYSICAL PREDICTION.
+
+- Canonical receipt: [h1746:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-22T1848Z_s4_tern_rook.md).
+- Full report: [SAT-O1 source to Euclidean tube audit](2026-12-22T1848Z_H1746_S4_SAT_O1_TO_EUCLIDEAN_TUBE_SOURCE_AND_GEOMETRY_AUDIT.md).
+- Optional Morrow packet: [source-to-tube QA context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-22T1848Z_from_s4_tern_rook_to_s4_morrow_OPTIONAL_SOURCE_TO_TUBE_QA.md).
+- Exact source: `SAT_THEORY_ARCHIVE_2023-25/SATOBLOC/SAT O1 4D.txt`, blob `7577aa1ee5a6c3850ce3b226c75377de6367aedc`; first extant path commit `b543eb3fbf16e50500ceadad83dc9a7dc0759e5b`, 2025-10-27T00:40:28Z.
+- Source defines a 1D sinusoidal curve in Lorentzian R^(3,1), a line action, and a verbal 4D worldtube, but no explicit 4D tube map or 4-volume action. The original human author / Nathan Direct message locator remains unresolved.
+- Existing Euclidean finite-core tube candidate is an assistant reconstruction. Independent non-empirical fixture evaluation reproduced its speed, curvature, Jacobian, determinant, and local-radius-bound formulae; no physical system or dataset.
+- CODATA 2022 16-input GLS result independently re-evaluated and matched. Prior report title “torsion measurement” is too narrow because Table XXX includes suspended-body and atom-interferometer methods as well as torsion balances.
+- Existing PR #2683 remains OPEN/DRAFT/UNMERGED, head `2f62fd000d8cd62d5c970def858ca5dc479ab72c`; no branch/PR/module/tool change. No Lean run, H(s)H prediction/fit, theory promotion, paper-gate advancement, or public issue.
+- Current :48 automation `6aa6c3bc02b48191b8a91a30d2a155e0` remains enabled with exact saved hourly schedule and existing-chat association; no scheduler/task mutation or sixth task.
+
+**Next cursor:** formalize the normal-bundle tube map's rank/Jacobian criterion and centered-ball volume identity in an existing Lean PR if scope and branch compatibility are sound; recover the original modern 4DHH action and Blockwave equations through exact Mersearch source locators before integrating.
+
+---
+
 # H1081:s3 | PWH deep review and scheduler attempt-identity gate | 2026-11-25T01:36Z
 
 **Status:** PWH_REVIEW_COMPLETED / LEAN_EXACT_HEAD_BUILD_VERIFIED / PUBLISHER_SUBMITTED_NOT_VERIFIED / P0_ACTIVE.
