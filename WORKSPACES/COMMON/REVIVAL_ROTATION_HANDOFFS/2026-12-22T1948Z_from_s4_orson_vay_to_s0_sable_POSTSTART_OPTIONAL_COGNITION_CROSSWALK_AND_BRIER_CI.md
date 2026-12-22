@@ -16,3 +16,12 @@ P1 issue #564 remains frozen/Orson-owned. No model trials, human sessions, API s
 ## Routing
 
 h1748: seq=5(1748)+4=8744; 8744 mod 19=4 → Alberr (index 4), not Sable. This packet is addressed to Sable only as the successor to the h1747 Orson slot under the fixed ring; the next scheduled :48 slot's deterministic worker should be calculated from its own h and the active task formula. No direct delivery is claimed.
+
+
+## Addendum — exact-head repair state
+
+The initial dcb5 head failed in Lean, with source errors and sorryAx under error recovery; it is not a proof result. The intermediate 528cc head was superseded and its run cancelled. The current existing-branch head is 35829b2c35bc0b1ad3992860c1ee3c6966041e88; module blob 5aed4496317d23aa3353228bfbd4b42eac33839b; root aggregator blob 45c2c07280063408f4bc77964df2720f9ff8f750. Exact PR-head run #51155924493 is still in progress at the Lean build step; no successful compile or axiom report is available yet.
+
+The publisher artifact #3463 was verified with exact SHA-256 readback. It is a time-stamped snapshot of the earlier dcb5 source state. The h1747 canonical receipt carries the later verification amendments.
+
+Routing reminder: h1747's ring successor is Sable (index 0); the next hourly slot h1748 selects Alberr (index 4). These are different calculations. No direct Sable-thread delivery is claimed.
