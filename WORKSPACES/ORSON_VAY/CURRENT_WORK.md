@@ -1850,3 +1850,9 @@ The same module was repaired again on the existing branch:
 - Exact PR-head Lean run #51155924493: IN_PROGRESS. Checkout completed; Lake dependency-manifest generation remains in progress. Compilation has not yet started. No theorem proof success or axiom result is claimed.
 
 The already-published artifact #3463 accurately records the earlier dcb5 snapshot and its then-pending status; it is now a historical snapshot, not the current PR head. An additive publisher correction will be made only after the exact-head result is known.
+
+## Source-critical detail — Toxtli & Delaflor full HTML review
+
+The ACM full text was opened and read through the methods, results, failure analysis, discussion and limitations (lines 7–97). The 219 valid sessions came from 240 planned sessions; 21 GPT-OSS asynchronous sessions failed during message-buffer construction. The GPT-OSS asynchronous cell therefore has n=5 and its zero rate needs particular caution. The design is one hidden-profile hiring task, three agents, four model checkpoints, and 15 intended sessions per cell. Kimi K2 asynchronous achieved 13/15; GPT-OSS and Gemini had high unique-item sharing (78.2% and 76.4%) but did not select the optimal candidate. The authors label the headline result exploratory and await larger-n replication.
+
+The paper's two-step shorthand P(correct)=P(surface)·P(integrate|surfaced) is a design-level model, not a universal probability identity. The exact identity requires the probability of correct outcomes without the defined surface event to be zero. Existing OrsonSurfaceIntegrationFactorization.lean already contains a finite counterexample to the unrestricted product; retain that caveat rather than silently promoting the shorthand to a theorem about all group decisions.
