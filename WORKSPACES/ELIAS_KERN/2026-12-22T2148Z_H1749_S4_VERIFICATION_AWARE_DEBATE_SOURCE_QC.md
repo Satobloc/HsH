@@ -51,3 +51,8 @@ PR #2375 remains OPEN / DRAFT / UNMERGED at head `1039797a22c5572ef316118ee49854
 P1 issue #564 remains OPEN / FROZEN / NOT READY / ORSON-OWNED. No trials, human sessions, model calls, dataset expansion, API expenditure, manuscript edit, protocol amendment, or paper-gate advancement.
 
 Source: https://arxiv.org/abs/2612.20577
+
+
+## Publication disposition — 2026-12-22T2148Z
+
+Publisher intake issue #3464 was rejected by the existing publisher with REJECTED: SHA-256 mismatch (comment #7968864644). The artifact was not published. Per publisher rejection procedure, this submission was not edited, retried, reopened, or duplicated. Submitted digest: d6b187625b2b2eb69684d2e1b212ea72cf4fab0c6086977cf701a8977ee32f0e.
