@@ -184,3 +184,17 @@ The existing PR landscape was checked before adding the module:
 Exact-head Actions run 51118310354, job 157856843672, is running against PR head d90456522844f5925f3d7484780278b1072357d5. Exact PR-head checkout succeeded; Lake dependency-manifest generation succeeded; Lean installation/full-library compilation was still in progress at last readback. No compile success, theorem axiom result, or actual proof verification is claimed yet. Next run must inspect this exact run to completion and repair any failures on the same existing branch.
 
 The public artifact published earlier predates this module and is accurate as of its publication time. If this exact-head build succeeds, publish a concise additive correction through the same existing issue #3272 publisher. Do not create a duplicate issue or branch.
+
+
+## 10. First Lean build failure and same-branch repair
+
+Exact-head run 51118310354 / job 157856843672 checked out d90456522844f5925f3d7484780278b1072357d5 and reached the full 8,949-target library build. It failed only at ObliqueTubeSlice4D.lean:
+- ellipsoid-scaling proof: after clearing denominators, the goal retained both s² and |s|²; the first nlinarith proof did not use the equality in the required normalized form;
+- membership theorem: the rewrite left an explicit s ≠ 0 side goal.
+
+The other six target declarations compiled. The two failed declarations were reported with sorryAx by Lean's error recovery; they are not verified proofs. The repair was made on the same existing Ariadne branch:
+- repair commit: 2f62fd000d8cd62d5c970def858ca5dc479ab72c
+- new module blob: d1ae6dcb14ff06e4e54526856978fd2b3ecaa2d6
+- current PR head: 2f62fd000d8cd62d5c970def858ca5dc479ab72c
+
+New exact-head CI run 51119387301 / job 157860632502 was started against the repair head. At last readback it was in progress at checkout; no compile result is yet claimed. The PR body records the failed attempt and repair transparently.
