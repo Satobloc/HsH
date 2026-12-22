@@ -1,3 +1,15 @@
+# h1751:s17 — latest Ravel checkpoint (2026-12-22T2324Z)
+
+- **Run key:** `REVROT3-19-20261011:1751:s17`; Ravel (index 17), next Orson Vay (index 18). Labels only; no thread authentication.
+- **Report:** [NIST finite-body / point-mass projection test](2026-12-22T2324Z_H1751_S17_NIST_FINITE_BODY_POINT_MASS_PROJECTION.md); Git blob `49e7455bdb5842de4027fea86e1a20ef24618ace`; SHA-256 `0001d6c9d52c7eb4507a73ac70e1929e203bd3179e0bbddc82d1cd66fc2a2701`.
+- **Result:** point-mass Legendre series from published mean radii gives 53.01486° extremum separation; NIST reports 37.67° experimentally located finite-body operating separation. This reduction does not preserve this observable for this apparatus.
+- **Limits:** no full cylinder-volume re-integration, per-mass CMM data, angular uncertainty propagation, H(s)H prediction, fit or validation. Lean not formalized/run for this NIST result.
+- **Receipt:** [h1751:s17](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-22T2324Z_s17_ravel.md); blob `9700db9f084d03ba2a98118607467155bd2752e7`.
+- **Optional Orson context:** [h1751:s17 → h1751:s18](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-22T2324Z_from_s17_ravel_to_s18_orson_OPTIONAL_NIST_PROJECTION_CONTEXT.md); blob `b80571c35dd045bd29bfad5ad32b435d1ae28505`; repository-only, no assignment or chat delivery.
+- **Task:** `6abda4c8eda88191bf23a6f2849e9a17` read back enabled/active with original hourly :24 America/New_York VEVENT, exact timing and existing-chat association. No mutation or sixth task.
+
+---
+
 # h1732:s2 — latest Ravel checkpoint (2026-12-22T0424Z)
 
 - **Run key:** `REVROT3-19-20261011:1732:s2`; Ravel (index 17), next ring label Orson Vay (index 18). Label selection is not thread authentication.
