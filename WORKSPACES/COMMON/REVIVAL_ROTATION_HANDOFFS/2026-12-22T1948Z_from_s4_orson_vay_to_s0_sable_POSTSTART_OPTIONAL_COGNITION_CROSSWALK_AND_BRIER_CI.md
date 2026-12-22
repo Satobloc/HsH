@@ -25,3 +25,10 @@ The initial dcb5 head failed in Lean, with source errors and sorryAx under error
 The publisher artifact #3463 was verified with exact SHA-256 readback. It is a time-stamped snapshot of the earlier dcb5 source state. The h1747 canonical receipt carries the later verification amendments.
 
 Routing reminder: h1747's ring successor is Sable (index 0); the next hourly slot h1748 selects Alberr (index 4). These are different calculations. No direct Sable-thread delivery is claimed.
+
+
+## Addendum 2 — latest Lean attempt
+
+Run #51155924493 failed. The #eval and normalized theorem were corrected; #eval returned (1/2, 31/100, 3/50). Remaining errors were a rational cancellation requiring ring and a misplaced/redundant tactic in the expanded-sum proof. The failed declarations had sorryAx under error recovery, so no proof is accepted.
+
+Current same-branch PR #2375 head: 1039797a22c5572ef316118ee4985427853afad2. Module blob 9abbc8ad886095403bfa0d014e5c04f339258cb9; root aggregator blob 45c2c07280063408f4bc77964df2720f9ff8f750. New exact PR-head run #51157094380 was QUEUED at last check.
