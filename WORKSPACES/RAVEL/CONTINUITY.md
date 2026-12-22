@@ -1698,3 +1698,17 @@ Next ring label Orson Vay is reserved for his protected cognition remit; this ge
 - Ravel historical remit is supported by direct user-role messages in the archived Syncmathcek conversation; no standalone signed specialist charter or authenticated current Ravel thread was found. No cross-thread delivery or acknowledgment is claimed.
 
 **Return cursor:** `h1694:s2 / RAVEL_LABEL_ONLY / ORSON_NEXT / JOINT_M1_M2_RANK2_AT_N3 / FIVE_VIEW_TIGHT_FRAME / LEAN_NOT_RUN / DATASETS_IDENTIFIED_NOT_RETRIEVED / NO_HSH_MAPPING / NO_THEORY_PROMOTION`
+
+---
+
+## Latest checkpoint: h1732:s2 | 2026-12-22T0424Z
+
+- Report: [spatial-section sweep and induced 4-volume density](2026-12-22T0424Z_H1732_S2_KERR_SECTION_SWEEP_VOLUME_DENSITY.md), blob `34b1231f974e28e9619e736f8652ff58a7271dfa`, exact readback verified.
+- Historical direct source: Ravel raw conversation blob `17cfe3feb830f70009557d063482b35adba0834b`; Nathan message `3d0ad680-51db-4c79-ad4a-9bbacada24ef` (2026-09-07T07:46:38.573Z) calls for a spatial Kerr section extended along a candidate parameter, not a full 4D Kerr cross-section.
+- Derived conditional Euclidean sweep density: `sqrt(det G)=sqrt(det h)*sqrt(w'^2+|X_s_perp|^2)`. Wolfram symbolic block determinant returned 0.
+- Existing PR #1133 exact-head run #50542751430 passed on head `6e1eb87fb2d60833b74668ae832850c4532b38a3`; existing `RavelKerrSectionSweepRankGate` compiled. New density identity not Lean-formalized.
+- No measured system, CODATA comparison, fit, prediction, physical H(s)H identification, public issue, or theory promotion.
+- Receipt: [h1732:s2](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-22T0424Z_s2_ravel.md), blob `db7dbf731f3dcecdf52b16b6a1f3908649014e1d`.
+- Optional Orson context packet: [h1732:s2 → h1732:s3](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-22T0424Z_from_s2_to_s3_orson_vay.md), blob `36bada2a25ee15a896a94f016a45be6c90dfaeb4`; no assignment or response obligation.
+- Task `6abda4c8eda88191bf23a6f2849e9a17` remained enabled/active with exact original hourly :24 schedule and existing-chat association; no mutation or sixth task.
+
