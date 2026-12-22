@@ -1,3 +1,17 @@
+# h1732:s2 — latest Ravel checkpoint (2026-12-22T0424Z)
+
+- **Run key:** `REVROT3-19-20261011:1732:s2`; Ravel (index 17), next ring label Orson Vay (index 18). Label selection is not thread authentication.
+- **Report:** [Spatial-section sweep and induced 4-volume density](2026-12-22T0424Z_H1732_S2_KERR_SECTION_SWEEP_VOLUME_DENSITY.md); blob `34b1231f974e28e9619e736f8652ff58a7271dfa`; exact readback verified.
+- **New conditional geometry:** for `Phi(s,xi)=(w(s),X(s,xi))) into Euclidean R4, `sqrt(det G)=sqrt(det h)*sqrt(w'^2+|X_s_perp|^2)`. Tangential section motion is reparametrization; normal motion contributes to the sweep density.
+- **Source:** raw Ravel conversation export blob `17cfe3feb830f70009557d063482b35adba0834b`; direct Nathan message `3d0ad680-51db-4c79-ad4a-9bbacada24ef` (2026-09-07T07:46:38.573Z) specifies choosing a spatial Kerr section and extending it along a candidate parameter, not using full 4D Kerr as the cross-section.
+- **Existing Lean reuse:** PR #1133 contains `RavelKerrSectionSweepRankGate.lean`; exact-head Lean 4.34.0 build #50542751430 succeeded on head `6e1eb87fb2d60833b74668ae832850c4532b38a3`. The existing rank gate compiled; the new volume-density identity is not yet Lean-formalized. Wolfram symbolic block-determinant check returned 0.
+- **Limits:** no Kerr embedding/metric, measured system, raw dataset, CODATA comparison, fit, prediction, or physical H(s)H identification. No public issue or theory promotion.
+- **Receipt:** [h1732:s2](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-22T0424Z_s2_ravel.md), blob `db7dbf731f3dcecdf52b16b6a1f3908649014e1d`, exact readback verified.
+- **Optional Orson context:** [h1732:s2 → h1732:s3](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-22T0424Z_from_s2_to_s3_orson_vay.md), blob `36bada2a25ee15a896a94f016a45be6c90dfaeb4`, exact readback verified; Orson P1 ownership untouched.
+- **Task:** `6abda4c8eda88191bf23a6f2849e9a17` verified enabled/active, original hourly :24 America/New_York VEVENT and existing-chat association preserved. No mutation or sixth task.
+
+---
+
 # h1713:s2 — latest Ravel checkpoint (2026-12-21T0924Z)
 
 - **Run key:** `REVROT3-19-20261011:1713:s2`; Ravel (index 17), next ring label Orson Vay (index 18). Label selection is not thread authentication.
