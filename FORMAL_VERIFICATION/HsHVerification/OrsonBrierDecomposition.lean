@@ -33,7 +33,8 @@ theorem centered_forecast_sum_zero
     (∑ i : Fin n, (p i - meanForecast p)) = 0 := by
   have hnq : (n : ℚ) ≠ 0 := by
     exact_mod_cast (Nat.ne_of_gt hn)
-  simp [meanForecast, Finset.sum_sub_distrib, hnq]
+  simp [meanForecast, Finset.sum_sub_distrib]
+  field_simp [hnq]
 
 /-- Exact finite-group Brier decomposition.
 
@@ -80,7 +81,6 @@ theorem brier_decomposition_sum
     _ = (∑ i : Fin n, (p i - m)^2) +
           (n : ℚ) * (m - y)^2 := by
           rw [hcenter]
-          ring
     _ = (n : ℚ) * (meanForecast p - y)^2 +
           (∑ i : Fin n, (p i - meanForecast p)^2) := by
           simp [m, add_comm]
