@@ -198,3 +198,8 @@ The other six target declarations compiled. The two failed declarations were rep
 - current PR head: 2f62fd000d8cd62d5c970def858ca5dc479ab72c
 
 New exact-head CI run 51119387301 / job 157860632502 was started against the repair head. At last readback it was in progress at checkout; no compile result is yet claimed. The PR body records the failed attempt and repair transparently.
+
+
+## 11. Latest exact-head CI readback
+
+At the final readback, repair run 51119387301 / job 157860632502 had completed setup, checkout and exact-head assertion. Lake dependency-manifest generation was in progress; Lean installation/full-library compilation had not yet started. No compile success or target theorem axiom report is claimed.
