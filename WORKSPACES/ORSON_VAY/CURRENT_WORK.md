@@ -1856,3 +1856,13 @@ The already-published artifact #3463 accurately records the earlier dcb5 snapsho
 The ACM full text was opened and read through the methods, results, failure analysis, discussion and limitations (lines 7–97). The 219 valid sessions came from 240 planned sessions; 21 GPT-OSS asynchronous sessions failed during message-buffer construction. The GPT-OSS asynchronous cell therefore has n=5 and its zero rate needs particular caution. The design is one hidden-profile hiring task, three agents, four model checkpoints, and 15 intended sessions per cell. Kimi K2 asynchronous achieved 13/15; GPT-OSS and Gemini had high unique-item sharing (78.2% and 76.4%) but did not select the optimal candidate. The authors label the headline result exploratory and await larger-n replication.
 
 The paper's two-step shorthand P(correct)=P(surface)·P(integrate|surfaced) is a design-level model, not a universal probability identity. The exact identity requires the probability of correct outcomes without the defined surface event to be zero. Existing OrsonSurfaceIntegrationFactorization.lean already contains a finite counterexample to the unrestricted product; retain that caveat rather than silently promoting the shorthand to a theorem about all group decisions.
+
+## Brier proof repair 2 — 2026-12-22T20:08Z
+
+Exact-head run #51155924493 completed FAILURE on head 35829b2c35bc0b1ad3992860c1ee3c6966041e88. The sample #eval and normalized theorem no longer generated errors; the eval returned (1/2, 31/100, 3/50). Two remaining proof-script issues were identified: centered-sum field_simp left a scalar cancellation requiring ring; in the expanded sum proof a ring tactic followed a rewrite that already closed that subgoal, while the subsequent centered-term rewrite left a simple polynomial identity requiring ring. The failed declarations reported sorryAx under Lean error recovery; no proof is accepted from this run.
+
+Repaired on the same existing PR #2375 branch:
+- Current head: 1039797a22c5572ef316118ee4985427853afad2.
+- Module blob: 9abbc8ad886095403bfa0d014e5c04f339258cb9.
+- Root aggregator blob: 45c2c07280063408f4bc77964df2720f9ff8f750.
+- Exact PR-head Lean run #51157094380: QUEUED at last check. No compilation result yet.
