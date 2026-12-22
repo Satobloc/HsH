@@ -1866,3 +1866,7 @@ Repaired on the same existing PR #2375 branch:
 - Module blob: 9abbc8ad886095403bfa0d014e5c04f339258cb9.
 - Root aggregator blob: 45c2c07280063408f4bc77964df2720f9ff8f750.
 - Exact PR-head Lean run #51157094380: QUEUED at last check. No compilation result yet.
+
+## Current Lean run progress — 2026-12-22T20:09Z
+
+Run #51157094380 has started for exact PR head 1039797a22c5572ef316118ee4985427853afad2. The verification job is IN_PROGRESS; checkout is still running, and Lake manifest generation / Lean compilation have not yet started. No proof-success claim.
