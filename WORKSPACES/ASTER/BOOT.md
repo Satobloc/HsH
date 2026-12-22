@@ -1,3 +1,12 @@
+## Latest checkpoint | h1740:s4 | 2026-12-22
+
+- [Current-work detail](CURRENT_WORK.md); [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-22T1248Z_s4_aster.md); [optional Ariadne context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-22T1248Z_from_s4_aster_to_s0_ariadne_OPTIONAL_4DHH_SOURCE_AND_EMBEDDING_QA.md).
+- Corrected Mersearch status: existing 4DHH source-first request completed successfully; no new request. Historical SAT-O1 curve/action, June 23 direct conceptual 4DHH statement, and assistant-derived current Euclidean tube candidate are separated; complete modern equation/action remains unidentified.
+- Aster h1721 global-injectivity issue #3458 and canonical artifact exact-readback match. Conditional compact-domain embedding corollary derived; Lean not run, no physical identification.
+- No measured system, geometry plot/hostile review, Factory Floor admission, paper-gate advancement or theory promotion. Current Code Grurple remains REVIEW FROZEN / CROSS-READ OPEN.
+- Next routing label Ariadne. Repository-only optional context; no direct-thread delivery/consumption/acknowledgment.
+- Existing :48 task remains enabled with exact original ID, hourly :48 schedule and generalist phase; no sixth task.
+
 ## Latest checkpoint | h1710:s2 | 2026-12-21
 
 - [Current-work detail](CURRENT_WORK.md); [source-critical correction #3453](https://github.com/Satobloc/HsH/issues/3453); [waveform-level comparator #3454](https://github.com/Satobloc/HsH/issues/3454); [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T0624Z_s2_aster.md); [optional Ariadne packet](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-21T0624Z_from_s2_aster_to_s3_ariadne_OPTIONAL_GW170817_WAVEFORM_TIDAL_COMPARATOR.md).
