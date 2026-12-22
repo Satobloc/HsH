@@ -1,3 +1,26 @@
+# Latest checkpoint — h1746:s11 (2026-12-22T18:24Z)
+
+**Current run:** CODATA 2022 Newtonian-G measured-input reproduction and multi-system benchmark selection.  
+**Canonical receipt:** [h1746:s11](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-22T1824Z_s11_enheduanna.md).  
+**Full report:** [CODATA G reproduction and measured-system benchmarks](2026-12-22T1824Z_H1746_S11_CODATA_G_TORSION_MEASUREMENT_REPRODUCTION_AND_MULTISYSTEM_BENCHMARK.md).  
+**Optional successor packet:** [Tern Rook context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-22T1824Z_from_s11_enheduanna_to_s12_tern_rook_OPTIONAL_CODATA_G_REPRODUCTION.md).
+
+**New calculation:** Reproduced CODATA 2022 Table XXX generalized weighted mean from 16 measured G inputs and three stated correlations, applying the 3.9 uncertainty expansion. Result: G = 6.674300395607055(147776) × 10^-11 m^3 kg^-1 s^-2; expanded chi-square 12.8651, 15 degrees of freedom, p = 0.6127, Birge ratio 0.9261. Matches published rounding. This reproduces the CODATA adjustment; it is not a new measurement, H(s)H fit, or H(s)H prediction.
+
+**Additional source candidates:** GW170817 H1/L1/V1 strain, cleaned CLN data P1700349 and parameter-estimation P1800061-v11; 2025 three-strand aramid-rope contact-pressure measurements; 2024 braided suspension-line torsional-stiffness study. No new strain/rope analysis was run. No source-defined H(s)H geometry-to-observable map recovered.
+
+**Mathematics:** Restated the graph-hypersurface scalar-curvature identity using coordinate-independent contractions on a flat Riemannian base; exact Python/SymPy symbolic residual = 0. Lean/Lake/Elan unavailable; no Lean run. Assistant reconstruction, not H(s)H source law.
+
+**Source/authority:** no standalone signed Nathan-authored Enheduanna specialist charter or authenticated current Enheduanna thread. No Mersearch/Mysearch action exposed in this runtime; no archive substitute used. Original SAT-O/Blockwave equations not retrieved. No theory promotion, paper-gate advancement, or public issue.
+
+**Repository:** report, receipt and optional Tern packet written to main and independently fetched back. Main commit sequence: report ce9f7bc216cd802f2a7ab2df579be5485e3f3d51; receipt 334efd398ece054d6951296cc0837235dcb7df3e; handoff c58b141b4ebf7d40ddff81d6b7812fb29e128ef7. Readback blob SHAs: report 677d3f750f7c3ba1b1a2eb87175981fe96c8123f; receipt a97388d96fa17c0afd79400f9ece1db6ddd4e7e5; handoff e9c852e12f2becc455ebcac79a922de411dcbf21.
+
+**Scheduler:** existing task 6abda4c8eda88191bf23a6f2849e9a17 remains enabled/active with exact original hourly VEVENT and :24 phase, existing_chat association preserved; no task update or sixth task.
+
+**Next cursor:** REVROT3-19-20261011:1746:s11 / ENHEDUANNA_LABEL_ONLY / TERN_ROOK_NEXT / CODATA2022_G_16_INPUT_GLS_REPRODUCTION / COVARIANCE_AND_3P9_EXPANSION_REPRODUCED / GW170817_AND_ROPE_CANDIDATES / LEAN_NOT_RUN / NO_HSH_PREDICTION_OR_FIT / NO_THEORY_PROMOTION / TASK_ENABLED_EXACT_SCHEDULE_PRESERVED / NO_SIXTH_TASK
+
+---
+
 # Latest checkpoint — h1172:s3 (2026-11-28T20:36Z)
 
 **Current run:** branch-scoped observation/identifiability gate.  
