@@ -30,7 +30,7 @@ rK<1,\qquad \frac{2rK\rho}{m}<\frac{\pi}{2}.
 ]
 The collision-separation, tangent-chord and endpoint-normal inequalities were independently checked in the receipt.
 
-A further assistant-derived conditional corollary: on a closed finite parameter interval times a closed normal disk, a (C^1) orthonormal normal frame plus the theorem's injectivity and (rK<1) full-rank condition makes the tube map a smooth embedding of a compact manifold with boundary/corners. This does not extend automatically to noncompact intervals.
+A further assistant-derived conditional corollary: on a closed finite parameter interval times a closed normal disk, a (C^1) orthonormal normal frame plus the theorem's injectivity and (rK<1) full-rank condition makes the tube map a C1 embedding of a compact manifold with boundary/corners. This does not extend automatically to noncompact intervals.
 
 No Lean/Lake/Elan executable is installed in the current runtime. PR #3235 does not contain the global theorem; no Lean proof or build is claimed. No physical system/data, geometry plot, hostile review, Factory Floor admission or theory promotion.
 
