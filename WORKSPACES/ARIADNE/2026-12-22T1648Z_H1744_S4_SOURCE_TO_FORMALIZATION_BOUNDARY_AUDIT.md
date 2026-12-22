@@ -16,7 +16,7 @@ Historical Ariadne conversation in HsH:
 
 - Conversation ID: 6ab339d2-8fb4-83ea-b728-c8001a034371
 - Raw Git blob: df9c7a1fbddaa523f0b69cced8d761433490a454
-- Parsed HsH blob: 8 outer user-role messages; 6,021,301 JavaScript characters in the fetched JSON string.
+- Parsed HsH blob: 8 outer user-role messages; 6,021,301 UTF-16 code units in the fetched JavaScript string in the fetched JSON string.
 
 An earlier checkpoint recorded a different Library-export copy with 10 user-role messages and 6,226,127 bytes. Its digest was not reverified in this run. These copies are not assumed byte-identical; the export-copy discrepancy is unresolved. The Git blob actually read in this run is the source for the eight-message count.
 
