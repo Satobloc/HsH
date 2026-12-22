@@ -118,14 +118,15 @@ theorem sliceQuadratic_ellipsoidScale (a s : ℝ) (hs : s ≠ 0)
   have hAbsSq : |s| ^ 2 = s ^ 2 := by rw [sq_abs]
   simp [sliceQuadratic, ellipsoidScale, unitBallQuadratic]
   field_simp [hAbs]
-  nlinarith [hAbsSq]
+  rw [← hAbsSq]
+  ring
 
 /-- For a > 0, the scaling maps the unit ball exactly onto the slice ellipsoid. -/
 theorem ellipsoidScale_membership_iff (a s : ℝ) (ha : 0 < a)
     (hs : s ≠ 0) (z : Fin 3 → ℝ) :
     sliceQuadratic s (ellipsoidScale a s z) ≤ a ^ 2
       ↔ unitBallQuadratic z ≤ 1 := by
-  rw [sliceQuadratic_ellipsoidScale]
+  rw [sliceQuadratic_ellipsoidScale a s hs z]
   have ha2 : 0 < a ^ 2 := by positivity
   constructor <;> intro h <;> nlinarith
 
