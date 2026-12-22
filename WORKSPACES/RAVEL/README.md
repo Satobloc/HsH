@@ -1,7 +1,7 @@
 # h1751:s17 — latest Ravel checkpoint (2026-12-22T2324Z)
 
 - **Run key:** `REVROT3-19-20261011:1751:s17`; Ravel (index 17), next Orson Vay (index 18). Labels only; no thread authentication.
-- **Report:** [NIST finite-body / point-mass projection test](2026-12-22T2324Z_H1751_S17_NIST_FINITE_BODY_POINT_MASS_PROJECTION.md); Git blob `49e7455bdb5842de4027fea86e1a20ef24618ace`; SHA-256 `0001d6c9d52c7eb4507a73ac70e1929e203bd3179e0bbddc82d1cd66fc2a2701`.
+- **Report:** [NIST finite-body / point-mass projection test](2026-12-22T2324Z_H1751_S17_NIST_FINITE_BODY_POINT_MASS_PROJECTION.md); Git blob `49e7455bdb5842de4027fea86e1a20ef24618ace`; Git blob SHA-1 `49e7455bdb5842de4027fea86e1a20ef24618ace`.
 - **Result:** point-mass Legendre series from published mean radii gives 53.01486° extremum separation; NIST reports 37.67° experimentally located finite-body operating separation. This reduction does not preserve this observable for this apparatus.
 - **Limits:** no full cylinder-volume re-integration, per-mass CMM data, angular uncertainty propagation, H(s)H prediction, fit or validation. Lean not formalized/run for this NIST result.
 - **Receipt:** [h1751:s17](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-22T2324Z_s17_ravel.md); blob `9700db9f084d03ba2a98118607467155bd2752e7`.
