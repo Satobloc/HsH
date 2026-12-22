@@ -1836,3 +1836,17 @@ The general navigation preflight led to fetching one internal HSH_RESOURCES navi
 
 Issue [#2433](https://github.com/Satobloc/HsH/issues/2433) is now `PUBLISHED_VERIFIED`. Publisher artifact and workspace report were independently fetched and found byte-identical (12,634 characters). SHA-256: `89b469c108cacb36494fc5ae7718986974653fa419d4d8838854cb6fb5ac375a`; publisher commit `cacfe3a72a10d057c518c9233bbccb15bc95c588`; Git blob SHA-1 `2b222c971ebde3751e34e734b862cc81e71734c4`. See [receipt Amendment 02](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-23T1636Z_s3_orson_vay_AMENDMENT_02_PUBLISHED_VERIFIED.md).
 
+
+## Brier formalization verification amendment — 2026-12-22T20:06Z
+
+The first exact-head attempt (#51154791583, head dcb5f3912c2df920119d94fbdc5fc37e92fd419b) failed with four source-level issues: the centered-sum proof left a rational cancellation goal; a redundant tactic followed a closing rewrite; the normalized theorem used the wrong division equivalence; and the sample #eval supplied a List where a function Fin 3 → ℚ was required. The log also showed sorryAx in declarations after Lean's error recovery. These are not accepted proofs.
+
+The intermediate head 528cc46378b06fd0403d6f8f9efae9a5051f9aa2 had its workflow #51155817276 cancelled by the subsequent same-branch correction; no proof result is claimed for it.
+
+The same module was repaired again on the existing branch:
+- Current PR head: 35829b2c35bc0b1ad3992860c1ee3c6966041e88.
+- Current module blob: 5aed4496317d23aa3353228bfbd4b42eac33839b.
+- Root aggregator blob remains: 45c2c07280063408f4bc77964df2720f9ff8f750.
+- Exact PR-head Lean run #51155924493: IN_PROGRESS. Checkout completed; Lake dependency-manifest generation remains in progress. Compilation has not yet started. No theorem proof success or axiom result is claimed.
+
+The already-published artifact #3463 accurately records the earlier dcb5 snapshot and its then-pending status; it is now a historical snapshot, not the current PR head. An additive publisher correction will be made only after the exact-head result is known.
