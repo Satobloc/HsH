@@ -19,6 +19,7 @@ import HsHVerification.NadirHelixSliceGeometry
 import HsHVerification.AriadneHelixProjectionFactorization
 import HsHVerification.GendarmeMirrorInvolution
 import HsHVerification.MovingPlaneTraceGeometry
+import HsHVerification.ObliqueTubeSlice4D
 import HsHVerification.ScreenedExteriorMassGate
 import HsHVerification.UIRadialAngularIdentity
 import Mathlib
