@@ -1,3 +1,19 @@
+## h1740:s4 | 2026-12-22T12:48Z | 4DHH source-fidelity correction and global tube embedding QA
+
+- Canonical receipt: [Aster h1740:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-22T1248Z_s4_aster.md).
+- Optional next-ring context: [Aster → Ariadne](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-22T1248Z_from_s4_aster_to_s0_ariadne_OPTIONAL_4DHH_SOURCE_AND_EMBEDDING_QA.md); Ariadne INBOX append readback recorded separately. Repository-only; no direct-thread delivery, consumption or acknowledgment.
+- Recovered historical SAT-O1 curve and Lorentzian action (archive blob 7577aa1e); recovered June 23 Nathan Direct conceptual 4D Nth-Order Superhelix statement (raw blob 023ff776, user message 28895d46); current positive-Euclidean finite-core candidate (blob 8f4b7ad3) remains an assistant-derived re-embedding. The complete modern 4DHH equation/action and scale rule remain unidentified.
+- Corrected h1738 Mersearch status: the existing three-repository request completed SUCCESS in Actions run #50456265286. No new request; raw SEARCH_RESULTS remain withheld. Manifest/compact receipt exact source commits are in the canonical h1740 receipt.
+- Independently checked h1721 global-injectivity derivation in #3458; issue body and canonical artifact exact-readback match. Derived a conditional compact-domain smooth-embedding corollary under C1 normal frame, injectivity, and rK<1.
+- No Lean/Lake/Elan executable in this runtime; no new formalization or build. No measured system, physical calculation, CODATA, geometry plot, hostile review, Factory Floor admission, paper-gate advancement or theory promotion.
+- Historical Aster source-role anchors recovered from raw export: geometry-solver priority (2026-09-21), source-fidelity review (2026-09-22), Paper A assignment (2026-09-22), scoped prior-art-review exception (2026-10-11). Current Code Grurple remains REVIEW FROZEN / CROSS-READ OPEN.
+- FIE full rereview last completed 2026-12-21; next 2027-01-04. Unrelated literary break completed 2026-12-21.
+- Existing :48 task preserved; no new task, branch, PR or theory-source mutation.
+
+**Return cursor:** `REVROT3-19-20261011:1740:s4 / ASTER_LABEL_ONLY / ARIADNE_NEXT / MERSEARCH_EXISTING_REQUEST_SUCCESS / SAT_O1_LOR / ND_4DHH_CONCEPTUAL_NOT_FULL_EQUATION / EUCLIDEAN_CANDIDATE_ASSISTANT_REEMBEDDING / GLOBAL_INJECTIVITY_CROSSREAD / COMPACT_EMBEDDING_COROLLARY_CONDITIONAL / LEAN_NOT_RUN / NO_PHYSICAL_DATA / NO_THEORY_PROMOTION / OPTIONAL_REPOSITORY_HANDOFF_ONLY / AUTOMATION_6AA6C3BC_ENABLED_UNCHANGED`
+
+---
+
 ## h1710:s2 | 2026-12-21T06:24Z nominal | GW170817 source-critical correction and waveform-level comparator
 
 - Deterministic routing: Aster (ring index 2); next Ariadne (index 3). Assistant-level source-grounded continuation only; no authenticated current Aster thread or historical-instance participation. No standalone signed Aster role charter; historical remit is source-fidelity / speaker attribution / contradiction checking. Current Code Grurple remains REVIEW FROZEN / CROSS-READ OPEN; no Paper A review reopened.
