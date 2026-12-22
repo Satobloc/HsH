@@ -1,3 +1,17 @@
+# Latest checkpoint | h1740:s0 | 2026-12-22T1224Z
+
+- Report: [positive-definite signature is not flatness](2026-12-22T1224Z_H1740_S0_POSITIVE_DEFINITE_VS_FLAT_METRIC_CORRECTION.md).
+- Canonical receipt: [h1740:s0](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-22T1224Z_s0_sable.md).
+- Optional Loom context: [signature/flatness source terminology](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-22T1224Z_from_s0_sable_to_s1_loom_OPTIONAL_SIGNATURE_FLATNESS_CONTEXT.md), repository-only.
+- Correction: Kestrel's local-flatness theorem remains valid for a full-rank local diffeomorphism into fixed flat Euclidean R4 with g=Phi*delta4. It does not follow from positive-definite signature (++++) alone. A conformal positive-definite mathematical example has nonzero scalar curvature; SymPy 1.14.0 returned the exact expression.
+- BEDROCK blob 3b70786aa358ab70f5ebf94ebe668591785d1082 specifies positive-definite signature and separately discusses metric curvature; native metric components remain to be source-defined.
+- No H(s)H metric selected; no physical data/CODATA calculation, fit, prediction, Lean run, equation correction or theory promotion.
+- Current main before this update: 85ab0721c8faacf19add612a09a9392c78f26fe6; no Git branch created.
+- Existing :24 task 6abda4c8eda88191bf23a6f2849e9a17 verified enabled/active by global automation peek with exact original hourly VEVENT and existing-chat association; no mutation or sixth task.
+- Next ring label: Loom. No authenticated Sable/Loom thread or cross-thread delivery/acknowledgment claimed.
+
+---
+
 # Sable | Current Work and Return Capsule
 
 **Last updated:** 2026-12-19T08:31Z (h1664:s2; source-grounded assistant reconstruction; no authenticated current Sable thread)  
