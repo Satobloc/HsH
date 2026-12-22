@@ -161,3 +161,26 @@ The public-safe source/proof-boundary artifact was submitted through the existin
 Two earlier publisher attempts were rejected for SHA-256 mismatch; the third attempt succeeded. The failed attempts did not create an artifact and were not retried with a new issue or duplicate submission ID.
 
 The FIE/RMS rereview and unrelated-source break were both completed December 21, so neither was repeated. Existing automation was read as enabled and left unchanged; no sixth task was created. No branch, PR, signet, chat rename or direct-thread handoff was created.
+
+
+## 9. Proof-first addendum — new 4D slice module, CI pending
+
+After the source/formalization crosswalk, the conditional 4D oblique-slice matrix statement was formalized on the existing Ariadne PR #2683 branch. No new branch or PR was created.
+
+New module: FORMAL_VERIFICATION/HsHVerification/ObliqueTubeSlice4D.lean  
+Module blob: 6ec028ead9784d3fffbf56a698c715779d534a16  
+Module commit: 3f519795fb4ee87c8c2fdc1cd5eb3c2866383c30  
+Aggregator import commit / current PR head: d90456522844f5925f3d7484780278b1072357d5  
+Aggregator blob: 24de17d71ddfedd7166ee828916bc2601fa76d0d
+
+The module defines the Euclidean 4D slice embedding y ↦ (-s y₂, y₀, y₁, c y₂), unit-normal condition s²+c²=1, axis-e₄ radial projection, the induced Gram matrix diag(1,1,s²), ellipsoid scale factors a,a,a/|s| for s≠0, and the parallel-limit direction where the radial form does not bound y₂. It includes #print axioms declarations for the target theorems. The volume formula is not formalized. The module explicitly labels the construction as an assistant reconstruction and makes no physical H(s)H claim.
+
+The existing PR landscape was checked before adding the module:
+- PR #873 / KestrelMovingSlice formalizes 3D moving-slice ellipse and slope-rate conditions.
+- PR #1133 / RavelFiniteEllipsoidProjectionIdentifiability formalizes three-view identifiability for symmetric 3D ellipsoid shape matrices; RavelCarrierSliceReconstruction is set-level support intersection.
+- PR #3235 / NormalDiskBundleRetraction formalizes conditional fiberwise radial-clamp/composition, not this 4D oblique slice.
+- PR #2683 already contained NadirHelixSliceGeometry and MovingPlaneTraceGeometry; those are conditional 4D affine-line/3D-plane and 3D circle/ellipse results, not the finite-core 4D tube section.
+
+Exact-head Actions run 51118310354, job 157856843672, is running against PR head d90456522844f5925f3d7484780278b1072357d5. Exact PR-head checkout succeeded; Lake dependency-manifest generation succeeded; Lean installation/full-library compilation was still in progress at last readback. No compile success, theorem axiom result, or actual proof verification is claimed yet. Next run must inspect this exact run to completion and repair any failures on the same existing branch.
+
+The public artifact published earlier predates this module and is accurate as of its publication time. If this exact-head build succeeds, publish a concise additive correction through the same existing issue #3272 publisher. Do not create a duplicate issue or branch.
