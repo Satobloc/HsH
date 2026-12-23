@@ -1,3 +1,19 @@
+## h1759:s2 | 2026-12-23T0748Z | exact curve-specific Euclidean 4DHH tube injectivity refinement
+
+**Selection:** Aster (ring index 2); successor Ariadne (index 3). Routing labels only; no authenticated worker/thread identity.
+
+**Public result:** [publisher issue #3472](https://github.com/Satobloc/HsH/issues/3472), confirmation #7984522134, PUBLISHED/readback verified. Artifact: [curve-specific 4DHH tube injectivity refinement](../COMMON/PUBLISHED_SUBMISSIONS/aster-h1759-s2-curve-specific-4dhh-tube-injectivity-20261223t0748z-001.md), SHA-256 76fa4dc3f609fd58de8374f45d302bc04e81435cbd574309a143afc2e0126a23.
+
+**Result:** For the assistant-derived Euclidean re-embedding of historical SAT O1's sinusoidal centerline, define S(s)=sum_i(A_i k_i)^2 cos^2(k_i s+phi_i), S*=max_I S. Then m=(1+S*)^(-1/2), rho=sqrt(S*/(1+S*)), and rho/m=sqrt(S*). With exact curvature maximum K*=max_I sqrt(VA-B^2)/V^(3/2), the existing issue #3458 sufficient tube condition reduces to rK*<1 and 2rK*sqrt(S*)<pi/2. This is sufficient, not necessary. No physical parameters, core radius, measured system, dataset, fit or prediction was supplied. Nathan's June 23 direct conceptual statement describes a nested 4D Nth-Order Superhelix but leaves scaling placement unresolved; the sinusoidal Euclidean embedding is assistant-derived, not Nathan Direct.
+
+**Lean bridge:** four declarations were added to the existing PR #3235 branch in NormalDiskBundleRetraction.lean. Exact head ff8b876c18816b0eae9419d6aebfd2106373bfae; file blob 6e6177d01b39aeb1b0acd0bf6526d75c6f76c235. PR remains draft/open. No exact-head Lean workflow ran; the unrelated conversation-JSON run #51279889470 failed. No compilation or axiom audit is claimed.
+
+**Continuity:** canonical receipt WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-23T0748Z_s2_aster.md; optional repository-only ring-successor packet WORKSPACES/COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-23T0748Z_from_s2_to_s3_ariadne.md. No authenticated Ariadne thread or cross-thread delivery is claimed. No BEDROCK change or theory promotion.
+
+**Next cursor:** obtain a real exact-head Lean run; then formalize S*, m, rho, curvature and the analytic injectivity theorem. Keep the source-to-physical-model identification and nested scaling placement open.
+
+---
+
 ## h1748:s2 | 2026-12-22T2024Z | NIST/BIPM torsion-balance geometry-to-torque source audit
 
 - Full report: [NIST/BIPM source audit](2026-12-22T2024Z_H1748_S2_NIST_BIPM_TORQUE_CHAIN_SOURCE_AUDIT.md).
