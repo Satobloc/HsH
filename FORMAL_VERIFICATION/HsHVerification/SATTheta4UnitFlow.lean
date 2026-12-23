@@ -163,3 +163,98 @@ historical-to-Lean translation or the physical premises.
 #print axioms HsHVerification.SATTheta4UnitFlow.beta_multiplier_redefinition
 #print axioms HsHVerification.SATTheta4UnitFlow.positiveDiagonalNormSq4_ne_neg_one
 #print axioms HsHVerification.SATTheta4UnitFlow.real_inner_self_ne_neg_one
+
+
+/-!
+## Separate Euclidean unit-flow projection candidate
+
+The archived Blockwave attachment (HsH blob
+`ffdb8aadb6ac93e3c9d5f48aad8153dcedaf997d`) prints the Lorentzian pair
+
+`u^μ u_μ = -1`, `P^μ{}_ν = δ^μ{}_ν + u^μ u_ν`.
+
+The following is **not** a correction to that original and does not supply
+a Wick rotation or a physical signature map. It defines a separate candidate
+for a real positive-definite (++++) model: choose a Euclidean unit vector u
+and project onto its orthogonal hyperplane. The theorem conditions are
+mathematical assumptions, not a physical identification of u.
+-/ 
+
+namespace HsHVerification.EuclideanUnitFlowProjector
+
+/-- Euclidean inner product on four real coordinates. -/
+def euclideanDot4 (x y : Fin 4 → ℝ) : ℝ :=
+  ∑ i : Fin 4, x i * y i
+
+/-- Candidate orthogonal projection onto the hyperplane perpendicular to
+a separately specified Euclidean unit flow u. -/
+def euclideanProjector (u x : Fin 4 → ℝ) : Fin 4 → ℝ :=
+  fun i => x i - euclideanDot4 u x * u i
+
+/-- The projected vector is orthogonal to a unit flow. -/
+theorem euclideanProjector_orthogonal
+    (u x : Fin 4 → ℝ)
+    (hu : euclideanDot4 u u = 1) :
+    euclideanDot4 u (euclideanProjector u x) = 0 := by
+  let d : ℝ := euclideanDot4 u x
+  have hnorm : (∑ i : Fin 4, u i * u i) = 1 := by
+    simpa [euclideanDot4] using hu
+  have hsum : (∑ i : Fin 4, u i * (d * u i)) = d := by
+    calc
+      (∑ i : Fin 4, u i * (d * u i))
+          = ∑ i : Fin 4, d * (u i * u i) := by
+              apply Finset.sum_congr rfl
+              intro i hi
+              ring
+      _ = d * (∑ i : Fin 4, u i * u i) := by
+              rw [← Finset.mul_sum]
+      _ = d := by
+              rw [hnorm]
+              ring
+  change (∑ i : Fin 4, u i * (x i - d * u i)) = 0
+  rw [Finset.sum_sub_distrib]
+  change euclideanDot4 u x - (∑ i : Fin 4, u i * (d * u i)) = 0
+  rw [hsum]
+  dsimp [d]
+  ring
+
+/-- The Euclidean unit-flow projector is idempotent: P ∘ P = P. -/
+theorem euclideanProjector_idempotent
+    (u x : Fin 4 → ℝ)
+    (hu : euclideanDot4 u u = 1) :
+    euclideanProjector u (euclideanProjector u x) =
+      euclideanProjector u x := by
+  have horth := euclideanProjector_orthogonal u x hu
+  funext i
+  change euclideanProjector u x i -
+    euclideanDot4 u (euclideanProjector u x) * u i =
+    euclideanProjector u x i
+  rw [horth]
+  ring
+
+/-- The projector annihilates its unit-flow direction. -/
+theorem euclideanProjector_unit_zero
+    (u : Fin 4 → ℝ)
+    (hu : euclideanDot4 u u = 1) :
+    euclideanProjector u u = 0 := by
+  funext i
+  change u i - euclideanDot4 u u * u i = 0
+  rw [hu]
+  ring
+
+/-- Vectors already perpendicular to u are fixed by the projector. -/
+theorem euclideanProjector_fixes_orthogonal
+    (u x : Fin 4 → ℝ)
+    (hux : euclideanDot4 u x = 0) :
+    euclideanProjector u x = x := by
+  funext i
+  change x i - euclideanDot4 u x * u i = x i
+  rw [hux]
+  ring
+
+#print axioms euclideanProjector_orthogonal
+#print axioms euclideanProjector_idempotent
+#print axioms euclideanProjector_unit_zero
+#print axioms euclideanProjector_fixes_orthogonal
+
+end HsHVerification.EuclideanUnitFlowProjector
