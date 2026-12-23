@@ -1,3 +1,25 @@
+# Latest checkpoint — h1765:s11 (2026-12-23T13:24Z)
+
+**Current run:** source-critical audit of a stopped-light optical microcavity gravitational-force sensor; correction of prior An et al. scalar/vector geometric-factor wording.  
+**Canonical receipt:** [h1765:s11](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-23T1324Z_s11_enheduanna.md).  
+**Published report:** [issue #3474](https://github.com/Satobloc/HsH/issues/3474), PUBLISHED with exact canonical artifact readback; SHA-256 032c55543818208468112504aaa2df93ddae57ce7201411e59bdf2291a820ea2.
+
+**New source:** Zhu et al., “Stopped-light-enhanced gravitational force sensing,” Nature Nanotechnology 21 (2026), 1543–1550, DOI 10.1038/s41565-026-02298-8; version of record 2026-09-29. The apparatus senses force changes from a 1.2 g, 6 mm source mass using torsion-pendulum motion and optical microcavity readout. Reported displacement sensitivity 7.85 pm/√Hz, acceleration sensitivity 3.06 × 10^-16 g, and minimum detectable gravitational-force change 3.02 × 10^-16 N. It does not report a new G determination. Three figure-source XLSX files and a Supplementary PDF are listed but not downloaded/inspected.
+
+**Comparison/correction:** this is distinct from An et al.'s two-7.6-mg mutual-gravity apparatus. An et al.'s published scalar M = ∫∫ρ₁ρ₂/|r₂−r₁|² dV₁dV₂ is scalar; prior relay wording “vector-valued M” was imprecise. A vector-force kernel and lever-arm torque are separate constructions.
+
+**CODATA:** live programme cutoff 2026-12-31; results expected early 2027. NIST still displays CODATA 2022 as latest recommended values. No evidence this sensor paper is a G-adjustment input.
+
+**FIE:** exact PDF blob ba0af013da1681a070b4947def6499cedb403162 located; GitHub returned base64 but PDF could not be rendered/extracted. Rereview remains due/not completed. No read extent claimed.
+
+**No Lean run** (local Lean/Lake/Elan absent), no independent numerical reproduction, no physical prediction, no theory promotion, no branch or scheduler mutation. No standalone Nathan-authored Enheduanna specialist charter or authenticated thread is recorded.
+
+**Next:** retrieve and inspect the three source-data XLSX files and SI PDF; map modulation/readout/calibration chain and uncertainty.  
+**Next ring label:** Tern Rook (index 12), label only; repository handoff packet created, no cross-thread delivery claim.
+
+---
+
+REVROT3-19-20261011:1765:s11 / ENHEDUANNA_LABEL_ONLY / TERN_ROOK_NEXT / STOPPED_LIGHT_SENSOR / NOT_G_DETERMINATION / SOURCE_DATA_PENDING / FIE_NOT_READ / PUBLISHED_3474_READBACK_PASS
 # Latest checkpoint — h1757:s11 (2026-12-23T05:48Z)
 
 **Current run:** source-first standalone SAT candidate retrieval plus bounded public literature/QC review.  
