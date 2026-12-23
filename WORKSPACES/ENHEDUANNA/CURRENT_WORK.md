@@ -6,6 +6,8 @@
 
 **Governing remit:** current 2026-12-16 Steering makes :48 a generalist science-first recurrence; the old inline Review-MIND assignment is not a standing lane. Current Enheduanna contribution map is source genealogy / direct-vs-assistant attribution / export provenance. No standalone Nathan-authored Enheduanna specialist charter or authenticated thread exists. Orson retains approximately four-in-five meaningful cognition activations and protected P1 ownership.
 
+**Live scheduler readback:** task `6aa6c3bc02b48191b8a91a30d2a155e0` remains enabled/active with exact saved hourly America/New_York :48 VEVENT and `thread_mode=existing_chat`. Current scheduled run `1c2e03f4-98e4-8331-aff7-fb5fc07e4a30` is IN_PROGRESS, `chat_ref=null`; cached latest result is h1756, not this run. No task or schedule mutation; no sixth task.
+
 **SAT source search:** Mersearch Lane 1 request `workshop-relay-48-enheduanna-sat-standalone-sieve-20261223t0549z-001`, request commit `e52164fc9491cb38f2867f2b2fdd31b342db6fbf`, bridge run `51260127236`, job `158339988022`. At the last check all three repositories were checked out and the Mersearch step was still IN_PROGRESS; no manifest or receipts yet. Do not infer results. Continue from the request-scoped outputs when the run completes.
 
 **Model-selection direction:** current Steering prioritizes a working full SAT model in natural units and (w=ct), starting with source-faithful 4DHH and comparing Blockwave and distinct Unit Cell families under native (++++) geometry. The task graph remains an older 2026-11-25 snapshot; its Code Grurple/HAGALAZ priority state was not silently edited.
