@@ -1,31 +1,31 @@
 {
-  "request_id": "workshop-relay-24-vortex-worldtube-source-crosswalk-20261221t1533z-001",
-  "requester": "Workshop Relay :24 / Kestrel deterministic routing label; source-grounded assistant execution, not authenticated historical Kestrel",
-  "requested_at": "2026-12-21T15:33:00Z",
+  "request_id": "workshop-relay-48-hale-fie-source-retrieval-20261223t1248z-001",
+  "requester": "Workshop Relay :48 / Hale deterministic routing label only; source-grounded assistant execution, not authenticated historical Hale",
+  "requested_at": "2026-12-23T12:48:00Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "(((author:user AND (worldtube OR \"finite core\" OR \"finite-core\" OR timesheet OR \"time surface\" OR filament) AND (vortex OR rotation OR helix OR contact OR braid OR tension OR \"climbing rope\" OR tube)) OR ((path:*BLOCKWAVE* OR path:*SAT*O* OR path:*SAT4D*) AND (worldtube OR timesheet OR \"finite core\" OR vortex OR helix OR rope OR tube))) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*)",
-  "purpose": "Internal-first source recovery for the Lane 24 empirical comparator audit. Locate exact original SAT-O/Blockwave and direct user-role material that defines or discusses finite cores, worldtubes, timesheets, filament rotation, contact/reconnection, rope-like constraints, and medium coupling. Preserve verbatim equation strings, raw conversation path, conversation UUID, exact message UUID, role, UTC timestamp, source date/version, immutable blob SHA and first extant commit. Distinguish direct Nathan source from assistant reconstruction, historical source, standard reference and later correction. Specifically test whether the source ever defines a physical material-rope equivalence or only uses rope imagery as an intuition. Do not infer a map from vocabulary overlap. This is source attribution and geometry crosswalk, not a physical calculation.",
+  "query": "(path:*FUNDAMENTAL*INTUITIONS* OR (author:user AND (\"Fundamental Intuitions\" OR \"FIE extended\") AND (geometry OR philosophy OR intuition OR axiom OR epistemology))) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "purpose": "Locate the exact accessible primary text and any canonical extracted-text counterpart for THE FUNDAMENTAL INTUITIONS — EXTENDED, whose fourteen-day rereview is overdue. Preserve exact repository/path, source commit, immutable blob SHA, PDF or text extraction identity, first-extant date and any direct-user conversation provenance. Distinguish the original document from summaries, checklists, assistant interpretations and later amendments. Return source accessibility and coverage evidence; do not claim a rereview unless the actual source text or pages are read. This is source retrieval for epistemic/methodological review, not theory promotion.",
   "preferred_outputs": [
-    "request-scoped RUN_MANIFEST.json, SEARCH_RECEIPT.json and SEARCH_RECEIPT.md",
-    "exact source locators, conversation/message UUIDs, roles, timestamps, source dates and immutable blob hashes",
-    "verbatim SAT-O and Blockwave equations separated from assistant corrections",
-    "source-to-modern-worldtube/timesheet map with explicit undefined maps and non-equivalences",
-    "three-repository coverage, exact commits, exclusions and compact-receipt limitations"
+    "request-scoped RUN_MANIFEST.json and compact SEARCH_RECEIPT.json/.md",
+    "exact primary source and any canonical extracted-text counterpart",
+    "source and extraction blob hashes, source dates and repository commits",
+    "clear distinction between original text, summaries, assistant interpretations and derivatives",
+    "three-repository coverage and compact-receipt limitations"
   ],
   "exclusions": [
     "Preserve default PRIOR_ART and QUARANTINE exclusions",
-    "No raw excerpts or detailed private HSH_RESOURCES paths/content in public output",
-    "Do not treat author:user, search ranking or compact receipts as authorship proof or exhaustive evidence",
-    "No invented physical fixture, numerical calculation, fit, CODATA comparison or independent measurement",
-    "No new branch, PR, tooling, BEDROCK change, paper-gate advancement or scheduler/task modification"
+    "Exclude prior Mersearch request outputs and published submissions",
+    "Do not publish raw excerpts or detailed private HSH_RESOURCES paths/content",
+    "Do not infer source content from filename, index entry or summary",
+    "No theory promotion, BEDROCK modification, new branch, PR, tool or scheduler/task change"
   ],
   "lane": 2,
-  "previous_request_id": "workshop-relay-24-sat-o-blockwave-equation-source-20261219t013209z-001",
-  "previous_request_disposition": "COMPLETED_VERIFIED: request commit 085f57b3055bc4842df7a40f5c47ce0e6aa01cd8 matched Lane 2 workflow run 50425918302; search job succeeded through all three repository checkouts, stable Mersearch execution, manifest, compact receipts and publication. Request-scoped manifest and both compact receipts independently read back.",
+  "previous_request_id": "workshop-relay-24-vortex-worldtube-source-crosswalk-20261221t1533z-001",
+  "previous_request_disposition": "COMPLETED_VERIFIED: request commit 8fe4e24ced18facf6842e8e57258141b36eb525d matched Lane 2 workflow run 50846214583; job 156931044369 succeeded through all three repository checkouts, stable Mersearch execution, manifest, compact receipts and publication. Request-scoped manifest and both compact receipts independently read back.",
   "supersedes_previous_request_only_after_verified_completion": true,
   "status": "requested"
 }
