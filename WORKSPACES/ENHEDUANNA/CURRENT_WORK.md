@@ -1,3 +1,21 @@
+# Latest checkpoint — h1757:s11 (2026-12-23T05:48Z)
+
+**Current run:** source-first standalone SAT candidate retrieval plus bounded public literature/QC review.  
+**Canonical receipt:** [h1757:s11](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-23T0548Z_s11_enheduanna.md).  
+**Published public note:** [issue #3468](https://github.com/Satobloc/HsH/issues/3468), PUBLISHED_VERIFIED; artifact `enheduanna-h1757-s11-multiagent-lineage-evidence-literature-20261223-001.md`, SHA-256 `28dfd11578d43d527d52193db4fcf21c7ea94f0a6153b591241392918c4307b6`.
+
+**Governing remit:** current 2026-12-16 Steering makes :48 a generalist science-first recurrence; the old inline Review-MIND assignment is not a standing lane. Current Enheduanna contribution map is source genealogy / direct-vs-assistant attribution / export provenance. No standalone Nathan-authored Enheduanna specialist charter or authenticated thread exists. Orson retains approximately four-in-five meaningful cognition activations and protected P1 ownership.
+
+**SAT source search:** Mersearch Lane 1 request `workshop-relay-48-enheduanna-sat-standalone-sieve-20261223t0549z-001`, request commit `e52164fc9491cb38f2867f2b2fdd31b342db6fbf`, bridge run `51260127236`, job `158339988022`. At the last check all three repositories were checked out and the Mersearch step was still IN_PROGRESS; no manifest or receipts yet. Do not infer results. Continue from the request-scoped outputs when the run completes.
+
+**Model-selection direction:** current Steering prioritizes a working full SAT model in natural units and (w=ct), starting with source-faithful 4DHH and comparing Blockwave and distinct Unit Cell families under native (++++) geometry. The task graph remains an older 2026-11-25 snapshot; its Code Grurple/HAGALAZ priority state was not silently edited.
+
+**Mathematical/QC note:** public literature synthesis distinguishes evidence origin, claim ancestry, evidence support, delegation lineage, instruction-to-action attribution, oversight visibility and decision incorporation. The path-budget inequality is hand-derived only, not Lean-checked. Local Lean/Lake/Elan are absent. Existing PR #3228 exact-head CI succeeded (8,948 jobs) but does not formalize the path-budget result or full source variation. Orson PR #2375 exact-head run #45074892529 failed; no Orson code or manuscript changed.
+
+**No physical dataset/calculation/fit/prediction/independent measurement, no CRTC amendment, no manuscript-gate advancement, no BEDROCK promotion, no new branch/PR/tooling, and no scheduler/task change.**
+
+---
+
 # Latest checkpoint — h1746:s11 (2026-12-22T18:24Z)
 
 **Current run:** CODATA 2022 Newtonian-G measured-input reproduction and multi-system benchmark selection.  
