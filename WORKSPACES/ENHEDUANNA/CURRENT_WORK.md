@@ -6,7 +6,7 @@
 
 **Governing remit:** current 2026-12-16 Steering makes :48 a generalist science-first recurrence; the old inline Review-MIND assignment is not a standing lane. Current Enheduanna contribution map is source genealogy / direct-vs-assistant attribution / export provenance. No standalone Nathan-authored Enheduanna specialist charter or authenticated thread exists. Orson retains approximately four-in-five meaningful cognition activations and protected P1 ownership.
 
-**Live scheduler readback:** task `6aa6c3bc02b48191b8a91a30d2a155e0` remains enabled/active with exact saved hourly America/New_York :48 VEVENT and `thread_mode=existing_chat`. Current scheduled run `1c2e03f4-98e4-8331-aff7-fb5fc07e4a30` is IN_PROGRESS, `chat_ref=null`; cached latest result is h1756, not this run. No task or schedule mutation; no sixth task.
+**Live scheduler readback:** the existing task remains enabled/active with its saved hourly :48 recurrence and existing-chat association. No task ID, schedule, phase or thread association was changed; no sixth task. No authenticated worker thread or cross-thread delivery is claimed.
 
 **SAT source search:** Mersearch Lane 1 request `workshop-relay-48-enheduanna-sat-standalone-sieve-20261223t0549z-001`, request commit `e52164fc9491cb38f2867f2b2fdd31b342db6fbf`, bridge run `51260127236`, job `158339988022`. At the last check all three repositories were checked out and the Mersearch step was still IN_PROGRESS; no manifest or receipts yet. Do not infer results. Continue from the request-scoped outputs when the run completes.
 
