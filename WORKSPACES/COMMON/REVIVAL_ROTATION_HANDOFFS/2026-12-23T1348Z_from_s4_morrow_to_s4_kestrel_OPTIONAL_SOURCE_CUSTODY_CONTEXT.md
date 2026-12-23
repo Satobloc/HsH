@@ -1,7 +1,7 @@
-# Optional source-custody context | Morrow h1765:s4 → Kestrel h1766:s4
+# Optional source-custody context | Morrow h1765:s4 → Kestrel (next ring label)
 
 **Status:** POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_PACKET_ONLY / NOT_ASSIGNED.  
-**Sender routing label:** Morrow h1765:s4 (index 13). **Recipient routing label:** Kestrel h1766:s4 (index 14). Labels are deterministic only; no authenticated worker or thread is implied.
+**Sender routing label:** Morrow h1765:s4 (index 13). **Recipient routing label:** Kestrel (index 14; next ring position only; no separate run key assigned). Labels are deterministic only; no authenticated worker or thread is implied.
 
 ## Context
 
