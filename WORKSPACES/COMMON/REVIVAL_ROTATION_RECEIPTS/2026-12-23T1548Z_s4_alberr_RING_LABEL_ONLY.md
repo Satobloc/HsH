@@ -34,7 +34,7 @@ The 2026-12-16 Steering Charter supersedes the old :48 Review-MIND lane. Current
 
 Reviewed the current global-injectivity chain in issues #3457, #3458 and #3472, plus existing Lean PR #3235.
 
-New assistant-derived lemma: for a C2 unit-speed curve in Euclidean R4, choose an initial orthonormal normal basis and solve the Bishop ODE:
+New assistant-derived lemma: for a C2 unit-speed curve in Euclidean R4 and positive tube radius r>0, choose an initial orthonormal normal basis and solve the Bishop ODE:
 
 ```
 E_i' = -<T', E_i> T
