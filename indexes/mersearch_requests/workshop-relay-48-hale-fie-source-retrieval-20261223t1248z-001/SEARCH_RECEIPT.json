@@ -1,0 +1,575 @@
+{
+  "schema": "mersearch-compact-receipt-v2",
+  "derived_from": "SEARCH_RESULTS.json; not an independent search or an exhaustive result listing",
+  "source_results_sha256": "e98177e47f9a01c6d54018577f5b2e66dac61a601c069b5f704511eb00d6b696",
+  "tool": "Mercer_Searcher_1.0",
+  "tool_version": "1.0",
+  "source_generated_at_utc": "2026-12-23T13:51:13.294226+00:00",
+  "query": "(path:*FUNDAMENTAL*INTUITIONS* OR (author:user AND (\"Fundamental Intuitions\" OR \"FIE extended\") AND (geometry OR philosophy OR intuition OR axiom OR epistemology))) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived output only; source files, hashes and matching unchanged"
+  },
+  "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.",
+  "roots": [
+    "archive",
+    "hsh-main",
+    "resources"
+  ],
+  "coverage": {
+    "files_scanned": 26158,
+    "records_scanned": 24853510,
+    "hits": 3186
+  },
+  "counted_hits": 3186,
+  "distinct_sources": 83,
+  "results_by_root": {
+    "archive": 491,
+    "hsh-main": 2695
+  },
+  "redaction_policy": "No source excerpts from any root; no detailed resources/ paths or matched terms",
+  "most_common_terms": [
+    [
+      "path:*FUNDAMENTAL*INTUITIONS*",
+      3059
+    ],
+    [
+      "geometry",
+      288
+    ],
+    [
+      "intuition",
+      180
+    ],
+    [
+      "Fundamental Intuitions",
+      179
+    ],
+    [
+      "author:user",
+      175
+    ],
+    [
+      "philosophy",
+      22
+    ],
+    [
+      "epistemology",
+      15
+    ],
+    [
+      "axiom",
+      10
+    ]
+  ],
+  "ranking_note": "Displayed best-score ranking is a deterministic lexical navigation heuristic, NOT source authority or a semantic ranking",
+  "top_sources": [
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/25.10.30•26.06.01•Fundamental Intuitions of SAT — raw.json",
+      "title": "Fundamental Intuitions of SAT",
+      "record_count": 22,
+      "best_score": 106,
+      "first_hit_index": 124,
+      "sample_hit_index": 130,
+      "locator": "message:f476afce-eba0-4312-8c2b-36b82dbe7f3f",
+      "matched_terms": [
+        "path:*FUNDAMENTAL*INTUITIONS*",
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry",
+        "intuition"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_11/25.10.30•26.06.01•Fundamental Intuitions of SAT — raw (1).json",
+      "title": "Fundamental Intuitions of SAT",
+      "record_count": 22,
+      "best_score": 106,
+      "first_hit_index": 125,
+      "sample_hit_index": 131,
+      "locator": "message:f476afce-eba0-4312-8c2b-36b82dbe7f3f",
+      "matched_terms": [
+        "path:*FUNDAMENTAL*INTUITIONS*",
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry",
+        "intuition"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_11/25.10.30•26.06.01•Fundamental Intuitions of SAT — raw (2).json",
+      "title": "Fundamental Intuitions of SAT",
+      "record_count": 22,
+      "best_score": 106,
+      "first_hit_index": 126,
+      "sample_hit_index": 132,
+      "locator": "message:f476afce-eba0-4312-8c2b-36b82dbe7f3f",
+      "matched_terms": [
+        "path:*FUNDAMENTAL*INTUITIONS*",
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry",
+        "intuition"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/7OCT26_A_GRADE_MINEABLES/26.06.05•26.06.05•[A] SAT Theory Archive Overview — raw (1).json",
+      "title": "[A] SAT Theory Archive Overview",
+      "record_count": 3,
+      "best_score": 99,
+      "first_hit_index": 233,
+      "sample_hit_index": 233,
+      "locator": "message:dad49596-b4c2-4ac5-b7bf-a2bdd6ad17a5",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry",
+        "philosophy",
+        "intuition",
+        "epistemology"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/7OCT26_A_GRADE_MINEABLES/26.06.05•26.06.05•[A] SAT Theory Archive Overview — raw.json",
+      "title": "[A] SAT Theory Archive Overview",
+      "record_count": 3,
+      "best_score": 99,
+      "first_hit_index": 234,
+      "sample_hit_index": 234,
+      "locator": "message:dad49596-b4c2-4ac5-b7bf-a2bdd6ad17a5",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry",
+        "philosophy",
+        "intuition",
+        "epistemology"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_4/26.06.05•26.06.05•SAT Theory Archive Overview — raw.json",
+      "title": "SAT Theory Archive Overview",
+      "record_count": 3,
+      "best_score": 99,
+      "first_hit_index": 235,
+      "sample_hit_index": 235,
+      "locator": "message:dad49596-b4c2-4ac5-b7bf-a2bdd6ad17a5",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry",
+        "philosophy",
+        "intuition",
+        "epistemology"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/7OCT26_A_GRADE_MINEABLES/26.06.04•26.06.04•[A] Hubble Tension Prediction — raw.json",
+      "title": "[A] Hubble Tension Prediction",
+      "record_count": 1,
+      "best_score": 99,
+      "first_hit_index": 229,
+      "sample_hit_index": 229,
+      "locator": "message:6e6b1210-119b-404a-afa7-c5a10fb9b8c8",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry",
+        "philosophy",
+        "intuition",
+        "epistemology"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_1/26.06.04•26.06.04•Hubble Tension Prediction — raw.json",
+      "title": "Hubble Tension Prediction",
+      "record_count": 1,
+      "best_score": 99,
+      "first_hit_index": 230,
+      "sample_hit_index": 230,
+      "locator": "message:6e6b1210-119b-404a-afa7-c5a10fb9b8c8",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry",
+        "philosophy",
+        "intuition",
+        "epistemology"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_10/26.06.04•26.06.04•Hubble Tension Prediction — raw.json",
+      "title": "Hubble Tension Prediction",
+      "record_count": 1,
+      "best_score": 99,
+      "first_hit_index": 231,
+      "sample_hit_index": 231,
+      "locator": "message:6e6b1210-119b-404a-afa7-c5a10fb9b8c8",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry",
+        "philosophy",
+        "intuition",
+        "epistemology"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_11/26.06.04•26.06.04•Hubble Tension Prediction — raw.json",
+      "title": "Hubble Tension Prediction",
+      "record_count": 1,
+      "best_score": 99,
+      "first_hit_index": 232,
+      "sample_hit_index": 232,
+      "locator": "message:6e6b1210-119b-404a-afa7-c5a10fb9b8c8",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry",
+        "philosophy",
+        "intuition",
+        "epistemology"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/MOSTLY_EARLY_NLM/25.09.19•25.09.19•Fundamental intuitions recap — raw.json",
+      "title": "Fundamental intuitions recap",
+      "record_count": 108,
+      "best_score": 95,
+      "first_hit_index": 4,
+      "sample_hit_index": 18,
+      "locator": "message:a4381d1c-7a27-4ec5-b5e4-9bb06bc97eea",
+      "matched_terms": [
+        "path:*FUNDAMENTAL*INTUITIONS*",
+        "Fundamental Intuitions",
+        "geometry",
+        "intuition"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Geometry in Physics — raw.json",
+      "title": "Geometry in Physics",
+      "record_count": 3,
+      "best_score": 92,
+      "first_hit_index": 243,
+      "sample_hit_index": 251,
+      "locator": "message:d5e5afcc-56a7-4bd1-9b25-628b79b82e0a",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry",
+        "philosophy",
+        "intuition",
+        "axiom"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/LONG_CONVOS/26.06.07•26.06.10•Geometry in Physics — raw.json",
+      "title": "Geometry in Physics",
+      "record_count": 3,
+      "best_score": 92,
+      "first_hit_index": 244,
+      "sample_hit_index": 252,
+      "locator": "message:d5e5afcc-56a7-4bd1-9b25-628b79b82e0a",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry",
+        "philosophy",
+        "intuition",
+        "axiom"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/_AUTO_EXTRACTED_TEXT/THE FUNDAMENTAL INTUITIONS — EXTENDED 2.txt",
+      "title": "THE FUNDAMENTAL INTUITIONS — EXTENDED 2",
+      "record_count": 175,
+      "best_score": 78,
+      "first_hit_index": 427,
+      "sample_hit_index": 523,
+      "locator": "line:22",
+      "matched_terms": [
+        "path:*FUNDAMENTAL*INTUITIONS*",
+        "Fundamental Intuitions"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/_AUTO_EXTRACTED_TEXT/THE FUNDAMENTAL INTUITIONS — EXTENDED.txt",
+      "title": "THE FUNDAMENTAL INTUITIONS — EXTENDED",
+      "record_count": 175,
+      "best_score": 78,
+      "first_hit_index": 602,
+      "sample_hit_index": 698,
+      "locator": "line:22",
+      "matched_terms": [
+        "path:*FUNDAMENTAL*INTUITIONS*",
+        "Fundamental Intuitions"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/DEV CONVERSATION/FUNDAMENTAL INTUITIONS.txt",
+      "title": "FUNDAMENTAL INTUITIONS",
+      "record_count": 26,
+      "best_score": 78,
+      "first_hit_index": 326,
+      "sample_hit_index": 347,
+      "locator": "line:5",
+      "matched_terms": [
+        "path:*FUNDAMENTAL*INTUITIONS*",
+        "Fundamental Intuitions"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/DEV CONVERSATION/Audioscript - THE FUNDAMENTAL INTUITIONS OF SAT.txt",
+      "title": "Audioscript - THE FUNDAMENTAL INTUITIONS OF SAT",
+      "record_count": 25,
+      "best_score": 78,
+      "first_hit_index": 301,
+      "sample_hit_index": 320,
+      "locator": "line:4",
+      "matched_terms": [
+        "path:*FUNDAMENTAL*INTUITIONS*",
+        "Fundamental Intuitions"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Older Conversations/FUNDAMENTAL INTUITIONS.txt",
+      "title": "FUNDAMENTAL INTUITIONS",
+      "record_count": 25,
+      "best_score": 78,
+      "first_hit_index": 352,
+      "sample_hit_index": 370,
+      "locator": "line:3",
+      "matched_terms": [
+        "path:*FUNDAMENTAL*INTUITIONS*",
+        "Fundamental Intuitions"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT Mark V/THE FUNDAMENTAL INTUITIONS OF SAT (1).txt",
+      "title": "THE FUNDAMENTAL INTUITIONS OF SAT (1)",
+      "record_count": 25,
+      "best_score": 78,
+      "first_hit_index": 377,
+      "sample_hit_index": 395,
+      "locator": "line:3",
+      "matched_terms": [
+        "path:*FUNDAMENTAL*INTUITIONS*",
+        "Fundamental Intuitions"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT Mark V/THE FUNDAMENTAL INTUITIONS OF SAT.txt",
+      "title": "THE FUNDAMENTAL INTUITIONS OF SAT",
+      "record_count": 25,
+      "best_score": 78,
+      "first_hit_index": 402,
+      "sample_hit_index": 420,
+      "locator": "line:3",
+      "matched_terms": [
+        "path:*FUNDAMENTAL*INTUITIONS*",
+        "Fundamental Intuitions"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Consciousness and AI Debate — raw.json",
+      "title": "Consciousness and AI Debate",
+      "record_count": 4,
+      "best_score": 77,
+      "first_hit_index": 270,
+      "sample_hit_index": 270,
+      "locator": "message:95f71a74-694b-4607-a1c2-eb430f420cfb",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry",
+        "intuition"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Ontology and Math Check — raw.json",
+      "title": "Ontology and Math Check",
+      "record_count": 3,
+      "best_score": 77,
+      "first_hit_index": 209,
+      "sample_hit_index": 209,
+      "locator": "message:da8dbf89-fb9c-456b-ba7d-c32f29718d2c",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry",
+        "intuition"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT Overview — raw.json",
+      "title": "SAT Overview",
+      "record_count": 2,
+      "best_score": 68,
+      "first_hit_index": 264,
+      "sample_hit_index": 264,
+      "locator": "message:44550901-f508-4f2d-bd02-4cbd993d67f4",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Equation Breakdown Topological Tension — raw.json",
+      "title": "Equation Breakdown Topological Tension",
+      "record_count": 1,
+      "best_score": 68,
+      "first_hit_index": 215,
+      "sample_hit_index": 215,
+      "locator": "message:422925ed-a2d7-462e-bb5a-6bf1deb55334",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry"
+      ],
+      "excerpt": ""
+    }
+  ],
+  "first_hits": [
+    {
+      "hit_index": 0,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_22/25.05.27•25.05.27•SATx Task List Summary - raw.json",
+      "locator": "message:26528f72-3763-42fc-8671-79ff22871e32",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "philosophy"
+      ]
+    },
+    {
+      "hit_index": 1,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/CONVO_HAUL_2NOV2026/25.06.02•25.06.02•[+] Critical Draft Review - raw.json",
+      "locator": "message:ef508578-98a3-4704-87d5-84a77fbf6c85",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry"
+      ]
+    },
+    {
+      "hit_index": 2,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_6/25.06.01•25.09.13•♾️ SAT_O METASUPERVISOR — raw.json",
+      "locator": "message:e0eaeed2-3579-4933-b306-dd5dba6f20ed",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry"
+      ]
+    },
+    {
+      "hit_index": 3,
+      "root": "hsh-main",
+      "path": "hsh-main/ROOT_ARCHIVE/♾️ SAT_O METASUPERVISOR - raw (1).json",
+      "locator": "message:e0eaeed2-3579-4933-b306-dd5dba6f20ed",
+      "matched_terms": [
+        "author:user",
+        "Fundamental Intuitions",
+        "geometry"
+      ]
+    },
+    {
+      "hit_index": 4,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/MOSTLY_EARLY_NLM/25.09.19•25.09.19•Fundamental intuitions recap — raw.json",
+      "locator": "message:308d60da-0bba-43c7-993b-cd9d90861664",
+      "matched_terms": [
+        "path:*FUNDAMENTAL*INTUITIONS*",
+        "author:user",
+        "Fundamental Intuitions"
+      ]
+    },
+    {
+      "hit_index": 5,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/MOSTLY_EARLY_NLM/25.09.19•25.09.19•Fundamental intuitions recap — raw.json",
+      "locator": "message:8238772b-605f-4b39-a3cd-2d1db480c741",
+      "matched_terms": [
+        "path:*FUNDAMENTAL*INTUITIONS*",
+        "Fundamental Intuitions"
+      ]
+    },
+    {
+      "hit_index": 6,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/MOSTLY_EARLY_NLM/25.09.19•25.09.19•Fundamental intuitions recap — raw.json",
+      "locator": "message:286ca803-7993-478e-81b3-8261a1de2ef5",
+      "matched_terms": [
+        "path:*FUNDAMENTAL*INTUITIONS*",
+        "geometry"
+      ]
+    },
+    {
+      "hit_index": 7,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/MOSTLY_EARLY_NLM/25.09.19•25.09.19•Fundamental intuitions recap — raw.json",
+      "locator": "message:623717e8-7044-4a0b-a4f5-cc8f2457581e",
+      "matched_terms": [
+        "path:*FUNDAMENTAL*INTUITIONS*"
+      ]
+    }
+  ],
+  "caveats": [
+    "Not a substitute for full SEARCH_RESULTS.json or primary sources",
+    "Input search may exclude files by size, extension or quarantine",
+    "Status, authorship and date fields are not independently verified",
+    "Only the full run manifest establishes input Git commit provenance",
+    "A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution"
+  ]
+}
