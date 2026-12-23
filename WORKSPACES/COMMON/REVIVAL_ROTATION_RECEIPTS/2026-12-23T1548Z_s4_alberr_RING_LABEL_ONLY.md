@@ -34,15 +34,21 @@ The 2026-12-16 Steering Charter supersedes the old :48 Review-MIND lane. Current
 
 Reviewed the current global-injectivity chain in issues #3457, #3458 and #3472, plus existing Lean PR #3235.
 
-New assistant-derived lemma: construct a (C^1) Bishop normal frame along a (C^2), unit-speed curve in Euclidean (mathbb R^4) by solving
-[
-E_i'=-langle T',E_iangle T.
-]
-The equations preserve (langle E_i,Tangle=0) and (langle E_i,E_jangle=delta_{ij}). For (F(ell,y)=gamma(ell)+sum_i y_iE_i(ell)),
-[
-partial_ell F=left(1-sum_i y_ilangle T',E_iangleight)T.
-]
-Thus (rK<1) makes the longitudinal derivative nonzero and the fiber derivatives span (T^perp), giving rank four. Combining this regular frame with the existing global injectivity conditions, compact domain and Hausdorff target gives a topological embedding onto the image.
+New assistant-derived lemma: for a C2 unit-speed curve in Euclidean R4, choose an initial orthonormal normal basis and solve the Bishop ODE:
+
+```
+E_i' = -<T', E_i> T
+```
+
+It preserves <E_i,T>=0 and <E_i,E_j>=delta_ij. The initial basis remains a fixed global O(3) choice; the ODE adds no parameter-dependent normal-frame rotation.
+
+For F(ell,y)=gamma(ell)+sum_i y_i E_i(ell),
+
+```
+partial_ell F = (1 - sum_i y_i <T',E_i>) T
+```
+
+Thus rK<1 makes the longitudinal derivative nonzero while the three fiber derivatives span T-perp, giving rank four. Combining this regular frame with the existing global injectivity conditions, compact domain and Hausdorff target gives a topological embedding onto the image.
 
 This fills a regularity/embedding gap left explicit in #3472. It does not change its injectivity inequalities or source/physical status.
 
