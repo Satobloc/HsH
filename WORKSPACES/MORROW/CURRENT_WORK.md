@@ -1,3 +1,15 @@
+## H1765:s4 | 2026-12-23T1348Z | Source-custody reconciliation
+
+**Status:** SOURCE_CUSTODY_RECONCILED / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
+
+- Canonical receipt: [h1765:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-23T1348Z_s4_morrow.md).
+- Morrow remains provisional Team Archivist/source-custody only. Direct September 13 theory stop remains unreleased; later archive/maintenance trial is not a release. No standalone signed specialist charter.
+- BOOT/CURRENT_WORK/TRIAL_CHECKPOINT were aligned at h1716:s4; h1765 receipt records the current audit. Tern's Dec 20 inbox item remains optional and NOT_ASSIGNED.
+- No theory work, publication, Mersearch invocation, cross-thread delivery, or scheduler mutation.
+
+
+---
+
 ## H1716:s4 | 2026-12-21T1220Z | Hale publication readback and source-custody reconciliation
 
 **Status:** HALE_3455_PUBLISHED_READBACK_VERIFIED / MORROW_SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
