@@ -1,3 +1,17 @@
+## H1765:s4 | 2026-12-23T1348Z | Source-custody reconciliation
+
+- Canonical receipt: [h1765:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-23T1348Z_s4_morrow.md).
+- Morrow's Team Archivist/source-custody remit and unreleased September 13 theory stop were reconfirmed against the source-correction ledger.
+- BOOT, CURRENT_WORK and TRIAL_CHECKPOINT previously agreed at h1716:s4; Tern's Dec 20 inbox packet remains optional, NOT_ASSIGNED.
+- No theory integration, equation correction, Lean theory proof, physical calculation, paper work, quarantine release or BEDROCK promotion.
+- No Mersearch tool was exposed in this run; GitHub search was limited to repository navigation.
+
+---
+
+
+
+---
+
 ## H1716:s4 | 2026-12-21T1220Z | Hale publication readback and source-custody reconciliation
 
 **Disposition:** HALE_3455_PUBLISHED_READBACK_VERIFIED / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
