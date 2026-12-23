@@ -202,6 +202,63 @@ theorem radialProjection_not_injective_example :
 #print axioms radialRetraction_restrict_id
 #print axioms radialRetraction_comp
 #print axioms radialProjectionEndomap_idempotent
+
+/-- If a map on the larger disk bundle is injective, its restriction along
+the inclusion of a smaller nested disk bundle is injective. This is the
+map-theoretic direction needed to transfer an embedding to a smaller radius;
+it assumes injectivity of the larger map and does not establish the geometric
+tube-injectivity bound that might supply that premise. -/
+theorem diskBundleInclusion_restricts_injective {r s : B → ℝ}
+    (hrs : ∀ b, r b ≤ s b) {X : Type*}
+    (Φ : DiskBundle F s → X) (hΦ : Function.Injective Φ) :
+    Function.Injective (fun x : DiskBundle F r =>
+      Φ (diskBundleInclusion (F := F) hrs x)) := by
+  intro x y hxy
+  apply Subtype.ext
+  exact congrArg Subtype.val (hΦ hxy)
+
+/-- A noninjective map remains noninjective after postcomposition: its
+identified pair cannot be separated by a later readout. -/
+theorem not_injective_comp_of_not_injective {α β γ : Type*}
+    (p : α → β) (Φ : β → γ)
+    (hp : ¬ Function.Injective p) :
+    ¬ Function.Injective (fun x => Φ (p x)) := by
+  intro h
+  apply hp
+  intro x y hxy
+  exact h (congrArg Φ hxy)
+
+/-- The concrete one-dimensional radial projection already exhibited above
+is noninjective as an endomap of the larger disk bundle. -/
+theorem radialProjectionEndomap_not_injective :
+    ¬ Function.Injective
+      (radialProjectionEndomap (F := fun _ : Unit => ℝ)
+        (fun _ : Unit => (by norm_num : (0 : ℝ) ≤ 1))
+        (fun _ : Unit => (by norm_num : (1 : ℝ) ≤ 3))) := by
+  intro h
+  rcases radialProjection_not_injective_example with ⟨x, y, hxy, hP⟩
+  exact hxy (h hP)
+
+/-- No later map/readout can turn this particular many-to-one radial
+projection into an injective map. This is an algebraic statement about the
+declared projection, not a physical readout theorem. -/
+theorem radialProjection_comp_not_injective {X : Type*}
+    (Φ : DiskBundle (F := fun _ : Unit => ℝ) (fun _ => (3 : ℝ)) → X) :
+    ¬ Function.Injective (fun x =>
+      Φ (radialProjectionEndomap (F := fun _ : Unit => ℝ)
+        (fun _ : Unit => (by norm_num : (0 : ℝ) ≤ 1))
+        (fun _ : Unit => (by norm_num : (1 : ℝ) ≤ 3)) x)) := by
+  exact not_injective_comp_of_not_injective
+    (radialProjectionEndomap (F := fun _ : Unit => ℝ)
+      (fun _ : Unit => (by norm_num : (0 : ℝ) ≤ 1))
+      (fun _ : Unit => (by norm_num : (1 : ℝ) ≤ 3)))
+    Φ radialProjectionEndomap_not_injective
+
+#print axioms diskBundleInclusion_restricts_injective
+#print axioms not_injective_comp_of_not_injective
+#print axioms radialProjectionEndomap_not_injective
+#print axioms radialProjection_comp_not_injective
+
 #print axioms radialProjection_not_injective_example
 
 end HsHVerification.NormalDiskBundleRetraction
