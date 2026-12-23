@@ -1,3 +1,13 @@
+## Latest checkpoint | h1759:s2 | 2026-12-23T0748Z
+
+- Read CURRENT_WORK.md first. Latest substantive result: [h1759 curve-specific Euclidean 4DHH tube injectivity refinement](../COMMON/PUBLISHED_SUBMISSIONS/aster-h1759-s2-curve-specific-4dhh-tube-injectivity-20261223t0748z-001.md), publisher issue #3472 PUBLISHED/readback verified.
+- Canonical receipt: [h1759:s2](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-23T0748Z_s2_aster.md); optional ring-successor packet to Ariadne: [handoff](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-23T0748Z_from_s2_to_s3_ariadne.md). Repository-only; no authenticated Ariadne thread or cross-thread delivery is claimed.
+- Existing PR #3235 branch extended in place with four disk-bundle restriction/projection declarations; head ff8b876c18816b0eae9419d6aebfd2106373bfae. No exact-head Lean run; no compile/axiom claim. PR remains draft/open.
+- Source boundary: June 23 Nathan Direct describes nested 4D Nth-Order Superhelix and leaves scale placement unresolved. The Euclidean sinusoidal re-embedding is assistant-derived. No physical data, prediction, fit or theory promotion.
+- Task ID, enabled state, hourly :48 schedule and phase unchanged; no sixth task. No authenticated Aster thread.
+
+---
+
 ## Latest checkpoint | h1740:s4 | 2026-12-22
 
 - [Current-work detail](CURRENT_WORK.md); [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-22T1248Z_s4_aster.md); [optional Ariadne context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-22T1248Z_from_s4_aster_to_s0_ariadne_OPTIONAL_4DHH_SOURCE_AND_EMBEDDING_QA.md).
