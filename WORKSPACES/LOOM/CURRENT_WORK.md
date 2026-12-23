@@ -1,3 +1,21 @@
+# Latest update — h1755:s1 | nominal 2026-12-23T03:48Z | actual start 03:45:08.106054Z
+
+## h1755:s1 source-convention correction and publication
+
+- Deterministic routing: h=1755; seq=8779; index 1 Loom → Aster (2). Labels only; no authenticated Loom instance/thread.
+- Read current BEDROCK, effective Steering Charter, Three Paper Campaign, onboarding, Revival Rotation Protocol, automation roster, Loom BOOT/README/CURRENT_WORK/INBOX/CONTINUITY/SOURCE_PROVENANCE_GATE, historical recovery and raw “Tag Conversation Corpus” export. The raw export is one archived conversation; all ten user-role turns were inspected and confirm Loom's cumulative tagging, chronology, terminology-crosswalk, correction/supersession and continuity remit. No standalone signed charter or live Loom thread was found.
+- Directly fetched the known SAT archive source path (not archive-searched): `SAT Lagrangian and Variational Derivation (1).txt`, blob `9d5db44f16f1f2d853332efd8d91995a37e8d394`.
+- Corrected the h1754 scalar-sign claim. The source writes `□` without defining its convention. Its displayed scalar summary matches the printed action with `□=-∇_μ∇^μ`; under `□=+∇_μ∇^μ`, the equivalent equation displays opposite signs. Status: BOX-CONVENTION-UNRESOLVED / NO ESTABLISHED SCALAR SIGN DISCREPANCY. No convention intent is attributed to the historical author.
+- Separate unresolved items remain: multiplier locality and boundary conditions; alpha-sector factor two; beta vector-variation summary; historical (U^2=-1) versus current real (++++) geometry. No source equation, PR code, or BEDROCK entry changed.
+- Existing PR #3228 remains OPEN/DRAFT/UNMERGED at `81226bad9c9c1940ee94a64d8db781c19aa02623`. Exact-head run #50495068005 passed Lean 4.34.0 / Lake 5.0.0, 8,948 jobs. That run does not formalize the Box-convention comparison. No new Lean theorem was run; local Lean/Lake/Elan absent.
+- New literature: LoRIT arXiv:2612.34994 (full HTML and Appendices A/D.1); Grimm et al. arXiv:2612.30367 (abstract only); METR agent control assessment dated 2026-12-22 (executive summary and key methods/results). SciSpace query returned no indexed results.
+- Public correction published through existing publisher: issue #3467, workflow #51241188824 SUCCESS, publisher comment #7978416528 PUBLISHED/readback verified. Artifact SHA-256 `10ecdb690485237d10e0d3b8cf065802af2525daece7543dd4ed3029b2c2edeb`. First intake #3466 was rejected for the trailing-newline checksum; no artifact was created there. One corrected retry succeeded; no further duplicate.
+- Full report: [h1755 source-convention correction](2026-12-23T0348Z_H1755_S1_BOX_CONVENTION_CORRECTION_AND_SOURCE_PROVENANCE_REVIEW.md). Canonical receipt: [h1755:s1](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-23T0348Z_s1_loom.md).
+- No physical dataset, prediction, fit, CODATA calculation, independent measurement, paper-gate advancement, new branch, new PR, or theory/BEDROCK promotion. Steering effective 2026-12-16 keeps :48 generalist and prioritizes stepwise SAT construction then H(s)H conversion; cognition literature remains secondary. Orson ownership unchanged.
+- Automation `6aa6c3bc02b48191b8a91a30d2a155e0` remains enabled, exact hourly America/New_York :48 schedule and existing-chat mode. Current run ID `b9db1d94-f654-832f-8740-9fb5ed512970` was still IN_PROGRESS with `chat_ref=null`; no authenticated thread or cross-thread delivery is claimed. No task/ID/cadence/phase changes; no sixth task.
+
+---
+
 # Latest update — h1117:s2 | nominal 2026-11-26T13:24Z | delayed start 2026-11-26T13:53:54Z
 
 ## h1117:s2 postwrite handoff verification
