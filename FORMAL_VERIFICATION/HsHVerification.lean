@@ -35,6 +35,7 @@ import HsHVerification.OrsonHiddenProfilePredicate
 import HsHVerification.OrsonSurfaceIntegrationFactorization
 import HsHVerification.OrsonBrierDecomposition
 import HsHVerification.OrsonEffectiveVoterIdentity
+import HsHVerification.OrsonVoteNecessityBound
 import Mathlib
 
 /-! Smoke test for the HsH formal-verification pipeline.
