@@ -50,7 +50,7 @@ E_\ell y=\sum_{i=1}^3 y_iE_i(\ell),\qquad y\in\mathbb R^3.
 
 ## 3. Immersion condition
 
-Define the closed normal-disk tube map
+Take a positive radius \(r>0\) and define the closed normal-disk tube map
 \[
 F:[a,b]\times\overline B_r^3\to\mathbb R^4,
 \qquad F(\ell,y)=\gamma(\ell)+E_\ell y.
@@ -94,7 +94,7 @@ Then:
 3. the domain \([a,b]\times\overline B_r^3\) is compact;
 4. \(\mathbb R^4\) is Hausdorff.
 
-A continuous injective map from a compact space into a Hausdorff space is a homeomorphism onto its image. Together with the rank-four differential, this gives a \(C^1\) embedded tube (as a compact four-dimensional manifold with boundary/corners in the usual domain sense).
+A continuous injective map from a compact space into a Hausdorff space is a homeomorphism onto its image. The assumption \(r>0\) is needed for the domain to be four-dimensional; at \(r=0\), the object degenerates to the centerline. Together with the rank-four differential, this gives a \(C^1\) embedded tube (as a compact four-dimensional manifold with boundary/corners in the usual domain sense).
 
 **Result:** under the stated conditional hypotheses, the finite normal-disk tube is not merely a pointwise injective set map; it admits a regular Bishop-frame realization as an embedded tube.
 
