@@ -23,6 +23,13 @@ def effectiveVoters (rho : ℚ) : ℚ :=
 def rhoFromEffectiveVoters (nEff : ℚ) : ℚ :=
   (3 / nEff - 1) / 2
 
+/-- Under a nonzero transform denominator, the transform is nonzero,
+    so its value is a valid denominator for the inverse. -/
+theorem effective_voters_nonzero (rho : ℚ) (hden : 1 + 2 * rho ≠ 0) :
+    effectiveVoters rho ≠ 0 := by
+  unfold effectiveVoters
+  exact div_ne_zero (by norm_num) hden
+
 /-- Under nonzero denominators, the displayed transform and inverse compose
     to the identity on the correlation parameter. -/
 theorem inverse_recovers_rho (rho : ℚ) (hden : 1 + 2 * rho ≠ 0) :
@@ -31,17 +38,13 @@ theorem inverse_recovers_rho (rho : ℚ) (hden : 1 + 2 * rho ≠ 0) :
   field_simp [hden]
   ring
 
-/-- For positive effective-voter values, the inverse denominator is defined. -/
-theorem inverse_denominator_nonzero (nEff : ℚ) (hne : nEff ≠ 0) :
-    2 ≠ 0 := by
-  norm_num
+end HsHVerification.OrsonEffectiveVoterIdentity
 
 /-- Exact rational endpoint reconstructions from the paper's rounded
     twelve-round range 1.02–1.07. These are endpoint evaluations, not
     additional measured correlation estimates. -/
-#eval (rhoFromEffectiveVoters (107 / 100),
-       rhoFromEffectiveVoters (102 / 100))
+#eval (HsHVerification.OrsonEffectiveVoterIdentity.rhoFromEffectiveVoters (107 / 100),
+       HsHVerification.OrsonEffectiveVoterIdentity.rhoFromEffectiveVoters (102 / 100))
 
-#print axioms inverse_recovers_rho
-
-end HsHVerification.OrsonEffectiveVoterIdentity
+#print axioms HsHVerification.OrsonEffectiveVoterIdentity.effective_voters_nonzero
+#print axioms HsHVerification.OrsonEffectiveVoterIdentity.inverse_recovers_rho
