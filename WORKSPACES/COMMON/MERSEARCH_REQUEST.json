@@ -1,32 +1,33 @@
 {
-  "request_id": "workshop-relay-48-enheduanna-sat-standalone-sieve-20261223t0549z-001",
-  "requester": "Workshop Relay :48 / Enheduanna deterministic routing label; source-grounded assistant execution, not authenticated historical Enheduanna",
-  "requested_at": "2026-12-23T05:49:33Z",
+  "request_id": "workshop-relay-48-hale-4dhh-blockwave-uc-source-sieve-20261223t1248z-001",
+  "requester": "Workshop Relay :48 / Hale deterministic routing label only; source-grounded assistant execution, not authenticated historical Hale",
+  "requested_at": "2026-12-23T12:48:00Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "((author:user AND (Unodrop OR \"one drop\" OR \"one-file\" OR \"full synthesis\" OR \"from scratch\" OR standalone) AND (Lagrangian OR action OR Hamiltonian OR equation OR equations OR \"w=ct\")) OR (path:*UNODROP* OR path:*ONE*FILE* OR path:*FULL_SYNTHESIS* OR path:*FULL*THEORY* OR path:*FROM*SCRATCH*)) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
-  "purpose": "Find the best existing standalone, one-drop, one-file or full-synthesis SAT candidate for the December 16 science-first calculation priority. Recover exact original user-role equations and surrounding context across all three permitted repositories; distinguish direct-authored material from assistant reconstructions, pasted external equations and later corrections. Preserve source path, conversation/message UUID, outer role, timestamp, immutable blob SHA, first extant commit/date, and verbatim equations. Identify the central action/equation, sector coverage, coordinates, signature, natural units, w=ct usage, dimensions, constraints, boundary conditions, and unresolved derivations. Compare candidates without assuming Unodrop is authoritative. Return compact navigation receipts and explicit coverage/limits. This is source recovery and model selection, not a physical-data calculation.",
+  "query": "((author:user AND (4DHH OR Blockwave OR \"Unit Cell\" OR \"unit cell\" OR \"unit-cell\" OR \"SAT-O\" OR \"SAT O\") AND (Lagrangian OR Lagrange OR action OR Hamiltonian OR \"w=ct\" OR \"time sheet\" OR timesheet)) OR ((path:*4DHH* OR path:*BLOCKWAVE* OR path:*UNIT*CELL* OR path:*SAT*O*) AND (Lagrangian OR action OR Hamiltonian OR \"w=ct\" OR theta OR torsion))) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS* AND NOT path:*UNODROP*",
+  "purpose": "Internal-first recovery of source-faithful mathematical foundations for the current SAT reconstruction. Search all three permitted repositories for original user-role 4DHH, Blockwave, Unit Cell and SAT-O action/Lagrangian material, then distinguish original authored equations from assistant-generated or pasted text, NotebookLM extracts, historical summaries and later corrections. Preserve exact source path, repository commit, immutable blob SHA, conversation/message UUID, outer role, UTC timestamp, parent/child context, first extant commit/date and verbatim equations. Identify native metric/signature, dimensions, coordinates, field content, constraints, units, boundary conditions, w=ct typing, and what is actually varied. Separate each original equation from any assistant correction or current (++++) reconstruction. Compare source families without forcing equivalence or promoting historical SAT-O/SAT-X assumptions into current SAT. This is source recovery/model selection, not a physical calculation.",
   "preferred_outputs": [
     "request-scoped RUN_MANIFEST.json and compact SEARCH_RECEIPT.json/.md",
-    "candidate standalone model paths and exact immutable source blobs",
-    "original user-role message locators with role, timestamp and adjacent context",
-    "verbatim candidate equations separately from corrections/reconstructions",
-    "typed comparison of model completeness, sector coverage, assumptions and missing derivations",
-    "three-repository coverage, exact commits, exclusions and compact-receipt limitations"
+    "candidate original user-role source locators with conversation/message UUIDs, timestamps, parent/child context and immutable blobs",
+    "verbatim 4DHH, Blockwave, Unit Cell and SAT-O equations, each separated from assistant reconstructions and corrections",
+    "typed cross-family comparison of dimensions, metric, field content, constraints, actions and missing derivations",
+    "three-repository coverage, exact source commits, exclusions and compact-receipt limitations"
   ],
   "exclusions": [
     "Preserve default PRIOR_ART and QUARANTINE exclusions",
+    "Exclude prior Mersearch request outputs and published submissions",
+    "Exclude SAT UNODROP path matches from this query because its damaged master-action block was already inspected and is not a clean executable source",
+    "Do not treat author:user alone as proof of Nathan authorship; inspect message context and parent/child provenance",
     "No raw excerpts or detailed private HSH_RESOURCES paths/content in public output",
-    "Do not treat author:user alone as proof of Nathan authorship; inspect parent/child context and signet provenance",
     "No invented physical fixture, numerical physical calculation, fit, CODATA comparison or independent measurement",
     "No new branch, PR, tooling, BEDROCK change, paper-gate advancement, or scheduler/task modification"
   ],
   "lane": 1,
-  "previous_request_id": "workshop-relay-48-4dhh-source-first-20261219t0644z-001",
-  "previous_request_disposition": "COMPLETED_VERIFIED: request commit 654feb006ef21424d455a02b283cf05a89451ff2 matched Lane 1 workflow run 50456265286; job 155685401653 succeeded through HsH, stable Mersearch, original SAT archive and HSH_RESOURCES checkouts, Mersearch execution, manifest, compact receipts and publication. Request-scoped manifest and both compact receipts independently read back.",
+  "previous_request_id": "workshop-relay-48-enheduanna-sat-standalone-sieve-20261223t0549z-001",
+  "previous_request_disposition": "COMPLETED_VERIFIED: request commit e52164fc9491cb38f2867f2b2fdd31b342db6fbf matched Lane 1 workflow run 51260127236; job 158339988022 succeeded through all three repository checkouts, stable Mersearch execution, manifest, compact receipts and publication. Request-scoped manifest and both compact receipts independently read back.",
   "supersedes_previous_request_only_after_verified_completion": true,
   "status": "requested"
 }
