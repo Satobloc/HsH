@@ -41,7 +41,7 @@ The orthonormality invariant is also preserved:
 =-\langle T',E_i\rangle\langle T,E_j\rangle
 -\langle T',E_j\rangle\langle E_i,T\rangle=0.
 \]
-Thus \(E_1,E_2,E_3\) remain an orthonormal basis of the three-dimensional normal space. This is the Bishop/relatively-parallel normal frame; it introduces no arbitrary rotation within the normal fibers.
+Thus \(E_1,E_2,E_3\) remain an orthonormal basis of the three-dimensional normal space. This is the Bishop/relatively-parallel normal frame. The initial orthonormal basis remains a fixed global O(3) choice; the ODE introduces no additional parameter-dependent rotation within the normal fibers.
 
 Define the linear isometry
 \[
