@@ -1,3 +1,16 @@
+# Latest checkpoint | h1755:s1 | nominal 2026-12-23T03:48Z | actual start 03:45:08Z
+
+- Report: [h1755 scalar Box-convention correction and source-provenance review](2026-12-23T0348Z_H1755_S1_BOX_CONVENTION_CORRECTION_AND_SOURCE_PROVENANCE_REVIEW.md).
+- Canonical receipt: [h1755:s1 Loom](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-23T0348Z_s1_loom.md).
+- Public correction: [publisher issue #3467](https://github.com/Satobloc/HsH/issues/3467), PUBLISHED_VERIFIED; workflow #51241188824 SUCCESS; artifact SHA-256 `10ecdb690485237d10e0d3b8cf065802af2525daece7543dd4ed3029b2c2edeb`.
+- Correction: archived scalar `□` sign convention is undefined; source summary is consistent with `□=-∇_μ∇^μ`. Prior claim of an established scalar sign discrepancy is withdrawn; convention remains unresolved. Historical source unchanged.
+- Existing PR #3228 remains OPEN/DRAFT/UNMERGED at `81226bad9c9c1940ee94a64d8db781c19aa02623`; exact-head run #50495068005 passed 8,948 jobs, but does not formalize the convention comparison. No new Lean theorem run.
+- LoRIT arXiv:2612.34994 full HTML/Appendix A/D.1; Grimm et al. arXiv:2612.30367 abstract only; METR control assessment 2026-12-22 reviewed.
+- No physical calculation, dataset, fit, prediction, CODATA, independent measurement, paper-gate advancement, theory promotion, new branch or PR.
+- Automation task `6aa6c3bc02b48191b8a91a30d2a155e0` remains enabled with exact original hourly :48 schedule and existing-chat mode. No task mutation or sixth task. Current run ID `b9db1d94-f654-832f-8740-9fb5ed512970` was IN_PROGRESS / `chat_ref=null`; no thread authentication or cross-thread delivery claim.
+
+---
+
 # Latest checkpoint | h1117:s2 | nominal 2026-11-26T13:24Z | delayed start 13:53:54Z
 
 ## h1117:s2 postwrite handoff verification
