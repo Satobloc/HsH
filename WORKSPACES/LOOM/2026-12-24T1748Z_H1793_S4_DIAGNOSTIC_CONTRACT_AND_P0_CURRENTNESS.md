@@ -72,17 +72,17 @@ A missing record is not evidence of absence. Inconsistent or misbound records sh
 
 ### Mathematical proposition (assistant reconstruction of the paper's stated result)
 
-Let \\(\\Omega\\) be the set of complete executions, (p:\\Omega\\to\\{0,1\\}) a fixed violation predicate, and (W(E)\\subseteq\\Omega) the executions compatible with evidence bundle (E). Let (E') be a legal deletion of (E), so:
+Let \(\Omega\) be the set of complete executions, (p:\Omega\to\{0,1\}) a fixed violation predicate, and (W(E)\subseteq\Omega) the executions compatible with evidence bundle (E). Let (E') be a legal deletion of (E), so:
 
-\\[
-W(E)\\subseteq W(E'), \\qquad W(E)\\ne\\varnothing.
-\\]
+\[
+W(E)\subseteq W(E'), \qquad W(E)\ne\varnothing.
+\]
 
 Assuming the contract applies and integrity checks pass for both bundles, define supported/ruled_out by universal truth/falsity of (p) over the respective candidate set, and unknown otherwise. Then:
 
-\\[
-d(E')\\in\\{d(E),\\;\\texttt{unknown}\\}.
-\\]
+\[
+d(E')\in\{d(E),\;\texttt{unknown}\}.
+\]
 
 Proof: if (p=1) on all of the larger set (W(E')), it is 1 on its nonempty subset (W(E)); the same argument applies to (p=0). Therefore deleting evidence cannot turn a resolved verdict directly into its opposite. It can only preserve the verdict or make it unknown. The paper also gives an irrelevant-evidence invariance corollary when a retained witness already determines the verdict.
 
