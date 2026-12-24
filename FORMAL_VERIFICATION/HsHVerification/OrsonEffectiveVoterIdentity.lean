@@ -40,9 +40,9 @@ theorem inverse_recovers_rho (rho : ℚ) (hden : 1 + 2 * rho ≠ 0) :
 
 end HsHVerification.OrsonEffectiveVoterIdentity
 
-/-- Exact rational endpoint reconstructions from the paper's rounded
-    twelve-round range 1.02–1.07. These are endpoint evaluations, not
-    additional measured correlation estimates. -/
+/- Exact rational endpoint reconstructions from the paper's rounded
+   twelve-round range 1.02–1.07. These are endpoint evaluations, not
+   additional measured correlation estimates. -/
 #eval (HsHVerification.OrsonEffectiveVoterIdentity.rhoFromEffectiveVoters (107 / 100),
        HsHVerification.OrsonEffectiveVoterIdentity.rhoFromEffectiveVoters (102 / 100))
 
