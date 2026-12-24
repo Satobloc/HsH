@@ -54,7 +54,7 @@ inductive ProvenanceRelation where
   | update
   | use
   | generate
-  deriving DecidableEq, Fintype, Repr
+  deriving DecidableEq, Repr
 
 structure ProvenanceEdge where
   source : ProvenanceUnit
@@ -92,7 +92,7 @@ def influenceProjection (g : ExecutionProvenance) : InfluenceView :=
 theorem relation_partition (r : ProvenanceRelation) :
     (isEvidenceRelation r = true ∧ isInfluenceRelation r = false) ∨
     (isEvidenceRelation r = false ∧ isInfluenceRelation r = true) := by
-  cases r <;> simp [isEvidenceRelation, isInfluenceRelation]
+  cases r <;> rfl
 
 /-- Evidence projection distributes over graph-edge union. -/
 theorem evidence_projection_union
@@ -134,7 +134,9 @@ theorem scope_compatible_union_evidence_projection
     (hScope : left.scope = right.scope) :
     (scopeCompatibleUnion left right).map evidenceProjection =
       some (evidenceProjection left ∪ evidenceProjection right) := by
-  simp [scopeCompatibleUnion, hScope, evidence_projection_union]
+  unfold scopeCompatibleUnion
+  rw [if_pos hScope]
+  exact congrArg some (evidence_projection_union left right)
 
 /-- The same composition law holds for the complementary influence view. -/
 theorem scope_compatible_union_influence_projection
@@ -142,7 +144,9 @@ theorem scope_compatible_union_influence_projection
     (hScope : left.scope = right.scope) :
     (scopeCompatibleUnion left right).map influenceProjection =
       some (influenceProjection left ∪ influenceProjection right) := by
-  simp [scopeCompatibleUnion, hScope, influence_projection_union]
+  unfold scopeCompatibleUnion
+  rw [if_pos hScope]
+  exact congrArg some (influence_projection_union left right)
 
 def testScope : ScopeKey :=
   ⟨"task-A", "run-1", "model-X", "version-1", "policy-1", "session-1"⟩
