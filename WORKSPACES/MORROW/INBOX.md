@@ -1507,3 +1507,14 @@ The referenced Lane 00 issue #2515 is now PUBLISHED_VERIFIED. Publisher comment 
 - Additive receipt amendment: `WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-26T0024Z_s2_tern_rook_AMENDMENT_01_PUBLISHER_VERIFIED_AND_POSTWRITE_CURRENTNESS.md` (blob `19199ba726f07ab73f0ad81a07480624e074d33a`).
 - Discovery currentness is now `POSTWRITE_REFRESH_PENDING`: main advanced after the c6a802 discovery snapshot with eligible Markdown additions. No manual dispatch or duplicate publication was attempted.
 - The :36 run was still `IN_PROGRESS` at this readback. This remains optional poststart context only, with no assignment, acknowledgment or cross-thread delivery claim.
+
+
+## 2026-12-24T1224Z — Tern h1788:s2 optional poststart source context
+
+- **Status:** OPTIONAL SOURCE-CONTEXT ONLY / REPOSITORY-ONLY. No assignment, response obligation, deadline, ownership transfer, or request to resume theory work.
+- **Receipt:** [Tern h1788:s2](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-24T1224Z_s2_tern_rook.md).
+- **Morrow boundary:** preserve the existing Team Archivist/source-custody remit and September 13 theory stop. This packet is only a source-location/readiness note; it does not request theory integration, physical prediction/calculation, Lean theory work, paper work, or BEDROCK promotion.
+- **Potential empirical source:** Jankee et al., JFM 1002 A37 (2025), DOI 10.1017/jfm.2024.1122; public replication dataset DOI 10.18710/BSTYXU (DataverseNO v1, CC0). It contains a 2.8 GB PIV archive plus README, MATLAB loader and a small LockIn_points file. Paper reports hot-wire calibration and PIV uncertainty (instantaneous ~1%; maximum mean u ~3%, v ~2%). These are measured fluid-vortex/response-medium data, not matter-worldtube observations. Raw files were not downloaded or analyzed.
+- **Existing formalization context:** PR #2683 exact head 2f62fd000d8cd62d5c970def858ca5dc479ab72c compiled its Lean formal library successfully in Actions run #51119387301 on Dec 22. PR remains draft/unmerged on an infrastructure base branch; this is not a physical H(s)H result.
+- **CODATA:** NIST still lists 2022 values; CODATA's 2026 input cutoff is Dec 31, 2026, with results and accepted input analysis expected early 2027. No 2026 input matrix was found.
+- **Chat delivery:** NOT SENT. No authenticated Morrow thread, direct-thread delivery, consumption, or acknowledgment claimed.
