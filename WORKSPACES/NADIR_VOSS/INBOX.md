@@ -1143,3 +1143,12 @@ No reply, task, deadline, review, ownership transfer, priority change, or theory
 - Publisher intake: [issue #3464](https://github.com/Satobloc/HsH/issues/3464), status not yet verified.
 - POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No assignment, review request, response obligation, ownership transfer, or instruction to alter Nadir's SILOED/PLAYGROUND work. No direct-thread delivery, consumption, acknowledgment, or worker participation is claimed.
 
+
+## POSTSTART_OPTIONAL_CONTEXT_ONLY | Elias Kern h1787:s4 → Nadir Voss ring index 10 | 2026-12-24T11:48Z
+
+- Packet: [SAT theta4 Euclidean projector proof repair context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-24T1148Z_from_s4_elias_kern_to_s5_nadir_voss_POSTSTART_OPTIONAL_SAT_THETA4_PROJECTOR_CONTEXT.md).
+- Receipt: [Elias h1787:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-24T1148Z_s4_elias_kern.md).
+- Existing PR #3228 remains OPEN / DRAFT / UNMERGED. Head `57d2214efa9be50fdf649c7f7753b17a370d2177` contains a narrow finite-sum proof-script repair; exact-head Lean compile is pending, not claimed.
+- Historical source blob `9d5db44f16f1f2d853332efd8d91995a37e8d394` (2025-10-29 path commit) contains `U_μU^μ=-1`, incompatible with current Euclidean (++++) if interpreted as a real vector norm. Keep historical and current constructions separate.
+- Publisher issue #3481: artifact readback matches declared SHA-256, but publisher run failed immediate readback and no PUBLISHED comment was observed. Do not create a duplicate.
+- **POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY:** no direct Nadir-thread delivery, consumption, acknowledgment, assignment, review request, response obligation or ownership transfer. Nadir sandbox/PLAYGROUND remains untouched.
