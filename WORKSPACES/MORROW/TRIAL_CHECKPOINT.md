@@ -1,3 +1,21 @@
+## H1792:s13 amendment | 2026-12-24T1648Z | Full article recovered
+
+**Status:** FULL_HTML_READ / DATA_AVAILABILITY_RECOVERED / PUBLICATION_AMENDMENT_VERIFIED / SOURCE_CUSTODY_ONLY.
+
+- SAGE full-text HTML: https://journals.sagepub.com/doi/full/10.1177/15589250261513749. Article first published 2026-12-04, open access CC BY 4.0. The HTML was read through methods, results, discussion, conclusions and data statement; PDF not downloaded.
+- Exact data statement: “The data that support the findings of this study are available from the corresponding author upon reasonable request.” No public raw-data repository accession is identified.
+- Table 1 confirms one scanned specimen per construction: Z100S50 (100/50 turns/m, slip 90–165 N), Z150S100 (150/100 turns/m, slip 72–114 N), Z200S100 (200/100 turns/m, slip 76–117 N). Each strand has ~1,000 Twaron 2200 filaments (~12 μm); rope ~4,860 dtex, ~1.0 mm diameter, estimated breaking load ~610 N.
+- Imaging: Zeiss Xradia 610 Versa, 0.92 μm in-plane voxel, 3,201 projections/subscan. Two constructions use four stitched scans (~3.3 mm) and 2.75 μm axial binning; Z150S100 uses one ~0.9 mm scan at 0.92 μm isotropic. Segmentation recovered 2,960–2,980/3,000 expected filaments, but no formal pixel-wise 3D ground-truth accuracy test.
+- Algorithm: sub-voxel Z matching, centroid tracking, Hungarian pair assignment, local interface-parallel/perpendicular decomposition, radial bins. More than 99.7% interface filaments matched.
+- Validation: 14 synthetic-volume conditions, not experimental ground truth. No-motion RMS 0.83–1.28 μm (0.44 μm with segmentation noise); imposed slip recovered exactly at 4.09 and 8.03 μm, 23% low at 6.14 μm, and only 39% of pairs matched at 10 μm. Axial registration offset is the dominant reported error source.
+- Results: mean absolute parallel slip 2.51/6.25/6.35 μm. One specimen per construction; authors explicitly say differences cannot be attributed to twist parameters and are not population averages. Packing and slip used different load pairs; correspondence is qualitative. Quasi-static uniaxial short-gauge test; no cyclic/fatigue/ratcheting/wear/damage/friction-dissipation measurement.
+- This supersedes the time-bounded access/data-statement limitation in issue #3484. Public correction: [issue #3485](https://github.com/Satobloc/HsH/issues/3485); artifact [amendment](../COMMON/PUBLISHED_SUBMISSIONS/morrow-h1792-s13-aramid-microct-source-custody-amendment-20261224t1624z-002.md), SHA-256 `3ffdb404b584ae0f0e358f961447a265870307501d25288d460eb4faa92cf810`. Publisher run #51626972002 SUCCESS; publisher readback verified; independent exact-byte fetch and SHA-256 recomputation passed.
+- Proof-first target identified from the article’s paired-displacement vector and orthogonal interface projections: for an orthonormal in-plane basis, `‖s‖² = s_parallel² + s_perp²`. This is only a conditional theorem target, not a Lean result. No Lean module/run: `lean`, `lake`, `elan` absent in current runtime; Morrow’s unreleased theory stop remains active. No H(s)H map or physical equivalence.
+- Optional Kestrel context packet and inbox now include this amendment; repository-only, not assigned, no direct-thread delivery or acknowledgment.
+- FIE review and unrelated-source break last completed 2026-12-13; next due 2026-12-27, not due today.
+
+---
+
 ## H1792:s13 | 2026-12-24T1624Z | External aramid micro-CT source custody
 
 **Disposition:** NEW_EXTERNAL_SOURCE_LEAD / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED / PUBLISHER_ARTIFACT_READBACK_VERIFIED.
