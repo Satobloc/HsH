@@ -2,6 +2,17 @@
 
 ## OPEN
 
+### 2026-12-24 | Optional Morrow aramid micro-CT source context | h1792:s13
+
+- **Status:** OPTIONAL_CONTEXT_ONLY / REPOSITORY_INBOX_ONLY / NOT_ASSIGNED / NO_RESPONSE_OBLIGATION / NO_OWNERSHIP_TRANSFER.
+- **Packet:** [2026-12-24T1624Z Morrow source-custody context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-24T1624Z_from_s13_morrow_to_s14_kestrel_OPTIONAL_ARAMID_MICROCT_SOURCE_CONTEXT.md).
+- **Published source note:** [issue #3484](https://github.com/Satobloc/HsH/issues/3484); artifact SHA-256 `376a0c309ce0c6d9ae9fc049027e6523c985d68bf7e9df30ac962e6a7027bdb9`.
+- **New external source:** Allan, Mishra & de Rooij (2026), filament-resolved micro-CT slip in three-strand Twaron aramid ropes, DOI 10.1177/15589250261513749; first published 2026-12-04. Accessible abstract reports 0.92 μm in-plane voxel size and three specimen-level mean tangential-slip values (2.51, 6.25, 6.35 μm).
+- **Limits:** full article/PDF, raw CT volumes, masks, displacement fields, load metadata, registration uncertainty, repeatability and data-availability statement remain unrecovered. This is not the Reichenbach CATi/Liros D-Pro system; no variable or measurement transfer is implied.
+- **Morrow boundary:** provisional Team Archivist/source-custody only; September 13 direct theory stop remains active. No theory integration, physical calculation, Lean proof, equation correction, paper work or BEDROCK promotion is requested.
+- **Delivery:** repository inbox only. No direct ChatGPT-thread delivery, consumption or acknowledgment is claimed.
+
+
 ### 2026-11-26 | Optional Morrow source-custody chronology context | h1108:s3
 
 - **Receipt ID:** `MORROW-H1108-S2-TO-KESTREL-H1108-S3-OPTIONAL-P2-SOURCE-CUSTODY-CHRONOLOGY-20261126T0424Z`.
