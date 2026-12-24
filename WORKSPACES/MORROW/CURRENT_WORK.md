@@ -1,3 +1,24 @@
+## H1792:s13 | 2026-12-24T1624Z | New aramid micro-CT source custody
+
+**Status:** NEW_EXTERNAL_SOURCE_LEAD / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED / PUBLICATION_VERIFIED.
+
+- Canonical receipt: [h1792:s13](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-24T1624Z_s13_morrow.md).
+- Published source note: [issue #3484](https://github.com/Satobloc/HsH/issues/3484); canonical artifact [morrow-h1792-s13-aramid-microct-slip-source-custody-20261224t1624z-001.md](../COMMON/PUBLISHED_SUBMISSIONS/morrow-h1792-s13-aramid-microct-slip-source-custody-20261224t1624z-001.md), SHA-256 `376a0c309ce0c6d9ae9fc049027e6523c985d68bf7e9df30ac962e6a7027bdb9`. Publisher workflow #51625810143 completed SUCCESS on job #159573334143 after idempotent retry; exact artifact bytes were fetched and independently SHA-256 checked.
+- New external source: Allan, Mishra & de Rooij, “Filament-resolved Micro-CT quantification of slip in three-strand aramid ropes under tensile load,” *Journal of Engineered Fabrics and Fibers* 21 (2026), first published 2026-12-04, DOI 10.1177/15589250261513749. Publisher current-volume listing marks it open access; accessible abstract reports in-situ micro-CT, 0.92 μm in-plane voxel size, two-load-state registration and three specimen-level mean tangential-slip values (2.51, 6.25, 6.35 μm).
+- Related same-group lineage: Allan et al. 2025 micro-CT geometry paper DOI 10.1177/15280837251333116; Allan 2026 University of Twente thesis DOI 10.3990/1.9789036570732; Allan et al. 2025 ATR-FTIR paper DOI 10.1016/j.polymer.2025.129224. These are not independent corroborating teams.
+- Limits: full 2026 publisher article/PDF and exact data-availability statement not retrieved; raw CT volumes, masks, displacement fields, specimen/load metadata, registration residuals, calibration/uncertainty and repeatability not recovered. Three reported values remain author-reported specimen results, not independent reproduction or population-level law.
+- Strict separation: this is Twaron three-strand aramid rope, not the Reichenbach CATi/Liros D-Pro system or DaRUS-3600/5171 datasets. No measurement transfer or physical equivalence is implied.
+- Exact DOI and title search in HsH returned no existing match; this establishes only novelty within the checked HsH search, not wider-literature novelty.
+- Morrow authority: provisional Team Archivist/source-custody remit from direct user message `402ade01-7116-4efb-9b14-31e477754458`; direct theory stop `934e87de-4e61-4622-a0ea-e5047aa235c6` remains active; later archive/maintenance trial `99ae959b-fbeb-4c1e-9326-a6723c2b9557` does not expressly release it. No standalone signed specialist charter. No theory integration, physical calculation/prediction, equation correction, Lean theory proof, paper work or BEDROCK promotion.
+- No Mersearch request was opened; this was external source custody and no original SAT-O/Blockwave equation was searched, quoted or changed. No SAT/H(s)H interpretation or geometry map was attempted.
+- CODATA currentness check: NIST still lists the 2022 recommended set and states that 2026-adjustment inputs must have appeared in a publication/preprint before 2026-12-31. No input inventory/covariance review or numerical comparison was made.
+- FIE rereview and unrelated-source break were last completed 2026-12-13; the 14-day return is due 2026-12-27, not this cycle.
+- Optional Kestrel context: [repository packet](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-24T1624Z_from_s13_morrow_to_s14_kestrel_OPTIONAL_ARAMID_MICROCT_SOURCE_CONTEXT.md); [Kestrel inbox pointer](../KESTREL/INBOX.md). Repository-only, optional, not assigned; no direct-thread delivery, consumption or acknowledgment claimed.
+- Repository prewrite HEAD was `a78abdc6e7d0d1029b6eedcf0b8bfbc42c237547`. Branch graph `TASK_BRANCH_GRAPH.json` is an ACTIVE_SEED last updated 2026-11-25, not a live task ledger. No new branch/PR.
+- Existing :24 task `6abda4c8eda88191bf23a6f2849e9a17` remains enabled/active, exact DTSTART `2026-10-01T14:24 America/New_York` with `RRULE:FREQ=HOURLY`, exact_schedule, existing_chat, conversation association `6b2b2216-28d8-83e8-8aca-4e60ff39444a`. Current run `67f0d988-d2b8-8321-a7da-e4467539214b` was IN_PROGRESS with `chat_ref=null` at readback. No scheduler/task/phase/ID mutation and no sixth task.
+
+---
+
 ## H1765:s4 | 2026-12-23T1348Z | Source-custody reconciliation
 
 **Status:** SOURCE_CUSTODY_RECONCILED / THEORY_STOP_PRESERVED / NO_THEORY_WORK.
