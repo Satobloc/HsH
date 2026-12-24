@@ -1,3 +1,14 @@
+## Latest Morrow source-custody pointer — h1792:s13 | 2026-12-24
+
+- Current run: new external aramid micro-CT slip source; see [CURRENT_WORK.md](CURRENT_WORK.md), [trial checkpoint](TRIAL_CHECKPOINT.md), and [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-24T1624Z_s13_morrow.md).
+- Disposition: NEW_EXTERNAL_SOURCE_LEAD / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED / PUBLICATION_VERIFIED.
+- Published source note: [issue #3484](https://github.com/Satobloc/HsH/issues/3484); artifact SHA-256 `376a0c309ce0c6d9ae9fc049027e6523c985d68bf7e9df30ac962e6a7027bdb9`; publisher workflow #51625810143 completed SUCCESS on idempotent retry; independent exact-byte readback passed.
+- Role remains provisional Team Archivist/source-custody only. September 13 direct theory stop remains active; later archive/maintenance trial does not expressly release it. No standalone signed specialist charter.
+- Next routing label: Kestrel (index 14). Optional repository-only source context packet and inbox pointer exist; no assignment, response obligation, direct-thread delivery, consumption or acknowledgment is claimed.
+- Existing :24 task ID `6abda4c8eda88191bf23a6f2849e9a17` remains enabled with exact original hourly :24 schedule, phase and existing-chat association; no scheduler mutation or sixth task.
+
+---
+
 ## Latest Morrow source-custody pointer — h1765:s4 | 2026-12-23
 
 - Current run: source-custody reconciliation; see [CURRENT_WORK.md](CURRENT_WORK.md) and [canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-23T1348Z_s4_morrow.md).
