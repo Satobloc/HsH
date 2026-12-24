@@ -126,7 +126,7 @@ These are different controlled settings, not contradictory general laws. They mo
 
 - No BEDROCK, SAT-O, Blockwave, paper, task graph, PR or theory-status modification.
 - No physical dataset selected; no physical calculation, fit, prediction, uncertainty propagation or independent measurement.
-- No public issue created or duplicated. The existing issue publisher was not used because this is an internal source/math audit, not a new public release claim.
+- The existing mass-ratio intake issue #3392 is reused for this public-safe addendum; no new issue is created. Publisher readback status is recorded in the canonical receipt.
 - House Git route preflight (git ls-remote) failed on DNS resolution; GitHub connector create_file is therefore the documented fallback for the internal records. Independent readback is required.
 - Existing task ID, enabled state, hourly :48 schedule, Review phase and conversation association remain unchanged. No sixth task.
 
