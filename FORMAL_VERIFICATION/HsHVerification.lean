@@ -29,6 +29,7 @@ import HsHVerification.OrsonConsentRosterBridge
 import HsHVerification.OrsonEvidenceFlow
 import HsHVerification.OrsonEvidenceFlowScope
 import HsHVerification.OrsonExecutionProvenanceProjection
+-- Orson h1785:s18: scoped evidence/execution projection formalization.
 import HsHVerification.OrsonCRTCEventEvidenceBridge
 import HsHVerification.OrsonReadoutSignatureIdentifiability
 import HsHVerification.OrsonDependenceIdentifiability
