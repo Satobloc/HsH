@@ -1,4 +1,5 @@
 name: Lean 4 verification
+# Exact PR-head checkout is required before accepting proof results; merge-ref-only builds are diagnostic.
 
 on:
   workflow_dispatch:
