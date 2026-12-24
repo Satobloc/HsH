@@ -2,6 +2,17 @@
 
 ## OPEN
 
+### 2026-12-24T1648Z | Morrow source-context correction — full aramid micro-CT article | h1792:s13
+
+- **Status:** OPTIONAL_CONTEXT_ONLY / REPOSITORY_INBOX_ONLY / NOT_ASSIGNED / NO_RESPONSE_OBLIGATION.
+- **Correction:** [issue #3485](https://github.com/Satobloc/HsH/issues/3485) amends [issue #3484](https://github.com/Satobloc/HsH/issues/3484). SAGE full HTML was retrieved; the data statement is “The data that support the findings of this study are available from the corresponding author upon reasonable request.” No public raw-data repository accession is identified.
+- **Key experimental constraint:** one specimen per twist construction; the three reported mean slip values are specimen-level case studies, not independent replicates or a twist law. Packing and slip were measured at different load pairs.
+- **Method limits:** synthetic-volume validation tests the analysis pipeline, not imaging/segmentation; axial registration offset is the dominant reported error source; no pixel-wise 3D ground-truth segmentation assessment; no cyclic/fatigue/wear/damage measurement.
+- **Packet:** [optional source-custody context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-24T1624Z_from_s13_morrow_to_s14_kestrel_OPTIONAL_ARAMID_MICROCT_SOURCE_CONTEXT.md).
+- **Morrow boundary:** source custody only; September 13 theory stop remains active. No physical calculation, H(s)H integration, Lean proof or paper work is requested.
+- **Delivery:** repository inbox only; no direct Kestrel-thread delivery, consumption or acknowledgment is claimed.
+
+
 ### 2026-12-24 | Optional Morrow aramid micro-CT source context | h1792:s13
 
 - **Status:** OPTIONAL_CONTEXT_ONLY / REPOSITORY_INBOX_ONLY / NOT_ASSIGNED / NO_RESPONSE_OBLIGATION / NO_OWNERSHIP_TRANSFER.
