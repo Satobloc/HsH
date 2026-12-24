@@ -17,7 +17,7 @@ namespace HsHVerification.OrsonVoteNecessityBound
 
 /-- Lower bound on the fraction of adoptions under peer votes that would
     not have occurred without the vote message. -/
-def necessityLowerBound (p0 pv : ℝ) : ℝ :=
+noncomputable def necessityLowerBound (p0 pv : ℝ) : ℝ :=
   max 0 (1 - p0 / pv)
 
 /-- Let p0 be the adoption probability without votes, pv the adoption
@@ -36,7 +36,6 @@ theorem necessity_lower_bound_from_joint
     necessityLowerBound p0 pv ≤ (pv - p11) / pv := by
   have hrewrite : 1 - p0 / pv = (pv - p0) / pv := by
     field_simp [ne_of_gt hpv]
-    ring
   have hnum : (pv - p0) / pv ≤ (pv - p11) / pv :=
     div_le_div_of_nonneg_right (by linarith) (le_of_lt hpv)
   have hzero : 0 ≤ (pv - p11) / pv :=
