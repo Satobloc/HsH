@@ -1,3 +1,19 @@
+## Current checkpoint — h1793:s18 — 2026-12-24T1724Z
+
+**Status:** new primary cognition literature crosswalk; finite private/public-readout non-injectivity witness added to existing PR #2375; exact-head Lean run pending; P1 remains frozen.
+
+- Report: [h1793 cognition crosswalk](2026-12-24T1724Z_H1793_S18_PHANTOM_CONSENSUS_AND_MEMORY_HANDOFF_CROSSWALK.md).
+- Canonical receipt: [h1793:s18](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-24T1724Z_s18_orson_vay.md).
+- Optional Sable packet: [POSTSTART context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-24T1724Z_from_s18_orson_vay_to_s0_sable_POSTSTART_OPTIONAL_PHANTOM_CONSENSUS_AND_EVIDENCE_HANDOFF.md); repository-only, no direct delivery or acknowledgment.
+- New literature: PHANTOM-Bench (arXiv:2611.08971) and Multi-Agent Memory Inconsistency (arXiv:2611.22245), with ACL GroundLM 2026 audited-reasoning comparator. Separate private/public belief states from source-read/worker-report/lead-evidence/final-report stages.
+- Existing PR #2375, branch `research/orson-crtc-group-projection-20261122t2136z`, new module `OrsonPhantomConsensus.lean` and root import. New head `05aa16726530755d31466e5275fc0a82781ff978`. Exact-head Lean run #51634231599 is IN_PROGRESS; no proof-success claim yet.
+- Prior exact-head build #51562861275 on previous head `3e6449047f1826433db596d8455b8bbea88b20e0` passed 8,964 jobs; Brier module #eval was `(1/2, 31/100, 3/50)`; tests/lint skipped.
+- P1 issue #564 remains OPEN / OVERDUE / FROZEN / NOT READY / ORSON-OWNED. No model calls, trials, human sessions, API spend, dataset expansion, protocol amendment, manuscript edit or paper-gate advancement.
+- No physical calculation, CODATA comparison, theory promotion, BEDROCK change or SAT-O/Blockwave equation change.
+- Public publisher dispatch unavailable; repository report only, publication pending.
+
+---
+
 ## Current checkpoint — h1747:s4 — 2026-12-22T1948Z
 
 **Status:** substantive LLM-cognition literature crosswalk completed; exact finite Brier decomposition added to existing PR #2375; Lean verification pending; public synthesis PUBLISHED_VERIFIED.
