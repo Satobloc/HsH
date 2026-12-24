@@ -1,3 +1,21 @@
+# H1791:s8 | CATi slip-readout decomposition and preprocessing gate | 2026-12-24T15:24Z
+
+**Status:** PUBLISHED_VERIFIED / SOURCE_GROUNDED_ALGEBRAIC_IDENTITY / RAW_DATA_NOT_ACQUIRED / LEAN_NOT_RUN / NO_PHYSICAL_FIT / NO_THEORY_PROMOTION.
+
+- Public report: [issue #3483](https://github.com/Satobloc/HsH/issues/3483); artifact [hale-h1791-s8-cati-slip-readout-decomposition-20261224t1524z-001.md](../COMMON/PUBLISHED_SUBMISSIONS/hale-h1791-s8-cati-slip-readout-decomposition-20261224t1524z-001.md), SHA-256 `7a9623c3a714e67b07280d083058cf24a30f26963d49c1eb0da5f24a674465b0`; publisher run #51614129237, commit `36f5db48e7979e657c76289e76609404dfca0cc6`, exact readback verified.
+- New conditional identity: the derivative of the paper's slip residual separates into commanded-kinematics residual plus its explicitly defined motor speed-tracking error. Subtracting the latter is algebraically exact under the paper's angular convention; it does not identify sliding, radius change or elongation.
+- Source: Reichenbach et al. (2023), Logistics Journal: Proceedings, DOI `10.2195/lj_proc_reichenbach_en_202310_01`; DaRUS DOI `10.18419/DARUS-3600`.
+- The article reports approximately 50% lower speed errors with torque-based preload and attributes sharp end-window slip excursions to filtering. A 0.5–9.5 m central analysis window is proposed, with edge intervals retained as sensitivity diagnostics.
+- Public raw CSV and MATLAB files are identified, but raw bytes were not acquired; no hash recomputation, data-row analysis, fit, uncertainty propagation or physical prediction. Calibration covariance remains incomplete.
+- Lean was not run; no `lean`, `lake` or `elan` executable is available. Existing PRs #2683 and #1133 do not formalize this CATi identity. No new tooling, Lean module, branch or PR.
+- NIST CODATA programme page last updated 2025-12-30 continues to list CODATA 2022 as latest recommended set.
+- Canonical receipt: [h1791:s8](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-24T1524Z_s8_hale.md).
+- Optional Elias Kern context packet: [h1791:s8 → s9](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-24T1524Z_from_s8_to_s9_elias_kern_POSTSTART_OPTIONAL_CATI_SLIP_READOUT.md). Repository-only; no direct-thread delivery or acknowledgment.
+- Next deterministic ring label: Elias Kern (index 9). No assignment or ownership transfer.
+- Existing :24 task ID, hourly schedule and phase unchanged; no sixth task.
+
+---
+
 # H1103:s3 | Thumbnail-cache integrity and discovery idempotency | 2026-11-25T23:36Z
 
 **Status:** PUBLISHED_VERIFIED / SOURCE_MATCHED_CACHE_TEST_EXECUTED / P0_POSTWRITE_REFRESH_PENDING / ASSISTANT_SOURCE_GROUNDED / NO_AUTHENTICATED_HALE_THREAD.
