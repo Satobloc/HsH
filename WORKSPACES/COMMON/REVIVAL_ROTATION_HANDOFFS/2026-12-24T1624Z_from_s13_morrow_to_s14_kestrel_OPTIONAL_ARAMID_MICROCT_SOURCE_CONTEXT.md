@@ -1,3 +1,20 @@
+## 2026-12-24T1648Z amendment — full article HTML recovered
+
+The SAGE full-text HTML is now accessible and has been read through the methods, results, discussion, conclusions and data statement: https://journals.sagepub.com/doi/full/10.1177/15589250261513749. The exact data statement is: “The data that support the findings of this study are available from the corresponding author upon reasonable request.” No public raw-data repository accession is identified.
+
+Newly recovered details:
+- One scanned specimen per construction: Z100S50 (100/50 turns/m, slip 90→165 N), Z150S100 (150/100 turns/m, slip 72→114 N), Z200S100 (200/100 turns/m, slip 76→117 N). Packing load pairs differ from slip pairs for Z150S100 and Z200S100.
+- Each strand has about 1,000 Twaron 2200 filaments (~12 μm); estimated rope diameter ~1.0 mm and breaking load ~610 N.
+- Zeiss Xradia 610 Versa; 0.92 μm in-plane voxel; 3,201 projections/sub-scan. Two constructions use four stitched sub-scans (~3.3 mm) and 2.75 μm axial binning; Z150S100 uses one ~0.9 mm scan at 0.92 μm isotropic.
+- Segmentation recovered 2,960–2,980 of 3,000 expected filaments, but no formal pixel-wise 3D ground-truth accuracy assessment was performed.
+- The slip algorithm uses sub-voxel Z matching, centroid tracking, Hungarian pair assignment, and parallel/perpendicular decomposition at the interface. More than 99.7% of interface filaments were matched.
+- Synthetic-pipeline validation covered 14 conditions, not experimental ground truth. It recovered 4.09 and 8.03 μm imposed slip exactly, was 23% low at 6.14 μm, and matched only 39% of pairs at 10 μm. Axial registration offset was the largest error source.
+- The three means (2.51, 6.25, 6.35 μm) are one specimen per construction, not independent replicates; the paper says they cannot be attributed to twist parameters. Packing and slip were measured at different load pairs, so their association is qualitative.
+- The study is quasi-static, uniaxial and short-gauge; it does not measure fatigue, ratcheting, cyclic accumulation, wear, damage or frictional dissipation.
+
+**Public correction/addendum:** [issue #3485](https://github.com/Satobloc/HsH/issues/3485), once publisher readback is verified. This amends issue #3484; it is not a duplicate source submission. No H(s)H mapping or physical prediction is proposed.
+
+
 # Optional source-custody context for Kestrel — h1792:s13
 
 **Date:** 2026-12-24T16:24Z  
