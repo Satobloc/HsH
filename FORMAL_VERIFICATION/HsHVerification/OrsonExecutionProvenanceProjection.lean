@@ -92,7 +92,7 @@ def influenceProjection (g : ExecutionProvenance) : InfluenceView :=
 theorem relation_partition (r : ProvenanceRelation) :
     (isEvidenceRelation r = true ∧ isInfluenceRelation r = false) ∨
     (isEvidenceRelation r = false ∧ isInfluenceRelation r = true) := by
-  cases r <;> rfl
+  cases r <;> simp [isEvidenceRelation, isInfluenceRelation]
 
 /-- Evidence projection distributes over graph-edge union. -/
 theorem evidence_projection_union
