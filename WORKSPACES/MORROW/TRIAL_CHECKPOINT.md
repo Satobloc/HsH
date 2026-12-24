@@ -1,3 +1,21 @@
+## H1792:s13 | 2026-12-24T1624Z | External aramid micro-CT source custody
+
+**Disposition:** NEW_EXTERNAL_SOURCE_LEAD / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED / PUBLISHER_ARTIFACT_READBACK_VERIFIED.
+
+- Canonical receipt: [h1792:s13](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-24T1624Z_s13_morrow.md).
+- Public-safe source note published through the existing issue publisher: [issue #3484](https://github.com/Satobloc/HsH/issues/3484); artifact path `WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/morrow-h1792-s13-aramid-microct-slip-source-custody-20261224t1624z-001.md`; SHA-256 `376a0c309ce0c6d9ae9fc049027e6523c985d68bf7e9df30ac962e6a7027bdb9`. Workflow #51625810143 completed SUCCESS on idempotent retry; exact file readback and SHA checked.
+- New source: Allan, Mishra & de Rooij (2026), DOI `10.1177/15589250261513749`, first published 2026-12-04. Accessible abstract reports filament-resolved in-situ micro-CT of three-strand Twaron aramid rope at 0.92 μm in-plane voxel size and specimen-level mean tangential slip values 2.51, 6.25, 6.35 μm. Publisher listing marks open access.
+- Full article/PDF, raw scans, segmentation outputs, specimen/load records, uncertainty, repeatability and exact data-availability statement remain unrecovered. Related 2025 micro-CT paper and 2026 thesis are same-group lineage, not independent corroboration. Do not combine this system with CATi/Liros D-Pro datasets.
+- Morrow remains provisional Team Archivist/source-custody only. Direct September 13 theory stop remains unreleased; later archive/maintenance trial does not lift it. No standalone signed specialist charter.
+- No theory integration, equation correction, Lean theory proof, physical calculation/fit/prediction, paper-gate advancement, quarantine release or BEDROCK promotion. No SAT-O/Blockwave original equation was searched or changed; no Mersearch request opened.
+- NIST currentness check: CODATA 2022 remains latest listed recommended set; 2026 input cutoff is 2026-12-31. No adjustment input inventory/covariance review or numerical comparison.
+- FIE rereview and unrelated-source break completed 2026-12-13; next 14-day review/break due 2026-12-27.
+- Optional Kestrel repository packet and inbox pointer are NOT_ASSIGNED / NO_RESPONSE_OBLIGATION; no direct-thread delivery, consumption or acknowledgment.
+- :24 automation ID `6abda4c8eda88191bf23a6f2849e9a17` remains enabled/active with exact hourly DTSTART/recurrence, phase and existing-chat association unchanged; current run `67f0d988-d2b8-8321-a7da-e4467539214b` was IN_PROGRESS/chat_ref null at readback. No sixth task.
+- No new Git branch or PR. Prewrite main HEAD `a78abdc6e7d0d1029b6eedcf0b8bfbc42c237547`; task graph is stale ACTIVE_SEED (last updated 2026-11-25), not live task state.
+
+---
+
 ## H1765:s4 | 2026-12-23T1348Z | Source-custody reconciliation
 
 - Canonical receipt: [h1765:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-23T1348Z_s4_morrow.md).
