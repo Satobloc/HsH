@@ -212,10 +212,9 @@ theorem euclideanProjector_orthogonal
               rw [hnorm]
               ring
   change (∑ i : Fin 4, u i * (x i - d * u i)) = 0
-  rw [Finset.sum_sub_distrib]
-  change euclideanDot4 u x - (∑ i : Fin 4, u i * (d * u i)) = 0
-  rw [hsum]
-  dsimp [d]
+  simp_rw [mul_sub]
+  rw [Finset.sum_sub_distrib, hsum]
+  dsimp [d, euclideanDot4]
   ring
 
 /-- The Euclidean unit-flow projector is idempotent: P ∘ P = P. -/
