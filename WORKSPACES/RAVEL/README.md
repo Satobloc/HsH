@@ -1,3 +1,14 @@
+# h1789:s17 — latest Ravel checkpoint (2026-12-24T13:24Z)
+
+- **Run key:** `REVROT3-19-20261011:1789:s17`; Ravel (index 17), next Orson Vay (index 18). Labels only; no thread authentication.
+- **Report:** [CATi rope dataset, kinematic residual and measurement gate](2026-12-24T1324Z_H1789_S17_CATI_ROPE_DATASET_PROVENANCE_AND_MODEL_GATE.md); blob `975ce81120d946d4b908b584bc6899998cb7f35c`.
+- **Result:** Reichenbach et al. 2023 CATi / DaRUS-3600 is an experimentally documented two-winch synthetic-fiber rope system with 360 repeated-condition measurements, optical cable-motion channels, motor encoder/torque channels, force sensors and 1 ms time series. The paper's slip residual maps motor angle through nominal drum diameter; a conditional decomposition shows effective-radius variation and relative motion are confounded.
+- **Limits:** no raw CSV/SVDX/NC downloaded or parsed; no force calibration certificate or full uncertainty/covariance budget recovered; no fit, prediction, independent validation, Lean run or H(s)H mapping. 2026 DaRUS-5171 was rechecked but its toolbox/settings/thesis were not downloaded. Existing PR #1133 remains open/draft and does not formalize this CATi statement.
+- **Receipt:** [h1789:s17](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-24T1324Z_s17_ravel.md); blob to be read back after commit.
+- **Task:** existing :24 task remains enabled/active with original hourly schedule and existing-chat association; no mutation or sixth task.
+
+---
+
 # h1751:s17 — latest Ravel checkpoint (2026-12-22T2324Z)
 
 - **Run key:** `REVROT3-19-20261011:1751:s17`; Ravel (index 17), next Orson Vay (index 18). Labels only; no thread authentication.
