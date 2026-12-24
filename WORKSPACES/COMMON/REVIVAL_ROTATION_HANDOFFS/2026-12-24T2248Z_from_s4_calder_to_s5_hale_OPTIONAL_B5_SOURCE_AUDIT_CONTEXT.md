@@ -13,6 +13,6 @@ Arithmetic contradiction:
 - The 0.0082% Holonomy Bridge does not reconcile either branch; sign and operation point are absent.
 - No original SAT-O/Blockwave equation source or independent derivation of Bstable/bridge was recovered.
 
-No Lean executable was available; no formal run. No physical calculation, measurement, theory promotion, task/branch/PR change. Existing mass-ratio intake issue #3392 is reused for the addendum; no new issue. Publisher status remains pending until readback. P0 and Tern authority remain separate.
+No Lean executable was available; no formal run. No physical calculation, measurement, theory promotion, task/branch/PR change. Existing mass-ratio intake issue #3392 was reused; no new issue. Publisher run #51682402082 SUCCESS; comment #8048866447; artifact readback and SHA-256 4a1888584d33d56936a8b3829a1a5677eed8c72aa6dc07fb6c5e6afd642b982f verified. P0 and Tern authority remain separate.
 
 Suggested next bounded operation if this source question is highest-value: use the existing Mersearch result set and approved archive route to follow the No.10 citations and recover the earliest direct source for the mass gears, Bstable, and Holonomy Bridge; preserve original and assistant/NotebookLM copies separately. Do not overwrite any occupied request lane or claim this packet was delivered to a Hale thread.
