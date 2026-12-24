@@ -1,21 +1,21 @@
 {
-  "request_id": "workshop-relay-24-aster-modern-sat-original-equations-20261223t1528z-001",
-  "requester": "Workshop Relay :24 / Aster deterministic routing label only; source-grounded assistant execution, not authenticated historical Aster",
-  "requested_at": "2026-12-23T15:28:00Z",
+  "request_id": "workshop-relay-48-calder-proton-electron-B-holonomy-source-recovery-20261224t0350z-001",
+  "requester": "Workshop Relay :48 / Calder deterministic routing label only; source-grounded assistant execution, not authenticated historical Calder",
+  "requested_at": "2026-12-24T03:50:00Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "(author:user AND ((4DHH NEAR/12 (Lagrangian OR action OR gamma OR worldline OR hyperhelix)) OR (Blockwave NEAR/12 (Lagrangian OR action OR timesheet OR \"w=ct\")) OR (\"Unit Cell\" NEAR/12 (Lagrangian OR action OR overlap OR rotation)) OR (\"unit cell\" NEAR/12 (Lagrangian OR action OR overlap OR rotation)) OR (\"SAT-O\" NEAR/12 (Lagrangian OR action OR Hamiltonian OR theta OR torsion)))) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
-  "purpose": "Recover exact original user-role equations and geometric definitions for the current 4DHH, Blockwave, Unit Cell, and historical SAT-O source families. This is a source-fidelity query, not theory adjudication. For each candidate, preserve repository/path, immutable blob SHA, source commit, conversation ID, message UUID, outer role, UTC timestamp, parent/child context, first extant commit/date, verbatim equation strings, native signature, dimensions, variables, measure, constraints, boundary conditions, and what is varied. Separate original user-authored text from assistant reconstructions, NotebookLM extracts, generated syntheses, and later corrections. Prefer 4DHH/current Blockwave/Unit Cell source over SAT-X/XYZ legacy; retain SAT-O only as historical equation quarry. Return exact locators for source follow-up.",
+  "query": "(author:user AND ((\"Holonomy Bridge\" NEAR/16 (B OR correction OR comma OR proton OR electron OR mass)) OR (\"0.24177\" NEAR/16 (B OR proton OR electron OR holonomy)) OR (\"0.0082%\" NEAR/16 (Holonomy OR Bridge OR correction)) OR (\"3/(2B^5)\" OR \"3 / (2 B^5)\" OR \"3/(4pi)\" OR \"3/(4π)\") OR (B NEAR/8 (projection OR hypersphere OR holonomy OR \"unit cell\")))) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "purpose": "Recover the exact original derivation and source context for the SAT projection factor B, the proton/electron mass-ratio expression mu=3/(2B^5), and the Holonomy Bridge correction including its sign, operation point, assumptions and derivation. Search all three permitted repositories. Preserve original user-authored statements separately from assistant calculations, historical LLM-generated transcripts, NotebookLM material and later summaries. For each candidate retain repository/path, immutable blob SHA, source commit, conversation ID, message UUID, outer role, timestamp, parent/child context, first-extant date, verbatim equations, definitions, metric/signature, dimensions and derivation steps. Specifically distinguish B=3/(4pi), effective B≈0.24177, and CODATA-implied B as separate geometric, effective and calibrated branches; do not infer that a numerical match establishes a geometric derivation. Identify any independent source for the quoted ~0.0082% correction and determine whether it acts on B, mu, or another quantity. This is source recovery, not permission for new physical fixtures or theory promotion.",
   "preferred_outputs": [
     "request-scoped RUN_MANIFEST.json and compact SEARCH_RECEIPT.json/.md",
-    "candidate original user-role source locators with message UUID, conversation ID, UTC timestamp, parent/child context, repository/path/blob SHA, and first-extant date",
-    "verbatim 4DHH, Blockwave, Unit Cell, and SAT-O equations separated by source family and date",
-    "original-versus-assistant reconstruction/correction crosswalk",
-    "typed comparison of metric signature, geometry, dimensions, action measure, field content, constraints, and unresolved derivations",
-    "three-repository coverage, exact source commits, exclusions, and compact-receipt limitations"
+    "source locators with exact message UUID, conversation ID, UTC timestamp, parent/child context, repository/path/blob SHA, source commit and first-extant date",
+    "verbatim B definitions, proton/electron equations and Holonomy Bridge correction with sign and stated operation point",
+    "original-versus-assistant-reconstruction/correction crosswalk",
+    "separate geometric/effective/calibrated branches and explicit unresolved derivation steps",
+    "three-repository coverage, exact source commits, exclusions and compact-receipt limitations"
   ],
   "exclusions": [
     "Preserve default PRIOR_ART and QUARANTINE exclusions",
@@ -26,8 +26,8 @@
     "No new branch, PR, tooling, BEDROCK change, theory promotion, paper-gate advancement, or scheduler/task modification"
   ],
   "lane": 1,
-  "previous_request_id": "workshop-relay-48-hale-4dhh-blockwave-uc-source-sieve-20261223t1248z-001",
-  "previous_request_disposition": "COMPLETED_VERIFIED: request commit b4357ac32268991e37c6c0e415fce6a2ed6c22ee matched Mersearch bridge run 51336621538; job 158597057976 succeeded. Request-scoped manifest and both compact receipts read back from commit 4776fd0efd5da0ee478e587ff1b01d710eee0026. Raw SEARCH_RESULTS files were withheld from public repository; receipt is bounded navigation only.",
+  "previous_request_id": "workshop-relay-24-aster-modern-sat-original-equations-20261223t1528z-001",
+  "previous_request_disposition": "COMPLETED_VERIFIED: prior Lane 1 request artifacts read back; workflow run 51370096156 completed successfully against request commit 30d84b02d063d8d5aeedd95589ca13b1838d437b; manifest and both compact receipts verified.",
   "supersedes_previous_request_only_after_verified_completion": true,
   "status": "requested"
 }
