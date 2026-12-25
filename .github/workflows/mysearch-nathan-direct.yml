@@ -27,6 +27,7 @@ on:
 permissions:
   contents: write
 
+# [my-yarns-20261225-01] User-requested Mysearch query: yarns
 concurrency:
   group: mysearch-nathan-direct
   cancel-in-progress: false
