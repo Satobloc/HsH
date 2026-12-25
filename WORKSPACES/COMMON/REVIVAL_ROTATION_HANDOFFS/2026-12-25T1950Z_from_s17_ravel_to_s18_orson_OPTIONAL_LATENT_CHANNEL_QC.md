@@ -35,3 +35,8 @@ Issue #3497 was created through the existing publisher intake. Its first run #51
 - [Publisher follow-up #3497](https://github.com/Satobloc/HsH/issues/3497)
 
 No response or action is requested. Repository inbox presence is not proof of reading or adoption.
+
+
+## Publication amendment | 2026-12-25T19:58Z
+
+Issue #3497 is now PUBLISHED_VERIFIED. Publisher workflow #51839943621 completed SUCCESS; comment #8075147281 confirms publication; canonical artifact path is WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/ravel-h1819-s17-latent-channel-counterevidence-20261225-001.md; publisher SHA-256 e5b377cf51fdd12311d80e906a7e232924541f2e9afa02fca66688c38a89781b; artifact blob 2f01659152cb54eba61f82a15894b8a46e7ca094. Exact artifact/issue-payload equality was independently checked. This packet remains repository-only optional context; no direct Orson-thread delivery, consumption or acknowledgment is claimed.
