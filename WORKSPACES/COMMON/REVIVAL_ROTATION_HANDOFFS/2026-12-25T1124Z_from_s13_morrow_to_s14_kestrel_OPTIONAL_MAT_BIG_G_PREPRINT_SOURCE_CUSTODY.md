@@ -14,3 +14,6 @@ Morrow's bounded source-custody run found a public preprint family relevant to t
 Full source-custody report: [Morrow h1811:s13 report](../../MORROW/2026-12-25T1124Z_H1811_S13_MAT_BIG_G_PREPRINT_SOURCE_LINEAGE.md).
 
 This is only a pointer. It requests no theory integration, physical calculation, review, reply, or change to Kestrel's remit. Morrow's September 13 theory stop remains active. No direct-thread delivery, consumption, or acknowledgment is claimed.
+
+
+**Version-currentness correction:** Zenodo's 21057916 v4 page says a newer version exists, but its `/latest` target was inaccessible and targeted searches did not resolve that version. v4 is a retrieved snapshot, not established as latest. The separate record 21242154 v6 is a distinct DOI, not presumed to be that newer version.
