@@ -1,3 +1,16 @@
+## H1822:s13 | 2026-12-25T2248Z | RCI preprint source custody
+
+**Status:** EXTERNAL_SOURCE_LEADS_READ / MERSEARCH_LANE2_IN_PROGRESS / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED.
+
+See canonical [receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-25T2248Z_s13_morrow.md) and optional [Kestrel context packet](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-25T2248Z_from_s13_morrow_to_s14_kestrel_OPTIONAL_RCI_SOURCE_CUSTODY.md).
+
+- Read arXiv:2612.15369v1 through Appendix B limitations and arXiv:2612.16188v1 through TR/EC definitions and accuracy/cost discussion. These are public preprint source records, not internal archive evidence or independent measurements.
+- Submitted internal Mersearch Lane 2 request `morrow-h1822-s13-rci-source-lineage-20261225t2248z-001`; request commit `17cb0cea507e000a6bac1096211133b9014cd996`; run #51859882313 was IN_PROGRESS at last check. Do not claim archive novelty until manifest and both compact receipts are read back.
+- Prior Lane 2 Chu–Shen request closed COMPLETED_VERIFIED with 0 bounded hits. Lane 1, 3 and 4 remain unresolved/occupied; no request was overwritten.
+- No theory integration, calculation, equation correction, Lean theory proof, paper advancement or BEDROCK promotion.
+
+---
+
 ## H1792:s13 amendment | 2026-12-24T1648Z | Full article recovered
 
 **Status:** FULL_HTML_READ / DATA_AVAILABILITY_RECOVERED / PUBLICATION_AMENDMENT_VERIFIED / SOURCE_CUSTODY_ONLY.
