@@ -1,7 +1,7 @@
 # Continuous 4D Unit Cell: exact two-hypersphere overlap kernel
 
 **Date:** 2026-12-11  
-**Status:** DERIVED GEOMETRIC CANDIDATE / NUMERICAL CHECKS PENDING  
+**Status:** DERIVED GEOMETRIC CANDIDATE / SYMBOLIC CAS + NUMERIC CHECKS PASS / LEAN AND INDEPENDENT REVIEW PENDING  
 **Lane:** Unit Cell (continuous, non-lattice)  
 **Signature:** Euclidean (++++)  
 **Excluded:** 24-cell or other lattice, discrete site structure, (Z_3), fusion gates, and any assumption of identical cells.
@@ -107,3 +107,61 @@ is only a first candidate. It double-counts shared triple and higher-order inter
 5. Cross-check this continuous UC kernel against 4DHH tube cross-sections: a normal-disk tube and a 4-ball overlap are different geometric objects unless an explicit map relates them.
 
 **Disposition:** exact continuous overlap geometry recovered and extended; no lattice, (Z_3), action, material law, or physical validation asserted.
+
+
+## 7. Verification update (2026-12-25)
+
+**Disposition:** CAP DERIVATIVE PASS / PARTIAL-OVERLAP DERIVATIVE PASS / BOUNDARY AND SYMMETRY CHECKS PASS / LEAN NOT RUN / NO PHYSICAL CLAIM.
+
+The original equations and domain definitions above are unchanged. This update records checks of the closed-form cap and two-ball overlap formula.
+
+### Symbolic checks
+
+For
+[
+C_4(R,a)=rac{4pi R^4}{3}left[
+rac{3	heta}{8}-rac{sin(2	heta)}4+rac{sin(4	heta)}{32}
+ight],qquad 	heta=arccos(a/R),
+]
+the computer-algebra derivative simplifies exactly to
+[
+rac{partial C_4}{partial a}
+=-rac{4pi}{3}(R^2-a^2)^{3/2}.
+]
+
+For the partial-overlap regime
+[
+|R_1-R_2|<d<R_1+R_2,qquad
+x_0=rac{d^2+R_1^2-R_2^2}{2d},
+]
+the cross-sectional radius satisfies
+[
+ho^2=R_1^2-x_0^2=R_2^2-(d-x_0)^2.
+]
+Differentiating the two-cap sum and using equality of the two cross-sections cancels the terms proportional to (x_0'(d)), leaving
+[
+rac{dV_{cap}}{dd}=-rac{4pi}{3}ho^3.
+]
+The symbolic residual for this identity is exactly zero.
+
+Boundary checks returned
+[
+C_4(R,-R)=rac{pi^2R^4}{2},qquad C_4(R,R)=0,
+]
+and the equal-radius reduction returned zero residual.
+
+### Numerical checks
+
+A 40-decimal-digit quadrature comparison between the integral definition and closed form passed for equal- and unequal-radius partial overlaps. Additional cases covered concentric containment, the containment boundary, radius-swap symmetry, and external tangency/disjointness. Central finite differences agreed with the analytic overlap derivative to within (3.2	imes10^{-12}) for the tested partial-overlap cases.
+
+A normalized visualization was generated for ((R_1,R_2)=(1,1)) and ((2,1)), showing the containment, partial-overlap, and disjoint regimes. It is a geometric rendering only.
+
+### Formalization and epistemic limits
+
+- Lean 4/Mathlib: **NOT RUN**. No `lean`, `lake`, or `elan` executable is available in the current runtime.
+- Existing PR #1133 covers a conditional slice-preserving retraction interface, not this cap/overlap derivative. Existing PR #3228 is a historical 2023–24 SAT Lagrangian audit, not this theorem. Neither was modified.
+- Wolfram symbolic evaluation and high-precision numerical quadrature are checks, not a Lean proof and not independent peer review.
+- This is a Euclidean geometric volume identity. No material coefficient, constitutive law, physical force, measured system, dataset, units, uncertainties, fit, prediction, or CODATA comparison is introduced.
+- The result does not establish that a physical Unit Cell is a 4-ball or that this overlap volume governs any observed interaction.
+
+The artifact remains a **derived geometric candidate**. No BEDROCK theory tier, paper gate, or physical interpretation is promoted. The next formalization target remains the exact cap/overlap identity, on an authorized existing Lean work surface, with the source-to-formalization translation reviewed separately.
