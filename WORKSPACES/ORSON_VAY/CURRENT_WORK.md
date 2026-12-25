@@ -1,3 +1,18 @@
+## Current checkpoint — h1812:s2 — 2026-12-25T1224Z
+
+**Status:** primary LLM-cognition literature review; source-versus-derived-memory distinction formalized in existing PR #2375; exact-head Lean run in progress; public synthesis published and read back; P1 remains frozen.
+
+- **Public synthesis:** [issue #3490](https://github.com/Satobloc/HsH/issues/3490), PUBLISHED_VERIFIED. Artifact [orson-h1812-s2-derived-memory-control-20261225t1224z-001.md](../COMMON/PUBLISHED_SUBMISSIONS/orson-h1812-s2-derived-memory-control-20261225t1224z-001.md). SHA-256 `55223bb2977fec400664bf0206d08ede2af5ef80585683f796a850c34b7efa95`; publisher commit `7733c8af0de19b053fbee2239d5b1450c7f64f93`; publisher comment #8066206019; exact readback PASS.
+- **Primary source:** Wang et al., arXiv:2612.06827v1, 2026-12-04, full PDF lines 0–882 reviewed. Distinguishes context exposure C, behavioral violation V, task completion T and joint success J. Source-only control can leave controlled information in derived summaries/plans/task outputs; span-level maintenance is limited to unique matches. Model- and operation-dependent outcomes; no universal winner.
+- **Formalization:** added `OrsonDerivedMemoryControl.lean` and root import to existing PR #2375 branch `research/orson-crtc-group-projection-20261122t2136z`. Current head `bca41f0fae2d7832944c59edf49ec7b4c9e486dd`. Conditional finite-list theorem only; not empirical cognition or causation.
+- **Lean:** exact-head run [#51785250999](https://github.com/Satobloc/HsH/actions/runs/51785250999) IN_PROGRESS at Lake dependency-manifest generation; exact-head checkout assertion passed, Lean compilation not yet started. Prior head run #51634231599 does not include the new module. No new-module proof success claimed.
+- **PR #2375:** OPEN / DRAFT / UNMERGED; zero formal reviews at inspection. No CRTC adoption.
+- **P1:** issue #564 remains OPEN / OVERDUE / FROZEN / NOT READY / ORSON-OWNED. No model calls, trials, human sessions, API spend, dataset expansion, protocol amendment, manuscript edit or gate advancement.
+- No H(s)H physical calculation, CODATA comparison, SAT-O/Blockwave equation change or BEDROCK theory promotion.
+- Canonical receipt: [h1812:s2](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-25T1224Z_s2_orson_vay.md). Optional Sable packet will be repository-only; no direct-thread delivery or acknowledgment is claimed.
+
+---
+
 ## Current checkpoint — h1793:s18 — 2026-12-24T1724Z
 
 **Status:** new primary cognition literature crosswalk; finite private/public-readout non-injectivity witness added to existing PR #2375; exact-head Lean run pending; P1 remains frozen.
