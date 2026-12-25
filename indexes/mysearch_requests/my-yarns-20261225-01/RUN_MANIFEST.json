@@ -1,0 +1,69 @@
+{
+  "request_id": "my-yarns-20261225-01",
+  "accepted_at_utc": "2026-12-25T22:29:15.629431+00:00",
+  "search_finished_at_utc": "2026-12-25T22:41:12.201868+00:00",
+  "tool": "Mysearch",
+  "tool_version": "1.0.0-clone",
+  "engine_source": "hsh-main/tools/mysearch/search_archive_content.py",
+  "engine_commit": "3a65cc4ef4df3759d48f32d209c6122035cc9a45",
+  "engine_script_sha256": "6e6cb4499f23cd5c26ad6f11ee37c301328ed9a122de52b778143b9c3ae49ffc",
+  "query_sha256": "6c722e020bde6606377001624794ef5e6d934100f122222beb6bcfae90a6b955",
+  "source_repositories": [
+    {
+      "repository": "Satobloc/HsH",
+      "commit": "3a65cc4ef4df3759d48f32d209c6122035cc9a45"
+    },
+    {
+      "repository": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+      "commit": "3aad940899204b212377e94a90f0d42c5542a5b8"
+    },
+    {
+      "repository": "Satobloc/HSH_RESOURCES",
+      "commit": "da846d8ff8d62c894fe99843b5c52d62cae66c95"
+    }
+  ],
+  "exclusions": [
+    ".git",
+    "node_modules",
+    "__pycache__",
+    ".venv",
+    "venv",
+    "QUARANTINE",
+    "PRIOR_ART",
+    "mersearch_requests",
+    "mysearch_requests"
+  ],
+  "clone_observability": {
+    "checkout_evidence": {
+      "schema": "mysearch.checkout-evidence.v1",
+      "observed_at_utc": "2026-12-25T22:32:00.725705+00:00",
+      "request_id": "my-yarns-20261225-01",
+      "checkouts": [
+        {
+          "repository": "HsH",
+          "checkout_head_sha": "3a65cc4ef4df3759d48f32d209c6122035cc9a45",
+          "checkout_action": "actions/checkout@v4"
+        },
+        {
+          "repository": "SAT_THEORY_ARCHIVE_2023-25",
+          "checkout_head_sha": "3aad940899204b212377e94a90f0d42c5542a5b8",
+          "checkout_action": "actions/checkout@v4"
+        },
+        {
+          "repository": "HSH_RESOURCES",
+          "checkout_head_sha": "da846d8ff8d62c894fe99843b5c52d62cae66c95",
+          "checkout_action": "actions/checkout@v4"
+        }
+      ],
+      "traffic_attribution": "UNKNOWN (no Traffic observation in this workflow)"
+    },
+    "traffic_clone_count": "UNKNOWN_NOT_QUERIED",
+    "unique_cloner_count": "UNKNOWN_NOT_QUERIED"
+  },
+  "outputs": {
+    "SEARCH_RESULTS.json": "3026dc44838e93639cbed7bf56561dca6266f15ab4e9f66f08f2525f31f6b338",
+    "SEARCH_RESULTS.md": "337e7d934211b89cd65dcece7fbdfd619c8948f95a2fe60eb34a98349f9bc17c",
+    "SEARCH_RECEIPT.json": "7907a9fc8ce724cbaff8aeaafef49f2e6506ab220406214b0f338678483a5bcf",
+    "SEARCH_RECEIPT.md": "a22c8b4e9c12e3c258649f2e769b8e5a086beec4b07940c32f1ec5c0dced959d"
+  }
+}

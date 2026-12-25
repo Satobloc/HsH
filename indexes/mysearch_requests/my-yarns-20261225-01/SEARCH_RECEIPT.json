@@ -1,0 +1,459 @@
+{
+  "schema": "mysearch-compact-receipt-v2",
+  "derived_from": "SEARCH_RESULTS.json; not an independent search or an exhaustive result listing",
+  "source_results_sha256": "3026dc44838e93639cbed7bf56561dca6266f15ab4e9f66f08f2525f31f6b338",
+  "tool": "Mysearch",
+  "tool_version": "1.0.0-clone",
+  "source_generated_at_utc": "2026-12-25T22:41:11.251487+00:00",
+  "query": "yarns",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived output only; source files, hashes and matching unchanged"
+  },
+  "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.",
+  "roots": [
+    "archive",
+    "hsh-main",
+    "resources"
+  ],
+  "coverage": {
+    "files_scanned": 26367,
+    "records_scanned": 24873447,
+    "hits": 5651
+  },
+  "counted_hits": 5651,
+  "distinct_sources": 637,
+  "results_by_root": {
+    "archive": 2395,
+    "hsh-main": 2651,
+    "resources": 605
+  },
+  "redaction_policy": "No source excerpts from any root; no detailed resources/ paths or matched terms",
+  "most_common_terms": [
+    [
+      "yarns",
+      5046
+    ]
+  ],
+  "ranking_note": "Displayed best-score ranking is a deterministic lexical navigation heuristic, NOT source authority or a semantic ranking",
+  "top_sources": [
+    {
+      "root": "archive",
+      "path": "archive/DEV CONVERSATION/SAT DEV DISCUSSIONS 1.txt",
+      "title": "SAT DEV DISCUSSIONS 1",
+      "record_count": 428,
+      "best_score": 5,
+      "first_hit_index": 1482,
+      "sample_hit_index": 1482,
+      "locator": "line:102035",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_16/SAT DEV DISCUSSIONS 1.txt",
+      "title": "SAT DEV DISCUSSIONS 1",
+      "record_count": 428,
+      "best_score": 5,
+      "first_hit_index": 4343,
+      "sample_hit_index": 4343,
+      "locator": "line:102035",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/[[[SAT_2025-26_PRED-POST]]].txt",
+      "title": "[[[SAT_2025-26_PRED-POST]]]",
+      "record_count": 110,
+      "best_score": 5,
+      "first_hit_index": 3244,
+      "sample_hit_index": 3244,
+      "locator": "line:116950",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/[[[SAT_2025-26_PRED-POST]]].txt",
+      "title": "[[[SAT_2025-26_PRED-POST]]]",
+      "record_count": 110,
+      "best_score": 5,
+      "first_hit_index": 4149,
+      "sample_hit_index": 4149,
+      "locator": "line:116950",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/DEV CONVERSATION/SAT DEV HISTORY.txt",
+      "title": "SAT DEV HISTORY",
+      "record_count": 107,
+      "best_score": 5,
+      "first_hit_index": 1910,
+      "sample_hit_index": 1910,
+      "locator": "line:1020",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Older Conversations/SAT DEV HISTORY.txt",
+      "title": "SAT DEV HISTORY",
+      "record_count": 107,
+      "best_score": 5,
+      "first_hit_index": 2345,
+      "sample_hit_index": 2345,
+      "locator": "line:1020",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/2026 discussions/ROUNDUP 2.5.txt",
+      "title": "ROUNDUP 2.5",
+      "record_count": 53,
+      "best_score": 5,
+      "first_hit_index": 1228,
+      "sample_hit_index": 1228,
+      "locator": "line:113258",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/PREDICTIONS/SAT PREDICTION HIST - ROUNDUP 2.5.txt",
+      "title": "SAT PREDICTION HIST - ROUNDUP 2.5",
+      "record_count": 53,
+      "best_score": 5,
+      "first_hit_index": 2511,
+      "sample_hit_index": 2511,
+      "locator": "line:113258",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT_PREDICTIONS/SAT PREDICTION HIST - ROUNDUP 2.5.txt",
+      "title": "SAT PREDICTION HIST - ROUNDUP 2.5",
+      "record_count": 53,
+      "best_score": 5,
+      "first_hit_index": 3015,
+      "sample_hit_index": 3015,
+      "locator": "line:113258",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/[[SAT26 TOOLBOX]]/ROUNDUP 2.5.txt",
+      "title": "ROUNDUP 2.5",
+      "record_count": 53,
+      "best_score": 5,
+      "first_hit_index": 3135,
+      "sample_hit_index": 3135,
+      "locator": "line:113258",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/ROUNDUP 2.5.txt",
+      "title": "ROUNDUP 2.5",
+      "record_count": 53,
+      "best_score": 5,
+      "first_hit_index": 3574,
+      "sample_hit_index": 3574,
+      "locator": "line:113258",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/SAT PREDICTION HIST - ROUNDUP 2.5.txt",
+      "title": "SAT PREDICTION HIST - ROUNDUP 2.5",
+      "record_count": 53,
+      "best_score": 5,
+      "first_hit_index": 3698,
+      "sample_hit_index": 3698,
+      "locator": "line:113258",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/[[[HSH REFORMULATION - INIT]]]/[SAT26 PRE-ROUNDUP - init]/ROUNDUP 2.5.txt",
+      "title": "ROUNDUP 2.5",
+      "record_count": 53,
+      "best_score": 5,
+      "first_hit_index": 4041,
+      "sample_hit_index": 4041,
+      "locator": "line:113258",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/[[[SAT26_BIGBOOK]]].txt",
+      "title": "[[[SAT26_BIGBOOK]]]",
+      "record_count": 52,
+      "best_score": 5,
+      "first_hit_index": 3192,
+      "sample_hit_index": 3192,
+      "locator": "line:10358",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/[[[SAT26_BIGBOOK]]].txt",
+      "title": "[[[SAT26_BIGBOOK]]]",
+      "record_count": 52,
+      "best_score": 5,
+      "first_hit_index": 4097,
+      "sample_hit_index": 4097,
+      "locator": "line:10358",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/PREDICTIONS/CONCAT_COMB_SAT_PREDICTIONS_2.txt",
+      "title": "CONCAT_COMB_SAT_PREDICTIONS_2",
+      "record_count": 49,
+      "best_score": 5,
+      "first_hit_index": 2458,
+      "sample_hit_index": 2458,
+      "locator": "line:45617",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/CONCAT_COMB_SAT_PREDICTIONS_2.txt",
+      "title": "CONCAT_COMB_SAT_PREDICTIONS_2",
+      "record_count": 49,
+      "best_score": 5,
+      "first_hit_index": 3410,
+      "sample_hit_index": 3410,
+      "locator": "line:45617",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/2023-24 FRAMEWORK DEVELOPMENT/SAT_overview.txt",
+      "title": "SAT_overview",
+      "record_count": 46,
+      "best_score": 5,
+      "first_hit_index": 1175,
+      "sample_hit_index": 1175,
+      "locator": "line:101",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/2026/Early SAT/SAT & String Theory.txt",
+      "title": "SAT & String Theory",
+      "record_count": 46,
+      "best_score": 5,
+      "first_hit_index": 1284,
+      "sample_hit_index": 1284,
+      "locator": "line:101",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/HsH-SAT Roundup 3/SAT & String Theory(1).txt",
+      "title": "SAT & String Theory(1)",
+      "record_count": 46,
+      "best_score": 5,
+      "first_hit_index": 3471,
+      "sample_hit_index": 3471,
+      "locator": "line:101",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/SAT & String Theory.txt",
+      "title": "SAT & String Theory",
+      "record_count": 46,
+      "best_score": 5,
+      "first_hit_index": 3628,
+      "sample_hit_index": 3628,
+      "locator": "line:101",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/SAT intro.txt",
+      "title": "SAT intro",
+      "record_count": 46,
+      "best_score": 5,
+      "first_hit_index": 3764,
+      "sample_hit_index": 3764,
+      "locator": "line:167",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/SAT_overview.txt",
+      "title": "SAT_overview",
+      "record_count": 46,
+      "best_score": 5,
+      "first_hit_index": 3821,
+      "sample_hit_index": 3821,
+      "locator": "line:101",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/[[[HSH REFORMULATION - INIT]]]/[SAT26 PRE-ROUNDUP - init]/Early SAT/SAT & String Theory.txt",
+      "title": "SAT & String Theory",
+      "record_count": 46,
+      "best_score": 5,
+      "first_hit_index": 3894,
+      "sample_hit_index": 3894,
+      "locator": "line:101",
+      "matched_terms": [
+        "yarns"
+      ],
+      "excerpt": ""
+    }
+  ],
+  "first_hits": [
+    {
+      "hit_index": 0,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_11/24.03.22•26.06.01•DIMENSIONAL GRAVITY — raw.json",
+      "locator": "message:aaa26d2f-c779-44b2-800a-b20f28e40a09",
+      "matched_terms": [
+        "yarns"
+      ]
+    },
+    {
+      "hit_index": 1,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_11/24.03.22•26.06.01•DIMENSIONAL GRAVITY — raw.json",
+      "locator": "message:4fcedd58-30bb-4446-9cd6-c846e186bde7",
+      "matched_terms": [
+        "yarns"
+      ]
+    },
+    {
+      "hit_index": 2,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_11/24.03.22•26.06.01•DIMENSIONAL GRAVITY — raw.json",
+      "locator": "message:d8d4e087-fc96-4c07-8bd0-9ebb7327e0c4",
+      "matched_terms": [
+        "yarns"
+      ]
+    },
+    {
+      "hit_index": 3,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_11/24.03.22•26.06.01•DIMENSIONAL GRAVITY — raw.json",
+      "locator": "message:0cea4943-2e90-4b95-9c01-bac0e2f71b6c",
+      "matched_terms": [
+        "yarns"
+      ]
+    },
+    {
+      "hit_index": 4,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_11/24.03.22•26.06.01•DIMENSIONAL GRAVITY — raw.json",
+      "locator": "message:b8a79785-924b-409e-98a1-3daee530d937",
+      "matched_terms": [
+        "yarns"
+      ]
+    },
+    {
+      "hit_index": 5,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_11/24.03.22•26.06.01•DIMENSIONAL GRAVITY — raw.json",
+      "locator": "message:5291b48c-f342-439e-9d17-613b1406edf6",
+      "matched_terms": [
+        "yarns"
+      ]
+    },
+    {
+      "hit_index": 6,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_11/24.03.22•26.06.01•DIMENSIONAL GRAVITY — raw.json",
+      "locator": "message:38757fd9-6e35-4dc5-9a90-d67893c39995",
+      "matched_terms": [
+        "yarns"
+      ]
+    },
+    {
+      "hit_index": 7,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_11/24.03.22•26.06.01•DIMENSIONAL GRAVITY — raw.json",
+      "locator": "message:aaa2ca24-b946-4878-a6e0-e74d235ab01c",
+      "matched_terms": [
+        "yarns"
+      ]
+    }
+  ],
+  "caveats": [
+    "Not a substitute for full SEARCH_RESULTS.json or primary sources",
+    "Input search may exclude files by size, extension or quarantine",
+    "Status, authorship and date fields are not independently verified",
+    "Only the full run manifest establishes input Git commit provenance",
+    "A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution"
+  ]
+}
