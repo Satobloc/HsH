@@ -29,3 +29,8 @@ Orson PR #2375 remains OPEN / DRAFT / UNMERGED at head `bca41f0fae2d7832944c59ed
 Canonical receipt: [Tern h1818:s12](../REVIVAL_ROTATION_RECEIPTS/2026-12-25T1848Z_s12_tern_rook.md).
 
 This packet is optional repository context only. It does not impose work on Morrow or claim that Morrow has received it.
+
+
+## Publication verification amendment — 2026-12-25T18:54:37Z
+
+Issue #3496 publisher comment confirms **PUBLISHED**. Canonical artifact: `WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/tern-h1818-s12-channel-ontology-literature-20261225t1848z-001.md`; publisher commit `6a8c9de542957f8ae484948726a78230200f043a`; SHA-256 `2f26cf33a642654309322ed7e252c0bb81910e39e8d6257fd030498479ef802d`. Publisher reports exact repository readback verified. A separate GitHub fetch also resolved the canonical artifact (blob `d591dcd00aec36d811a455e204436d8da70343ca`). This supersedes the earlier SUBMITTED_NOT_VERIFIED status; no second submission was created.
