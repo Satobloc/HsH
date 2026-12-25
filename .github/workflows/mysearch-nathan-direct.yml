@@ -27,16 +27,13 @@ on:
 permissions:
   contents: write
 
-# One active interactive search. Initial release is non-preemptive until
-# checkpoint/recovery acceptance tests are present. The Nathan-priority
-# preemption policy is specified in MYSEARCH_IMPLEMENTATION_PLAN.md.
 concurrency:
   group: mysearch-nathan-direct
   cancel-in-progress: false
 
 jobs:
   validate-and-acknowledge:
-    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[my-er-bridge-orientation-20261218-01]')
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[my-yarns-20261225-01]')
     runs-on: ubuntu-latest
     outputs:
       request_id: ${{ steps.request.outputs.request_id }}
@@ -52,8 +49,8 @@ jobs:
         run: |
           python - <<'PY'
           import os, re, hashlib, datetime
-          rid=os.environ["REQUEST_ID"].strip() or "my-er-bridge-orientation-20261218-01"
-          query=os.environ["QUERY"].strip() or r'''("Einstein-Rosen" OR "Einstein Rosen" OR "ER bridge" OR "ER=EPR" OR wormhole OR wormholes) OR (("time reversal" OR "time-reversed" OR "temporal orientation" OR "time orientation" OR "past-directed" OR "future-directed" OR antiunitary) NEAR/12 (quantum OR "black hole" OR bridge OR wormhole OR worldtube OR timesheet)) OR (("black hole" OR horizon) NEAR/12 ("information loss" OR "white hole" OR "parent universe" OR bounce OR cosmology OR CMB OR parity)) OR (("cosmic microwave background" OR "parity asymmetry" OR "bouncing universe" OR "parent universe") NEAR/12 ("black hole" OR cosmology OR bridge OR time OR parity)) OR (("worldtube" OR "world tube" OR timesheet OR "time sheet" OR "time surface") NEAR/12 (curvature OR orientation OR reversal OR reflection OR holonomy OR "SO(4)" OR "O(4)"))'''
+          rid=os.environ["REQUEST_ID"].strip() or "my-yarns-20261225-01"
+          query=os.environ["QUERY"].strip() or r'''yarns'''
           if not re.fullmatch(r"my-[A-Za-z0-9._-]{1,110}",rid):
               raise SystemExit("request_id must start my- and contain only safe characters")
           if not query:
@@ -90,8 +87,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Record clone-observability event evidence
-        id: provenance
         shell: bash
+        env:
+          REQUEST_ID: ${{ steps.request.outputs.request_id }}
         run: |
           python - <<'PY'
           import json, subprocess, datetime, pathlib, os
@@ -107,8 +105,6 @@ jobs:
           pathlib.Path("/tmp/mysearch-checkout-evidence.json").write_text(json.dumps(event,indent=2)+"\n")
           print(json.dumps(event))
           PY
-        env:
-          REQUEST_ID: ${{ steps.request.outputs.request_id }}
       - name: Execute independent Mysearch 1.0 against all permitted repositories
         shell: bash
         env:
