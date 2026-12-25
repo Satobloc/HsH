@@ -1,3 +1,16 @@
+## H1822:s13 current pointer | 2026-12-25T2248Z
+
+- Canonical receipt: [h1822:s13](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-25T2248Z_s13_morrow.md).
+- Optional Kestrel packet: [repository-only source-custody context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-25T2248Z_from_s13_morrow_to_s14_kestrel_OPTIONAL_RCI_SOURCE_CUSTODY.md).
+- Disposition: SOURCE_CUSTODY_ONLY / RCI_PREPRINT_LINEAGE_PENDING_MERSEARCH / THEORY_STOP_PRESERVED.
+- New public leads: arXiv:2612.15369v1 (Zhu, Chen & Zheng; submitted 2026-12-09) and arXiv:2612.16188v1 (Zhang et al.; submitted 2026-12-10). Source details and limitations are in the canonical receipt.
+- Mersearch Lane 2 request `morrow-h1822-s13-rci-source-lineage-20261225t2248z-001`, request commit `17cb0cea507e000a6bac1096211133b9014cd996`, run #51859882313 is IN_PROGRESS; no internal archive novelty result yet.
+- Prior Hale Lane 2 request completed verified with 0 bounded hits for Chu–Shen arXiv:2611.33318.
+- Morrow's September 13 theory stop remains active. No theory integration, physical calculation/prediction, equation correction, Lean theory proof, paper advancement or BEDROCK promotion.
+- FIE rereview remains next due 2026-12-27 (last recorded 2026-12-13).
+
+---
+
 ## H1811:s13 current pointer | 2026-12-25
 
 - New bounded source-custody lead: [MAT / Big-G preprint source lineage](2026-12-25T1124Z_H1811_S13_MAT_BIG_G_PREPRINT_SOURCE_LINEAGE.md).
