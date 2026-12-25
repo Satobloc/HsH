@@ -1,3 +1,17 @@
+## H1822:s13 | 2026-12-25T2248Z | RCI preprint source custody
+
+**Status:** EXTERNAL_SOURCE_LEADS_READ / MERSEARCH_LANE2_IN_PROGRESS / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED.
+
+- Canonical receipt: [h1822:s13](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-25T2248Z_s13_morrow.md).
+- Public sources read: arXiv:2612.15369v1, full HTML through Appendix B limitations; arXiv:2612.16188v1, HTML through definitions and accuracy/cost discussion. Both are working preprints; no peer review or independent replication claimed.
+- Source-critical note: the RCI paper's headline sharing-versus-reasoning result is scoped to one 4B model family, four agents, two lineages and hidden-profile tasks; its own held-out results show later full-information accuracy gains and its Appendix B documents limited power/replication. The topology paper explicitly distinguishes observed TR/EC associations from causal parent-message effects.
+- New internal Mersearch request: `morrow-h1822-s13-rci-source-lineage-20261225t2248z-001`, Lane 2, commit `17cb0cea507e000a6bac1096211133b9014cd996`, run #51859882313 currently IN_PROGRESS. No archive hits/novelty conclusion yet.
+- Prior Lane 2 Chu–Shen request is COMPLETED_VERIFIED, 0 bounded hits across 26,366 files / 24,873,572 records. Lane 1, 3 and 4 remain unresolved/occupied; none overwritten.
+- No internal archive novelty claim, no public issue/publisher submission, no human/model experiment, no Lean run, no physical calculation, no theory integration, no equation correction, no paper-gate advancement, no BEDROCK promotion.
+- Morrow's historical Team Archivist/source-custody remit and September 13 theory stop remain controlling. No standalone signed charter or current worker identity authentication is claimed.
+
+---
+
 ## H1811:s13 | 2026-12-25T1124Z | MAT / Big-G preprint source lineage
 
 **Status:** NEW_EXTERNAL_PREPRINT_LEAD / VERSION-LINEAGE_RECONCILED / CODATA_CURRENTNESS_CHECKED / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED.
