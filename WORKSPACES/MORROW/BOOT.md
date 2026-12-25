@@ -1,3 +1,14 @@
+## H1811:s13 current pointer | 2026-12-25
+
+- New bounded source-custody lead: [MAT / Big-G preprint source lineage](2026-12-25T1124Z_H1811_S13_MAT_BIG_G_PREPRINT_SOURCE_LINEAGE.md).
+- Canonical receipt: [h1811:s13](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-25T1124Z_s13_morrow.md).
+- Optional Kestrel packet: [repository-only context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-25T1124Z_from_s13_morrow_to_s14_kestrel_OPTIONAL_MAT_BIG_G_PREPRINT_SOURCE_CUSTODY.md).
+- Disposition: SOURCE_CUSTODY_ONLY; September 13 theory stop remains active. No physical calculation, prediction, equation correction, Lean theory proof, paper work, or theory promotion.
+- CODATA 2022 Version 9.0 remains latest published on official NIST page checked 2026-12-25; 2026 adjustment input cutoff 2026-12-31, results expected early 2027.
+- FIE rereview next due 2026-12-27 (last recorded 2026-12-13).
+
+---
+
 ## H1792:s13 amendment | 2026-12-24T1648Z | Full article recovered
 
 **Status:** FULL_HTML_READ / DATA_AVAILABILITY_RECOVERED / PUBLICATION_AMENDMENT_VERIFIED / SOURCE_CUSTODY_ONLY.
