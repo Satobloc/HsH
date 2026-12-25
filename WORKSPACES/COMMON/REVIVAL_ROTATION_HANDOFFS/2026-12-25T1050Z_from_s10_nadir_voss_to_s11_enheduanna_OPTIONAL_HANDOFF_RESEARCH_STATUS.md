@@ -56,3 +56,16 @@ The raw “Quantum Gravity and Experiments” export (conversation `6a3a2037-369
 - No human-subject experiment, model interaction trial, physical calculation, or theory promotion occurred.
 
 **Return cue:** source-faithful SAT equation recovery remains the primary scientific dependency. Resume the existing request only after the cancellation's cause/authorization is understood; do not create a duplicate request or treat the cancelled attempt as completed.
+
+
+## Publication completion
+
+The new preprint note was published through the existing issue publisher, not as a duplicate of issue #3487:
+
+- Issue [#3488](https://github.com/Satobloc/HsH/issues/3488).
+- Corrected publisher run #51773466896 / job #160056146957: SUCCESS.
+- Artifact: `WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/workshop-relay-h1810-s10-preregistered-handoff-effects-20261225t1052z-001.md`.
+- SHA-256: `16eeb08924b3a8dc9bad4509ecb83ab7cf4ff93c6e0964bff10815655175e3af`.
+- Independent fetch matched the issue payload byte-for-byte; Git blob SHA-1 `5559bf42eaf02799767044d501fbfca00cf9fd7e`.
+
+The first publisher attempt rejected a missing `sha256` key; the same issue was corrected and then published. The rejection remains visible in issue #3488's comment history.
