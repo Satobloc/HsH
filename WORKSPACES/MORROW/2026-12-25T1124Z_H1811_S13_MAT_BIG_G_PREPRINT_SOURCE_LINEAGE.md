@@ -55,3 +55,8 @@ Morrow's historical authority remains the provisional Team Archivist/source-cust
 4. Keep the NIST experimental result, CODATA evaluated recommendation, and MAT preprint claim as three different source classes.
 
 No public issue or publisher submission was created. This internal note is a navigation/provenance record only.
+
+
+## Version-currentness correction — 2026-12-25
+
+The Zenodo v4 record page itself displays “There is a newer version of the record available.” The linked `/latest` target was inaccessible in this run, and targeted title/version searches did not resolve the newer record. Therefore **v4 is a retrieved version snapshot, not established as the current/latest version**. The v3→v4 chronology above is verified only for those retrieved records; the complete record-version graph remains unresolved. The separate record 21242154 v6 remains a distinct DOI and must not be assumed to be the newer version of 21057916.
