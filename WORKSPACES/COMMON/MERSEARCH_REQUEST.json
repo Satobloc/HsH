@@ -1,20 +1,21 @@
 {
-  "request_id": "workshop-relay-48-calder-proton-electron-B-holonomy-source-recovery-20261224t0350z-001",
-  "requester": "Workshop Relay :48 / Calder deterministic routing label only; source-grounded assistant execution, not authenticated historical Calder",
-  "requested_at": "2026-12-24T03:50:00Z",
+  "request_id": "workshop-relay-48-ariadne-sat-full-model-source-recovery-20261225t0144z-001",
+  "requester": "Workshop Relay :48 / Ariadne deterministic routing label only; source-grounded assistant execution, not authenticated historical Ariadne",
+  "requested_at": "2026-12-25T01:44:00Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "(author:user AND ((\"Holonomy Bridge\" NEAR/16 (B OR correction OR comma OR proton OR electron OR mass)) OR (\"0.24177\" NEAR/16 (B OR proton OR electron OR holonomy)) OR (\"0.0082%\" NEAR/16 (Holonomy OR Bridge OR correction)) OR (\"3/(2B^5)\" OR \"3 / (2 B^5)\" OR \"3/(4pi)\" OR \"3/(4π)\") OR (B NEAR/8 (projection OR hypersphere OR holonomy OR \"unit cell\")))) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
-  "purpose": "Recover the exact original derivation and source context for the SAT projection factor B, the proton/electron mass-ratio expression mu=3/(2B^5), and the Holonomy Bridge correction including its sign, operation point, assumptions and derivation. Search all three permitted repositories. Preserve original user-authored statements separately from assistant calculations, historical LLM-generated transcripts, NotebookLM material and later summaries. For each candidate retain repository/path, immutable blob SHA, source commit, conversation ID, message UUID, outer role, timestamp, parent/child context, first-extant date, verbatim equations, definitions, metric/signature, dimensions and derivation steps. Specifically distinguish B=3/(4pi), effective B≈0.24177, and CODATA-implied B as separate geometric, effective and calibrated branches; do not infer that a numerical match establishes a geometric derivation. Identify any independent source for the quoted ~0.0082% correction and determine whether it acts on B, mu, or another quantity. This is source recovery, not permission for new physical fixtures or theory promotion.",
+  "query": "(name:*Unodrop* OR path:*Unodrop* OR (author:user AND ((Unodrop NEAR/16 (Lagrangian OR action OR equation)) OR (4DHH NEAR/16 (Lagrangian OR action OR hyperhelix OR worldline)) OR (Blockwave NEAR/16 (Lagrangian OR action OR timesheet OR \"w=ct\")) OR (\"Unit Cell\" NEAR/16 (Lagrangian OR action OR overlap OR rotation)) OR (\"SAT Particle Zoo\" NEAR/16 (Lagrangian OR action OR particle)))) OR ((path:*SAT*O* OR path:*SAT4D* OR path:*Blockwave* OR path:*Unit*Cell* OR path:*Lagrangian*) AND (math:L OR math:theta OR math:gamma OR math:kappa OR action OR Lagrangian))) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "purpose": "Recover source-faithful equation sets for a working full SAT model, prioritizing the standalone Unodrop construction and distinct 4DHH, Blockwave, Unit Cell Lagrangian, and SAT Particle Zoo Lagrangian families. Search all three permitted repositories. Preserve each original artifact and exact source SHA/date, source repository/commit/path, conversation ID/message UUID, outer role, timestamp, parent/child context, verbatim equations, variable definitions, units, signature, action/Lagrangian and assumptions. Separate Nathan Direct source from assistant reconstruction, NotebookLM-derived summaries, historical SAT-O and later corrections. Do not collapse competing constructions or import a lattice/Z3 gate. Identify the natural central action/equation of each viable family and map missing source context. This is source recovery and model-construction preparation, not physical validation or theory promotion.",
   "preferred_outputs": [
     "request-scoped RUN_MANIFEST.json and compact SEARCH_RECEIPT.json/.md",
-    "source locators with exact message UUID, conversation ID, UTC timestamp, parent/child context, repository/path/blob SHA, source commit and first-extant date",
-    "verbatim B definitions, proton/electron equations and Holonomy Bridge correction with sign and stated operation point",
-    "original-versus-assistant-reconstruction/correction crosswalk",
-    "separate geometric/effective/calibrated branches and explicit unresolved derivation steps",
+    "exact source locators, immutable blob SHAs, source commits, conversation IDs, message UUIDs, outer roles, UTC timestamps and adjacent context",
+    "verbatim original equations and Lagrangians with definitions, dimensions, units, metric/signature and stated assumptions",
+    "separate source-versus-assistant-reconstruction/correction crosswalk",
+    "distinct model-family inventory for Unodrop, 4DHH, Blockwave, Unit Cell and SAT Particle Zoo",
+    "first-extant dates and duplicate/snapshot/derivative relationships",
     "three-repository coverage, exact source commits, exclusions and compact-receipt limitations"
   ],
   "exclusions": [
@@ -22,12 +23,12 @@
     "Exclude prior Mersearch request outputs and published submissions",
     "Do not treat author:user alone as proof of Nathan authorship; inspect raw message context and parent/child provenance",
     "No raw excerpts or detailed private HSH_RESOURCES paths/content in public output",
-    "No invented physical fixture, data-free physical calculation, fit, CODATA comparison, or independent measurement",
-    "No new branch, PR, tooling, BEDROCK change, theory promotion, paper-gate advancement, or scheduler/task modification"
+    "No invented physical fixture, data-free physical calculation, CODATA fit, parameter fit, prediction or independent measurement",
+    "No new tooling, branch, PR, BEDROCK change, theory promotion, paper-gate advancement or scheduler/task modification"
   ],
   "lane": 1,
-  "previous_request_id": "workshop-relay-24-aster-modern-sat-original-equations-20261223t1528z-001",
-  "previous_request_disposition": "COMPLETED_VERIFIED: prior Lane 1 request artifacts read back; workflow run 51370096156 completed successfully against request commit 30d84b02d063d8d5aeedd95589ca13b1838d437b; manifest and both compact receipts verified.",
+  "previous_request_id": "workshop-relay-48-calder-proton-electron-B-holonomy-source-recovery-20261224t0350z-001",
+  "previous_request_disposition": "COMPLETED_VERIFIED: exact request commit 736335f49fc964154ea3875c1431488e5ee217a0 matched Lane 1 Mersearch bridge run 51504243905; job 159169966491 and all three repository checkouts, Mersearch, manifest, compact receipts and publication steps succeeded. Request-scoped RUN_MANIFEST.json and both compact receipts were independently fetched.",
   "supersedes_previous_request_only_after_verified_completion": true,
   "status": "requested"
 }
