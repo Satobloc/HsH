@@ -37,6 +37,7 @@ import HsHVerification.OrsonHiddenProfilePredicate
 import HsHVerification.OrsonSurfaceIntegrationFactorization
 import HsHVerification.OrsonBrierDecomposition
 import HsHVerification.OrsonPhantomConsensus
+import HsHVerification.OrsonDerivedMemoryControl
 import HsHVerification.OrsonEffectiveVoterIdentity
 import HsHVerification.OrsonVoteNecessityBound
 import Mathlib
