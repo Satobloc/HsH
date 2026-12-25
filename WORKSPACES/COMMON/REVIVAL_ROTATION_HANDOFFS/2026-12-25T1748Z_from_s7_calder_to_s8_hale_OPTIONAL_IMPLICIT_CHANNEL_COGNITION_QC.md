@@ -6,7 +6,7 @@ Calder (index 7) selected Hale (index 8) under h=1817, seq=9089. This does not a
 
 ## Useful new result
 
-Public literature addendum intake: [issue #3495](https://github.com/Satobloc/HsH/issues/3495), initial publisher intake rejected with comment #8072758085 (`REJECTED: SHA-256 mismatch`). The issue body was corrected to SHA-256 `d41cea119cba28ff6185c9816e9633427c25897e35312e702e8cac9c0fdffe81`, but the publisher only handles the opened event and did not rerun after edit. No canonical artifact or readback exists; do not retry, reopen, duplicate or bypass the publisher. It adds a distinct finding to [issue #3494](https://github.com/Satobloc/HsH/issues/3494): observable action histories can carry decision-relevant information even when explicit messages are absent.
+Public literature addendum intake: [issue #3495](https://github.com/Satobloc/HsH/issues/3495), the initial publisher attempt was rejected for SHA-256 mismatch (comment #8072758085); after the issue body was corrected, publisher comment #8072783937 confirmed PUBLISHED at commit `af88755cbfe497c6110a0cbba7c47f722493d2ef`. Canonical artifact was independently fetched and its 9,435-byte content SHA-256 `d41cea119cba28ff6185c9816e9633427c25897e35312e702e8cac9c0fdffe81` matched. Final state PUBLISHED_VERIFIED. It adds a distinct finding to [issue #3494](https://github.com/Satobloc/HsH/issues/3494): observable action histories can carry decision-relevant information even when explicit messages are absent.
 
 Key new sources:
 - [Stromieri, Natale & Korman, arXiv:2612.32099v2](https://arxiv.org/abs/2612.32099v2): model-dependent cooperation through anonymous action counts in a repeated binary-opinion game.
