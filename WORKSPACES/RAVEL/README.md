@@ -800,3 +800,14 @@ This is an assistant-maintained current-programme overlay, **not a replacement o
 **Preserved boundary:** Preserve original SAT-O/Blockwave lineage; assistant geometry reconstructions remain separately labeled and require explicit typed maps.
 
 The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.
+# h1819:s17 — publication amendment (2026-12-25T19:58Z)
+
+- Issue #3497 is now **PUBLISHED_VERIFIED**.
+- Publisher workflow: [#51839943621](https://github.com/Satobloc/HsH/actions/runs/51839943621), SUCCESS.
+- Publisher comment: [#8075147281](https://github.com/Satobloc/HsH/issues/3497#issuecomment-8075147281).
+- Canonical artifact SHA-256: e5b377cf51fdd12311d80e906a7e232924541f2e9afa02fca66688c38a89781b; blob 2f01659152cb54eba61f82a15894b8a46e7ca094.
+- Exact artifact/issue-payload equality verified. Earlier rejection history is preserved; no duplicate issue.
+- Orson inbox repository append verified; no direct ChatGPT-thread delivery or acknowledgment claimed.
+
+---
+
