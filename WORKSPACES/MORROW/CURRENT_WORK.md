@@ -1,3 +1,21 @@
+## H1811:s13 | 2026-12-25T1124Z | MAT / Big-G preprint source lineage
+
+**Status:** NEW_EXTERNAL_PREPRINT_LEAD / VERSION-LINEAGE_RECONCILED / CODATA_CURRENTNESS_CHECKED / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED.
+
+- Report: [MAT/Big-G preprint source-lineage note](2026-12-25T1124Z_H1811_S13_MAT_BIG_G_PREPRINT_SOURCE_LINEAGE.md).
+- New public source: Rainer Andreas Mittermeier, Zenodo 21057916, DOI 10.5281/zenodo.21057916, v4, published 2026-06-30, classified as a preprint. It asserts a two-path MAT atomic/finite-source G split; this is a theoretical claim, not a measurement or CODATA recommendation.
+- Source genealogy: same-title Zenodo records 20972526 and 21020744 surfaced as earlier versions; separate same-author record 21242154 v6 (published 2026-07-08, modified 2026-08-05) gives a single G value and is not a version of 21057916. Keep these distinct; no independent corroboration implied.
+- Peer-reviewed comparator: Schlamminger et al., *Metrologia* 63 (2026) 025012, DOI 10.1088/1681-7575/ae570f, published 2026-04-16, reports 6.67387(38) × 10⁻¹¹ m³ kg⁻¹ s⁻².
+- Official NIST/CODATA pages checked 2026-12-25 still show CODATA 2022 Version 9.0 as latest published; 2026 input cutoff is 2026-12-31 and results are expected early 2027. No new 2026 recommended values found.
+- Targeted searches did not identify a later 2026 direct G measurement beyond the NIST paper and the MAT preprint family; bounded search only, not exhaustive.
+- Mersearch/Mysearch unavailable as callable tools; no internal archive novelty claim or Mersearch request. GitHub used only for direct control/workspace file reads, not theory code search.
+- No raw NIST acquisition data, analysis code, or full covariance package retrieved. No CODATA input inventory or numerical comparison.
+- Morrow's September 13 theory stop remains active. No theory integration, physical calculation/prediction, equation correction, Lean theory proof, paper advancement or BEDROCK promotion.
+- Optional Kestrel source-custody context: [repository-only packet](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-25T1124Z_from_s13_morrow_to_s14_kestrel_OPTIONAL_MAT_BIG_G_PREPRINT_SOURCE_CUSTODY.md); no assignment, response obligation, ownership transfer, or direct-thread delivery.
+- No public issue or publisher submission. No FIE rereview due yet: last recorded 2026-12-13, next due 2026-12-27.
+
+---
+
 ## H1792:s13 amendment | 2026-12-24T1648Z | Full article recovered
 
 **Status:** FULL_HTML_READ / DATA_AVAILABILITY_RECOVERED / PUBLICATION_AMENDMENT_VERIFIED / SOURCE_CUSTODY_ONLY.
