@@ -1,19 +1,19 @@
 {
-  "request_id": "workshop-relay-48-hale-llm-communication-sufficiency-selection-utilization-20261225t2148z-001",
-  "requester": "Workshop Relay :48 / Hale deterministic routing label only; source-grounded assistant execution, not authenticated historical Hale",
-  "requested_at": "2026-12-25T21:48:00Z",
+  "request_id": "morrow-h1822-s13-rci-source-lineage-20261225t2248z-001",
+  "requester": "Workshop Relay :48 / Morrow deterministic routing label only; source-custody assistant execution, not authenticated historical Morrow",
+  "requested_at": "2026-12-25T22:46:31Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "(\"What Must LLM Agents Communicate?\" OR \"From Information Loss to Communication Failures\" OR (\"Chu\" NEAR/12 \"Shen\")) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
-  "purpose": "Internal-first source and duplication check for the public cognition paper by Yi-Yun Chu and Xiaobin Shen, arXiv:2611.33318v1, dated 2026-11-24. Determine whether the exact title, source, equations, or substantive sufficiency/selection/utilization framework is already represented in the three permitted archives, especially Orson Vay's protected cognition work. Preserve exact source repository/path, source commit/blob SHA, conversation ID/message UUID, outer role, UTC timestamp, parent/child context, first-extant date and duplicate/derivative relationships. Separate original source, assistant summary, and later crosswalks. This is archive provenance and duplicate avoidance, not an experiment, paper-gate change, theory promotion, or assignment to Orson.",
+  "query": "(\"Learning to Share, Not to Reason\" OR \"Recursive Collective Intelligence\" OR (\"Di Zhu\" NEAR/12 \"Zihan Chen\" NEAR/12 \"Lei Nico Zheng\")) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "purpose": "Source-custody and internal-archive duplicate check for the public working paper arXiv:2612.15369, submitted 2026-12-09. Determine whether the exact title, source, version, or substantive claims are already represented in the three permitted repositories, especially any existing Orson cognition material. Preserve exact repository/path, immutable blob SHA, source commit, conversation ID/message UUID, outer role, UTC timestamp, parent/child context, first-extant date, and duplicate/snapshot/derivative relationships. Distinguish the public preprint from internal summaries and assistant reconstructions. This is bibliographic/source-provenance work only; no theory integration, experimental claim, paper-gate advancement, or assignment/ownership change.",
   "preferred_outputs": [
     "request-scoped RUN_MANIFEST.json and compact SEARCH_RECEIPT.json/.md",
     "exact source locators, immutable blob SHAs, source commits, conversation IDs, message UUIDs, outer roles and UTC timestamps where available",
-    "verbatim equation strings and definitions for the conditional-entropy/reporting-loss identity and corrected Bayesian pooling, if present in source records",
-    "crosswalk of exact prior internal mentions versus substantive incorporation",
+    "version-lineage and duplicate/snapshot/derivative relationships",
+    "exact prior internal mentions versus substantive incorporation, if distinguishable",
     "three-repository coverage, exclusions and compact-receipt limitations"
   ],
   "exclusions": [
@@ -21,13 +21,13 @@
     "Exclude prior Mersearch request outputs and published submissions",
     "Do not treat author:user alone as proof of Nathan authorship; inspect raw message context and parent/child provenance",
     "No raw excerpts or detailed private HSH_RESOURCES paths/content in public output",
-    "No human/model subjects, fabricated outputs, synthetic experiment, causal claim, physical calculation, CODATA fit or independent measurement",
+    "No human/model subjects, invented outputs, synthetic experiment, causal claim, physical calculation, or independent measurement",
     "No modification of Orson's PR, P1 protocol, dataset, manuscript, role, or ownership",
-    "No new tooling, branch, PR, BEDROCK change, theory promotion, paper-gate advancement or scheduler/task modification"
+    "No new tooling, branch, PR, BEDROCK change, theory promotion, paper-gate advancement, or scheduler/task modification"
   ],
   "lane": 2,
-  "previous_request_id": "workshop-relay-48-hale-fie-source-retrieval-20261223t1248z-001",
-  "previous_request_disposition": "COMPLETED_VERIFIED: request commit a73d086b1e2252b73c6d508ad00056f23de72f13 matched Lane 2 bridge run 51336724532; job 158597406858 succeeded through all three repository checkouts, stable Mersearch execution, manifest, compact receipts and publication. Request-scoped manifest and both compact receipts were independently fetched; bridge_exclusions=[\"mersearch_requests\"].",
+  "previous_request_id": "workshop-relay-48-hale-llm-communication-sufficiency-selection-utilization-20261225t2148z-001",
+  "previous_request_disposition": "COMPLETED_VERIFIED: request commit 0b7ee079304d3254a9c4c589b9bdfc0eea15a6e0 matched Lane 2 Mersearch bridge run 51853032165; job 160310111087 and all three repository checkouts, Run Mersearch, manifest, compact receipts and publication steps succeeded. Request-scoped RUN_MANIFEST.json and both compact receipts were independently fetched; bounded receipt reports 0 hits across 26,366 files and 24,873,572 records.",
   "supersedes_previous_request_only_after_verified_completion": true,
   "status": "requested"
 }
