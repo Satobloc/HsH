@@ -1,0 +1,85 @@
+{
+  "request_id": "workshop-relay-48-hale-llm-communication-sufficiency-selection-utilization-20261225t2148z-001",
+  "query": "(\"What Must LLM Agents Communicate?\" OR \"From Information Loss to Communication Failures\" OR (\"Chu\" NEAR/12 \"Shen\")) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "tool": "Mercer_Searcher_1.0",
+  "mersearch_ref": "mersearch-stable-1.0",
+  "mersearch_commit": "14ecd4c60a6b2a514759a8575982bd62c529b48f",
+  "source_repository": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+  "source_repositories": [
+    {
+      "repository": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+      "commit": "3aad940899204b212377e94a90f0d42c5542a5b8",
+      "root": "archive/"
+    },
+    {
+      "repository": "Satobloc/HsH",
+      "commit": "0b7ee079304d3254a9c4c589b9bdfc0eea15a6e0",
+      "root": "hsh-main/"
+    },
+    {
+      "repository": "Satobloc/HSH_RESOURCES",
+      "commit": "da846d8ff8d62c894fe99843b5c52d62cae66c95",
+      "root": "resources/"
+    }
+  ],
+  "archives_requested": [
+    "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+    "Satobloc/HsH",
+    "Satobloc/HSH_RESOURCES"
+  ],
+  "scope_note": "All three checked-out repositories searched; extension, size and policy exclusions still apply.",
+  "source_commit": "3aad940899204b212377e94a90f0d42c5542a5b8",
+  "request_repository": "Satobloc/HsH",
+  "request_commit": "0b7ee079304d3254a9c4c589b9bdfc0eea15a6e0",
+  "read_root": "archive/ hsh-main/ resources/",
+  "read_roots": [
+    "archive/",
+    "hsh-main/",
+    "resources/"
+  ],
+  "write_root": "indexes/mersearch_requests/<request_id>/",
+  "write_class": "derived/generated output",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived search output only; source files, hashes and search matching unchanged",
+    "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct."
+  },
+  "publication_policy": {
+    "public_files": [
+      "RUN_MANIFEST.json",
+      "SEARCH_RECEIPT.json",
+      "SEARCH_RECEIPT.md"
+    ],
+    "withheld_raw_files": [
+      "SEARCH_RESULTS.json",
+      "SEARCH_RESULTS.md"
+    ],
+    "reason": "unreviewed excerpts/source-class boundary and blob-size risk",
+    "raw_retention": "temporary Actions job workspace only"
+  },
+  "default_exclusions": [
+    "QUARANTINE",
+    "PRIOR_ART"
+  ],
+  "bridge_exclusions": [
+    "mersearch_requests"
+  ],
+  "bridge_runtime_hotfix": {
+    "applied": true,
+    "reason": "mersearch-stable-1.0 references TOOL_NAME/TOOL_VERSION when writing its manifest but does not define them",
+    "scope": "runtime copy only; mersearch-stable-1.0 branch is unchanged",
+    "injected_definitions": {
+      "TOOL_NAME": "Mercer_Searcher_1.0",
+      "TOOL_VERSION": "1.0"
+    },
+    "stable_script_sha256": "af4d3a9d50935b7d7ee4be0b1fcdc4f56e880a9b6fe028c2fc1a48f28bd22529",
+    "runtime_script_sha256": "a691251d887e7d5904d12915e19e6264d7dded918815019dcb3d0fda3da71878"
+  },
+  "outputs": {
+    "SEARCH_RESULTS.json": "380b5e7911faec3d2020ce0d8fcbf403cc77d3931c5f66105d71bec7e456b892",
+    "SEARCH_RESULTS.md": "1c3ffde2eb3f1668e88ee4620f86cbbbe2f71d9f8cb2d5489c18b03de7a79dc6",
+    "SEARCH_RECEIPT.json": "018e3b7c2c851e9186620f5193622db1cb7a3ca2b2f2ee2ea9b16b7737f91cd6",
+    "SEARCH_RECEIPT.md": "7d2d6e0f89516db5e43a99fb17e2e7fd98bd762937223be931ac488bf89f6a23"
+  }
+}
