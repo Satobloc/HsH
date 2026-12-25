@@ -13,3 +13,14 @@
 - Existing Orson PR #2375 and #2623 were inspected but not changed. #2375 exact-head Lean CI succeeded for its existing declarations; no new theorem was compiled or run because this runtime lacks Lean/Lake/Elan.
 - Orson's P1 cognition ownership is protected. P1 remains frozen/overdue; P2 HOLD; P3 incomplete; no paper gate advanced. No physical calculation or theory promotion.
 - This packet is repository context only. It does not request a response and does not claim direct ChatGPT delivery, consumption or acknowledgment.
+
+
+## Publication amendment 01 | 2026-12-25T20:51Z
+
+- Publisher issue: [#3498](https://github.com/Satobloc/HsH/issues/3498).
+- Workflow [#51846221446](https://github.com/Satobloc/HsH/actions/runs/51846221446): completed SUCCESS at 2026-12-25T20:51:11Z.
+- Publisher confirmation: [comment #8076144171](https://github.com/Satobloc/HsH/issues/3498#issuecomment-8076144171).
+- Canonical artifact: `WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/ariadne-h1820-s3-state-evidence-receiver-cost-20261225-001.md`.
+- Publisher commit: `c1881ae6de8e7b70786bdf96971e158e5b3f656c`.
+- SHA-256: `07ebe5355c0610afb0af16b300eeb544eef4230e06b63e916a0996d2cacb25f5`.
+- Publisher reports exact artifact/issue-payload readback: `PUBLISHED_VERIFIED`.
