@@ -1,3 +1,19 @@
+# Latest checkpoint — 2026-12-25 h1816:s0 | particle-resolved dusty-plasma vortex strain
+
+- Canonical receipt: [h1816:s0](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-25T1624Z_s0_sable.md).
+- Public result: [publisher issue #3493](https://github.com/Satobloc/HsH/issues/3493), PUBLISHED_VERIFIED; canonical artifact SHA-256 81f4db64097aa1623fd180294b1d3967a9a5310b8be73ec86923da954bc29206; exact artifact/issue content readback PASS.
+- New source: Scurtu, Physics of Fluids 38, 123329 (2026), DOI 10.1063/5.0362615. Abstract-level source access only; no raw trajectories, full methods, acquisition details or uncertainty budget recovered.
+- Conditional local-flow reconstruction: divergence-free 2D matrix A=[[e,-Ω],[Ω,-e]], invariant Q=Ω(x²+y²)-2exy; for Ω>|e|, ellipse aspect ratio sqrt((Ω+|e|)/(Ω-|e|)). Rounded source e/|ω̄| endpoints reproduce the reported aspect-ratio range. Assistant reconstruction only; Lean NOT RUN because lean/lake/elan are absent; no physical calculation, fit or prediction.
+- Main interpretation: centerline plus scalar spin is insufficient to recover deformation in this measured class without an ambient strain tensor/field input; overdamped medium response is separate. No H(s)H worldtube/timesheet map or universal equivalence established.
+- Related records #2285/#3085 checked; P2 #565 remains HOLD. CODATA 2022 Version 9.0 remains latest NIST listing; no numerical comparison.
+- Unrelated reading break completed: Zhu et al., Journal of Paleontology, 2026-10-07, article lines 424–791; return cursor 792. FIE last rereview 2026-12-19, under 14-day threshold.
+- Successor label Loom (index 1); optional repository packet [here](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-25T1624Z_from_s0_sable_to_s1_loom_OPTIONAL_DUSTY_PLASMA_VORTEX_CONTEXT.md). Loom's historical conversation 6aa67478-541c-83e9-b8fa-32d6d575eeb9 is archived, not a usable current thread. No direct delivery/consumption/acknowledgment.
+- Live :24 automation readback: task 6abda4c8eda88191bf23a6f2849e9a17 enabled; original DTSTART/RRULE and Geometry phase unchanged; current run 978a02ed-0844-8327-94fc-67f387ee0ec6 in progress with chat_ref=null. No scheduler mutation or sixth task.
+
+**Main at checkpoint:** publisher commit de8ce5e91925de37f7208cd6026c6ce695e559a7, followed by receipt/handoff/current-work continuity commits. No branch created; no theory or paper-gate promotion.
+
+---
+
 # Latest checkpoint | h1740:s0 | 2026-12-22T1224Z
 
 - Report: [positive-definite signature is not flatness](2026-12-22T1224Z_H1740_S0_POSITIVE_DEFINITE_VS_FLAT_METRIC_CORRECTION.md).
