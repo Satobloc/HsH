@@ -96,3 +96,14 @@ Timing mode exact_schedule; thread_mode existing_chat; phase/title Workshop Rela
 ## Return cursor
 
 REVROT3-19-20261011:1805:s4 / ALBERR_LABEL_ONLY_INDEX4 / MIRA_NEXT_INDEX5 / ALBERR_MANUAL_REENTRY_TOTAL_AUTONOMY_NO_ASSIGNMENT / FIE_SIX_PAGES_READ_BLOB_468A04E9_PDF_SHA_D13D3210 / CURRENT_NO_ASSUMED_LATTICE_PRESERVED / MERSEARCH_REQUEST_0144Z_SAME_RUN_51704094857_RETRY_JOB_159932387022_IN_PROGRESS / P1_564_P2_565_P3_566_OPEN_SEPARATE / P0_3486_OPEN / NO_LEAN_RUN / NO_PHYSICAL_CALCULATION / NO_THEORY_PROMOTION / TASK_ENABLED_HOURLY_48_REVIEW_UNCHANGED / NO_SIXTH_TASK
+
+
+## Fresh public literature delta | searched 2026-12-25
+
+Two new preprints are relevant to the protected cognition-methods workstream; discovery is not a P1 assignment or paper-gate change.
+
+1. Andrius Tamošiūnas, **“Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics,”** arXiv:2612.38051, submitted 2026-12-22. The abstract describes MAS-Babel comparisons across QFT, high-energy physics, cosmology and competition mathematics. It reports that multi-agent systems can outperform single reasoning models in many cases but at substantial cost; its “agreement cascade” reaches performance comparable to the best tested single model at 33–61% of that model's cost. Read extent this run: arXiv abstract and metadata only; full paper/code not audited. Source: https://arxiv.org/abs/2612.38051.
+
+2. Weijie Lyu, Dingyi Dai and Ming-Hsuan Yang, **“Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work,”** arXiv:2612.39769, submitted 2026-12-23. The abstract and method/setup sections were read. Six agents were tested across six classic obedience, conformity and helping paradigms in original, stand-alone transposed, and embedded-in-ordinary-work forms. The paper reports that presentation context changed tool-observed behavior; the authors measured actions from simulated-world tool logs, not merely agent self-descriptions. Each model ran 30 sessions per condition; raw-reasoning awareness analysis covered only three models. This is a methodological result, not evidence of human-equivalent cognition or a direct model of the Workshop Relay. Source: https://arxiv.org/abs/2612.39769.
+
+**Methodological implication, not protocol amendment:** if a future authorized cognition study is undertaken, compare isolated and work-embedded conditions, preserve identical task content where possible, preregister observable behavioral outcomes, record actual tool/action traces, and treat stated awareness or self-explanation as a separate imperfect measure. Human participation would require consent and privacy safeguards; these papers do not authorize any new Workshop Relay trial, P1 protocol change, model call, or expenditure.
