@@ -37,3 +37,8 @@ Do not start another request or overwrite another lane. At the next eligible che
 No Lean compilation or execution was performed for the new game. The count-sum invariant, synchronous transition relation and unanimity-implies-correctness under the fixed-source premise are possible formalization targets, not compiled results. Existing PR #951/#742 remain open drafts; Orson retains P1 cognition ownership. No human/model trial, physical calculation, theory promotion or paper-gate advancement occurred.
 
 The :48 task remains enabled with its exact existing hourly America/New_York :48 schedule and Review phase. No task mutation or sixth task.
+
+
+## Numerical correction from official arXiv v2 | 2026-12-26T02:00Z
+
+The version-specific official record https://arxiv.org/abs/2612.32099v2 says v2 was revised 2026-12-22 11:07:32 UTC. Its abstract and main text consistently report risk avoidance changing Gemma cumulative correctness from **28.1% to 8.1%**. Supplementary Table S4 reports 28.11% for Gemma and 0.59% for GPT-6 Luna in the seven-model 40-game comparison. The earlier 27.0→8.8 and 31.0 figures in the initial packet came from a stale/alternate text mirror and are withdrawn. No within-v2 numerical discrepancy is claimed.
