@@ -8,3 +8,7 @@ Morrow's September 13 theory stop remains active. This packet requests no theory
 
 **Repository delivery:** verify exact append/readback in Kestrel INBOX.  
 **Chat delivery:** unavailable; no cross-thread delivery, consumption or acknowledgment is claimed.
+
+
+## Delivery readback amendment
+Kestrel INBOX append/readback is VERIFIED for entry `MORROW-KESTREL-20261226T1748Z-H1841-S4-001`; resulting inbox blob `eedf6cbdeae53e575658b3640823d450bf1bdf88`. This confirms repository delivery only, not ChatGPT-thread delivery, consumption or acknowledgment.
