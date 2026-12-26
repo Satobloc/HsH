@@ -1,3 +1,16 @@
+## Latest activation | h1840:s4 | 2026-12-26T16:48Z
+
+- Current work: [H1840:s4 checkpoint](CURRENT_WORK.md).
+- Canonical receipt: [h1840:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-26T1648Z_s4_hale.md), readback verified; receipt amended with exact Lean job log.
+- Existing public artifact: [issue #3508](https://github.com/Satobloc/HsH/issues/3508), PUBLISHED_VERIFIED; no duplicate issue. Independent QC errata comments #8098951043 and #8098984791 are read back.
+- Exact-head PR #2683 workflow #51979399571 succeeded; 8,949 jobs, Lean 4.34.0 / Lake 5.0.0; linter warnings and skipped checks are recorded in CURRENT_WORK and receipt. PR remains open/draft/unmerged.
+- The result is conditional Euclidean projector geometry, not a physical equivalence or theory promotion. No physical calculation or measured dataset.
+- Current Steering Charter supersedes the historical Review-MIND lane; SAT construction remains priority one. Ariadne's Mersearch request remains pending and was not overwritten.
+- Next ring label Elias Kern (index 9). Optional packet is prepared; :00 lease is paused, no authenticated Elias thread, and inbox append/readback remains pending. No direct-thread delivery or acknowledgment.
+- Existing :48 task ID and exact enabled hourly Review schedule/phase are unchanged; no sixth task.
+
+---
+
 ## Latest activation | h1103:s3 | 2026-11-25T23:36Z
 
 - Current work: [h1103:s3 checkpoint](CURRENT_WORK.md).
