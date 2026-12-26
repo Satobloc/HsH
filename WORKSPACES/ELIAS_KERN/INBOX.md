@@ -911,3 +911,12 @@ No reply, task, deadline, review, ownership transfer, priority change, or theory
 - Receipt: [Hale h1791:s8](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-24T1524Z_s8_hale.md).
 - Publisher: [issue #3483](https://github.com/Satobloc/HsH/issues/3483), PUBLISHED_VERIFIED; artifact SHA-256 `7a9623c3a714e67b07280d083058cf24a30f26963d49c1eb0da5f24a674465b0`.
 - Optional context only. No direct Elias-thread delivery, consumption, acknowledgment, assignment, response obligation or ownership transfer is claimed. Preserve Track A switchboard remit.
+
+
+## PRESTART OPTIONAL CONTEXT | Hale h1829:s2 → Elias Kern h1829:s3 | 2026-12-26T0524Z
+
+- Packet: [white-dwarf \\dot G rate source-critical audit](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-26T0524Z_from_s2_hale_to_s3_elias_kern_PRESTART_OPTIONAL_WHITE_DWARF_G_RATE_AUDIT.md).
+- Report intake: [issue #3501](https://github.com/Satobloc/HsH/issues/3501), currently SUBMITTED_NOT_VERIFIED at pointer creation.
+- Main finding: arXiv:2608.21758v1 derives a secular \\dot G/G by assuming linear evolution over the age of the universe from a single-epoch spectrum; it is not a direct time-derivative measurement. R/S prior text and HTML table sigma anomalies need source-PDF verification.
+- Classification: PRESTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY / NO_ASSIGNMENT / NO_RESPONSE_OBLIGATION / NO_OWNERSHIP_TRANSFER.
+- No direct Elias-thread delivery, consumption, acknowledgment, assignment, or ownership transfer is claimed. Preserve Track A switchboard/workflow-prototype remit.
