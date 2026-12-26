@@ -23,6 +23,24 @@ import HsHVerification.HaleNeutronCalibrationBudget
 import HsHVerification.HaleNeutronJointProduct
 import HsHVerification.HaleP1ProviderSensitivity
 import HsHVerification.OrsonConjunctionNull
+import HsHVerification.OrsonCRTCGroupProjection
+import HsHVerification.OrsonRouteIdentity
+import HsHVerification.OrsonConsentRosterBridge
+import HsHVerification.OrsonEvidenceFlow
+import HsHVerification.OrsonEvidenceFlowScope
+import HsHVerification.OrsonExecutionProvenanceProjection
+-- Orson h1785:s18: scoped evidence/execution projection formalization.
+import HsHVerification.OrsonCRTCEventEvidenceBridge
+import HsHVerification.OrsonReadoutSignatureIdentifiability
+import HsHVerification.OrsonDependenceIdentifiability
+import HsHVerification.OrsonHiddenProfilePredicate
+import HsHVerification.OrsonSurfaceIntegrationFactorization
+import HsHVerification.OrsonBrierDecomposition
+import HsHVerification.OrsonPhantomConsensus
+import HsHVerification.OrsonDerivedMemoryControl
+import HsHVerification.OrsonDebateBeliefDrift
+import HsHVerification.OrsonEffectiveVoterIdentity
+import HsHVerification.OrsonVoteNecessityBound
 import Mathlib
 
 /-! Smoke test for the HsH formal-verification pipeline.

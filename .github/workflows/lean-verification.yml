@@ -1,4 +1,5 @@
 name: Lean 4 verification
+# Exact PR-head checkout is required before accepting proof results; merge-ref-only builds are diagnostic.
 
 on:
   workflow_dispatch:
@@ -26,7 +27,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
           persist-credentials: false
+      - name: Assert exact PR-head checkout
+        if: github.event_name == 'pull_request'
+        env:
+          EXPECTED_HEAD: ${{ github.event.pull_request.head.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          actual="$(git rev-parse HEAD)"
+          echo "Expected PR head: $EXPECTED_HEAD"
+          echo "Actual checkout: $actual"
+          test "$actual" = "$EXPECTED_HEAD"
       - name: Generate Lake dependency manifest
         working-directory: FORMAL_VERIFICATION
         shell: bash
