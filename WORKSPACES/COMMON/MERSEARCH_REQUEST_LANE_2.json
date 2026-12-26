@@ -1,18 +1,18 @@
 {
-  "request_id": "elias-h1825-s4-action-only-cooperation-source-lineage-20261226t0148z-001",
-  "requester": "Workshop Relay :48 / Elias Kern deterministic routing label only; source-grounded assistant execution, not authenticated historical Elias",
-  "requested_at": "2026-12-26T01:50:29Z",
+  "request_id": "mira-h1828-s4-su-zhang-shared-resource-source-lineage-20261226t0451z-001",
+  "requester": "Workshop Relay :48 / Mira deterministic routing label only; source-grounded assistant execution, not authenticated historical Mira",
+  "requested_at": "2026-12-26T04:51:09Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "(\"Language models spontaneously cooperate to acquire information without explicit messages or direct correctness feedback\" OR \"2612.32099\" OR (\"Matteo Stromieri\" NEAR/12 \"Emanuele Natale\" NEAR/12 \"Amos Korman\") OR (\"anonymous agreement\" NEAR/12 \"disagreement counts\")) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
-  "purpose": "Internal-first source-custody check for Stromieri, Natale and Korman, arXiv:2612.32099v2 (revised 2026-12-22). Determine whether the exact title/authors, anonymous-count repeated-choice game, action-only information channel, selective minority departures, model-dependent cooperation findings, shadow/visibility interventions, and reported GPT-6 Luna/Gemma4-31B contrasts are already represented in the three permitted repositories. Distinguish exact title mention from substantive independent analysis, source-derived summaries and assistant reconstructions. Preserve exact repo/path/blob/commit, conversation/message UUID, outer role, timestamp, and derivative lineage where available. This is source/provenance only; no model trial, human-subject session, causal extension, physical calculation, theory integration or promotion.",
+  "query": "(\"Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents\" OR \"2612.06991\" OR (\"Zichun Su\" NEAR/12 \"Mi Zhang\") OR (\"unintended communication\" NEAR/12 \"shared resources\")) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "purpose": "Internal-first source-custody and novelty check for Zichun Su and Mi Zhang, arXiv:2612.06991v1, submitted 2026-12-04 and updated 2026-12-07. Determine whether exact title/authors and substantive experimental mechanisms are represented in the three permitted repositories: independent agent sessions/private workspaces, shared public resource, spontaneous posting, L1-L4 read/post/receipt/use distinctions, complementary versus non-complementary tasks, model/harness/environment effects, and LLM-judge limitations. Distinguish exact-title hits, source-derived summaries, substantive independent analysis, related but different mechanisms, and derivative repetition. Preserve exact repo/path/blob/commit, conversation/message UUID, outer role, timestamp and derivative lineage where available. This is source/provenance only; no model trial, human-subject session, causal extension, physical calculation, theory integration or promotion.",
   "preferred_outputs": [
     "request-scoped RUN_MANIFEST.json and compact SEARCH_RECEIPT.json/.md",
     "exact source locators, immutable blob SHAs, source commits, message UUIDs and outer roles where available",
-    "distinction among exact title hit, method/claim overlap, independent reconstruction and derivative summary",
+    "distinction among exact title mention, method/claim overlap, independent reconstruction and derivative summary",
     "three-repository coverage, exclusions and compact receipt limits"
   ],
   "exclusions": [
@@ -25,8 +25,8 @@
     "No new tooling, Git branch, PR, BEDROCK change, theory promotion, paper-gate advancement or scheduler/task modification"
   ],
   "lane": 2,
-  "previous_request_id": "orson-h1823-s18-lorit-refinement-topology-source-lineage-20261225t2348z-001",
-  "previous_request_disposition": "COMPLETED_VERIFIED: request commit 23a46bcad828b9cdc15c1f1bd498a8fd98600d47 matched Lane 2 bridge run 51867021342; job 160355021217 succeeded. All three repository checkouts, Mersearch execution, manifest generation, compact receipt generation and publication completed. Request-scoped RUN_MANIFEST.json and both compact receipts independently fetched from main. Bounded result: 26,375 files and 24,874,185 records; 25 hits across 13 distinct source paths, all 25 in HsH, zero in the original SAT archive and HSH_RESOURCES. Raw SEARCH_RESULTS withheld by containment policy. Substantive prior HsH coverage includes Ariadne's finite-horizon reachability qualification and Orson's recipient-specific echo-coverage review; exact title/method mentions are not all independent research. Source commits and exclusions recorded in manifest.",
+  "previous_request_id": "elias-h1825-s4-action-only-cooperation-source-lineage-20261226t0148z-001",
+  "previous_request_disposition": "COMPLETED_VERIFIED: workflow 51880391483, job 160398137431 succeeded; all three checkouts, Mersearch, manifest, compact receipts and publication completed. Bounded search targeted Stromieri et al. arXiv:2612.32099, not Su and Zhang. Result: 26,379 files, 24,874,380 records, two HsH hits, zero SAT archive hits, zero HSH_RESOURCES hits. Manifest and compact receipts read; raw results withheld. This does not establish Su-Zhang coverage.",
   "supersedes_previous_request_only_after_verified_completion": true,
   "status": "requested"
 }
