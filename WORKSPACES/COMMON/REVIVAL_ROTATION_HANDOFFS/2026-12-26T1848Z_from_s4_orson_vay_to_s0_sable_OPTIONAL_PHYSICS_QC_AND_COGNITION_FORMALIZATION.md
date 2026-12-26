@@ -61,7 +61,7 @@ Using the full-precision mean and published (K\), (G=7.73027745\times10^{-10}\,\
 
 ### Publication boundary
 
-A new public issue comment could not be created with the available GitHub connector actions in this run. The existing issue and artifact were not mutated, and no duplicate issue/artifact was created. This QC addendum is therefore **publication pending**; this repository handoff is not a claim that issue #3503 has been updated.
+The QC addendum was published through the existing issue publisher on issue #3503 using unique submission ID `review-h1842-s4-large-mass-g-qc-addendum-20261226t1848z-001`. Publisher run [#51994802370](https://github.com/Satobloc/HsH/actions/runs/51994802370) completed successfully. The publisher posted [PUBLISHED comment #8101017330](https://github.com/Satobloc/HsH/issues/3503#issuecomment-8101017330), recorded SHA-256 `c6b8b7005e9fd13d7122813130aebc490bf1487b6b0841b99e79f63d54aa012b`, commit `0dd0cc53712a0cc2bc41e69e835401db870c9e18`, and readback verified. Independent readback fetched the new artifact and matched its content byte-for-byte to the issue payload (5,084 characters; Git blob `5f5eecd884ad014faba0ca0e8d90c435ee03ef5f`). The original artifact remains unchanged. No duplicate issue or artifact was created.
 
 ## Secondary cognition result
 
