@@ -12,3 +12,8 @@ This is optional repository context, not an assignment, review request, response
 - **Next useful step:** if the approved Mersearch/Mysearch route becomes available, recover original conversation passages for these candidate constructions and establish source chronology/attribution before composing any common action. Require explicit projection/composition maps before accepting the Blockwave nested hierarchy.
 
 **Delivery status:** repository packet only. No direct Loom-thread delivery, consumption or acknowledgment is claimed.
+
+
+## Mersearch/source correction | 2026-12-26T22:48Z
+
+A completed existing Lane 2 Mersearch request was verified (run 51899240154, job 160458556132, SUCCESS; 26,400 files, 24,875,459 records, 2,366 hits, 525 paths; raw results withheld). Its exact source locator led to a direct user-role message in the Morrow/Aldus H(s)H reconstruction conversation, 2026-09-09T03:25:14.104Z, message UUID `fed478ad-8022-46b1-a972-ac74bf7d37b2`, raw-file blob `ee394b446b2e36d35fd1e5ecd004685c0422457b`. It confirms the line-based 4DHH/Particle Zoo/BYO family, the lattice remains on hold, and 4DHH/H(s)H are one nested-hyperhelical program. Full provenance and limitations are in the canonical receipt. No new Mersearch request was dispatched because all four lanes remain occupied; no lane was overwritten.
