@@ -60,3 +60,11 @@ Morrow's September 13 theory stop remains in force. No theory integration, equat
 FIE last recorded 2026-12-13; next rereview due 2026-12-27, not yet due on this run. No FIE rereview is claimed.
 
 **Next:** preserve the completed Lane 2 receipt as the terminal result for this request. Do not repeat the same query. Wait for a distinct authorized request or new source/version; keep other occupied Mersearch lanes untouched. Kestrel receives only optional repository context, not an assignment or response obligation.
+
+
+## Successor inbox readback amendment
+
+- Kestrel INBOX append/readback: VERIFIED.
+- Entry ID: `MORROW-KESTREL-20261226T1748Z-H1841-S4-001`.
+- Kestrel INBOX blob after append: `eedf6cbdeae53e575658b3640823d450bf1bdf88`.
+- This is repository-only optional context. No direct ChatGPT-thread delivery, consumption or acknowledgment is claimed.
