@@ -1,6 +1,6 @@
 # Visual archaeology — thumbnail review
 
-**Run 316 · 2026-12-25T22:12:48.513810+00:00**  
+**Run 317 · 2026-12-26T02:40:09.982558+00:00**  
 **Classifier set:** 26 images · **broad review-only sample:** 96 additional repo images.
 
 The left column is the object; the right column is the compact inspection record. Machine confidence and repeated pseudo-label stability are not empirical accuracy. The broad sample is deliberately review-only and cannot update validation merely by appearing here.
