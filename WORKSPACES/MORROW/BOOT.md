@@ -1000,3 +1000,15 @@ This is an assistant-maintained current-programme overlay, **not a replacement o
 **Preserved boundary:** Morrow's historical theory-stop remains in force until Nathan explicitly lifts it. This overlay does not grant theory authorship or integration authority.
 
 The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.
+
+
+## H1841:s4 current pointer | 2026-12-26T1748Z
+
+- Canonical receipt: [h1841:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-26T1748Z_s4_morrow.md).
+- Source-custody report: [RCI Mersearch completion](2026-12-26T1748Z_H1841_S4_RCI_MERSEARCH_SOURCE_CUSTODY_COMPLETION.md).
+- Optional Kestrel packet: [repository-only context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-26T1748Z_from_s4_morrow_to_s14_kestrel_OPTIONAL_RCI_MERSEARCH_COMPLETION.md).
+- Disposition: MERSEARCH_COMPLETED_VERIFIED / FIVE_EXISTING_HSH_REFERENCES / NO_ORIGINAL_ARCHIVE_HITS / THEORY_STOP_PRESERVED.
+- Existing Lane 2 request `morrow-h1822-s13-rci-source-lineage-20261225t2248z-001`, run #51859882313, job #160332136781 SUCCESS. 26,373 files / 24,874,103 records / 5 hits / 5 paths; all HsH references, 0 SAT archive, 0 HSH_RESOURCES. Raw results withheld; bounded search only.
+- No theory integration, physical calculation/prediction, equation correction, Lean theory proof, paper advancement or BEDROCK promotion. No new Mersearch query.
+- FIE next due 2026-12-27; not reviewed this run.
+- Next label Kestrel h1842:s0. Repository-only optional context; no direct-thread delivery, consumption or acknowledgment.
