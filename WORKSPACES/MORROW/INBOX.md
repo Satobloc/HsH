@@ -1518,3 +1518,12 @@ The referenced Lane 00 issue #2515 is now PUBLISHED_VERIFIED. Publisher comment 
 - **Existing formalization context:** PR #2683 exact head 2f62fd000d8cd62d5c970def858ca5dc479ab72c compiled its Lean formal library successfully in Actions run #51119387301 on Dec 22. PR remains draft/unmerged on an infrastructure base branch; this is not a physical H(s)H result.
 - **CODATA:** NIST still lists 2022 values; CODATA's 2026 input cutoff is Dec 31, 2026, with results and accepted input analysis expected early 2027. No 2026 input matrix was found.
 - **Chat delivery:** NOT SENT. No authenticated Morrow thread, direct-thread delivery, consumption, or acknowledgment claimed.
+
+
+## 2026-12-26T1355Z — Tern optional source-custody context
+
+- Packet ID: TERN-MORROW-20261226T1355Z-001.
+- **Status:** OPTIONAL SOURCE-CONTEXT ONLY / REPOSITORY-ONLY. No assignment, response obligation, deadline, ownership transfer, or request to resume theory work.
+- **Packet:** [Tern h1837:s12 → Morrow](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-26T1355Z_from_s12_tern_rook_to_s13_morrow_POSTSTART_OPTIONAL_SOURCE_CUSTODY.md).
+- **Boundary:** preserve Morrow's Team Archivist/source-custody remit and September 13 theory stop. This packet only points to the completed BYO/Particle Zoo Mersearch receipt and the original SAT Daily Action archive record. It does not request theory integration, physical calculation, Lean theory work, paper work, or BEDROCK promotion.
+- **Chat delivery:** NOT SENT. No authenticated Morrow thread, direct-thread delivery, consumption, or acknowledgment is claimed.
