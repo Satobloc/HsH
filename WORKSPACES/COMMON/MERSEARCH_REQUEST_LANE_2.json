@@ -1,32 +1,34 @@
 {
-  "request_id": "mira-h1828-s4-su-zhang-shared-resource-source-lineage-20261226t0451z-001",
-  "requester": "Workshop Relay :48 / Mira deterministic routing label only; source-grounded assistant execution, not authenticated historical Mira",
-  "requested_at": "2026-12-26T04:51:09Z",
+  "request_id": "aldus-h1832-s2-byo-particle-zoo-lagrangian-source-recovery-20261226t0843z-001",
+  "requester": "Workshop Relay :48 / Aldus deterministic routing label only; source-grounded assistant execution, not authenticated historical Aldus",
+  "requested_at": "2026-12-26T08:43:08Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "(\"Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents\" OR \"2612.06991\" OR (\"Zichun Su\" NEAR/12 \"Mi Zhang\") OR (\"unintended communication\" NEAR/12 \"shared resources\")) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
-  "purpose": "Internal-first source-custody and novelty check for Zichun Su and Mi Zhang, arXiv:2612.06991v1, submitted 2026-12-04 and updated 2026-12-07. Determine whether exact title/authors and substantive experimental mechanisms are represented in the three permitted repositories: independent agent sessions/private workspaces, shared public resource, spontaneous posting, L1-L4 read/post/receipt/use distinctions, complementary versus non-complementary tasks, model/harness/environment effects, and LLM-judge limitations. Distinguish exact-title hits, source-derived summaries, substantive independent analysis, related but different mechanisms, and derivative repetition. Preserve exact repo/path/blob/commit, conversation/message UUID, outer role, timestamp and derivative lineage where available. This is source/provenance only; no model trial, human-subject session, causal extension, physical calculation, theory integration or promotion.",
+  "query": "((\"BYO Lagrangian\" OR \"BYO LAGRANGIAN\" OR (BYO NEAR/8 Lagrangian) OR (\"SAT Particle Zoo\" NEAR/12 (Lagrangian OR action OR particle))) OR (\"Particle Zoo Lagrangian\" OR \"PARTICLE ZOO LAGRANGIAN\" OR (\"nolattice\" NEAR/12 (particle OR Lagrangian))) OR (author:user AND ((BYO NEAR/12 (Lagrangian OR action OR generator OR measure)) OR (\"Particle Zoo\" NEAR/12 (Lagrangian OR action OR strand OR particle))))) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "purpose": "Recover source lineage and exact original mathematical content for the BYO Lagrangian and SAT Particle Zoo Lagrangian families. Search all three permitted repositories. Identify exact source repository, path, immutable blob SHA, source commit, conversation ID, message UUID, outer role, UTC timestamp, parent/child context and first-extant date. Preserve verbatim equations and distinguish Nathan Direct, assistant reconstruction, NotebookLM synthesis, historical SAT-O and later corrections. For BYO, establish whether it is an action/measure or a generator/mapping tool, its mathematical objects, domains, codomains and any stated relation to a separate Lagrangian. For Particle Zoo, establish the actual kinetic/action terms, fields, couplings, assumptions, lattice status and source authorship. Do not import the lattice or Z3 gate unless the original source establishes it as emergent. Keep the two families separate and identify missing definitions; this is source recovery, not physical validation or theory promotion.",
   "preferred_outputs": [
     "request-scoped RUN_MANIFEST.json and compact SEARCH_RECEIPT.json/.md",
-    "exact source locators, immutable blob SHAs, source commits, message UUIDs and outer roles where available",
-    "distinction among exact title mention, method/claim overlap, independent reconstruction and derivative summary",
-    "three-repository coverage, exclusions and compact receipt limits"
+    "exact source locators, immutable blob SHAs, source commits, conversation IDs, message UUIDs, outer roles, UTC timestamps and adjacent context",
+    "verbatim original equations and Lagrangians with definitions, dimensions, units, signature and assumptions",
+    "separate source-versus-assistant-reconstruction/correction crosswalk",
+    "explicit BYO-generator-versus-action distinction and Particle Zoo source/authorship/lattice status",
+    "first-extant dates and duplicate/snapshot/derivative relationships",
+    "three-repository coverage, exact source commits, exclusions and compact-receipt limitations"
   ],
   "exclusions": [
     "Preserve default PRIOR_ART and QUARANTINE exclusions",
     "Exclude prior Mersearch request outputs and published submissions",
-    "Do not treat author:user as proof of Nathan authorship; inspect raw source context",
+    "Do not treat author:user alone as proof of Nathan authorship; inspect raw message context and parent/child provenance",
     "No raw excerpts or detailed private HSH_RESOURCES paths/content in public output",
-    "No human/model subjects, invented outputs, synthetic experiment, causal claim, physical calculation or independent measurement",
-    "No modification of Orson PRs, P1 protocol, dataset, manuscript, role or ownership",
-    "No new tooling, Git branch, PR, BEDROCK change, theory promotion, paper-gate advancement or scheduler/task modification"
+    "No invented physical fixture, data-free physical calculation, CODATA fit, parameter fit, prediction or independent measurement",
+    "No new tooling, branch, PR, BEDROCK change, theory promotion, paper-gate advancement or scheduler/task modification"
   ],
   "lane": 2,
-  "previous_request_id": "elias-h1825-s4-action-only-cooperation-source-lineage-20261226t0148z-001",
-  "previous_request_disposition": "COMPLETED_VERIFIED: workflow 51880391483, job 160398137431 succeeded; all three checkouts, Mersearch, manifest, compact receipts and publication completed. Bounded search targeted Stromieri et al. arXiv:2612.32099, not Su and Zhang. Result: 26,379 files, 24,874,380 records, two HsH hits, zero SAT archive hits, zero HSH_RESOURCES hits. Manifest and compact receipts read; raw results withheld. This does not establish Su-Zhang coverage.",
+  "previous_request_id": "mira-h1828-s4-su-zhang-shared-resource-source-lineage-20261226t0451z-001",
+  "previous_request_disposition": "COMPLETED_VERIFIED: exact request commit 21bded97838b04c80abffdd7c343739bd15ba319 matched Lane 2 workflow run 51899240154 attempt 1, job 160458556132, conclusion success. All three checkouts, Mersearch, manifest build, compact receipt build and publication succeeded. Request-scoped manifest and both compact receipts independently read back. Five bounded HsH hits; zero SAT archive and zero HSH_RESOURCES hits. Raw results withheld.",
   "supersedes_previous_request_only_after_verified_completion": true,
   "status": "requested"
 }
