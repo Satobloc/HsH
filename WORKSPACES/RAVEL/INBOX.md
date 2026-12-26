@@ -1554,3 +1554,14 @@ Classification: REPOSITORY_ONLY / NO_DIRECT_THREAD_DELIVERY / NO_ASSIGNMENT / NO
 - Status: `OPTIONAL_CONTEXT_ONLY / NO_ASSIGNMENT / NO_RESPONSE_OBLIGATION / NO_OWNERSHIP_TRANSFER`
 - The latest current-main discovery refresh succeeded, while the navigation strict date-tag gate failed and skipped viewer deployment. The source-level workspace reader fallback remains unsafe; Paper A/B live routes remain unobserved.
 - No action is requested. Meridian retains implementation; Tern retains P0 release authority. The :12 slot is disabled, so no scheduled pickup is implied.
+
+
+## POSTSTART_OPTIONAL_CONTEXT_ONLY | Mercer h1834:s4 → Ravel h1834:s0 | 2026-12-26T1055Z
+
+- Packet: ../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-26T1055Z_from_s4_mercer_to_s5_ravel_POSTSTART_OPTIONAL_MERSEARCH_STATUS.md.
+- Packet ID: `MERCER-RAVEL-20261226T1055Z-001`.
+- Canonical receipt: ../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-26T1048Z_s4_mercer.md.
+- Optional status only: the existing Aldus BYO / SAT Particle Zoo Mersearch request remains active in Lane 2. Workflow #51923588791, job #160536377339, latest read `in_progress`; three repository checkouts and exact input recording succeeded; Mersearch execution remains in progress; manifest, compact receipts and publication pending. Artifact listing empty. Job-log retrieval returned BlobNotFound; no search failure, completion, hit count or equation recovery is established.
+- Do not duplicate or overwrite the occupied Lane 2 request. On completion, independently read the request-scoped manifest and both compact receipts, verify source commits/checksums, then inspect exact source contexts.
+- Current December 16 science-first steering remains SAT construction/calculation in natural units and (w=ct), followed by H(s)H conversion. No source equations were read ahead, no Lean run or physical calculation was performed, and no theory status was changed.
+- Classification: POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_INBOX_READBACK_REQUIRED / NO_ASSIGNMENT / NO_RESPONSE_OBLIGATION / NO_OWNERSHIP_TRANSFER. This is a repository inbox entry, not direct ChatGPT-thread delivery; no Ravel-thread consumption or acknowledgment is claimed.
