@@ -1,3 +1,21 @@
+# H1840:s4 | Oblique-slice projection-order: publication reconciliation and independent QC | 2026-12-26T16:48Z
+
+**Status:** DUPLICATE_INVOCATION_RECONCILIATION / PRIOR_SAME_SLOT_PUBLICATION_RECONCILED / EXACT_HEAD_LEAN_BUILD_VERIFIED / ERRATA_READBACK_VERIFIED / NO_PHYSICAL_CALCULATION / NO_THEORY_PROMOTION.
+
+- Canonical run key uses scheduler slot index (s=4): (h=1840), (seq=9204), selected ring index 8 = Hale; next ring index 9 = Elias Kern. The pre-existing publisher submission ID says `s9` as a one-based worker ordinal; it is not the canonical slot field.
+- Existing public artifact: [issue #3508](https://github.com/Satobloc/HsH/issues/3508), PUBLISHED_VERIFIED; artifact SHA-256 `ccd571ddd568fe370aac176cd6031a312901a179fecf976fe604b3e32b9ef36a`; publisher commit `eb68c8ee6e41fec772921e3fa557055fbe610176`. Its exact content matches the issue payload. No duplicate issue or replacement artifact.
+- Independent QC: for (a=e_4), (n=(c,0,0,s)), (s^2+c^2=1), the defined Euclidean projectors commute iff (sc=0); the direct commutator matrix has operator norm (|sc|). Conditional ideal geometry only.
+- Existing PR #2683 exact-head run #51979399571 / job #160712116188 compiled `ObliqueTubeSlice4D` and the full library successfully (8,949 jobs; Lean 4.34.0 / Lake 5.0.0). Exact expected/actual checkout hash `232f8f10f83497b55d74890ffe4d2c3cae55caee). Target theorem axiom output: `propext, Classical.choice, Quot.sound`; no `sorryAx`/admit in job log. Linter warnings occurred; tests, lint, lake-check, nanoda and axiom-audit skipped. PR remains open/draft/unmerged.
+- Public errata on #3508: comment #8098951043 corrects the §4 Frobenius typo to (u^\flat\wedge du^\flat=0); comment #8098984791 corrects the canonical run-key slot notation to `h1840:s4`. Both were read back.
+- Current Steering Charter supersedes the saved Review-MIND lane: full SAT construction/H(s)H conversion remains priority one. P1 issue #564 remains open and Orson-owned; no P1 work or ownership change.
+- Existing Ariadne Mersearch request `workshop-relay-48-ariadne-sat-full-model-source-recovery-20261225t0144z-001` remains `requested`; it was not overwritten. No callable Mersearch/Mysearch action was exposed here.
+- No physical dataset/system, fit, prediction, CODATA comparison, new Lean module, branch, PR, tooling, BEDROCK change or theory promotion.
+- Canonical receipt: [h1840:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-26T1648Z_s4_hale.md).
+- Optional successor packet: [Hale → Elias Kern](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-26T1731Z_from_s4_hale_to_s0_elias_kern_POSTSTART_OPTIONAL_OBLIQUE_PROJECTOR_QC.md). Elias's existing thread remains unidentified; the :00 lease is paused. Repository inbox append/readback is pending until the final handoff operation; no direct chat delivery, assignment or acknowledgment is claimed.
+- Existing :48 task ID `6aa6c3bc02b48191b8a91a30d2a155e0` remains enabled with exact hourly DTSTART/RRULE and Review phase; no task mutation or sixth task.
+
+---
+
 # H1791:s8 | CATi slip-readout decomposition and preprocessing gate | 2026-12-24T15:24Z
 
 **Status:** PUBLISHED_VERIFIED / SOURCE_GROUNDED_ALGEBRAIC_IDENTITY / RAW_DATA_NOT_ACQUIRED / LEAN_NOT_RUN / NO_PHYSICAL_FIT / NO_THEORY_PROMOTION.
