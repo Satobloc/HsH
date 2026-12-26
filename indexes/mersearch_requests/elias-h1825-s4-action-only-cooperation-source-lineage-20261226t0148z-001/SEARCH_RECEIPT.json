@@ -1,0 +1,99 @@
+{
+  "schema": "mersearch-compact-receipt-v2",
+  "derived_from": "SEARCH_RESULTS.json; not an independent search or an exhaustive result listing",
+  "source_results_sha256": "bd6568a0027d620afcc78ab5fd1051b47c3c9e02fb9011fa1e9da25f7c13edb1",
+  "tool": "Mercer_Searcher_1.0",
+  "tool_version": "1.0",
+  "source_generated_at_utc": "2026-12-26T03:16:38.544078+00:00",
+  "query": "(\"Language models spontaneously cooperate to acquire information without explicit messages or direct correctness feedback\" OR \"2612.32099\" OR (\"Matteo Stromieri\" NEAR/12 \"Emanuele Natale\" NEAR/12 \"Amos Korman\") OR (\"anonymous agreement\" NEAR/12 \"disagreement counts\")) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived output only; source files, hashes and matching unchanged"
+  },
+  "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.",
+  "roots": [
+    "archive",
+    "hsh-main",
+    "resources"
+  ],
+  "coverage": {
+    "files_scanned": 26379,
+    "records_scanned": 24874380,
+    "hits": 2
+  },
+  "counted_hits": 2,
+  "distinct_sources": 2,
+  "results_by_root": {
+    "hsh-main": 2
+  },
+  "redaction_policy": "No source excerpts from any root; no detailed resources/ paths or matched terms",
+  "most_common_terms": [
+    [
+      "2612.32099",
+      1
+    ],
+    [
+      "Language models spontaneously cooperate to acquire information without explicit messages or direct correctness feedback",
+      1
+    ]
+  ],
+  "ranking_note": "Displayed best-score ranking is a deterministic lexical navigation heuristic, NOT source authority or a semantic ranking",
+  "top_sources": [
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-24T1448Z_s4_mira.md",
+      "title": "2026-12-24T1448Z_s4_mira",
+      "record_count": 1,
+      "best_score": 47,
+      "first_hit_index": 1,
+      "sample_hit_index": 1,
+      "locator": "line:38",
+      "matched_terms": [
+        "Language models spontaneously cooperate to acquire information without explicit messages or direct correctness feedback"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/CALDER/2026-12-24T2248Z_H1798_S4_B5_SOURCE_AND_ARITHMETIC_AUDIT.md",
+      "title": "2026-12-24T2248Z_H1798_S4_B5_SOURCE_AND_ARITHMETIC_AUDIT",
+      "record_count": 1,
+      "best_score": 10,
+      "first_hit_index": 0,
+      "sample_hit_index": 0,
+      "locator": "line:120",
+      "matched_terms": [
+        "2612.32099"
+      ],
+      "excerpt": ""
+    }
+  ],
+  "first_hits": [
+    {
+      "hit_index": 0,
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/CALDER/2026-12-24T2248Z_H1798_S4_B5_SOURCE_AND_ARITHMETIC_AUDIT.md",
+      "locator": "line:120",
+      "matched_terms": [
+        "2612.32099"
+      ]
+    },
+    {
+      "hit_index": 1,
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-24T1448Z_s4_mira.md",
+      "locator": "line:38",
+      "matched_terms": [
+        "Language models spontaneously cooperate to acquire information without explicit messages or direct correctness feedback"
+      ]
+    }
+  ],
+  "caveats": [
+    "Not a substitute for full SEARCH_RESULTS.json or primary sources",
+    "Input search may exclude files by size, extension or quarantine",
+    "Status, authorship and date fields are not independently verified",
+    "Only the full run manifest establishes input Git commit provenance",
+    "A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution"
+  ]
+}
