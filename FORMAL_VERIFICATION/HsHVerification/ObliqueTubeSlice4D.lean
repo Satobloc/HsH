@@ -152,3 +152,49 @@ theorem trigonometric_slice_normal_unit (θ : ℝ) :
 end
 
 end HsHVerification.ObliqueTubeSlice4D
+
+
+/-- Orthogonal projection onto the hyperplane perpendicular to the slice normal.
+    It is an orthogonal projector when s^2 + c^2 = 1. -/
+def normalProject (s c : ℝ) (x : Fin 4 → ℝ) : Fin 4 → ℝ :=
+  fun i => x i - dot4 (sliceNormal s c) x * sliceNormal s c i
+
+/-- The unit tube-axis direction e₄. -/
+def tubeAxisUnit : Fin 4 → ℝ :=
+  fun i => if i.val = 3 then 1 else 0
+
+/-- The tube-axis projection and the oblique-slice normal projection commute
+    on every vector exactly when the product of the normal's axis and
+    transverse components vanishes. The unit-normal hypothesis makes both
+    maps orthogonal projections. -/
+theorem normal_axis_projectors_commute_iff
+    (s c : ℝ) (hunit : s ^ 2 + c ^ 2 = 1) :
+    (∀ x : Fin 4 → ℝ,
+      axisProject (normalProject s c x) =
+        normalProject s c (axisProject x)) ↔ s * c = 0 := by
+  constructor
+  · intro h
+    have h0 := congrFun (h tubeAxisUnit) 0
+    have hprod : -(s * c) = 0 := by
+      simpa [axisProject, normalProject, sliceNormal, dot4, tubeAxisUnit]
+        using h0
+    linarith
+  · intro hprod x
+    funext i
+    fin_cases i <;>
+      simp [axisProject, normalProject, sliceNormal, dot4, tubeAxisUnit] <;>
+      nlinarith [hunit, hprod]
+
+/-- For a unit oblique-slice normal, the two projection orders differ
+    whenever the slice is genuinely oblique (s*c ≠ 0). -/
+theorem normal_axis_projectors_do_not_commute
+    (s c : ℝ) (hunit : s ^ 2 + c ^ 2 = 1) (hsc : s * c ≠ 0) :
+    ¬ (∀ x : Fin 4 → ℝ,
+      axisProject (normalProject s c x) =
+        normalProject s c (axisProject x)) := by
+  intro h
+  have hcomm := (normal_axis_projectors_commute_iff s c hunit).mp h
+  exact hsc hcomm
+
+#print axioms normal_axis_projectors_commute_iff
+#print axioms normal_axis_projectors_do_not_commute
