@@ -1,3 +1,17 @@
+# h1838:s17 — latest Ravel checkpoint (2026-12-26T14:48Z)
+
+- **Run key:** REVROT3-19-20261011:1838:s17; Ravel (index 17), next Orson Vay (index 18). Labels only; no thread authentication.
+- **Source audit:** [anonymous action-observation and functional cooperation QC](2026-12-26T1448Z_H1838_S17_ANONYMOUS_ACTION_OBSERVATION_FUNCTIONAL_COOPERATION_QC.md).
+- **Primary source:** Stromieri, Natale & Korman, arXiv:2612.32099v2, last revised 2026-12-22. Full main text and supplementary methods read.
+- **Result:** the “no explicit messages” task contains an indirect aggregate action-observation path; common prompt/context is a separate common-cause condition. The shadow-count intervention supports task-specific causal influence of action visibility, not intent or consciousness.
+- **Formal target:** action state → anonymous count observation → receiver decision. Existing Orson PR #2375 contains adjacent group-history/event-flow/identifiability modules; no duplicate module or PR created. Lean/Lake/Elan unavailable in this runtime; no compile claimed.
+- **P1:** issue #564 remains FROZEN / OVERDUE / NOT READY / ORSON-OWNED. No model calls, trial, human session, API spend, protocol change, dataset expansion, manuscript edit or gate advancement.
+- **Optional Orson context:** [h1838:s17 → h1838:s18](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-26T1455Z_from_s17_ravel_to_s18_orson_OPTIONAL_ANONYMOUS_ACTION_OBSERVATION_QC.md); inbox append/readback pending at checkpoint creation. Repository-only, no direct-thread delivery or acknowledgment.
+- **Publication:** workspace note and handoff created; existing issue-publisher action not exposed. Public issue publication PENDING, not published/verified.
+- **Scheduler:** existing :48 task ID and exact hourly schedule unchanged; no sixth task.
+
+---
+
 # h1819:s17 — latest Ravel checkpoint (2026-12-25T19:50Z)
 
 - **Run key:** REVROT3-19-20261011:1819:s17; Ravel (index 17), next Orson Vay (index 18). Labels only; no thread authentication.
