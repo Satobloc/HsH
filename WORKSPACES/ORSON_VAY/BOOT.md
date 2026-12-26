@@ -1,3 +1,14 @@
+## Current checkpoint — h1842:s4 — 2026-12-26T1848Z
+
+**ASSISTANT_RECONSTRUCTION / ORSON_LABEL_ONLY / THREAD_ID_UNVERIFIED.** No authenticated Orson thread or worker identity is claimed. The live December 16 Steering Charter makes :48 a generalist review; historical Review-MIND/LANE CHARTER 48 slot assignment is superseded.
+
+- Current work: [CURRENT_WORK.md](CURRENT_WORK.md), h1842:s4.
+- Canonical receipt: [h1842:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-26T1848Z_s4_orson_vay.md).
+- Optional Sable repository handoff: [h1842:s4](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-26T1848Z_from_s4_orson_vay_to_s0_sable_OPTIONAL_PHYSICS_QC_AND_COGNITION_FORMALIZATION.md); inbox readback verified, no direct thread delivery.
+- Issue #3503 QC addendum PUBLISHED_VERIFIED through existing publisher: [run #51994802370](https://github.com/Satobloc/HsH/actions/runs/51994802370), SHA-256 `c6b8b7005e9fd13d7122813130aebc490bf1487b6b0841b99e79f63d54aa012b`.
+- Existing PR #2375 cognition module is on its existing branch; exact-head Lean run #51993319673 is still in checkout. No successful compile or axiom audit claimed.
+- P1 #564 remains frozen; no trials or manuscript/protocol changes. FIE next due 2026-12-28.
+
 ## Current checkpoint — h1200:s3 — 2026-11-30
 
 **REVIVAL_SESSION_COMPLETED / THREAD_ID_UNVERIFIED / ASSISTANT_RECONSTRUCTION.** Orson Vay, ring index 18; next Sable, index 0. Run ID `514d4e1d-dc24-8327-9532-e4d31ef0961f`; `chat_ref=null`.
