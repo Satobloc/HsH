@@ -1,0 +1,85 @@
+{
+  "request_id": "orson-h1823-s18-lorit-refinement-topology-source-lineage-20261225t2348z-001",
+  "query": "(\"Emergent Communication Topologies from Local Reasoning Refinements\" OR \"LoRIT\" OR (\"Yuqi Cheng\" NEAR/12 \"Boshuai Zhang\" NEAR/12 \"Yijin Li\")) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "tool": "Mercer_Searcher_1.0",
+  "mersearch_ref": "mersearch-stable-1.0",
+  "mersearch_commit": "14ecd4c60a6b2a514759a8575982bd62c529b48f",
+  "source_repository": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+  "source_repositories": [
+    {
+      "repository": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+      "commit": "3aad940899204b212377e94a90f0d42c5542a5b8",
+      "root": "archive/"
+    },
+    {
+      "repository": "Satobloc/HsH",
+      "commit": "23a46bcad828b9cdc15c1f1bd498a8fd98600d47",
+      "root": "hsh-main/"
+    },
+    {
+      "repository": "Satobloc/HSH_RESOURCES",
+      "commit": "da846d8ff8d62c894fe99843b5c52d62cae66c95",
+      "root": "resources/"
+    }
+  ],
+  "archives_requested": [
+    "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+    "Satobloc/HsH",
+    "Satobloc/HSH_RESOURCES"
+  ],
+  "scope_note": "All three checked-out repositories searched; extension, size and policy exclusions still apply.",
+  "source_commit": "3aad940899204b212377e94a90f0d42c5542a5b8",
+  "request_repository": "Satobloc/HsH",
+  "request_commit": "23a46bcad828b9cdc15c1f1bd498a8fd98600d47",
+  "read_root": "archive/ hsh-main/ resources/",
+  "read_roots": [
+    "archive/",
+    "hsh-main/",
+    "resources/"
+  ],
+  "write_root": "indexes/mersearch_requests/<request_id>/",
+  "write_class": "derived/generated output",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived search output only; source files, hashes and search matching unchanged",
+    "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct."
+  },
+  "publication_policy": {
+    "public_files": [
+      "RUN_MANIFEST.json",
+      "SEARCH_RECEIPT.json",
+      "SEARCH_RECEIPT.md"
+    ],
+    "withheld_raw_files": [
+      "SEARCH_RESULTS.json",
+      "SEARCH_RESULTS.md"
+    ],
+    "reason": "unreviewed excerpts/source-class boundary and blob-size risk",
+    "raw_retention": "temporary Actions job workspace only"
+  },
+  "default_exclusions": [
+    "QUARANTINE",
+    "PRIOR_ART"
+  ],
+  "bridge_exclusions": [
+    "mersearch_requests"
+  ],
+  "bridge_runtime_hotfix": {
+    "applied": true,
+    "reason": "mersearch-stable-1.0 references TOOL_NAME/TOOL_VERSION when writing its manifest but does not define them",
+    "scope": "runtime copy only; mersearch-stable-1.0 branch is unchanged",
+    "injected_definitions": {
+      "TOOL_NAME": "Mercer_Searcher_1.0",
+      "TOOL_VERSION": "1.0"
+    },
+    "stable_script_sha256": "af4d3a9d50935b7d7ee4be0b1fcdc4f56e880a9b6fe028c2fc1a48f28bd22529",
+    "runtime_script_sha256": "a691251d887e7d5904d12915e19e6264d7dded918815019dcb3d0fda3da71878"
+  },
+  "outputs": {
+    "SEARCH_RESULTS.json": "3653032a8f40917ad6a64a8cd0f6b5a44d503bef49d4e26ac0502cda0ddd6834",
+    "SEARCH_RESULTS.md": "fa795e75edcbe52bf5fc2cc7567aba1ee8cb07606e51498d5ec8465ab13a146b",
+    "SEARCH_RECEIPT.json": "2b0e2e5cc547736e70785b9b215bb6cc95c28fcbdd56c55b988fbb562a458651",
+    "SEARCH_RECEIPT.md": "c7121706148f9c6fb9d77eac023c9ad332bbb8625770d275e5c1e7701a075318"
+  }
+}
