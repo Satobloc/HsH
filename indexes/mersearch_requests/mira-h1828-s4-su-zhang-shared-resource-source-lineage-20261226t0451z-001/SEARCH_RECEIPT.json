@@ -1,0 +1,204 @@
+{
+  "schema": "mersearch-compact-receipt-v2",
+  "derived_from": "SEARCH_RESULTS.json; not an independent search or an exhaustive result listing",
+  "source_results_sha256": "15db57de28be77a61f9adf9584802c21ae6e6764d30edcb514460252abaa87f5",
+  "tool": "Mercer_Searcher_1.0",
+  "tool_version": "1.0",
+  "source_generated_at_utc": "2026-12-26T05:54:52.916790+00:00",
+  "query": "(\"Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents\" OR \"2612.06991\" OR (\"Zichun Su\" NEAR/12 \"Mi Zhang\") OR (\"unintended communication\" NEAR/12 \"shared resources\")) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived output only; source files, hashes and matching unchanged"
+  },
+  "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.",
+  "roots": [
+    "archive",
+    "hsh-main",
+    "resources"
+  ],
+  "coverage": {
+    "files_scanned": 26386,
+    "records_scanned": 24874724,
+    "hits": 5
+  },
+  "counted_hits": 5,
+  "distinct_sources": 5,
+  "results_by_root": {
+    "hsh-main": 5
+  },
+  "redaction_policy": "No source excerpts from any root; no detailed resources/ paths or matched terms",
+  "most_common_terms": [
+    [
+      "2612.06991",
+      5
+    ],
+    [
+      "shared resources",
+      2
+    ],
+    [
+      "Mi Zhang",
+      2
+    ],
+    [
+      "Zichun Su",
+      2
+    ],
+    [
+      "Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents",
+      2
+    ],
+    [
+      "unintended communication",
+      2
+    ]
+  ],
+  "ranking_note": "Displayed best-score ranking is a deterministic lexical navigation heuristic, NOT source authority or a semantic ranking",
+  "top_sources": [
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-26T0255Z_from_s14_kestrel_to_s15_meridian_POSTSTART_OPTIONAL_UNINTENDED_COMMUNICATION.md",
+      "title": "2026-12-26T0255Z_from_s14_kestrel_to_s15_meridian_POSTSTART_OPTIONAL_UNINTENDED_COMMUNICATION",
+      "record_count": 1,
+      "best_score": 155,
+      "first_hit_index": 2,
+      "sample_hit_index": 2,
+      "locator": "line:9",
+      "matched_terms": [
+        "Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents",
+        "2612.06991",
+        "Zichun Su",
+        "Mi Zhang",
+        "unintended communication"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-26T0248Z_s14_kestrel.md",
+      "title": "2026-12-26T0248Z_s14_kestrel",
+      "record_count": 1,
+      "best_score": 155,
+      "first_hit_index": 4,
+      "sample_hit_index": 4,
+      "locator": "line:21",
+      "matched_terms": [
+        "Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents",
+        "2612.06991",
+        "Zichun Su",
+        "Mi Zhang",
+        "unintended communication"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/CALDER/2026-12-24T2248Z_H1798_S4_B5_SOURCE_AND_ARITHMETIC_AUDIT.md",
+      "title": "2026-12-24T2248Z_H1798_S4_B5_SOURCE_AND_ARITHMETIC_AUDIT",
+      "record_count": 1,
+      "best_score": 53,
+      "first_hit_index": 0,
+      "sample_hit_index": 0,
+      "locator": "line:121",
+      "matched_terms": [
+        "2612.06991",
+        "shared resources"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-25T1848Z_s12_tern_rook.md",
+      "title": "2026-12-25T1848Z_s12_tern_rook",
+      "record_count": 1,
+      "best_score": 53,
+      "first_hit_index": 3,
+      "sample_hit_index": 3,
+      "locator": "line:42",
+      "matched_terms": [
+        "2612.06991",
+        "shared resources"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-25T1848Z_from_s12_tern_rook_to_s13_morrow_OPTIONAL_CHANNEL_ONTOLOGY_QC.md",
+      "title": "2026-12-25T1848Z_from_s12_tern_rook_to_s13_morrow_OPTIONAL_CHANNEL_ONTOLOGY_QC",
+      "record_count": 1,
+      "best_score": 10,
+      "first_hit_index": 1,
+      "sample_hit_index": 1,
+      "locator": "line:13",
+      "matched_terms": [
+        "2612.06991"
+      ],
+      "excerpt": ""
+    }
+  ],
+  "first_hits": [
+    {
+      "hit_index": 0,
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/CALDER/2026-12-24T2248Z_H1798_S4_B5_SOURCE_AND_ARITHMETIC_AUDIT.md",
+      "locator": "line:121",
+      "matched_terms": [
+        "2612.06991",
+        "shared resources"
+      ]
+    },
+    {
+      "hit_index": 1,
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-25T1848Z_from_s12_tern_rook_to_s13_morrow_OPTIONAL_CHANNEL_ONTOLOGY_QC.md",
+      "locator": "line:13",
+      "matched_terms": [
+        "2612.06991"
+      ]
+    },
+    {
+      "hit_index": 2,
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-26T0255Z_from_s14_kestrel_to_s15_meridian_POSTSTART_OPTIONAL_UNINTENDED_COMMUNICATION.md",
+      "locator": "line:9",
+      "matched_terms": [
+        "Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents",
+        "2612.06991",
+        "Zichun Su",
+        "Mi Zhang",
+        "unintended communication"
+      ]
+    },
+    {
+      "hit_index": 3,
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-25T1848Z_s12_tern_rook.md",
+      "locator": "line:42",
+      "matched_terms": [
+        "2612.06991",
+        "shared resources"
+      ]
+    },
+    {
+      "hit_index": 4,
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-26T0248Z_s14_kestrel.md",
+      "locator": "line:21",
+      "matched_terms": [
+        "Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents",
+        "2612.06991",
+        "Zichun Su",
+        "Mi Zhang",
+        "unintended communication"
+      ]
+    }
+  ],
+  "caveats": [
+    "Not a substitute for full SEARCH_RESULTS.json or primary sources",
+    "Input search may exclude files by size, extension or quarantine",
+    "Status, authorship and date fields are not independently verified",
+    "Only the full run manifest establishes input Git commit provenance",
+    "A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution"
+  ]
+}
