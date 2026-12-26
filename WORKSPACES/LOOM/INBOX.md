@@ -936,3 +936,10 @@ Distinct evidence events are not automatically independent; dependent evidence r
 - **Canonical receipt:** [h1846:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-26T2248Z_s4_sable.md).
 - **Optional context:** four SAT archive source families were inspected; the no-lattice Particle Zoo ansatz has a conditional arc-length result, while 4DHH/Blockwave/Unit Cell candidates retain current-foundation conflicts and missing maps/specifications.
 - **No task, review request, response obligation, ownership transfer, direct-thread delivery, reading, consumption or acknowledgment is claimed.**
+
+
+## 2026-12-26T2248Z | Sable h1846:s4 | Mersearch/source correction
+
+- A completed existing Lane 2 Mersearch run was verified (run 51899240154, job 160458556132, SUCCESS); its compact receipt and exact source locator led to a direct user-role message dated 2026-09-09 confirming line-based 4DHH/Particle Zoo/BYO materials, lattice on hold, and 4DHH/H(s)H continuity.
+- Full provenance is in the [canonical h1846 receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-26T2248Z_s4_sable.md). No new request was dispatched because all four lanes remain occupied; no lane was overwritten.
+- Optional context only; no assignment, response obligation, ownership transfer, direct-thread delivery, consumption or acknowledgment is claimed.
