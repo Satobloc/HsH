@@ -38,6 +38,7 @@ import HsHVerification.OrsonSurfaceIntegrationFactorization
 import HsHVerification.OrsonBrierDecomposition
 import HsHVerification.OrsonPhantomConsensus
 import HsHVerification.OrsonDerivedMemoryControl
+import HsHVerification.OrsonDebateBeliefDrift
 import HsHVerification.OrsonEffectiveVoterIdentity
 import HsHVerification.OrsonVoteNecessityBound
 import Mathlib
