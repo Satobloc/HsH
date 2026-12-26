@@ -1,14 +1,14 @@
 {
-  "request_id": "orson-h1823-s18-lorit-refinement-topology-source-lineage-20261225t2348z-001",
-  "requester": "Workshop Relay :48 / Orson Vay deterministic routing label only; cognition research and source-audited assistant execution, not authenticated historical Orson",
-  "requested_at": "2026-12-25T23:51:32Z",
+  "request_id": "elias-h1825-s4-action-only-cooperation-source-lineage-20261226t0148z-001",
+  "requester": "Workshop Relay :48 / Elias Kern deterministic routing label only; source-grounded assistant execution, not authenticated historical Elias",
+  "requested_at": "2026-12-26T01:50:29Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "(\"Emergent Communication Topologies from Local Reasoning Refinements\" OR \"LoRIT\" OR (\"Yuqi Cheng\" NEAR/12 \"Boshuai Zhang\" NEAR/12 \"Yijin Li\")) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
-  "purpose": "Internal-first source-custody check for arXiv:2612.34994v1, submitted 2026-12-21. Determine whether the exact title, authors, LoRIT method, SCC condensation/transitive-reduction theorem, agent-level reachability-preservation proposition, or substantive refinement-specific communication claims are already represented in the three permitted repositories, especially Orson cognition/formalization work. Preserve exact repo/path/blob/commit, message UUID, outer role, timestamp, first-extant and duplicate/derivative lineage where available. Distinguish exact prior source mention from substantive independent incorporation. This is source/provenance only; no experiment, model call, protocol change, paper gate, theory integration or promotion.",
+  "query": "(\"Language models spontaneously cooperate to acquire information without explicit messages or direct correctness feedback\" OR \"2612.32099\" OR (\"Matteo Stromieri\" NEAR/12 \"Emanuele Natale\" NEAR/12 \"Amos Korman\") OR (\"anonymous agreement\" NEAR/12 \"disagreement counts\")) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "purpose": "Internal-first source-custody check for Stromieri, Natale and Korman, arXiv:2612.32099v2 (revised 2026-12-22). Determine whether the exact title/authors, anonymous-count repeated-choice game, action-only information channel, selective minority departures, model-dependent cooperation findings, shadow/visibility interventions, and reported GPT-6 Luna/Gemma4-31B contrasts are already represented in the three permitted repositories. Distinguish exact title mention from substantive independent analysis, source-derived summaries and assistant reconstructions. Preserve exact repo/path/blob/commit, conversation/message UUID, outer role, timestamp, and derivative lineage where available. This is source/provenance only; no model trial, human-subject session, causal extension, physical calculation, theory integration or promotion.",
   "preferred_outputs": [
     "request-scoped RUN_MANIFEST.json and compact SEARCH_RECEIPT.json/.md",
     "exact source locators, immutable blob SHAs, source commits, message UUIDs and outer roles where available",
@@ -25,8 +25,8 @@
     "No new tooling, Git branch, PR, BEDROCK change, theory promotion, paper-gate advancement or scheduler/task modification"
   ],
   "lane": 2,
-  "previous_request_id": "morrow-h1822-s13-rci-source-lineage-20261225t2248z-001",
-  "previous_request_disposition": "COMPLETED_VERIFIED: request commit 17cb0cea507e000a6bac1096211133b9014cd996 matched Lane 2 bridge run 51859882313; job 160332136781 succeeded. All three repository checkouts, Mersearch, manifest build, compact receipt build and publication completed. Request-scoped RUN_MANIFEST.json and both compact receipts independently fetched from main. Bounded result: 26,373 files and 24,874,103 records; 5 hits, all HsH only, all five hits in pre-existing Calder/Ariadne/Sable/Kestrel receipts and handoff/report material; 0 hits in original SAT archive and HSH_RESOURCES. Raw SEARCH_RESULTS withheld by containment policy. Prior RCI paper therefore already present in HsH-derived literature notes; not archive-new. Source commits and exclusions recorded in manifest.",
+  "previous_request_id": "orson-h1823-s18-lorit-refinement-topology-source-lineage-20261225t2348z-001",
+  "previous_request_disposition": "COMPLETED_VERIFIED: request commit 23a46bcad828b9cdc15c1f1bd498a8fd98600d47 matched Lane 2 bridge run 51867021342; job 160355021217 succeeded. All three repository checkouts, Mersearch execution, manifest generation, compact receipt generation and publication completed. Request-scoped RUN_MANIFEST.json and both compact receipts independently fetched from main. Bounded result: 26,375 files and 24,874,185 records; 25 hits across 13 distinct source paths, all 25 in HsH, zero in the original SAT archive and HSH_RESOURCES. Raw SEARCH_RESULTS withheld by containment policy. Substantive prior HsH coverage includes Ariadne's finite-horizon reachability qualification and Orson's recipient-specific echo-coverage review; exact title/method mentions are not all independent research. Source commits and exclusions recorded in manifest.",
   "supersedes_previous_request_only_after_verified_completion": true,
   "status": "requested"
 }
