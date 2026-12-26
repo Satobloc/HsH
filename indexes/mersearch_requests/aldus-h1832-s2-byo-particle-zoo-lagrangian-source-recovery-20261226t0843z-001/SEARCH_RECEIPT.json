@@ -1,0 +1,747 @@
+{
+  "schema": "mersearch-compact-receipt-v2",
+  "derived_from": "SEARCH_RESULTS.json; not an independent search or an exhaustive result listing",
+  "source_results_sha256": "cefff7cb480e71a9de157c9ad01e6090dece52af1a4d21d681f6a927e2448fea",
+  "tool": "Mercer_Searcher_1.0",
+  "tool_version": "1.0",
+  "source_generated_at_utc": "2026-12-26T11:23:06.136688+00:00",
+  "query": "((\"BYO Lagrangian\" OR \"BYO LAGRANGIAN\" OR (BYO NEAR/8 Lagrangian) OR (\"SAT Particle Zoo\" NEAR/12 (Lagrangian OR action OR particle))) OR (\"Particle Zoo Lagrangian\" OR \"PARTICLE ZOO LAGRANGIAN\" OR (\"nolattice\" NEAR/12 (particle OR Lagrangian))) OR (author:user AND ((BYO NEAR/12 (Lagrangian OR action OR generator OR measure)) OR (\"Particle Zoo\" NEAR/12 (Lagrangian OR action OR strand OR particle))))) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived output only; source files, hashes and matching unchanged"
+  },
+  "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.",
+  "roots": [
+    "archive",
+    "hsh-main",
+    "resources"
+  ],
+  "coverage": {
+    "files_scanned": 26400,
+    "records_scanned": 24875459,
+    "hits": 2366
+  },
+  "counted_hits": 2366,
+  "distinct_sources": 525,
+  "results_by_root": {
+    "archive": 678,
+    "hsh-main": 1606,
+    "resources": 82
+  },
+  "redaction_policy": "No source excerpts from any root; no detailed resources/ paths or matched terms",
+  "most_common_terms": [
+    [
+      "particle",
+      2189
+    ],
+    [
+      "Particle Zoo",
+      2144
+    ],
+    [
+      "SAT Particle Zoo",
+      1975
+    ],
+    [
+      "Lagrangian",
+      1851
+    ],
+    [
+      "Particle Zoo Lagrangian",
+      1436
+    ],
+    [
+      "PARTICLE ZOO LAGRANGIAN",
+      1436
+    ],
+    [
+      "nolattice",
+      1076
+    ],
+    [
+      "action",
+      783
+    ],
+    [
+      "generator",
+      495
+    ],
+    [
+      "measure",
+      296
+    ],
+    [
+      "BYO",
+      208
+    ],
+    [
+      "strand",
+      170
+    ],
+    [
+      "BYO Lagrangian",
+      156
+    ],
+    [
+      "BYO LAGRANGIAN",
+      156
+    ],
+    [
+      "author:user",
+      96
+    ]
+  ],
+  "ranking_note": "Displayed best-score ranking is a deterministic lexical navigation heuristic, NOT source authority or a semantic ranking",
+  "top_sources": [
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/LONG_CONVOS/26.07.06•26.07.22•WolframAlpha Integration Guide — raw.json",
+      "title": "WolframAlpha Integration Guide",
+      "record_count": 19,
+      "best_score": 256,
+      "first_hit_index": 459,
+      "sample_hit_index": 480,
+      "locator": "message:262b0e4f-3b00-4d5a-9c75-2c9ad8a82879",
+      "matched_terms": [
+        "BYO Lagrangian",
+        "BYO LAGRANGIAN",
+        "BYO",
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "measure"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_18/26.09.07•26.09.13•🧗_♂️ MORROW ALDUS [Reconstruct H(s)H Synthesis] — raw.json",
+      "title": "🧗‍♂️ MORROW ALDUS [Reconstruct H(s)H Synthesis]",
+      "record_count": 8,
+      "best_score": 211,
+      "first_hit_index": 817,
+      "sample_hit_index": 817,
+      "locator": "message:fed478ad-8022-46b1-a972-ac74bf7d37b2",
+      "matched_terms": [
+        "BYO Lagrangian",
+        "BYO LAGRANGIAN",
+        "BYO",
+        "Lagrangian",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "author:user",
+        "Particle Zoo"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_9/26.09.07•26.09.09•MORROW [Reconstruct H(s)H Synthesis] — raw (3).json",
+      "title": "MORROW [Reconstruct H(s)H Synthesis]",
+      "record_count": 7,
+      "best_score": 211,
+      "first_hit_index": 818,
+      "sample_hit_index": 818,
+      "locator": "message:fed478ad-8022-46b1-a972-ac74bf7d37b2",
+      "matched_terms": [
+        "BYO Lagrangian",
+        "BYO LAGRANGIAN",
+        "BYO",
+        "Lagrangian",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "author:user",
+        "Particle Zoo"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT Daily Action — raw.json",
+      "title": "SAT Daily Action",
+      "record_count": 49,
+      "best_score": 201,
+      "first_hit_index": 489,
+      "sample_hit_index": 579,
+      "locator": "message:002bccc5-6103-4cb9-95d2-29a13dedd2e3",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "measure",
+        "Particle Zoo",
+        "strand"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_7/26.07.08•26.09.07•SAT Daily Action — raw.json",
+      "title": "SAT Daily Action",
+      "record_count": 49,
+      "best_score": 201,
+      "first_hit_index": 491,
+      "sample_hit_index": 581,
+      "locator": "message:002bccc5-6103-4cb9-95d2-29a13dedd2e3",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "measure",
+        "Particle Zoo",
+        "strand"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/ROOT_ARCHIVE/[A] SAT Daily Action — raw.json",
+      "title": "[A] SAT Daily Action",
+      "record_count": 49,
+      "best_score": 201,
+      "first_hit_index": 493,
+      "sample_hit_index": 583,
+      "locator": "message:002bccc5-6103-4cb9-95d2-29a13dedd2e3",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "measure",
+        "Particle Zoo",
+        "strand"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_4/26.07.08•26.07.30•SAT Daily Action — raw.json",
+      "title": "SAT Daily Action",
+      "record_count": 23,
+      "best_score": 201,
+      "first_hit_index": 490,
+      "sample_hit_index": 580,
+      "locator": "message:002bccc5-6103-4cb9-95d2-29a13dedd2e3",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "measure",
+        "Particle Zoo",
+        "strand"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/LIVE CONVOS/26.07.08•26.07.30•SAT Daily Action — raw.json",
+      "title": "SAT Daily Action",
+      "record_count": 23,
+      "best_score": 201,
+      "first_hit_index": 492,
+      "sample_hit_index": 582,
+      "locator": "message:002bccc5-6103-4cb9-95d2-29a13dedd2e3",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "measure",
+        "Particle Zoo",
+        "strand"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/LONG_CONVOS/26.07.11•26.07.17•Reasoning with SAT-HSH Skill — raw - Copy.txt",
+      "title": "26.07.11•26.07.17•Reasoning with SAT-HSH Skill — raw - Copy",
+      "record_count": 15,
+      "best_score": 201,
+      "first_hit_index": 1792,
+      "sample_hit_index": 1801,
+      "locator": "line:6764",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "measure",
+        "Particle Zoo",
+        "strand"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Reasoning with SAT-HSH Skill — raw.json",
+      "title": "Reasoning with SAT-HSH Skill",
+      "record_count": 6,
+      "best_score": 201,
+      "first_hit_index": 502,
+      "sample_hit_index": 515,
+      "locator": "message:07332374-e099-4119-ba61-782b99cd2e5b",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "measure",
+        "Particle Zoo",
+        "strand"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/LONG_CONVOS/26.07.11•26.07.17•Reasoning with SAT-HSH Skill — raw.json",
+      "title": "Reasoning with SAT-HSH Skill",
+      "record_count": 6,
+      "best_score": 201,
+      "first_hit_index": 503,
+      "sample_hit_index": 516,
+      "locator": "message:07332374-e099-4119-ba61-782b99cd2e5b",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "measure",
+        "Particle Zoo",
+        "strand"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_10/26.07.11•26.07.17•Reasoning with SAT-HSH Skill — raw.json",
+      "title": "Reasoning with SAT-HSH Skill",
+      "record_count": 6,
+      "best_score": 201,
+      "first_hit_index": 505,
+      "sample_hit_index": 517,
+      "locator": "message:07332374-e099-4119-ba61-782b99cd2e5b",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "measure",
+        "Particle Zoo",
+        "strand"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_13/26.07.11•26.07.17•Reasoning with SAT-HSH Skill — raw.json",
+      "title": "Reasoning with SAT-HSH Skill",
+      "record_count": 6,
+      "best_score": 201,
+      "first_hit_index": 506,
+      "sample_hit_index": 518,
+      "locator": "message:07332374-e099-4119-ba61-782b99cd2e5b",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "measure",
+        "Particle Zoo",
+        "strand"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_13/26.08.25•26.08.25•⚒️ Priority assessment summary — raw.json",
+      "title": "⚒️ Priority assessment summary",
+      "record_count": 3,
+      "best_score": 201,
+      "first_hit_index": 741,
+      "sample_hit_index": 745,
+      "locator": "message:7a1e983f-39ac-402e-96e9-77cebc2f8752",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "measure",
+        "Particle Zoo",
+        "strand"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Switching to English — raw.json",
+      "title": "Switching to English",
+      "record_count": 4,
+      "best_score": 197,
+      "first_hit_index": 27,
+      "sample_hit_index": 29,
+      "locator": "message:f11275ae-5ca5-4834-a4d7-d861b85cec43",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "author:user",
+        "generator",
+        "measure",
+        "Particle Zoo"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Homes in Cardinal Order — raw.json",
+      "title": "Homes in Cardinal Order",
+      "record_count": 15,
+      "best_score": 195,
+      "first_hit_index": 315,
+      "sample_hit_index": 318,
+      "locator": "message:7172ea64-c83e-4b15-882d-419bb942dc83",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "measure",
+        "Particle Zoo"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/ChatGPT Voice Glitch — raw.json",
+      "title": "ChatGPT Voice Glitch",
+      "record_count": 2,
+      "best_score": 187,
+      "first_hit_index": 785,
+      "sample_hit_index": 795,
+      "locator": "message:2d8ed63c-4bb2-4a7e-a835-4b21786ac006",
+      "matched_terms": [
+        "BYO",
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "author:user",
+        "Particle Zoo"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT Overview — raw.json",
+      "title": "SAT Overview",
+      "record_count": 16,
+      "best_score": 186,
+      "first_hit_index": 350,
+      "sample_hit_index": 359,
+      "locator": "message:122bd8a7-e79c-484a-8d9c-42f48cbb05b0",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "measure",
+        "Particle Zoo"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Freeze SAT Object Hierarchy — raw.json",
+      "title": "Freeze SAT Object Hierarchy",
+      "record_count": 1,
+      "best_score": 186,
+      "first_hit_index": 494,
+      "sample_hit_index": 494,
+      "locator": "message:0d4f398f-4ddc-4253-b49e-584c854208f4",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "measure",
+        "Particle Zoo"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Geometric Foundations Evaluation2 — raw.json",
+      "title": "Geometric Foundations Evaluation",
+      "record_count": 1,
+      "best_score": 186,
+      "first_hit_index": 696,
+      "sample_hit_index": 696,
+      "locator": "message:3b6ef4bf-965e-42f8-a040-dc5eca39378b",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "action",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "measure",
+        "Particle Zoo"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Geometry in Physics — raw.json",
+      "title": "Geometry in Physics",
+      "record_count": 35,
+      "best_score": 182,
+      "first_hit_index": 172,
+      "sample_hit_index": 232,
+      "locator": "message:6701e8b5-0a6f-4364-ab3f-51423d01d0ca",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "Particle Zoo"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Consciousness and AI Debate — raw.json",
+      "title": "Consciousness and AI Debate",
+      "record_count": 7,
+      "best_score": 182,
+      "first_hit_index": 393,
+      "sample_hit_index": 393,
+      "locator": "message:725ab2dd-9d15-4f0a-bfc2-61442f7c66ac",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "Particle Zoo"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/🏯 SAT GITKEEPER — raw.json",
+      "title": "🏯 SAT GITKEEPER",
+      "record_count": 5,
+      "best_score": 182,
+      "first_hit_index": 168,
+      "sample_hit_index": 248,
+      "locator": "message:3be6ddf2-5a0d-4156-8cb5-335f4fcaa9d4",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "nolattice",
+        "generator",
+        "Particle Zoo"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Ontology and Math Check — raw.json",
+      "title": "Ontology and Math Check",
+      "record_count": 3,
+      "best_score": 175,
+      "first_hit_index": 73,
+      "sample_hit_index": 73,
+      "locator": "message:92dfa957-b431-43a8-b19b-5d56bbd2f91c",
+      "matched_terms": [
+        "Lagrangian",
+        "SAT Particle Zoo",
+        "particle",
+        "Particle Zoo Lagrangian",
+        "PARTICLE ZOO LAGRANGIAN",
+        "author:user",
+        "Particle Zoo"
+      ],
+      "excerpt": ""
+    }
+  ],
+  "first_hits": [
+    {
+      "hit_index": 0,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_1/25.04.25•25.04.25•Stringing Along Theory Evolution — raw.json",
+      "locator": "message:e88e0252-20e5-4c03-8208-5b8101ba5ec0",
+      "matched_terms": [
+        "particle",
+        "author:user",
+        "Particle Zoo"
+      ]
+    },
+    {
+      "hit_index": 1,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_10/25.04.25•25.04.25•Stringing Along Theory Evolution — raw.json",
+      "locator": "message:e88e0252-20e5-4c03-8208-5b8101ba5ec0",
+      "matched_terms": [
+        "particle",
+        "author:user",
+        "Particle Zoo"
+      ]
+    },
+    {
+      "hit_index": 2,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/25.05.03•25.05.04•Fundamental Physics Explanations — raw.json",
+      "locator": "message:ead687db-4612-4d71-992a-a77f86abe177",
+      "matched_terms": [
+        "particle",
+        "author:user",
+        "Particle Zoo"
+      ]
+    },
+    {
+      "hit_index": 3,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/25.05.03•25.05.04•Fundamental Physics Explanations — raw.json",
+      "locator": "message:ead687db-4612-4d71-992a-a77f86abe177",
+      "matched_terms": [
+        "particle",
+        "author:user",
+        "Particle Zoo"
+      ]
+    },
+    {
+      "hit_index": 4,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_11/25.05.03•25.05.04•Fundamental Physics Explanations — raw.json",
+      "locator": "message:ead687db-4612-4d71-992a-a77f86abe177",
+      "matched_terms": [
+        "particle",
+        "author:user",
+        "Particle Zoo"
+      ]
+    },
+    {
+      "hit_index": 5,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_22/25.05.03•25.05.04•Fundamental Physics Explanations — raw.json",
+      "locator": "message:ead687db-4612-4d71-992a-a77f86abe177",
+      "matched_terms": [
+        "particle",
+        "author:user",
+        "Particle Zoo"
+      ]
+    },
+    {
+      "hit_index": 6,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_23/25.05.03•25.05.04•Fundamental Physics Explanations — raw.json",
+      "locator": "message:ead687db-4612-4d71-992a-a77f86abe177",
+      "matched_terms": [
+        "particle",
+        "author:user",
+        "Particle Zoo"
+      ]
+    },
+    {
+      "hit_index": 7,
+      "root": "archive",
+      "path": "archive/SAT Theory Synthesis — raw.json",
+      "locator": "message:bab7f1bd-f041-4ca0-9f84-0f7c1eea1a1e",
+      "matched_terms": [
+        "particle",
+        "author:user",
+        "Particle Zoo"
+      ]
+    }
+  ],
+  "caveats": [
+    "Not a substitute for full SEARCH_RESULTS.json or primary sources",
+    "Input search may exclude files by size, extension or quarantine",
+    "Status, authorship and date fields are not independently verified",
+    "Only the full run manifest establishes input Git commit provenance",
+    "A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution"
+  ]
+}

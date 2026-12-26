@@ -1,0 +1,85 @@
+{
+  "request_id": "aldus-h1832-s2-byo-particle-zoo-lagrangian-source-recovery-20261226t0843z-001",
+  "query": "((\"BYO Lagrangian\" OR \"BYO LAGRANGIAN\" OR (BYO NEAR/8 Lagrangian) OR (\"SAT Particle Zoo\" NEAR/12 (Lagrangian OR action OR particle))) OR (\"Particle Zoo Lagrangian\" OR \"PARTICLE ZOO LAGRANGIAN\" OR (\"nolattice\" NEAR/12 (particle OR Lagrangian))) OR (author:user AND ((BYO NEAR/12 (Lagrangian OR action OR generator OR measure)) OR (\"Particle Zoo\" NEAR/12 (Lagrangian OR action OR strand OR particle))))) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "tool": "Mercer_Searcher_1.0",
+  "mersearch_ref": "mersearch-stable-1.0",
+  "mersearch_commit": "14ecd4c60a6b2a514759a8575982bd62c529b48f",
+  "source_repository": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+  "source_repositories": [
+    {
+      "repository": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+      "commit": "3aad940899204b212377e94a90f0d42c5542a5b8",
+      "root": "archive/"
+    },
+    {
+      "repository": "Satobloc/HsH",
+      "commit": "4348da96699203211fdf85552331ece110e4e7af",
+      "root": "hsh-main/"
+    },
+    {
+      "repository": "Satobloc/HSH_RESOURCES",
+      "commit": "3b2fedb387797d122f3a1e3a68eb65819d51f00a",
+      "root": "resources/"
+    }
+  ],
+  "archives_requested": [
+    "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+    "Satobloc/HsH",
+    "Satobloc/HSH_RESOURCES"
+  ],
+  "scope_note": "All three checked-out repositories searched; extension, size and policy exclusions still apply.",
+  "source_commit": "3aad940899204b212377e94a90f0d42c5542a5b8",
+  "request_repository": "Satobloc/HsH",
+  "request_commit": "4348da96699203211fdf85552331ece110e4e7af",
+  "read_root": "archive/ hsh-main/ resources/",
+  "read_roots": [
+    "archive/",
+    "hsh-main/",
+    "resources/"
+  ],
+  "write_root": "indexes/mersearch_requests/<request_id>/",
+  "write_class": "derived/generated output",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived search output only; source files, hashes and search matching unchanged",
+    "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct."
+  },
+  "publication_policy": {
+    "public_files": [
+      "RUN_MANIFEST.json",
+      "SEARCH_RECEIPT.json",
+      "SEARCH_RECEIPT.md"
+    ],
+    "withheld_raw_files": [
+      "SEARCH_RESULTS.json",
+      "SEARCH_RESULTS.md"
+    ],
+    "reason": "unreviewed excerpts/source-class boundary and blob-size risk",
+    "raw_retention": "temporary Actions job workspace only"
+  },
+  "default_exclusions": [
+    "QUARANTINE",
+    "PRIOR_ART"
+  ],
+  "bridge_exclusions": [
+    "mersearch_requests"
+  ],
+  "bridge_runtime_hotfix": {
+    "applied": true,
+    "reason": "mersearch-stable-1.0 references TOOL_NAME/TOOL_VERSION when writing its manifest but does not define them",
+    "scope": "runtime copy only; mersearch-stable-1.0 branch is unchanged",
+    "injected_definitions": {
+      "TOOL_NAME": "Mercer_Searcher_1.0",
+      "TOOL_VERSION": "1.0"
+    },
+    "stable_script_sha256": "af4d3a9d50935b7d7ee4be0b1fcdc4f56e880a9b6fe028c2fc1a48f28bd22529",
+    "runtime_script_sha256": "a691251d887e7d5904d12915e19e6264d7dded918815019dcb3d0fda3da71878"
+  },
+  "outputs": {
+    "SEARCH_RESULTS.json": "cefff7cb480e71a9de157c9ad01e6090dece52af1a4d21d681f6a927e2448fea",
+    "SEARCH_RESULTS.md": "85b51914d6316d97a44b3559769138f34e9b2de0cf7fc64232eba9b3d442bd81",
+    "SEARCH_RECEIPT.json": "39b13a111fe89df77b92d70f66f6c3154407f4cbebe5cd74e6606bfab31cc994",
+    "SEARCH_RECEIPT.md": "cfa233bf97f11f14dd96af97cc2cbed21e7769e14747b83aaee702d3579d1d7d"
+  }
+}
