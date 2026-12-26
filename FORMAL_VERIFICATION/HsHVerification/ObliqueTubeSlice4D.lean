@@ -164,12 +164,19 @@ theorem normal_axis_projectors_commute_iff
     have hprod : -(s * c) = 0 := by
       simpa [axisProject, normalProject, sliceNormal, dot4, tubeAxisUnit]
         using h0
-    linarith
+    exact neg_eq_zero.mp hprod
   · intro hprod x
-    funext i
-    fin_cases i <;>
-      simp [axisProject, normalProject, sliceNormal, dot4, tubeAxisUnit] <;>
-      nlinarith [hunit, hprod]
+    rcases mul_eq_zero.mp hprod with hs | hc
+    · have hc2 : c ^ 2 = 1 := by nlinarith [hunit, hs]
+      funext i
+      fin_cases i <;>
+        simp [axisProject, normalProject, sliceNormal, dot4, tubeAxisUnit, hs, hc2] <;>
+        ring
+    · have hs2 : s ^ 2 = 1 := by nlinarith [hunit, hc]
+      funext i
+      fin_cases i <;>
+        simp [axisProject, normalProject, sliceNormal, dot4, tubeAxisUnit, hc, hs2] <;>
+        ring
 
 /-- For a unit oblique-slice normal, the two projection orders differ
     whenever the slice is genuinely oblique (s*c ≠ 0). -/
