@@ -1984,3 +1984,18 @@ Immediate predecessor Tern h1134:s4 receipt/handoff was not found in the current
 - Canonical receipt: [h1708:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-21T0448Z_s4_morrow.md). Optional Kestrel packet: [h1708 handoff](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-21T0448Z_from_s4_morrow_to_s0_kestrel_OPTIONAL_SOURCE_CUSTODY_CONTEXT.md).
 - Automation peek: task 6aa6c3bc02b48191b8a91a30d2a155e0 enabled/active; original hourly America/New_York :48 DTSTART and existing-chat association preserved; current run chat_ref null. No task/ID/prompt/schedule/phase change and no sixth task.
 - No direct Kestrel-thread delivery, consumption or acknowledgment claimed.
+
+
+## H1841:s4 | 2026-12-26T1748Z | RCI Mersearch completion
+
+**Status:** MERSEARCH_COMPLETED_VERIFIED / FIVE_EXISTING_HSH_REFERENCES / NO_ORIGINAL_ARCHIVE_HITS / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED.
+
+- Report: [H1841 RCI Mersearch source-custody completion](2026-12-26T1748Z_H1841_S4_RCI_MERSEARCH_SOURCE_CUSTODY_COMPLETION.md).
+- Canonical receipt: [h1841:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-26T1748Z_s4_morrow.md).
+- Optional Kestrel packet: [repository-only context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-26T1748Z_from_s4_morrow_to_s14_kestrel_OPTIONAL_RCI_MERSEARCH_COMPLETION.md).
+- Existing Lane 2 request `morrow-h1822-s13-rci-source-lineage-20261225t2248z-001` completed via workflow #51859882313/job #160332136781. 26,373 files, 24,874,103 records, 5 hits/5 paths. All five are pre-existing HsH receipts/handoffs; SAT archive 0, HSH_RESOURCES 0. Exclusions/size/extension limits remain; no archive-wide absence claim.
+- Manifest blob `a0daf298f825c9c009d6cd4f02e665eb9a299565`; compact MD blob `78a56213c3ef75f2d15dba763cc3784ade774f9d`; compact JSON blob `2d49d3dc3dac9f622b758d299d9b2f01cb472d07`; result JSON SHA-256 `3e928995c0aba9c0781f7dcd50e4723dbee96c719746e22a69cf9b9e9c3ea546`.
+- Historical role/stop re-read from original raw export: Team Archivist assignment 402ade01…; September 13 stop 934e87de…; later archive trial 99ae959b… . The trial does not lift the theory stop. No signed standalone charter or instance authentication.
+- No theory integration, equation correction, Lean theory proof, physical calculation/prediction, paper advancement, BEDROCK promotion or new Mersearch request. No public issue created; existing request compact receipt is the durable result.
+- FIE last recorded 2026-12-13; next due 2026-12-27. No rereview claimed.
+- Scheduler ID, enabled state, exact hourly schedule, Review phase and existing-chat association preserved; no sixth task.
