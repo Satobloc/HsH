@@ -140,20 +140,6 @@ theorem trigonometric_slice_normal_unit (θ : ℝ) :
     (Real.sin θ) ^ 2 + (Real.cos θ) ^ 2 = 1 := by
   nlinarith [Real.sin_sq_add_cos_sq θ]
 
-#print axioms slicePoint_on_hyperplane
-#print axioms slicePoint_isometry
-#print axioms radialSquared_slicePoint
-#print axioms sliceGram_diagonal
-#print axioms sliceQuadratic_ellipsoidScale
-#print axioms ellipsoidScale_membership_iff
-#print axioms parallel_slice_unbounded_direction
-#print axioms trigonometric_slice_normal_unit
-
-end
-
-end HsHVerification.ObliqueTubeSlice4D
-
-
 /-- Orthogonal projection onto the hyperplane perpendicular to the slice normal.
     It is an orthogonal projector when s^2 + c^2 = 1. -/
 def normalProject (s c : ℝ) (x : Fin 4 → ℝ) : Fin 4 → ℝ :=
@@ -198,3 +184,17 @@ theorem normal_axis_projectors_do_not_commute
 
 #print axioms normal_axis_projectors_commute_iff
 #print axioms normal_axis_projectors_do_not_commute
+
+
+#print axioms slicePoint_on_hyperplane
+#print axioms slicePoint_isometry
+#print axioms radialSquared_slicePoint
+#print axioms sliceGram_diagonal
+#print axioms sliceQuadratic_ellipsoidScale
+#print axioms ellipsoidScale_membership_iff
+#print axioms parallel_slice_unbounded_direction
+#print axioms trigonometric_slice_normal_unit
+
+end
+
+end HsHVerification.ObliqueTubeSlice4D
