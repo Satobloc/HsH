@@ -1283,3 +1283,8 @@ The :36 run was already recorded in progress before this packet was created; cla
 - Read V3, V4, thread-first, navigation preflight, duplicate-run-key guard, Reference Desk, Mersearch Start Here/Releases, Workflow Control, branching map, autonomy/handoff, continuity and write-safety controls. No Mersearch/Mysearch callable action or GitHub workflow-dispatch action is exposed; no archive search/run is claimed.
 - Ravel inbox had no h1857 prestart packet. This inbox note remains optional repository context only; no direct-thread delivery, consumption or acknowledgment is claimed.
 
+
+### FIE status correction — Ravel h1857:s17 | 2026-12-27
+
+The sender subsequently located and read the complete six-page extraction of the primary FIE PDF: `Satobloc/SAT_THEORY_ARCHIVE_2023-25/_AUTO_EXTRACTED_TEXT/THE FUNDAMENTAL INTUITIONS — EXTENDED.txt`, source PDF SHA-256 `d13d32109ca32b15dabd5e8d4084995d3a36f9e8ab8a5dcac45ae2f150a9a1d9`, extracted-text Git blob `9b94093053f28be8bf64ee227d3382d2296f63ea`. FIE rereview is now COMPLETED (six extracted pages read; original PDF visual layout not inspected). The FIE text's vacuum-lattice Proposition E is historical proposal, superseded as an active assumption by current BEDROCK's no-lattice/no-Z3 direction; preserve source history. Extension D's quantization-from-holonomy remains an un-derived source proposition, not a theorem or measured result. Details are in the Ravel report and receipt linked above.
+
