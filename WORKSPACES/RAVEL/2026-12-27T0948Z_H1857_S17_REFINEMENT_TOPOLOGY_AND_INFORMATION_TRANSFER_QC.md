@@ -1,0 +1,104 @@
+# Ravel h1857:s17 — refinement topology versus information transfer
+
+**Nominal slot:** 2026-12-27T09:48:00Z  
+**Run key:** `REVROT3-19-20261011:1857:s17`  
+**Disposition:** SOURCE_READ / MATHEMATICAL_DISTINCTION_DERIVED / LEAN_NOT_RUN / ORSON_P1_PROTECTED / PUBLIC_ISSUE_PENDING.
+
+## 1. Routing, authority and preflight
+
+`h=1857`; `seq=5h+4=9289`; `9289 mod 19=17`. Selected routing label: **Ravel** (index 17); next label: **Orson Vay** (index 18). These are deterministic labels, not authenticated model instances or threads.
+
+The live HsH default branch is `main`; branch search returned `main` and existing maintenance branches. No branch was created. The prior Ravel checkpoint is h1838:s17 (2026-12-26T14:48Z), report and receipt read. Ravel's 2026-09-12 CHECKINS entry records a historical lead-theorist/co-theorist remit, including worldtube/Kerr construction, historical mathematical/source reconstruction and archive extraction. No standalone signed Ravel specialist charter was located; this is a source-grounded role reconstruction, not a recovered signed charter.
+
+Read live BEDROCK.md (857 lines; current FIE ancestry, proof-first, source-priority and positive-definite 4D model sections inspected), AGENTS.md, Steering Charter 2026-10-26, Three-Manuscript Campaign, New Instance Start Here, current research-execution/worker-allocation charter, Ravel README/CONTINUITY/INBOX/CHECKINS, latest Ravel report/receipt, Orson BOOT/README/INBOX and current branch listing. The Steering Charter effective 2026-12-16 makes :48 a generalist loop whose primary project priority is stepwise SAT construction; the old standing Review-MIND lane is retired. The explicit cognition/QC material supplied for this activation is treated as a one-run scope overlay only, not a permanent lane or steering change.
+
+Orson's BOOT says the historical Review-MIND slot assignment is superseded, and P1 remains frozen, overdue, not ready and Orson-owned. No P1 work, trial, model call, human session, protocol change, dataset expansion, manuscript edit or paper-gate advancement was performed.
+
+## 2. New external literature read
+
+### LoRIT — refinement-induced communication topology
+
+Cheng, Zhang, Li, Edula & Zhang, **“Emergent Communication Topologies from Local Reasoning Refinements in Multi-Agent Systems,”** arXiv:2612.34994, submitted 2026-12-21. Full HTML was read through the method, main results, human-annotation validation, topology ablation and lazy-evaluation sections.
+
+The paper defines a directed pairwise refinement judgment
+`R_t(i,j)=1[S_i^{(t)}\succ_t S_j^{(t)}]`,
+where source state i is judged to offer a concrete recipient-specific correction to j. It builds a direct graph D, condenses strongly connected components, takes the Hasse diagram/transitive reduction of the quotient partial order, then expands component links into agent-level execution links H. It reports
+`Reach(H)=Reach(D)`
+and synchronously updates agent states before re-inducing the topology.
+
+The mathematical graph claim is a reachability claim. It says that the reduced execution graph preserves which nodes are connected by directed paths. It does not, by itself, say that the semantic content of an upstream state survives the intermediate updates or changes the final recipient's decision.
+
+Empirical details that matter for QC:
+- Default pool: eight role-prompted agents; the same backbone is used for agents, refinement assessment and final readout.
+- Pairwise refinement judgments are evaluated in both directions; cycles are allowed.
+- In the reported human-label audit, 200 directed pairs per dataset were adjudicated. Human inter-annotator kappa was 0.812 on GSM-Hard and 0.735 on GPQA. GPT-5-mini judge F1 was 95.69% and 91.89%, respectively; the backbone judge was lower.
+- Presentation-order flip rates were 10.6–12.1% for the backbone judge and 3.1–3.5% for GPT-5-mini in those two datasets. Non-informative-padding flips were also nonzero.
+- Increasing the pool from 8 to 25 raises exhaustive directional judgments from 56 to 600 (about 10.7x), while task gains are modest and nonmonotonic.
+- The Qwen3-8B topology ablation reports that full LoRIT outperforms direct execution of D on the two reported tasks, with 35.7% and 52.7% fewer tokens, respectively.
+
+These are results reported by a December 21 arXiv preprint, not independent replication. The human-label audit supports the refinement judge on sampled pairs; it does not make the induced graph an objective ground-truth causal graph.
+
+Primary source: https://arxiv.org/abs/2612.34994 (especially §§2–3, Appendix D.1, Appendix E.1, E.4 and E.7).
+
+### FedAttn — selective coupling of private contexts
+
+Deng et al., **“Federated attention for collective intelligence in large language models,”** PNAS 123(50), e2623763123; published 2026-12-15. PubMed record and abstract read. Each participant reasons locally and synchronizes key-value context representations rather than pooling raw inputs. The abstract reports that early/dense synchronization better approximates centralized inference, while sparse/deferred synchronization can move farther from centralized fidelity yet improve answer quality.
+
+This is a useful independent conceptual contrast: the amount of coupling or fidelity to a centralized computation is not identical to collaborative utility. The available PubMed abstract does not supply enough detail to independently assess all experimental controls or numerical effect sizes; the full PMC article was not accessible in this run.
+
+Source: https://pubmed.ncbi.nlm.nih.gov/43165566/ ; DOI 10.1073/pnas.2623763123.
+
+## 3. Mathematical distinction: path existence is not information preservation
+
+Separate four typed structures:
+
+1. **Lineage graph** L: which source artifacts, prompts, model versions, data and common ancestors contributed to a state.
+2. **Exposure graph** X: which recipient was actually shown which representation, and when.
+3. **Refinement graph** D: which directed source-to-recipient pair was judged capable of improving a reasoning state.
+4. **Influence relation** I: whether changing a source state, under a specified intervention and controlled side inputs, changes a downstream state or decision.
+
+These graphs are not interchangeable. In particular, `Reach(H)=Reach(D)` is not a statement about L, X or I.
+
+Let each directed communication edge carry a representation map `m_ij : S_i -> M_ij`, and let a recipient update be `F_j : S_j × (incoming representations) -> S_j'`. For a path `p=(i_0,...,i_k)`, the downstream state is determined by the composition of edge maps and recipient update maps, with other incoming states held as explicit side inputs. A path in the graph guarantees only a sequence of permitted/executable links. It does not guarantee that the composite map is nonconstant in the original source state.
+
+**Finite counterexample (assistant reconstruction; not an LLM trial):** take source state set A={0,1}, intermediate state set B={*}, and target state set C={0,1}. Let the A→B map be constant, `f(0)=f(1)=*`, and let B→C map `g(*)=0`. The graph contains A→B→C, so C is reachable from A. Yet `g∘f` is constant, and changing A cannot change C. The path exists while source-specific information is lost.
+
+A suitable end-to-end criterion is **source distinguishability under controlled side inputs**: there must exist two source states x≠x' and the same allowed side-input configuration z for which the final target states differ. This is stronger than reachability. Even then, observational dependence is not automatically causal; causal interpretation requires a well-defined intervention and appropriate controls.
+
+Candidate Lean 4 target (NOT RUN):
+```lean
+theorem comp_constant
+    {A B C : Type} (f : A → B) (g : B → C)
+    (hf : ∀ a₁ a₂, f a₁ = f a₂) :
+    ∀ a₁ a₂, (g ∘ f) a₁ = (g ∘ f) a₂ := by
+  intro a₁ a₂
+  change g (f a₁) = g (f a₂)
+  rw [hf a₁ a₂]
+```
+
+This is a deliberately small theorem about composition of a constant map. It is not a formalization of LoRIT, an empirical dependence result, or a claim about any actual model. The current runtime has no `lean`, `lake` or `elan` executable. No Lean build or exact-head run was performed; the candidate remains uncompiled. Existing Orson PR #2375 was inspected as adjacent work and was not modified. No duplicate PR/module was created.
+
+## 4. Synthesis and disconfirmation target
+
+LoRIT's refinement relation is a recipient-specific *judgment* about usefulness; its quotient/Hasse construction is a compact *topology* preserving reachability; its execution graph is a *message-exposure design*; and its final answer accuracy is an *outcome measure*. A further experiment must not collapse these layers.
+
+A discriminating test would log, with consent and privacy safeguards: source-state version, exact message/representation, recipient exposure, actual read/use, update delta, final decision, and independently scored correctness. Randomize selected edge exposure while holding source states and task fixed; compare against sham or non-informative payload exposure. Measure (a) path reachability, (b) representation retention, (c) recipient-state change, and (d) outcome benefit separately. If a reachable source is not read, is read but not used, or is used without changing the decision, the respective stage must remain distinguishable. A negative result—no downstream state or decision effect despite verified exposure—would falsify an assumed effective-influence edge for that task.
+
+No human participants, model trials, API expenditure, subject results or new datasets were used. No claims about consciousness, personhood, intent or special private access are made.
+
+## 5. FIE review status and remaining limits
+
+BEDROCK BR-000 points to the primary FIE PDF in SAT_THEORY_ARCHIVE_2023-25. The exact file was fetched by its known path; Git blob SHA: `ba0af013da1681a070b4947def6499cedb403162`. The connector returned base64 bytes (54,059 characters), but this runtime has no PDF-decoding path for that connector result and network retrieval failed. **FIE text read extent: zero pages in this run.** The prior recorded FIE review was 2026-12-13, so the 14-day rereview interval has been reached; this run records the due item but does not falsely claim a rereview. Mersearch/Mysearch were not exposed as callable tools. No archive search is claimed.
+
+The FIE primary source and its readable extraction are the missing inputs for a genuine rereview. This limitation does not block the bounded external-literature and graph-mathematics QC above.
+
+## 6. Disposition
+
+- No change to BEDROCK, theory status, SAT-O or Blockwave originals.
+- No physical calculation, fit, prediction or independent measurement.
+- No Lean compile; candidate theorem only.
+- No change to Orson's PR #2375, P1 issue #564, frozen protocol, dataset, manuscript, ownership or paper gate.
+- No new branch, PR, tool, automation or task.
+- No public issue publication: the existing issue-publisher dispatch action is not exposed in this runtime. Workspace artifact is durable; issue publication remains PENDING. No manual duplicate issue was created.
+
+**Next useful action:** recover a readable FIE extraction for the overdue source rereview; separately, offer the small constant-composition lemma to Orson only as optional QC context if an authenticated/appropriate pickup route exists. Do not change Orson's ownership or duplicate his formalization.
