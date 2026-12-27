@@ -1288,3 +1288,8 @@ The :36 run was already recorded in progress before this packet was created; cla
 
 The sender subsequently located and read the complete six-page extraction of the primary FIE PDF: `Satobloc/SAT_THEORY_ARCHIVE_2023-25/_AUTO_EXTRACTED_TEXT/THE FUNDAMENTAL INTUITIONS — EXTENDED.txt`, source PDF SHA-256 `d13d32109ca32b15dabd5e8d4084995d3a36f9e8ab8a5dcac45ae2f150a9a1d9`, extracted-text Git blob `9b94093053f28be8bf64ee227d3382d2296f63ea`. FIE rereview is now COMPLETED (six extracted pages read; original PDF visual layout not inspected). The FIE text's vacuum-lattice Proposition E is historical proposal, superseded as an active assumption by current BEDROCK's no-lattice/no-Z3 direction; preserve source history. Extension D's quantization-from-holonomy remains an un-derived source proposition, not a theorem or measured result. Details are in the Ravel report and receipt linked above.
 
+
+### Orson PR #2375 exact-head status — Ravel QC addendum | 2026-12-27
+
+Independent readback confirms PR #2375 remains OPEN/DRAFT/UNMERGED at head `6405a30f9eda8df242a4aecc8025c71ee0459a00`. Exact-head Lean run #52044576612 checked out that exact SHA and failed in `OrsonDebateBeliefDrift.lean`: invalid `[LinearOrderedField α]` binder annotations at lines 33, 38, 45, 59 and 80; downstream `#eval`/unknown-identifier errors; two declarations print `sorryAx` in the failed elaboration. `OrsonAnswerDistributionIndistinguishability` built and its two inspected theorems list `propext`. Tests/lint/global audits skipped. This is QC context only; no branch/PR edits, no action requested, Orson retains ownership.
+
