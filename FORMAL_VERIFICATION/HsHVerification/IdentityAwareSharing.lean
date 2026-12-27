@@ -94,6 +94,7 @@ theorem same_count_can_hide_distinct_subset_outcomes :
 #eval (fun b : Bool => b) true
 
 #print axioms factors_through_surjective_summary_iff_fiber_constant
+#print axioms factors_through_range_summary_iff_fiber_constant
 #print axioms same_count_can_hide_distinct_subset_outcomes
 
 end HsHVerification.IdentityAwareSharing
