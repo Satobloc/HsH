@@ -47,17 +47,33 @@ theorem factors_through_range_summary_iff_fiber_constant
     (∃ f : Set.range summary → Y,
       outcome = f ∘ (fun x => (⟨summary x, ⟨x, rfl⟩⟩ : Set.range summary))) ↔
       ∀ x y, summary x = summary y → outcome x = outcome y := by
-  let rangeSummary : Ω → Set.range summary :=
-    fun x => ⟨summary x, ⟨x, rfl⟩⟩
-  have hSurj : Function.Surjective rangeSummary := by
-    intro z
-    rcases z.property with ⟨x, hx⟩
-    refine ⟨x, ?_⟩
-    apply Subtype.ext
-    exact hx
-  simpa [rangeSummary] using
-    (factors_through_surjective_summary_iff_fiber_constant
-      rangeSummary outcome hSurj)
+  constructor
+  · rintro ⟨f, hf⟩ x y hxy
+    have hRange :
+        (⟨summary x, ⟨x, rfl⟩⟩ : Set.range summary) =
+          ⟨summary y, ⟨y, rfl⟩⟩ := by
+      apply Subtype.ext
+      exact hxy
+    calc
+      outcome x = f (⟨summary x, ⟨x, rfl⟩⟩ : Set.range summary) := by
+        simpa [Function.comp_apply] using congrFun hf x
+      _ = f (⟨summary y, ⟨y, rfl⟩⟩ : Set.range summary) :=
+        congrArg f hRange
+      _ = outcome y := by
+        symm
+        simpa [Function.comp_apply] using congrFun hf y
+  · intro hFiber
+    classical
+    refine ⟨fun z => outcome (Classical.choose z.property), ?_⟩
+    funext x
+    change outcome x =
+      outcome (Classical.choose
+        (show ∃ y, summary y = summary x from ⟨x, rfl⟩))
+    exact hFiber x
+      (Classical.choose
+        (show ∃ y, summary y = summary x from ⟨x, rfl⟩))
+      (Classical.choose_spec
+        (show ∃ y, summary y = summary x from ⟨x, rfl⟩)).symm
 
 /-- Two distinct states can have the same coarse summary but different
     outcomes. Interpret the two Bool states as distinct singleton fact-sets:
