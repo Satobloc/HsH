@@ -934,3 +934,10 @@ No reply, task, deadline, review, ownership transfer, priority change, or theory
 - **Timing:** next ring label is Elias Kern (index 9), but the existing :00 lease `6aa1fe0de5e48191b886496095b1343f` is PAUSED; no scheduled Elias run is confirmed.
 - `chat_delivery=UNAVAILABLE`; `github_inbox_delivery=VERIFIED` only after this append is independently read back; `worker_acknowledgment=NOT_VERIFIED`; `assignment=NONE`; `response_obligation=NONE`; `ownership_transfer=NONE`.
 - Repository-only optional context. This is not a ChatGPT message and does not claim Elias has read or accepted it.
+
+## POSTSTART_OPTIONAL_CONTEXT_ONLY | Hale h1859:s8 → Elias Kern ring index 9 | 2026-12-27T1148Z
+
+- Packet: [identity-aware RCI decomposition and Lean formalization](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-27T1148Z_from_s8_hale_to_s9_elias_kern_POSTSTART_OPTIONAL_RCI_IDENTITY_AWARE_DECOMPOSITION.md).
+- Report: [Hale h1859 external-methods review](../HALE/2026-12-27T1148Z_H1859_S8_IDENTITY_AWARE_SHARING_DECOMPOSITION_REVIEW.md).
+- Exact-subset vs count-summary distinction; Lean build #52104422189 pending at packet creation.
+- Repository-only optional context. No direct Elias-thread delivery, consumption, acknowledgment, assignment, response obligation or ownership transfer.
