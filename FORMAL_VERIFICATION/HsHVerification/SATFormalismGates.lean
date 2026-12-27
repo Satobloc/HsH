@@ -184,3 +184,69 @@ theorem printed_B_fifth_power_mismatch :
   norm_num
 
 end HsHVerification.UnodropMassScale
+
+
+/-!
+## Conditional preferred-foliation check for a candidate worldtube action
+
+The motivating two-parameter action is recorded only as an assistant-reported
+candidate in
+WORKSPACES/CALDER/2026-12-26T1248Z_H1836_S4_WORLD_TUBE_ACTION_GEOMETRY_AUDIT.md
+(blob ba0cac16f79251ad1ef3a28c99b19386b6b9f965). Its original July 17
+user-role message has not been re-recovered here. This module therefore
+formalizes only the algebraic coordinate-symbol consequence below; it does
+not authenticate the source, derive the full action, or establish physics.
+
+For the invertible linear coordinate change
+  τ = a u + b v,  s = c u + d v,  Δ = ad - bc ≠ 0,
+the old spatial derivative is
+  ∂_s = (-b ∂_u + a ∂_v) / Δ.
+If κ ≠ 0 and b ≠ 0, the fourth-order bending operator contributes a
+nonzero ∂_u^4 coefficient κ b^4 / Δ^4. Thus a generic mixing of the old
+time and space coordinates does not preserve the action's second-order-in-u
+evolution form. This is a statement about the formal operator, not an
+empirical or source-authenticity claim.
+-/
+
+namespace HsHVerification.WorldtubeActionTyping
+
+/-- Numerator symbol of the old fourth-order spatial derivative after
+the stated linear coordinate change. p and q represent the new
+evolution and spatial derivative symbols, respectively. -/
+def transformedSpatialFourthSymbol (a b p q : ℝ) : ℝ :=
+  (-b * p + a * q) ^ 4
+
+/-- Explicit expansion: a mixed coordinate change introduces a p^4
+term into the old spatial fourth-order operator. -/
+theorem transformedSpatialFourthSymbol_expansion
+    (a b p q : ℝ) :
+    transformedSpatialFourthSymbol a b p q =
+      b ^ 4 * p ^ 4
+        - 4 * a * b ^ 3 * p ^ 3 * q
+        + 6 * a ^ 2 * b ^ 2 * p ^ 2 * q ^ 2
+        - 4 * a ^ 3 * b * p * q ^ 3
+        + a ^ 4 * q ^ 4 := by
+  unfold transformedSpatialFourthSymbol
+  ring
+
+/-- Coefficient of the fourth derivative in the new evolution coordinate
+for the bending term, including the invertible-coordinate Jacobian factor. -/
+def transformedBendingTimeCoefficient (κ b det : ℝ) : ℝ :=
+  κ * b ^ 4 / det ^ 4
+
+/-- With nonzero bending coefficient, genuine time/space mixing (b ≠ 0)
+and an invertible coordinate change, the fourth-order evolution coefficient
+is nonzero. This is the precise conditional foliation obstruction. -/
+theorem transformedBendingTimeCoefficient_ne_zero
+    (κ b det : ℝ)
+    (hκ : κ ≠ 0) (hb : b ≠ 0) (hdet : det ≠ 0) :
+    transformedBendingTimeCoefficient κ b det ≠ 0 := by
+  unfold transformedBendingTimeCoefficient
+  exact div_ne_zero
+    (mul_ne_zero hκ (pow_ne_zero 4 hb))
+    (pow_ne_zero 4 hdet)
+
+#print axioms transformedSpatialFourthSymbol_expansion
+#print axioms transformedBendingTimeCoefficient_ne_zero
+
+end HsHVerification.WorldtubeActionTyping
