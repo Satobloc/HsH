@@ -215,7 +215,8 @@ theorem diskBundleInclusion_restricts_injective {r s : B → ℝ}
       Φ (diskBundleInclusion (F := F) hrs x)) := by
   intro x y hxy
   apply Subtype.ext
-  exact congrArg Subtype.val (hΦ hxy)
+  simpa [diskBundleInclusion] using
+    congrArg (fun z : DiskBundle F s => z.1) (hΦ hxy)
 
 /-- A noninjective map remains noninjective after postcomposition: its
 identified pair cannot be separated by a later readout. -/

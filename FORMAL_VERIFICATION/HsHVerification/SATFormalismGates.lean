@@ -67,6 +67,8 @@ about that pointwise algebraic map. It does not model the full time series,
 instrument transfer function, detector network, source dynamics, or noise.
 -/
 
+namespace HsHVerification.SATFormalismGates
+
 /-- The instantaneous two-polarization scalar response of one detector. -/
 def singleDetectorPolarizationReadout
     (fPlus fCross hPlus hCross : ℝ) : ℝ :=
@@ -96,6 +98,8 @@ theorem singleDetectorPolarizationReadout_not_injective
     ring
 
 #print axioms singleDetectorPolarizationReadout_not_injective
+
+end HsHVerification.SATFormalismGates
 
 
 /-- Even when both antenna coefficients vanish, the scalar readout remains
@@ -138,9 +142,9 @@ numerical inputs are correctly attributed.
 
 namespace HsHVerification.UnodropMassScale
 
-def protonMassScale (m0 B : ℝ) : ℝ := 3 * m0 / (2 * B)
+noncomputable def protonMassScale (m0 B : ℝ) : ℝ := 3 * m0 / (2 * B)
 
-def nucleusMassScale (A m0 B S : ℝ) : ℝ := (3 * A) * m0 * S / (2 * B)
+noncomputable def nucleusMassScale (A m0 B S : ℝ) : ℝ := (3 * A) * m0 * S / (2 * B)
 
 /-- With a common nonzero m0 and B, the archived formulas force
     m_A / m_p = A S; the dimensional anchor and projection cancel. -/
@@ -149,7 +153,6 @@ theorem nucleus_to_proton_ratio
     nucleusMassScale A m0 B S / protonMassScale m0 B = A * S := by
   unfold nucleusMassScale protonMassScale
   field_simp [hB, hm0]
-  <;> ring
 
 /-- The archived Tc-98 inputs A = 98 and S = 0.2621 imply
     a nucleus/proton mass ratio of exactly 25.6858. -/
@@ -231,7 +234,7 @@ theorem transformedSpatialFourthSymbol_expansion
 
 /-- Coefficient of the fourth derivative in the new evolution coordinate
 for the bending term, including the invertible-coordinate Jacobian factor. -/
-def transformedBendingTimeCoefficient (κ b det : ℝ) : ℝ :=
+noncomputable def transformedBendingTimeCoefficient (κ b det : ℝ) : ℝ :=
   κ * b ^ 4 / det ^ 4
 
 /-- With nonzero bending coefficient, genuine time/space mixing (b ≠ 0)
