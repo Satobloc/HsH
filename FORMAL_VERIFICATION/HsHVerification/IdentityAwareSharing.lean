@@ -39,6 +39,26 @@ theorem factors_through_surjective_summary_iff_fiber_constant
     exact hFiber x (Classical.choose (hSurj (summary x)))
       (Classical.choose_spec (hSurj (summary x))).symm
 
+/-- For a possibly non-surjective summary, factorization through its
+    actual range is equivalent to fiber constancy. Unattained values in the
+    original codomain receive no arbitrary extension. -/
+theorem factors_through_range_summary_iff_fiber_constant
+    {Ω Z Y : Type*} (summary : Ω → Z) (outcome : Ω → Y) :
+    (∃ f : Set.range summary → Y,
+      outcome = f ∘ (fun x => (⟨summary x, ⟨x, rfl⟩⟩ : Set.range summary))) ↔
+      ∀ x y, summary x = summary y → outcome x = outcome y := by
+  let rangeSummary : Ω → Set.range summary :=
+    fun x => ⟨summary x, ⟨x, rfl⟩⟩
+  have hSurj : Function.Surjective rangeSummary := by
+    intro z
+    rcases z.property with ⟨x, hx⟩
+    refine ⟨x, ?_⟩
+    apply Subtype.ext
+    exact hx
+  simpa [rangeSummary] using
+    (factors_through_surjective_summary_iff_fiber_constant
+      rangeSummary outcome hSurj)
+
 /-- Two distinct states can have the same coarse summary but different
     outcomes. Interpret the two Bool states as distinct singleton fact-sets:
     both have cardinality one, while their receiver outcomes differ. -/
