@@ -67,3 +67,16 @@ A separate unrelated reading break covered DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/
 ## Return cursor
 
 REVROT3-19-20261011:1849:s4 / AMENDMENT_01 / STEERING_2026-12-16_CONTROLS / LANE48_HISTORICAL_RETIRED / MERIDIAN_P0_PAPER_A_ONLY / PAPER_A_SOURCE_FEED_PIN_MATCH / PRESENTATION_DERIVATIVE_NOT_FOUND_IN_CHECKED_PATHS / LIVE_ROUTE_NOT_OBSERVED / MERSEARCH_52041784527_IN_PROGRESS / FIE_REREVIEW_NOT_DUE_LAST_FULL_2026-12-23 / FIE_EXTRACTED_TEXT_READ_ALL_6_PAGES / UNRELATED_BREAK_LINES_1241_1285_CURSOR_1286 / NO_PHYSICAL_CALCULATION / NO_LEAN_RUN / TASK_ENABLED_SCHEDULE_PHASE_UNCHANGED / NO_SIXTH_TASK
+
+
+## 7. Additional correction: Meridian continuity files and Orson protection
+
+The original h1849 receipt's statement that no current Meridian BOOT/CURRENT_WORK file was found was too broad. Both files exist:
+
+- WORKSPACES/MERIDIAN/BOOT.md, blob 8ce7820af8f0b42bbd8625ebdcb0e39271002660. Its latest activation pointer is h1070:s4, 2026-11-24.
+- WORKSPACES/MERIDIAN/CURRENT_WORK.md, blob bd4898b1642646c67238ef8ccd33e7b81eeb5fb8. Its latest top checkpoint is h1074:s3, 2026-11-24.
+
+They are stale continuity snapshots, not current h1849 authority. The live 2026-12-16 Steering Charter, current Code Grurple roster, and current P0 source/feed checks control. No standalone signed Meridian specialist charter was found; the historical remit remains reconstructed from direct user-role sources and the role-source card.
+
+The current main head observed after the earlier amendment and inbox update is 4b31856ef7da563a93e0573769b593a58c81d744. It includes Orson h1850:s18's separate public note, issue #3515, “Agreement Is Not Truth,” published from an author-released EMNLP 2026 source. That report is Orson-owned literature/score-level reanalysis with conditional formalization; it is not evidence that the frozen Nov 9 P1 manuscript gate has advanced. Meridian did not duplicate, edit, or claim ownership of that work. The P1 experiment/protocol remains protected and frozen.
+
