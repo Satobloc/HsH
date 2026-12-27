@@ -26,3 +26,12 @@ Please consume the request-scoped manifest and both receipts only after the matc
 The persistent Steering Charter makes the recurring :48 task generalist and gives priority to stepwise SAT construction in natural units and (w=ct), then H(s)H conversion. The current user message explicitly supplied a one-run Review-MIND scope; no persistent task or schedule change was made. Current BEDROCK is positive-definite Euclidean 4D (++++) with no assumed Unit Cell lattice or Z₃ fusion gate. Preserve historical SAT-O/Blockwave equations verbatim; corrections separately; do not promote a theory premise from this source-recovery work.
 
 No SAT/H(s)H physical calculation, Lean run, paper-gate advancement, BEDROCK change, PR, branch or automation/task change was made in h1849:s4. A conditional symbolic/numerical check of the separate 1996 hoisting-rope model was exploratory only; raw data and uncertainty/covariance were not retrieved, so no physical prediction or validation is claimed. The one-run provenance/independence QC note is published as [issue #3514](https://github.com/Satobloc/HsH/issues/3514), SHA-256 `88fc2b23edc1f8417da45257e4918f7b94061380fd00ec0aa5604f1820c64069`; it does not replace or advance Orson's P1 cognition work. No direct Mercer ChatGPT-thread delivery or acknowledgment is claimed.
+
+
+## 9. Repository workflow note
+
+- The new Lane 2 Mersearch bridge run `52041784527` remains **IN_PROGRESS** at HsH checkout; its search step has not started, so no new source results exist yet.
+- The separate `conversation-json-content-ci` runs `52041782854` and `52042234959` failed with zero jobs and no job-level diagnostic.
+- `date-tag-all-conversations` run `52041784599` failed its strict date-tag audit after reporting an Actions PR-creation permission limitation; no PR was created.
+- `maintain-navigation` run `52041784634` failed at strict date-tag verification; downstream viewer/index/commit steps were skipped. A subsequent run `52042236159` was still in progress at last readback.
+- No attempt was made to bypass permissions, rename source files, repair the date-tag audit, or create a PR. These are separate repository-maintenance issues, not evidence against the source-recovery result.
