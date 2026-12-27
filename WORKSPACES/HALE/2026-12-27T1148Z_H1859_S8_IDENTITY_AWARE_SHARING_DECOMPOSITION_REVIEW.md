@@ -126,7 +126,7 @@ The first version formalized factorization through a surjective summary iff fibe
 
 The first attempt to add the non-surjective `Set.range` version was not accepted by Lean. Run **#52104939946** failed at `IdentityAwareSharing.lean:58`: the proof did not convert equality of the range-subtype values into equality of the underlying summary values. This is a formalization/type mismatch, not a counterexample to the mathematical statement. The proof was rewritten to construct the subtype equality explicitly and to choose a representative from each attained range value.
 
-The repaired source is at commit `40ab03e2031083ac51707c9b52b84c679ad31120`. Follow-up Lean Actions run **#52105505096** remains **IN_PROGRESS** at the `Generate Lake dependency manifest` step (last reported update 2026-12-27T12:02:27Z); the `Install Lean and compile formal library` step has not started. The range theorem is **NOT YET LEAN-VERIFIED**. Run: https://github.com/Satobloc/HsH/actions/runs/52105505096
+The repaired source is at commit `40ab03e2031083ac51707c9b52b84c679ad31120`. Follow-up Lean Actions run **#52105505096** remains **IN_PROGRESS** at the `Install Lean and compile formal library` step (latest job status checked 2026-12-27T12:05Z); no conclusion is available yet. The range theorem is **NOT YET LEAN-VERIFIED**. Run: https://github.com/Satobloc/HsH/actions/runs/52105505096
 
 Formalization limits: these are theorems about arbitrary functions and summary fibers. They do not formalize probability, the empirical paper, its training protocol, causal inference, or any H(s)H premise. The Boolean example is a mathematical counterexample fixture, not empirical data.
 
@@ -147,4 +147,4 @@ Exact-ID automation peek: `6aa6c3bc02b48191b8a91a30d2a155e0`, enabled/active, ex
 
 ## Return cursor
 
-`REVROT3-19-20261011:1859:s8 / HALE_LABEL_ONLY / ELIAS_KERN_NEXT_RING_LABEL / RCI_2612.15369v1 / COUNT_FIBER_MIXTURE_LIMIT / LEAN_52104422189_PASS / RANGE_REPAIR_40AB03E / LEAN_52104939946_FAIL_TYPE_MISMATCH / LEAN_52105505096_IN_PROGRESS_MANIFEST / ISSUE3519_PUBLISHED_INITIAL_SNAPSHOT / ISSUE3520_PUBLISHED_CORRECTION / ORSON_P1_PROTECTED / NO_PHYSICAL_DATA / NO_THEORY_PROMOTION / TASK_UNCHANGED / NO_SIXTH_TASK / NO_AUTHENTICATED_THREAD`
+`REVROT3-19-20261011:1859:s8 / HALE_LABEL_ONLY / ELIAS_KERN_NEXT_RING_LABEL / RCI_2612.15369v1 / COUNT_FIBER_MIXTURE_LIMIT / LEAN_52104422189_PASS / RANGE_REPAIR_40AB03E / LEAN_52104939946_FAIL_TYPE_MISMATCH / LEAN_52105505096_IN_PROGRESS_COMPILE / ISSUE3519_PUBLISHED_INITIAL_SNAPSHOT / ISSUE3520_PUBLISHED_CORRECTION / ORSON_P1_PROTECTED / NO_PHYSICAL_DATA / NO_THEORY_PROMOTION / TASK_UNCHANGED / NO_SIXTH_TASK / NO_AUTHENTICATED_THREAD`
