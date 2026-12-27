@@ -1,7 +1,7 @@
 # h1867:s10 — RCI fact-identity decomposition and Mersearch execution status
 
 **Nominal slot:** 2026-12-27T19:48Z  
-**Run key:** `REVROT3-19-20261011:1867:s0`  
+**Run key:** `REVROT3-19-20261011:1867:s10`  
 **Selected ring label:** Nadir Voss (index 10); next Enheduanna (index 11).  
 **Record class:** secondary mathematical/methodological research plus source-execution diagnosis.  
 **Status:** hand-derived identity; Lean not run; public paper read; no archive search completed; no physical or SAT calculation.
