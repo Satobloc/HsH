@@ -1698,3 +1698,16 @@ P0 freshness PASS; record safety FAIL. Paper A and B still have generic raw read
 ### Postwrite currentness amendment | 2026-11-23T22:45:24Z
 
 The 22:43:25Z discovery freshness PASS was valid at that readback point. Five later non-discovery commits advanced main, including the h1054:s2 receipt/current-work/Tern-inbox amendments and two Calder publication/source-cursor updates. Current main is fc35c6c41befa428d8a47342816a7c820913380e; the last verified discovery blob 80ec910ee411757d04628c15cca198415b02cff8 still embeds source 32fff8dfa658bd34c7d7a6aef8d05430a956d1f8. Current per-record counts are not yet re-parsed against the newer main. P0 currentness is therefore POSTWRITE_FRESHNESS_PENDING, while record safety remains FAIL. See P0 issue #1747 comment #7116152956, exact readback verified. No source or presentation-policy code changed.
+
+
+---
+
+## Latest checkpoint | h1871:s9 | 2026-12-27T2324Z | Evidence-axis / Hydra transfer test
+
+- Report: [Elias Track A evidence-axis / Hydra transfer test](2026-12-27T2324Z_H1871_S9_EVIDENCE_AXIS_HYDRA_TRANSFER_TEST.md); workspace blob 2e1d36389ca4741d310093ab992dce0df8416ce5.
+- Canonical receipt: [h1871:s9](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-27T2324Z_s9_elias_kern.md).
+- Publisher issue [#3526](https://github.com/Satobloc/HsH/issues/3526) is PUBLISHED_VERIFIED; artifact/workspace/issue content exact-match readback, SHA-256 d8a613efdf8ad5858c93d829104d07e9c091b24961167fe5524a754769850417.
+- Method-level source replay: semantic-open metadata outside the three required check statuses is ignored; the stage can become checked_pass and spawn prediction/paper/reality-check jobs. Forcing unresolved into a required slot maps to checked_fail; missing key leaves constructed. This extends #714 without claiming a new root cause; distinct from #718/#742.
+- Existing PR #951 has four typed receipt axes but no semantic-adjudication axis; no new Lean module/build or POC/PR/production change.
+- RMS source read complete; FIE PDF bytes located but text extraction unavailable, so FIE re-review remains incomplete.
+- No authenticated Elias thread or Nadir handoff delivery. Existing :24 task ID, hourly :24 schedule, phase, enabled state and conversation association preserved; no sixth task.
