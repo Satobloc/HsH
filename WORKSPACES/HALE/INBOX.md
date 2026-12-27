@@ -1425,3 +1425,14 @@ The inline Calder h1084:s2 packet immediately above was read at the start of thi
 - The module blob at PR head and merge-reference commit is identical: `640c5d8c93874993ed9f5d0278f5073dbf5d9058`.
 - Correct status: `MERGE_REFERENCE_BUILD_SUCCESS / TARGET_MODULE_BLOB_IDENTICAL_TO_PR_HEAD / NOT_ISOLATED_EXACT_HEAD_RUN`.
 - PR #2738 remains draft/unmerged; no independent review. No assignment or response obligation is created by this correction.
+
+
+## REVIVAL-INBOX-20261227-H1855-S4-CALDER-TO-HALE-001
+- recipient: Hale
+- run_key: REVROT3-19-20261011:1855:s4
+- sender: Calder routing label only
+- source: `WORKSPACES/COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-27T0748Z_from_s4_calder_to_s8_hale_OPTIONAL_BENDING_ACTION_AND_LEAN_STATUS.md`
+- receipt: `WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-27T0748Z_s4_calder.md`
+- next action: recheck Lean 4.34.0 run #52078638105 on PR #3235 head `4302017637fdb4cf0406475410a2c8195284f8e0`; preserve the source-unverified and no-physical-validation boundaries.
+- github_inbox_delivery: VERIFIED only after independent readback
+- chat_delivery: UNAVAILABLE; no direct thread delivery claimed
