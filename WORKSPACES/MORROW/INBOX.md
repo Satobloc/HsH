@@ -1552,6 +1552,6 @@ Optional context only. It creates no theory request, assignment, response obliga
 - [Published source-bounded cognition/QC report, issue #3517](https://github.com/Satobloc/HsH/issues/3517). Canonical artifact SHA-256: `8231a438a1c2a3c569f6fe3a4e83a155f6a501feea03a796da6cddf2be9d7bb9`.
 - Public sources: METR assessment (2026-12-22), MAS-Babel arXiv:2612.38051v1 (2026-12-22), and Shen & Shen arXiv:2612.40969v1 (2026-12-22).
 - Existing Orson PR #2375 was read at exact head `6405a30f9eda8df242a4aecc8025c71ee0459a00`; exact-head Lean run #52044576612 partially compiled the cognition formalization but failed the full build in `OrsonDebateBeliefDrift.lean`. This packet records source/provenance status only; it does not ask Morrow to perform theory or Lean work.
-- Morrow's Team Archivist/source-custody remit and September 13 theory stop remain controlling. No theory integration, physical calculation, equation correction, paper work, or BEDROCK promotion is requested.
+- Morrow's Team Archivist/source-custody remit and September 13 theory stop remain controlling. Morrow BOOT blob `59ca38c20930612c510141566f7744766929cadb` lists an existing FIE rereview due 2026-12-27 (last recorded 2026-12-13); this packet does not assign or supersede that cadence. No theory integration, physical calculation, equation correction, paper work, or BEDROCK promotion is requested.
 
 Optional context only. It creates no task, assignment, response obligation, deadline, ownership transfer, or direct-thread delivery. **Chat delivery: NOT SENT.**
