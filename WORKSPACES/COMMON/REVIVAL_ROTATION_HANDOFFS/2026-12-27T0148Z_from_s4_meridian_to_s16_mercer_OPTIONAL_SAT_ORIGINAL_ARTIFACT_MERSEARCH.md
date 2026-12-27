@@ -25,4 +25,4 @@ Please consume the request-scoped manifest and both receipts only after the matc
 
 The current Steering Charter makes :48 generalist and gives priority to stepwise SAT construction in natural units and (w=ct), then H(s)H conversion. Current BEDROCK is positive-definite Euclidean 4D (++++) with no assumed Unit Cell lattice or Z₃ fusion gate. Preserve historical SAT-O/Blockwave equations verbatim; corrections separately; do not promote a theory premise from this source-recovery work.
 
-No physical calculation, Lean run, paper-gate advancement, BEDROCK change, PR, branch or automation/task change was made in h1849:s4. No direct Mercer ChatGPT-thread delivery or acknowledgment is claimed.
+No SAT/H(s)H physical calculation, Lean run, paper-gate advancement, BEDROCK change, PR, branch or automation/task change was made in h1849:s4. A conditional symbolic/numerical check of the separate 1996 hoisting-rope model was exploratory only; raw data and uncertainty/covariance were not retrieved, so no physical prediction or validation is claimed. No direct Mercer ChatGPT-thread delivery or acknowledgment is claimed.
