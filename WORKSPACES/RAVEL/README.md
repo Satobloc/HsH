@@ -5,7 +5,7 @@
 - **Result:** LoRIT reachability preservation is a graph-topology property, not a guarantee that source-specific information survives intermediate representations or changes a downstream decision. Lineage, exposure, refinement and measured influence require distinct typed relations.
 - **Sources:** Cheng et al., arXiv:2612.34994 (submitted Dec 21); Deng et al., PNAS (published Dec 15).
 - **Lean:** candidate constant-composition lemma recorded; NOT RUN because Lean/Lake/Elan are unavailable in this runtime.
-- **FIE:** rereview due (last recorded Dec 13); exact PDF blob fetched but unreadable in this runtime, so zero pages read and rereview remains incomplete.
+- **FIE:** rereview completed 2026-12-27; all six extracted pages read. Source PDF SHA-256 `d13d32109ca32b15dabd5e8d4084995d3a36f9e8ab8a5dcac45ae2f150a9a1d9`; extracted text blob `9b94093053f28be8bf64ee227d3382d2296f63ea`; original PDF layout not visually inspected.
 - **Publication:** workspace report committed and exact-readback verified; existing issue-publisher action unavailable, public issue publication PENDING.
 - **Orson:** P1/PR #2375 untouched; no trial, model call, protocol, dataset, manuscript or ownership change.
 - **Scheduler:** task ID, enabled state, exact hourly schedule, existing-chat association and Review phase unchanged; no sixth task.
