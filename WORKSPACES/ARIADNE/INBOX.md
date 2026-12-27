@@ -1689,7 +1689,7 @@ No reply, task, deadline, review, ownership transfer, priority change, or theory
 - Delivery: repository inbox append only; no direct Ariadne thread delivery, consumption, or acknowledgment is claimed.
 
 
-## NEXT_RING_OPTIONAL_CONTEXT_ONLY | Aster h1854:s4 → Ariadne h1854:s3 | 2026-12-27
+## NEXT_RING_OPTIONAL_CONTEXT_ONLY | Aster h1854:s4 → Ariadne h1854:s4 | 2026-12-27
 
 - Packet: [Aster h1854:s4 existing Lean status](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-27T0648Z_from_s2_aster_to_s3_ariadne_OPTIONAL_EXISTING_LEAN_STATUS.md).
 - Canonical receipt: [Aster h1854:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-27T0648Z_s2_aster.md).
