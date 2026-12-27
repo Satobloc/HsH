@@ -27,23 +27,22 @@ represented here.
 
 namespace HsHVerification.OrsonDebateBeliefDrift
 
-variable {α : Type} [LinearOrderedField α]
-
 /-- Expected correct-evidence mass per peer response under the
     paper's two conditional cases: recovery from an incorrect response,
     and retention after a correct response. -/
-def expectedCorrectEvidence (q recovery loss : α) : α :=
+def expectedCorrectEvidence {α : Type*} [LinearOrderedField α]
+    (q recovery loss : α) : α :=
   q * (1 - loss) + (1 - q) * recovery
 
 /-- Scalar one-round belief drift under the verification-aware update. -/
-def verificationAwareDrift
+def verificationAwareDrift {α : Type*} [LinearOrderedField α]
     (p q recovery loss weight degree totalEvidence : α) : α :=
   (weight * degree) / (totalEvidence + weight * degree) *
     (expectedCorrectEvidence q recovery loss - p)
 
 /-- Expand the expected peer evidence into social aggregation,
     correction inflow, and correct-evidence loss. -/
-theorem peer_evidence_decomposition
+theorem peer_evidence_decomposition {α : Type*} [LinearOrderedField α]
     (p q recovery loss : α) :
     expectedCorrectEvidence q recovery loss - p =
       (q - p) + recovery * (1 - q) - loss * q := by
@@ -57,6 +56,7 @@ theorem peer_evidence_decomposition
     This is the exact scalar inequality stated after Theorem 1 in the
     cited paper. -/
 theorem positive_drift_iff_verification_condition
+    {α : Type*} [LinearOrderedField α]
     (p q recovery loss weight degree totalEvidence : α)
     (hEvidence : 0 < totalEvidence)
     (hUpdate : 0 < weight * degree) :
@@ -70,13 +70,14 @@ theorem positive_drift_iff_verification_condition
       0 < (weight * degree) / (totalEvidence + weight * degree) :=
     div_pos hUpdate hDenominator
   rw [mul_pos_iff_of_pos_left hFactor]
-  rw [peer_evidence_decomposition p q recovery loss]
+  rw [peer_evidence_decomposition]
   constructor <;> intro h <;> linarith
 
-/-- With no content-sensitive recovery or loss, the drift follows
+/-- With no content-sensitive recovery or loss, positive drift follows
     the difference between peer mean belief and the current belief.
     This is social aggregation, not a truth-directed guarantee. -/
 theorem no_verification_drift_follows_peer_mean
+    {α : Type*} [LinearOrderedField α]
     (p q weight degree totalEvidence : α)
     (hEvidence : 0 < totalEvidence)
     (hUpdate : 0 < weight * degree) :
