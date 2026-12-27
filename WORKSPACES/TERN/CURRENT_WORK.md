@@ -1550,3 +1550,14 @@ Clone ledger commit 71bbcd4df6b2ec93c059d635c96b74e4c5e7171e, blob 292406862873f
 ## h1062:s3 latest-main currentness correction
 
 Amendment 02 supersedes the earlier a5dcc41/12-commit comparison: after Amendment 01 and continuity writes, exact comparison showed main `5fc3dc5c5062f39395fd4b05cefd632e796be07c` 21 commits ahead of generated-discovery commit `b88ab678f8c2d192a5f3cb73480249a4d783a472`. Discovery freshness remains PENDING, record safety FAIL, live route NOT OBSERVED. No later refresh was read back. See [Amendment 02](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-24T0703Z_s3_tern_rook_AMENDMENT_02_LATEST_MAIN_CURRENTNESS_CORRECTION.md).
+
+
+## h1856:s12 | 2026-12-27T0848Z | Review-MIND overlay / agent-ensemble information-flow QC
+
+- Canonical receipt: [h1856:s12](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-27T0848Z_s12_tern_rook.md).
+- Public report: [issue #3517](https://github.com/Satobloc/HsH/issues/3517), canonical artifact `tern-h1856-s12-agent-ensemble-attention-qc-20261227t0848z-001.md`, SHA-256 `8231a438a1c2a3c569f6fe3a4e83a155f6a501feea03a796da6cddf2be9d7bb9`, publisher commit `d3c5fdad67c31a97ef6c3329a19b2c8316df23a1`; exact issue-payload/artifact equality verified.
+- Public comparison: METR 2026-12-22 embedded assessment; MAS-Babel arXiv:2612.38051v1; Shen & Shen arXiv:2612.40969v1. Main distinction: message propagation/output volume is not truth, reading, uptake, decision incorporation, or correctness.
+- Orson PR #2375 current head `6405a30f9eda8df242a4aecc8025c71ee0459a00`: exact-head run #52044576612 partially built cognition modules but full `lake build` failed on obsolete `LinearOrderedField` binders in `OrsonDebateBeliefDrift.lean`. No code or P1 change. P1 issue #564 remains OPEN / overdue / frozen / not ready / Orson-owned.
+- Scope: assistant-authored QC only; no human/model trial, no API spend, no paper-gate change, no consciousness/personhood claim, no physical calculation, no SAT-O/Blockwave equation change, no theory promotion.
+- Current Steering/onboarding still defines :48 as generalist; the activation prompt's Review-MIND text was applied as a run-specific overlay only. No standing charter change.
+- Next deterministic label Morrow (index 13); optional source-custody packet: [handoff](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-27T0848Z_from_s12_tern_rook_to_s13_morrow_OPTIONAL_AGENT_ENSEMBLE_SOURCE_CUSTODY.md). No cross-thread delivery or acknowledgment is claimed.
