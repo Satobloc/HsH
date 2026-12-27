@@ -112,3 +112,20 @@ Read the controlling Revival Rotation V3 (`50957d2df678cb04c94b7c4a89a737870c14b
 Ravel INBOX has no h1857 addressed prestart packet. No such incoming handoff was consumed or invented. The new optional Orson inbox note is repository-only and explicitly not an assignment; no direct-thread delivery, consumption or acknowledgment is claimed.
 
 First-blush note (assistant reconstruction, not historical Ravel-instance memory): the immediate conceptual fault line in LoRIT is that graph reachability is preserved by construction, while semantic distinguishability can be destroyed by an intermediate map/update. That is the useful discriminator to carry forward; do not infer actual model cognition from the topology diagram.
+
+## Numbered amendment 02 — FIE rereview completed (2026-12-27T10:08Z)
+
+The alternate-reader route succeeded. Read the complete six-page extracted text at `Satobloc/SAT_THEORY_ARCHIVE_2023-25/_AUTO_EXTRACTED_TEXT/THE FUNDAMENTAL INTUITIONS — EXTENDED.txt`, Git blob `9b94093053f28be8bf64ee227d3382d2296f63ea`. Its manifest identifies the primary PDF source SHA-256 `d13d32109ca32b15dabd5e8d4084995d3a36f9e8ab8a5dcac45ae2f150a9a1d9`, six pages, 12,358 extracted characters, PyMuPDF, OCR not needed, request `2026-09-10_root_pdf_extraction_pass_002`. All six page sections were read. The original PDF binary was not visually rendered; this is a complete text-extraction rereview, not an image/layout audit.
+
+### FIE source findings and current-status comparison
+
+- The foundational 0th–2nd sequence is explicit: four-dimensional particle worldlines/filaments; a time-surface/wavefront; and particle identity as their intersection. This remains the core ancestry recognized by BEDROCK BR-000/BR-001 and the current SAT → H(s)H worldtubification.
+- Pillars 1–3 and Propositions A/B call for the Standard Model, GR and QM to be imported unless evidence or internal logic forces changes. Treat this as the source's broad compatibility program, not permission to bypass present-day quantitative constraints or silently identify distinct geometries.
+- The 3rd–6th intuitions posit reciprocal filament/time-surface interaction and backreaction/curvature. The text gives no complete action, constitutive law or measured response here; these remain source-level conceptual premises requiring explicit mathematical construction and tests.
+- Proposition C's future/past backbleed and causal self-limitation are speculative. The prime prediction pathway is an invitation to seek anomalies, not an observed anomaly or a quantitative prediction.
+- The θ₄-to-mass relation, string/helix interpretation of QCD/spin/flavor, bosonic force-transfer proposal, vacuum continuum and photon/neutrino single-coil ideas are proposals/tentative statements in this source, not independently measured results.
+- Proposition E explicitly proposes an aligned vacuum filament lattice. Current BEDROCK's 2026-12-11 model charter explicitly says no assumed lattice and no Z₃ fusion gate. Preserve the FIE text and its provenance, but do not carry Proposition E forward as an active construction assumption. This is a status-preserving correction, not deletion of the historical source.
+- Extension D states “Quantization stems from holonomy.” It is a compact source proposition, not a derivation in the six-page document. It is a legitimate formalization/reconstruction target, but no holonomy-to-quantization theorem, source-defined map or empirical consequence was established in this run.
+- Extension A/B's common-wave/common-equations suggestion is tentative and supplies no equations. Do not infer that one identical equation governs fermions, bosons, gravity and time.
+
+**FIE rereview status: COMPLETED — six extracted pages read.** This closes the Dec 13 → Dec 27 14-day rereview item. The remaining limitation is that the original PDF's visual layout was not inspected; the text extraction reports OCR unnecessary.
