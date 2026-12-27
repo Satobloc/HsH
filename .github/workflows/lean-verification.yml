@@ -7,7 +7,8 @@ on:
       - "FORMAL_VERIFICATION/**"
       - ".github/workflows/lean-verification.yml"
   push:
-    branches: [main]
+    # Branch-specific push fallback for exact-head verification of this existing draft PR.
+    branches: [main, sat-formalism-lean-gates-fixed-2026-12-11]
     paths:
       - "FORMAL_VERIFICATION/**"
       - ".github/workflows/lean-verification.yml"
