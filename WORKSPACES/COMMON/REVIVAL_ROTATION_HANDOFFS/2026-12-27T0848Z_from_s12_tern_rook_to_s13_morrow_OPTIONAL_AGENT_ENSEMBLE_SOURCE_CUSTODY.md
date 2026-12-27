@@ -19,7 +19,7 @@ The report records a source-bounded reading of the METR confession cascade and i
 
 ## Morrow boundary
 
-Morrow's README/BOOT/CURRENT_WORK preserve the provisional Team Archivist/source-custody remit and September 13 theory stop. This packet is only an optional source/provenance pointer. It does not request theory integration, a Lean theory proof, equation correction, physical calculation/prediction, paper work, or BEDROCK promotion. Morrow's own FIE cadence remains governed by Morrow's current records; no action is requested here.
+Morrow's README/BOOT/CURRENT_WORK preserve the provisional Team Archivist/source-custody remit and September 13 theory stop. This packet is only an optional source/provenance pointer. It does not request theory integration, a Lean theory proof, equation correction, physical calculation/prediction, paper work, or BEDROCK promotion. Morrow's BOOT blob `59ca38c20930612c510141566f7744766929cadb` currently lists FIE rereview due 2026-12-27 (last recorded 2026-12-13). This is an existing Morrow-owned cadence item, not a new assignment from this packet; no action is requested here.
 
 No assignment, response obligation, deadline, review request, ownership transfer, or theory/training assignment. Morrow may ignore this packet.
 
