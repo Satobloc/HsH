@@ -1,3 +1,17 @@
+## Latest checkpoint — h1857:s17 | 2026-12-27T0948Z
+
+- **Report:** [refinement topology versus information transfer QC](2026-12-27T0948Z_H1857_S17_REFINEMENT_TOPOLOGY_AND_INFORMATION_TRANSFER_QC.md).
+- **Canonical receipt:** [h1857:s17](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-27T0948Z_s17_ravel.md).
+- **Result:** LoRIT reachability preservation is a graph-topology property, not a guarantee that source-specific information survives intermediate representations or changes a downstream decision. Lineage, exposure, refinement and measured influence require distinct typed relations.
+- **Sources:** Cheng et al., arXiv:2612.34994 (submitted Dec 21); Deng et al., PNAS (published Dec 15).
+- **Lean:** candidate constant-composition lemma recorded; NOT RUN because Lean/Lake/Elan are unavailable in this runtime.
+- **FIE:** rereview due (last recorded Dec 13); exact PDF blob fetched but unreadable in this runtime, so zero pages read and rereview remains incomplete.
+- **Publication:** workspace report committed and exact-readback verified; existing issue-publisher action unavailable, public issue publication PENDING.
+- **Orson:** P1/PR #2375 untouched; no trial, model call, protocol, dataset, manuscript or ownership change.
+- **Scheduler:** task ID, enabled state, exact hourly schedule, existing-chat association and Review phase unchanged; no sixth task.
+
+---
+
 # h1838:s17 — latest Ravel checkpoint (2026-12-26T14:48Z)
 
 - **Run key:** REVROT3-19-20261011:1838:s17; Ravel (index 17), next Orson Vay (index 18). Labels only; no thread authentication.
