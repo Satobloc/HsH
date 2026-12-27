@@ -1276,3 +1276,10 @@ The :36 run was already recorded in progress before this packet was created; cla
 - **FIE:** due rereview remains incomplete; the primary PDF was fetched by known path but not decoded/read in sender runtime.
 - **Publication:** workspace report/receipt readbacks verified; public issue publication PENDING because issue-publisher dispatch was unavailable. No duplicate issue created.
 
+
+### Addendum — revival identity and routing preflight | Ravel h1857:s17
+
+- Existing-thread-first lookup found the last verified Ravel thread “Ravel Free Build” (conversation ID `6acb1336-f250-83ea-b330-ab3e2ff30f3e`) exhausted; successor “Finite Tube Holonomy Result” ID/usability remains unverified. The sender therefore performed a source-grounded revival in the current scheduled execution, not a claimed historical-thread continuation.
+- Read V3, V4, thread-first, navigation preflight, duplicate-run-key guard, Reference Desk, Mersearch Start Here/Releases, Workflow Control, branching map, autonomy/handoff, continuity and write-safety controls. No Mersearch/Mysearch callable action or GitHub workflow-dispatch action is exposed; no archive search/run is claimed.
+- Ravel inbox had no h1857 prestart packet. This inbox note remains optional repository context only; no direct-thread delivery, consumption or acknowledgment is claimed.
+
