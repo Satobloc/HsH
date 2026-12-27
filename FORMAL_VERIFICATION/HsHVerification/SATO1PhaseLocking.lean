@@ -30,6 +30,7 @@ theorem relativePhase_drift
       relativePhase k₁ k₂ phi₁ phi₂ lambda₁ =
       (k₁ - k₂) * (lambda₂ - lambda₁) := by
   simp [relativePhase, modePhase]
+  ring
 
 /-- If relative phase is constant for every affine-parameter value, the
     two wavenumbers must be equal. -/
