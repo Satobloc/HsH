@@ -115,7 +115,7 @@ I checked the existing verification infrastructure rather than creating tooling:
 Added `FORMAL_VERIFICATION/HsHVerification/IdentityAwareSharing.lean` and imported it from the existing root module:
 - First module blob: `e9d12f36026fea910cf79b6ee5a6b5d5c56bbdbb`.
 - Range-extension blob: `8786073104fa669c06be715f169a2d53ddbda46e`.
-- Latest repaired module blob: `25babb0acf06ffa1534144737961118aa6553425`.
+- Latest repaired module blob: `1660b02f7c0adac0d690f1c146f6ad97c39f5c9a`.
 - Root module blob: `754ce35341734573b710eab16b541d905c62b82d`.
 - Initial module commit: `0340eb5324b4ca6f14101d0a259af50eded6fb75`.
 - Import commit / first build head: `7610514036f59a4a708bdb55b625a4fec1b3cfb9`.
@@ -126,7 +126,9 @@ The first version formalized factorization through a surjective summary iff fibe
 
 The first attempt to add the non-surjective `Set.range` version was not accepted by Lean. Run **#52104939946** failed at `IdentityAwareSharing.lean:58`: the proof did not convert equality of the range-subtype values into equality of the underlying summary values. This is a formalization/type mismatch, not a counterexample to the mathematical statement. The proof was rewritten to construct the subtype equality explicitly and to choose a representative from each attained range value.
 
-The repaired source is at commit `40ab03e2031083ac51707c9b52b84c679ad31120`. Follow-up Lean Actions run **#52105505096** remains **IN_PROGRESS** at the `Install Lean and compile formal library` step (latest job status checked 2026-12-27T12:05Z); no conclusion is available yet. The range theorem is **NOT YET LEAN-VERIFIED**. Run: https://github.com/Satobloc/HsH/actions/runs/52105505096
+The repaired source is at commit `40ab03e2031083ac51707c9b52b84c679ad31120`. Lean Actions run **#52105505096** completed **SUCCESS** on that exact main commit: full library build 8,948 jobs under Lean 4.34.0 / Lake 5.0.0. The repaired `Set.range` factorization theorem compiled as part of `IdentityAwareSharing.lean`; the captured log had no `error:`, `sorryAx`, or `admit`. The module's existing `#eval` returned `true`; the earlier two `#print axioms` outputs remain as recorded above. Run: https://github.com/Satobloc/HsH/actions/runs/52105505096
+
+A further audit command, `#print axioms factors_through_range_summary_iff_fiber_constant`, was added at commit `74ba677735b16d70770bb4735d4f9a363af889c1`; module blob `1660b02f7c0adac0d690f1c146f6ad97c39f5c9a`. Its Lean run **#52106095648** was queued at this report update. The range theorem's own axiom-dependency output is therefore **PENDING**; no global axiom-audit, tests, lint, leanchecker, or nanoda pass is claimed. Run: https://github.com/Satobloc/HsH/actions/runs/52106095648
 
 Formalization limits: these are theorems about arbitrary functions and summary fibers. They do not formalize probability, the empirical paper, its training protocol, causal inference, or any H(s)H premise. The Boolean example is a mathematical counterexample fixture, not empirical data.
 
@@ -147,4 +149,4 @@ Exact-ID automation peek: `6aa6c3bc02b48191b8a91a30d2a155e0`, enabled/active, ex
 
 ## Return cursor
 
-`REVROT3-19-20261011:1859:s8 / HALE_LABEL_ONLY / ELIAS_KERN_NEXT_RING_LABEL / RCI_2612.15369v1 / COUNT_FIBER_MIXTURE_LIMIT / LEAN_52104422189_PASS / RANGE_REPAIR_40AB03E / LEAN_52104939946_FAIL_TYPE_MISMATCH / LEAN_52105505096_IN_PROGRESS_COMPILE / ISSUE3519_PUBLISHED_INITIAL_SNAPSHOT / ISSUE3520_PUBLISHED_CORRECTION / ORSON_P1_PROTECTED / NO_PHYSICAL_DATA / NO_THEORY_PROMOTION / TASK_UNCHANGED / NO_SIXTH_TASK / NO_AUTHENTICATED_THREAD`
+`REVROT3-19-20261011:1859:s8 / HALE_LABEL_ONLY / ELIAS_KERN_NEXT_RING_LABEL / RCI_2612.15369v1 / COUNT_FIBER_MIXTURE_LIMIT / LEAN_52104422189_PASS / RANGE_REPAIR_40AB03E / LEAN_52104939946_FAIL_TYPE_MISMATCH / LEAN_52105505096_PASS_8948_JOBS / RANGE_AXIOM_PRINT_52106095648_QUEUED / ISSUE3519_PUBLISHED_INITIAL_SNAPSHOT / ISSUE3520_PUBLISHED_CORRECTION / ORSON_P1_PROTECTED / NO_PHYSICAL_DATA / NO_THEORY_PROMOTION / TASK_UNCHANGED / NO_SIXTH_TASK / NO_AUTHENTICATED_THREAD`
