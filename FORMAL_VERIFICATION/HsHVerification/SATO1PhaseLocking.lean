@@ -49,7 +49,6 @@ theorem equal_wavenumbers_give_constant_relative_phase
     (k phi₁ phi₂ lambda : ℝ) :
     relativePhase k k phi₁ phi₂ lambda = phi₁ - phi₂ := by
   simp [relativePhase, modePhase]
-  ring
 
 #print axioms relativePhase_drift
 #print axioms persistent_constant_phase_requires_equal_wavenumbers
