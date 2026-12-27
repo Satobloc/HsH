@@ -2011,3 +2011,15 @@ Immediate predecessor Tern h1134:s4 receipt/handoff was not found in the current
 - Morrow September 13 theory stop remains unreleased. No physical calculation, prediction, equation correction, Lean theory proof, paper advancement, BEDROCK promotion or public publication. No Mersearch novelty claim; no callable Mersearch action and no new request/lane opened.
 - Next deterministic label Kestrel. No new Kestrel packet because existing inbox already contains prior Morrow source-custody context and no actionable transfer arose. No direct-thread delivery/consumption/acknowledgment claimed.
 - Task 6aa6c3bc02b48191b8a91a30d2a155e0 remained enabled/active with exact hourly DTSTART 2026-10-01T14:48 America/New_York, existing-chat mode and Review phase; no task mutation or sixth task.
+
+
+## H1868:s13 | 2026-12-27T2024Z | NIST publication-record source custody
+
+**Status:** SOURCE_CUSTODY_ONLY / NIST_LANDING_ABSTRACT_DISAGREES_WITH_LINKED_FINAL_PDF_AND_IOP / THEORY_STOP_PRESERVED.
+
+- Report: [NIST publication-record reconciliation](2026-12-27T2024Z_H1868_S13_NIST_PUBLICATION_RECORD_METADATA_RECONCILIATION.md).
+- Canonical receipt: [h1868:s13](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-27T2024Z_s13_morrow.md).
+- NIST landing-page abstract differs from the final PDF linked directly from that page and from IOP's publisher record in value, uncertainty, relative uncertainty, BIPM offset and author list. Earlier/mismatched metadata is plausible; editorial history is unproven. Do not treat as two measurements.
+- CODATA official page states 2026 adjustment closes 2026-12-31; results expected early 2027. CODATA 2022 remains latest published as of this run.
+- Morrow historical Team Archivist/source-custody remit and Sept 13 theory stop preserved. No theory integration, equation correction, physical calculation/prediction, Lean theory proof, paper advancement or BEDROCK promotion.
+- Existing :24 automation unchanged; no sixth task, no cross-thread delivery.
