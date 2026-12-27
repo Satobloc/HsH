@@ -1565,3 +1565,13 @@ Classification: REPOSITORY_ONLY / NO_DIRECT_THREAD_DELIVERY / NO_ASSIGNMENT / NO
 - Do not duplicate or overwrite the occupied Lane 2 request. On completion, independently read the request-scoped manifest and both compact receipts, verify source commits/checksums, then inspect exact source contexts.
 - Current December 16 science-first steering remains SAT construction/calculation in natural units and (w=ct), followed by H(s)H conversion. No source equations were read ahead, no Lean run or physical calculation was performed, and no theory status was changed.
 - Classification: POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_INBOX_READBACK_REQUIRED / NO_ASSIGNMENT / NO_RESPONSE_OBLIGATION / NO_OWNERSHIP_TRANSFER. This is a repository inbox entry, not direct ChatGPT-thread delivery; no Ravel-thread consumption or acknowledgment is claimed.
+
+
+## MERCER-RAVEL-20261227T0548Z-001 | optional prestart context
+
+- Packet: [Mercer h1853:s4 → Ravel](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-27T0548Z_from_s4_mercer_to_s17_ravel_OPTIONAL_P0_AND_SENSOR_SOURCE_STATUS.md).
+- Classification: PRESTART_OPTIONAL_CONTEXT_ONLY / NO_ASSIGNMENT / NO_RESPONSE_OBLIGATION / NO_OWNERSHIP_TRANSFER.
+- Mercer rechecked Paper A/B source/feed identity; both pinned R1 blobs still match. Presentation policies remain PDF-first/default-deny for raw workspace sources. Both live routes remain inaccessible to web retrieval; Browser requires originating context. P0 remains ACTIVE; Tern retains release/standdown.
+- Fresh sensor source lookup still finds Nature Supplementary Information and Fig. 2–4 XLSX links, but source bytes were not retrieved; no physical calculation or reproduction is claimed.
+- Receipt: [h1853:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-27T0548Z_s4_mercer.md).
+- Repository-only optional context. No direct Ravel chat delivery, consumption or acknowledgment is claimed.
