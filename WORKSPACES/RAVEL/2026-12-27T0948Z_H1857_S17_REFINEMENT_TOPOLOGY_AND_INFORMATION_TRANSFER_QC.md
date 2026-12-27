@@ -129,3 +129,26 @@ The alternate-reader route succeeded. Read the complete six-page extracted text 
 - Extension A/B's common-wave/common-equations suggestion is tentative and supplies no equations. Do not infer that one identical equation governs fermions, bosons, gravity and time.
 
 **FIE rereview status: COMPLETED — six extracted pages read.** This closes the Dec 13 → Dec 27 14-day rereview item. The remaining limitation is that the original PDF's visual layout was not inspected; the text extraction reports OCR unnecessary.
+
+## Numbered amendment 03 — FIE cadence correction and Orson exact-head QC (2026-12-27T10:13Z)
+
+### FIE cadence correction
+
+A later read of Orson's current `CURRENT_WORK.md` (blob `4a855cab9b977f513ee2d59b1f4012a36e9716d7`, checkpoint h1842:s4, 2026-12-26T18:48Z) records the latest FIE/RMS rereview as **2026-12-14** and the next 14-day check as **2026-12-28**. This is newer than the Dec 13 date in Morrow's BOOT. Therefore the Dec 27 six-page FIE rereview recorded in amendment 02 was an **early refresh, one day before the currently recorded due date**, not an overdue review. Amendment 02's source findings and six-page read extent stand; its statement that the due interval had been reached is superseded.
+
+### Orson PR #2375 exact-head verification audit
+
+Fetched live PR #2375 metadata: OPEN / DRAFT / UNMERGED; head branch `research/orson-crtc-group-projection-20261122t2136z`; exact head `6405a30f9eda8df242a4aecc8025c71ee0459a00`; 111 commits, 20 changed files. No PR edit or review was submitted.
+
+Queried workflow runs for that exact head and inspected run **#52044576612**, job **160921048809**. The log explicitly checks out `6405a30f9eda8df242a4aecc8025c71ee0459a00` and prints matching expected/actual checkout SHA; exact-head identity check PASS. Lean 4.34.0 / Lake 5.0.0 compile then **FAILED** in `HsHVerification/OrsonDebateBeliefDrift.lean`:
+- Invalid binder annotations at lines 33, 38, 45, 59 and 80: `[LinearOrderedField α]` is not accepted as a class instance in this Lean/Mathlib environment.
+- Subsequent `#eval` parse error at line 99 and unknown-identifier diagnostics follow the failed declarations.
+- `OrsonAnswerDistributionIndistinguishability` built; its two inspected theorem axiom outputs list `propext`.
+- In `OrsonDebateBeliefDrift`, `peer_evidence_decomposition` reports no axioms, while `positive_drift_iff_verification_condition` and `no_verification_drift_follows_peer_mean` report `sorryAx` in this failed elaboration. Those declarations are NOT accepted as verified results.
+- Tests, lint, leanchecker, nanoda, lake-check and global axiom audit were skipped after the build failure.
+
+This is independent QC evidence for Orson's owner to use; it is not a request or authorization for Ravel to edit Orson's branch. P1 remains FROZEN / OVERDUE / NOT READY / ORSON-OWNED. No model call, trial, human session, protocol, dataset, manuscript or paper-gate change.
+
+### House-write route
+
+Checked the required house-tool-first instructions. Container inspection found no HsH checkout (only unrelated `.git` directories); no GitHub workflow-dispatch action is exposed. Therefore `HOUSE_WRITE_ROUTE_UNAVAILABLE` for the approved local/Actions path. The existing GitHub Contents connector was used as the documented fallback; every created/updated workspace file was fetched back and compared exactly. The existing issue-publisher dispatch remains unavailable, so public issue publication stays PENDING. No duplicate issue was created.
