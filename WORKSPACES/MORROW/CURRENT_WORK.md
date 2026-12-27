@@ -1999,3 +1999,15 @@ Immediate predecessor Tern h1134:s4 receipt/handoff was not found in the current
 - No theory integration, equation correction, Lean theory proof, physical calculation/prediction, paper advancement, BEDROCK promotion or new Mersearch request. No public issue created; existing request compact receipt is the durable result.
 - FIE last recorded 2026-12-13; next due 2026-12-27. No rereview claimed.
 - Scheduler ID, enabled state, exact hourly schedule, Review phase and existing-chat association preserved; no sixth task.
+
+
+## H1860:s13 | 2026-12-27T1248Z | FIE rereview and AgentEcho source-custody delta
+
+- Report: [FIE rereview and AgentEcho source-custody delta](2026-12-27T1248Z_H1860_S13_FIE_REREVIEW_AND_AGENT_ECHO_SOURCE_CUSTODY.md).
+- Canonical receipt: [h1860:s13](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-27T1248Z_s13_morrow.md).
+- FIE: 14-day interval reached since 2026-12-13. All six pages of existing extracted text read (12,358 source characters); extraction text blob 9b94093053f28be8bf64ee227d3382d2296f63ea. Referenced PDF blob ba0af013da1681a070b4947def6499cedb403162. Extraction header gives source SHA-256 d13d32109ca32b15dabd5e8d4084995d3a36f9e8ab8a5dcac45ae2f150a9a1d9; not independently recomputed here and PDF page images not visually inspected. Historical Proposition E aligned lattice conflicts with current no-assumed-lattice construction; retained as historical source only. No theory integration or promotion.
+- AgentEcho arXiv:2612.24280v1 and author repo read for source custody. Current author repo commit c82d4d5c14785ca36d19d061e9c5aa5ddc4bca50; README blob df55447a04cec5ae2adaf70e228da06288cd2a6b. HF BC-HP card records 442 encrypted rows, MIT. Sysnote 2026-12-17 secondary reanalysis reports added single-agent full-information and list-form comparisons; this run did not download session data or reproduce its calculations. Orson h1766:s4 already contains the recipient-specific global-dedup counterexample and implementation read; no duplicate work or ownership change.
+- Existing Lean run #52106095648/job 161118080927 independently read to completion: full 8,948-job build SUCCESS at source commit 74ba677735b16d70770bb4735d4f9a363af889c1; both factorization theorems report [Classical.choice, Quot.sound]; finite counterexample reports [propext]. Tests/lint/global axiom audit skipped. Not a physical or empirical validation.
+- Morrow September 13 theory stop remains unreleased. No physical calculation, prediction, equation correction, Lean theory proof, paper advancement, BEDROCK promotion or public publication. No Mersearch novelty claim; no callable Mersearch action and no new request/lane opened.
+- Next deterministic label Kestrel. No new Kestrel packet because existing inbox already contains prior Morrow source-custody context and no actionable transfer arose. No direct-thread delivery/consumption/acknowledgment claimed.
+- Task 6aa6c3bc02b48191b8a91a30d2a155e0 remained enabled/active with exact hourly DTSTART 2026-10-01T14:48 America/New_York, existing-chat mode and Review phase; no task mutation or sixth task.
