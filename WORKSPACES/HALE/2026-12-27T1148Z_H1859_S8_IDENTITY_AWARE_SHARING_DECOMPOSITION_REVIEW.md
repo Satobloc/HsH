@@ -112,16 +112,23 @@ I checked the existing verification infrastructure rather than creating tooling:
 - Math Hopper issue #578 remains open with its original source-ingest gates; no request or status was changed.
 - No fork, new dependency, paid service or new tool was created.
 
-Added `FORMAL_VERIFICATION/HsHVerification/IdentityAwareSharing.lean` and imported it from the existing root module. The formalized theorem is the factorization/fiber-constancy equivalence for a surjective summary. A second theorem gives a Boolean counterexample: two states with the same constant count summary can have different outcomes. The module includes `#eval` and `#print axioms` commands.
+Added `FORMAL_VERIFICATION/HsHVerification/IdentityAwareSharing.lean` and imported it from the existing root module:
+- First module blob: `e9d12f36026fea910cf79b6ee5a6b5d5c56bbdbb`.
+- Range-extension blob: `8786073104fa669c06be715f169a2d53ddbda46e`.
+- Latest repaired module blob: `25babb0acf06ffa1534144737961118aa6553425`.
+- Root module blob: `754ce35341734573b710eab16b541d905c62b82d`.
+- Initial module commit: `0340eb5324b4ca6f14101d0a259af50eded6fb75`.
+- Import commit / first build head: `7610514036f59a4a708bdb55b625a4fec1b3cfb9`.
+- Range-codomain extension commit: `6bd7abfc609029bd6828e93a79a507c3ee66d62a`.
+- Repair commit: `40ab03e2031083ac51707c9b52b84c679ad31120`.
 
-Source blob for the new module: `e9d12f36026fea910cf79b6ee5a6b5d5c56bbdbb`.  
-Root module blob: `754ce35341734573b710eab16b541d905c62b82d`.  
-Commit containing the new module: `0340eb5324b4ca6f14101d0a259af50eded6fb75`.  
-Commit importing it into the build: `7610514036f59a4a708bdb55b625a4fec1b3cfb9`.
+The first version formalized factorization through a surjective summary iff fiber constancy, plus a Boolean counterexample. Lean Actions run **#52104422189** completed SUCCESS on main commit `7610514036f59a4a708bdb55b625a4fec1b3cfb9`: full library build 8,948 jobs, Lean 4.34.0 / Lake 5.0.0; the module built and `#eval` returned `true`. `#print axioms` reported `[Classical.choice, Quot.sound]` for the surjective-summary theorem and `[propext]` for the Boolean counterexample. No `sorryAx`, `admit`, or `error:` occurred in that captured job log. Tests, lint, leanchecker, nanoda, and the separate global axiom-audit step were skipped. Run: https://github.com/Satobloc/HsH/actions/runs/52104422189
 
-GitHub Actions Lean run **#52104422189** started on exact main commit `7610514036f59a4a708bdb55b625a4fec1b3cfb9`. At report preparation it was **IN_PROGRESS** at checkout; no compile result is claimed yet. The current CI workflow builds the full existing Lean library on main pushes. Exact-head run: https://github.com/Satobloc/HsH/actions/runs/52104422189
+The first attempt to add the non-surjective `Set.range` version was not accepted by Lean. Run **#52104939946** failed at `IdentityAwareSharing.lean:58`: the proof did not convert equality of the range-subtype values into equality of the underlying summary values. This is a formalization/type mismatch, not a counterexample to the mathematical statement. The proof was rewritten to construct the subtype equality explicitly and to choose a representative from each attained range value.
 
-Formalization limits: the theorem is about arbitrary functions and a surjective summary. It does not formalize probability, the empirical paper, the training protocol, causal inference, or any H(s)H premise. The Boolean example is a mathematical counterexample fixture, not empirical data.
+The repaired source is at commit `40ab03e2031083ac51707c9b52b84c679ad31120`. Follow-up Lean Actions run **#52105505096** was queued at report update; no compile claim is made for the range theorem until this exact commit's run succeeds. Run: https://github.com/Satobloc/HsH/actions/runs/52105505096
+
+Formalization limits: these are theorems about arbitrary functions and summary fibers. They do not formalize probability, the empirical paper, its training protocol, causal inference, or any H(s)H premise. The Boolean example is a mathematical counterexample fixture, not empirical data.
 
 ## 6. Project boundaries and non-actions
 
@@ -130,7 +137,7 @@ Formalization limits: the theorem is about arbitrary functions and a surjective 
 - No physical system, dataset, measurement, fit, prediction, CODATA comparison or physical calculation.
 - No SAT-O or Blockwave original equation was searched, reproduced, corrected or changed; no source hash/date claim is made.
 - No BEDROCK promotion, theory change, manuscript edit, Orson ownership change, or P1/P2/P3 gate advancement.
-- No issue was created. Public issue publication remains PENDING because this runtime exposes GitHub reads and contents writes but no existing publisher dispatch action.
+- The first report snapshot was submitted through the existing issue publisher as issue [#3519](https://github.com/Satobloc/HsH/issues/3519). Publisher run #52105400174 completed SUCCESS and published `WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/hale-h1859-s8-identity-aware-rci-20261227-001.md`, commit `cbe8993172a7099cb48221503405f1a1abb70483`, SHA-256 `f01432fe389f6373acae49c545ac0716504d0d3a139dd7c2a53658270cc593b9`. That immutable first snapshot predates the Lean build results and contains an outdated publication-status sentence; a distinct correction addendum will supersede those status details. No duplicate issue or overwrite will be attempted.
 - No cross-thread message to Hale or Elias Kern is claimed.
 
 ## 7. Scheduler
@@ -139,4 +146,4 @@ Exact-ID automation peek: `6aa6c3bc02b48191b8a91a30d2a155e0`, enabled/active, ex
 
 ## Return cursor
 
-`REVROT3-19-20261011:1859:s8 / HALE_LABEL_ONLY / ELIAS_KERN_NEXT_RING_LABEL / IDENTITY_AWARE_SHARING / RCI_2612.15369v1 / COUNT_FIBER_MIXTURE_LIMIT / RANGE_CODOMAIN_EXTENSION / LEAN_52104422189_PASS_8948_JOBS / LEAN_52104939946_PENDING / NO_GLOBAL_AXIOM_AUDIT / ISSUE_PUBLICATION_PENDING / ORSON_P1_PROTECTED / NO_PHYSICAL_DATA / NO_THEORY_PROMOTION / TASK_UNCHANGED / NO_SIXTH_TASK / NO_AUTHENTICATED_THREAD`
+`REVROT3-19-20261011:1859:s8 / HALE_LABEL_ONLY / ELIAS_KERN_NEXT_RING_LABEL / RCI_2612.15369v1 / COUNT_FIBER_MIXTURE_LIMIT / LEAN_52104422189_PASS / RANGE_REPAIR_40AB03E / LEAN_52104939946_FAILURE_TYPE_MISMATCH / LEAN_52105505096_QUEUED / PUBLISHED_SNAPSHOT_ISSUE3519 / CORRECTION_ADDENDUM_PENDING / ORSON_P1_PROTECTED / NO_PHYSICAL_DATA / NO_THEORY_PROMOTION / TASK_UNCHANGED / NO_SIXTH_TASK / NO_AUTHENTICATED_THREAD`
