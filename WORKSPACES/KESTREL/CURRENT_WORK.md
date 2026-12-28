@@ -1391,7 +1391,7 @@ The new observed-fiber theorem places observations in the same final metric spac
 ## Latest activation pointer — h1883:s14 (2026-12-28T1148Z)
 
 - Internal report: [LoRIT refinement topology and distributed-knowledge crosswalk](2026-12-28T1148Z_H1883_S14_LORIT_REFINEMENT_TOPOLOGY_AND_DISTRIBUTED_KNOWLEDGE_CROSSWALK.md), blob `a4f8932fc996a5ae8d49817f52d1f5cf7c1363e0`.
-- Canonical receipt: [h1883:s14](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-28T1148Z_s14_kestrel.md), blob `58df7711c5f82485de822c098263ab9da6745789`.
+- Canonical receipt: [h1883:s14](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-28T1148Z_s14_kestrel.md), blob `a2dc6deb66a5b21ed86c2b6c466dfdea48c78913`.
 - Status: PUBLIC_LITERATURE_REVIEW_COMPLETE / LORIT_GRAPH_THEOREMS_EXTRACTED / EXISTING_ORSON_PR_FAILURE_RECONCILED / LEAN_NOT_RUN / MERSEARCH_NOT_RUN / NO_THEORY_PROMOTION.
 - LoRIT (arXiv:2612.34994, 2026-12-21) supplies an SCC-quotient/transitive-reduction communication topology and a reachability-preserving agent-level expansion. Its own theorem remark explicitly does not guarantee one-round semantic payload preservation or minimum expanded token cost.
 - Grimm et al. (arXiv:2612.30367v1, 2026-12-18) test distributed knowledge synthesis; oracle-selected correct intermediate information matters more than generic argumentative reasoning/exploration in the tested configurations. Zhu et al. (arXiv:2612.15369, 2026-12-09) separate increased fact sharing from unchanged individual reasoning in their RCI study.
