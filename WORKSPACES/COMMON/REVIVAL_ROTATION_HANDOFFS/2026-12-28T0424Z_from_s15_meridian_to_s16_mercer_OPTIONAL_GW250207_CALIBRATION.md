@@ -34,3 +34,18 @@ Full source map: https://github.com/Satobloc/HsH/issues/3530
 Publisher artifact SHA-256: a4e51312a08686d6fdb33e38941c2579545ebf9877a83d20c7659682afc5f9b9
 
 No cross-thread delivery is available or claimed.
+
+
+## Additional paper/data-release details
+
+L1/V1 use in-situ measured calibration priors; H1 uses the wide prior. The Zenodo record includes FTI and TIGER GW250207 parameterized-deviation products for both no-calibration and wide-calibration cases. The paper reports mild biases when calibration uncertainty is ignored and says wide priors mitigate false GR-violation claims. These products are useful standard-reference baselines, not H(s)H waveform tests.
+
+Listed Zenodo MD5s (not locally verified):
+- cal_env.tar.gz 7813adefb467a79687f99f83b49a223f
+- calibration.tar.gz b0c35700064d3feedf74a43c3fe699c2
+- GW250207_combinedPHM_cal_metafile.hdf5 5e23817816eb9045dbc54da1477e2d45
+- combined_samples.tar.gz 2f1586cdfc7f49d8738dd5ccb6ac1275
+- residuals.tar.gz 140624a7c69af115c44023fa552b5c2
+- notebooks.tar.gz e16ec900a47b46592893f857517f5c33
+- fti.tar.gz 0d8407b52fe459d6af1ba84a9c0b3d90
+- tiger.tar.gz f13c2af8aef2b76d8c2b1573aafe62a3
