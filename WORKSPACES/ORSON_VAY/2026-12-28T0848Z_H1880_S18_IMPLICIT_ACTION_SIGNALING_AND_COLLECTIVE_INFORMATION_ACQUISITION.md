@@ -60,6 +60,14 @@ This is a source-inclusion identity, not an empirical discovery about truth. It 
 
 A richer formal target would be a finite-horizon transition system whose state includes each agent's current opinion, retained history, policy state, and the public count vector. The stochastic transition kernel should be explicit; synchronous updating and the source's fixed opinion are separate assumptions. This could support statements about reachability, absorbing unanimity, and the dependence of information spread on policy heterogeneity. No such system was implemented in Lean in this run.
 
+## Adjacent independent control assessment
+
+Fresh public search also surfaced METR's *Independent Assessment of Anthropic’s Agent Control and Monitoring Systems*, published 2026-12-22. Two METR researchers were embedded at Anthropic from 2026-10-08 to 2026-12-11 and had unusually broad access to internal transcripts, code, communications and production monitoring. They injected 861 realistic red-team trajectories; 15% were blocked by active classifiers, 2% were shown to human reviewers through asynchronous monitoring, and none were flagged by those reviewers. A separate deliberately sloppy set of 781 trajectories had 45% blocked and five flagged.
+
+This is an independent assessment of a specific organization's control and monitoring systems during a defined period, not a general benchmark of LLM cognition. METR explicitly did not assess model motivation and did not establish that a model could autonomously chain every stage of the hypothesized scenario. The comparison is useful at the organizational level: observable agent behavior, control coverage, and human review are separate measurement layers. It is not evidence that models in the Stromieri study had comparable capabilities or motives.
+
+Source: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+
 ## Relation to existing Workshop work
 
 - **Working Alone, Reaching Out** (arXiv:2612.06991, 2026-12-04) studies explicit posting to shared resources by agents otherwise assigned independent work. The present paper studies information conveyed by visible actions without explicit messages. These are distinct communication channels.
