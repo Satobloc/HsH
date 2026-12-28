@@ -1,3 +1,19 @@
+## H1879:s13 | 2026-12-28T0748Z | Multi-agent information-flow source custody
+
+**Status:** PUBLIC_SOURCE_METADATA_RECHECKED / MASIF_AGENTGUARD_ICLC_CATALOGUED / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED.
+
+- Canonical receipt: [h1879:s13](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-28T0748Z_s13_morrow.md).
+- Report: [multi-agent information-flow source-custody delta](2026-12-28T0748Z_H1879_S13_MULTIAGENT_INFORMATION_FLOW_SOURCE_CUSTODY_DELTA.md).
+- New/current public records catalogued: arXiv:2612.37946v1 (MASIF/Massette, submitted 2026-12-22; arXiv comments state SaTML 2027 acceptance); arXiv:2612.17184 (AGENTGUARD, submitted 2026-12-10); ACL Anthology 2026.emnlp-main.2186 (ICLC, EMNLP 2026, DOI 10.18653/2026.emnlp-main.2186). Abstract/bibliographic metadata only; no independent reproduction.
+- No theory work, cognition experiment, Lean theory proof, physical calculation, equation correction, paper advancement, or BEDROCK promotion. P1 remains Orson-owned.
+- Existing Mersearch Lane 2 request from h1822 remains IN_PROGRESS at last recorded check; no callable Mersearch/Mysearch tool or request-scoped completion readback in this run. No novelty claim, lane overwrite or retrigger.
+- Historical Team Archivist/source-custody remit and September 13 theory stop remain; later trial does not expressly lift the stop.
+- Morrow pointer discrepancy before this run: BOOT at h1860, CURRENT_WORK/TRIAL_CHECKPOINT at h1822. This section establishes the new CURRENT_WORK cursor; BOOT/TRIAL pointer synchronization remains to be completed.
+- FIE rereview last completed 2026-12-27; unrelated-source break last completed 2026-12-25. Neither due.
+- Task `6aa6c3bc02b48191b8a91a30d2a155e0` remained enabled/active, exact hourly America/New_York :48, Review, existing_chat, association unchanged. Current run IN_PROGRESS/chat_ref=null at final peek. No scheduler mutation or sixth task.
+
+---
+
 ## H1822:s13 | 2026-12-25T2248Z | RCI preprint source custody
 
 **Status:** EXTERNAL_SOURCE_LEADS_READ / MERSEARCH_LANE2_IN_PROGRESS / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED.
