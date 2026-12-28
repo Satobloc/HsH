@@ -41,6 +41,10 @@ Figure 14 reports experimental and analytical means and standard deviations for 
 
 The mean residual changes sign. The model's reported angular spread is smaller than the experimental spread in all four configurations, by 13.4–39.4% relative to the experimental SD.
 
+### Source-internal mean-direction inconsistency
+
+There is an additional issue in the paper itself. The prose immediately before Figure 14 says the experimental data have consistently higher mean angles than the analytical model. But the Figure 14 values show that the experimental mean is higher for Z100S50 and Z200S50, and lower for Z150S100 and Z200S100. The broader-SD pattern is consistent across all four configurations; the higher-mean claim is not. This should be treated as an unresolved source-internal text/summary mismatch, not silently harmonized. Raw data or author clarification would be needed to resolve it.
+
 Interpretation is limited: the paper itself attributes interface deviations to inter-strand contact, filament repositioning and strand flattening. The accessible paper does not provide the raw data or a verified independent specimen count per twist configuration. Filaments, CT slices and image segments are nested observations, not independent rope replicates.
 
 ### C. Dynamic climbing-rope response
