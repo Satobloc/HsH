@@ -94,7 +94,7 @@ theorem no_verification_drift_follows_peer_mean
       linarith
     exact h.mpr hcondition
 
-/-- Exact rational execution example for the scalar formula:
+/- Exact rational execution example for the scalar formula:
     p=2/5, q=3/5, recovery=1/2, loss=1/10,
     weight=1, degree=4, total evidence=10. -/
 #eval verificationAwareDrift (α := ℚ) (2/5) (3/5) (1/2) (1/10) 1 4 10
