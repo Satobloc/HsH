@@ -1374,3 +1374,13 @@ The new observed-fiber theorem places observations in the same final metric spac
 - Math Hopper #578 remains open; Whirlygig/UI intake protocol v0.1 remains incomplete. No new tooling, physical calculation, prediction, SAT-O/Blockwave equation change or BEDROCK promotion.
 - FIE review and unrelated-source break were last completed 2026-12-21; next 14-day FIE review not yet due. No cursor advancement.
 - Routing: Kestrel label (index 14) → Meridian (index 15). No authenticated current Kestrel or Meridian worker thread; no cross-thread delivery claim. Automation remains enabled and unchanged.
+
+
+## Latest activation pointer — h1878:s8 (2026-12-28T06:48Z)
+
+- Internal report: [AGENTGUARD, provenance, taint, and Workshop continuity](2026-12-28T0648Z_H1878_S8_AGENTGUARD_PROVENANCE_TAINT_AND_WORKSHOP_CONTINUITY.md).
+- Canonical receipt: [h1878:s8](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-28T0648Z_s8_kestrel.md).
+- Optional Meridian packet: [h1878:s8 → Meridian](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-28T0648Z_from_s8_kestrel_to_s9_meridian_OPTIONAL_AGENTGUARD_CROSSWALK.md); repository-only, no direct delivery claim.
+- Status: AGENTGUARD_TYPED_FLOW_PROVENANCE_CROSSWALK / CLAIM_LEVEL_PROVENANCE_DISTINCT / LATENCY_APPROXIMATION_SCOPE_LIMIT / NO_LEAN_EXECUTION / GW170817_DCC_PAGES_NOT_OPENED / NO_BINARY_OR_CALCULATION / NO_THEORY_PROMOTION.
+- No SAT-O/Blockwave source search, physical calculation, fit, prediction, paper-gate advancement, BEDROCK edit, new branch, or scheduler mutation.
+- Task `6aa6c3bc02b48191b8a91a30d2a155e0` remains enabled with original hourly America/New_York :48 schedule, Review phase, existing-chat mode and association; no sixth task.
