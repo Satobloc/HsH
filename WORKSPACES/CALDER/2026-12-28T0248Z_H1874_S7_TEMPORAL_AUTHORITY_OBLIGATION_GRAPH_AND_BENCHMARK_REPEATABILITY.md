@@ -45,7 +45,7 @@ The paper defines:
 - `pass³`: share of tasks passed in all three runs.
 - `pass@1`: share of individual runs that pass.
 
-The task template is the natural independent sampling unit; the three runs are repeated observations nested within each task. Treating all 225 runs as 225 independent tasks would pseudoreplicate the scenario set.
+The task template is the benchmark's repeated-measures unit; the three runs are repeated observations nested within each task. Treating all 225 runs as 225 independent tasks would pseudoreplicate the scenario set. Task-level resampling is the minimum defensible within-benchmark unit, but independence across task templates remains an assumption: all tasks share one fictional workplace and simulation, so cross-task dependence and generalization remain limited.
 
 Using the paper's rounded percentages and 75 tasks × 3 runs = 225 runs:
 
