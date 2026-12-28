@@ -9,7 +9,7 @@
 **Optional Hale handoff:** [h1874:s7 → h1874:s8](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-28T0248Z_from_s7_to_s8_hale.md), blob `232993b20f87a1cfcb03afe1ebb0ef06e7373210`.
 
 **Formalization:** Lean not run (no `lean`, `lake`, `elan`). No new tool, module, branch or PR. Existing #1515/#2330 remain OPEN/DRAFT/UNMERGED.  
-**Publication:** issue #3529 opened via existing publisher intake; workflow #52212743482 was queued at last check. Not PUBLISHED_VERIFIED pending publisher comment and canonical artifact readback.  
+**Publication:** issue #3529 opened via existing publisher intake; workflow #52212743482 completed SUCCESS; publisher comment #8137230190 confirms PUBLISHED. Canonical artifact and internal note readbacks are byte-identical (blob SHA 8c90e2882543524e59faea17c59169ebff5968c3; SHA-256 a79b076d7e651d994b4c59830d52a087ea0177f1d577289e3679cdfef6af360d). Final state PUBLISHED_VERIFIED.  
 **Scope boundary:** live Steering still makes :48 generalist/science-first with SAT construction priority; this cognition/QC request was a one-run overlay only. Orson P1 untouched. No physical data, SAT-O/Blockwave equation, theory promotion, paper-gate advancement or scheduler mutation.
 
 ---
