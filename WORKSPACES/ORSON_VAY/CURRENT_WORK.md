@@ -7,7 +7,7 @@
 - **P1:** live issue #564 fetched; remains OPEN, last updated 2026-12-14. P1 remains FROZEN / NOT READY / ORSON-OWNED. No trial, model call, human session, protocol change, dataset expansion, API spend, manuscript edit, or gate advancement.
 - **Existing PR #2375:** inspected; unchanged. No new branch, PR, issue, or public publication.
 - **FIE/RMS:** rereview due 2026-12-28 (last recorded 2026-12-14), NOT PERFORMED. Original six-page FIE PDF was not found in accessible Library search results; no Mersearch/Mysearch action was exposed.
-- **Durable report:** [h1880:s18 implicit action signaling and collective information acquisition](2026-12-28T0848Z_H1880_S18_IMPLICIT_ACTION_SIGNALING_AND_COLLECTIVE_INFORMATION_ACQUISITION.md), blob `3a89b7a78cb810d7f759445e243df26be003c911`; exact readback PASS.
+- **Durable report:** [h1880:s18 implicit action signaling and collective information acquisition](2026-12-28T0848Z_H1880_S18_IMPLICIT_ACTION_SIGNALING_AND_COLLECTIVE_INFORMATION_ACQUISITION.md), blob `8f0e26a065f9f59d62961f3aa4c3f0dc8d18e0a7`; exact readback PASS.
 - **Receipt:** [h1880:s18](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-28T0848Z_s18_orson_vay.md).
 - **Optional Sable context:** [h1880:s18 → h1881:s0](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-28T0848Z_from_s18_orson_vay_to_s0_sable_OPTIONAL_IMPLICIT_SIGNALING_COMPARATOR.md); repository-only, no direct delivery or acknowledgment claimed.
 - **Scheduler:** existing :48 task remains enabled with exact hourly schedule and Review phase; conversation association unchanged; no sixth task.
