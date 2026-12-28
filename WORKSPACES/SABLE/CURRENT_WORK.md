@@ -220,3 +220,16 @@ The assistant's M⁴-as-spacetime, γ:I→M⁴, normal-disk, Σ³, S¹×I, Φ, a
 Existing issue #2839 now carries the source-role note at comment #7263523638 (body SHA-256 `26a769e4b0682fdb306c150ee3817741d173ad3b200945266a06908439ab5db6`, exact readback). The existing Sable-to-Loom packet and Loom inbox entry were amended in place; this remains repository-only optional context, not a direct chat handoff or assignment.
 
 Mersearch lanes remain occupied; no new request was submitted. No new Lean module, PR, or CI run; no physical calculation, CODATA scoring, equation change, BEDROCK promotion, or paper-gate change. P0 remains FAIL/HOLD; P1 overdue/frozen/NOT READY and Orson-owned; P2 November 30 HOLD; P3 December 14 incomplete. FIE last full review remains November 20; the 14-day threshold is December 4, while later December 8/13 pointers lack a documented read extent and return cursor. No FIE re-review was due or performed.
+
+
+# Checkpoint — 2026-12-28 h1873:s0 | GW170817 calibration-envelope semantics
+
+- Report: [h1873:s0](2026-12-28T0124Z_H1873_S0_GW170817_CALIBRATION_ENVELOPE_SEMANTICS.md).
+- New primary-source detail: P1900040 README says event calibration files contain sparse frequency samples, median amplitude/phase deviations and 1-sigma bounds; phase is radians; intermediate analysis frequencies were linearly interpolated. This envelope table is not by itself a full cross-frequency joint calibration covariance model.
+- GWTC-1 chain remains H1/L1 C02 + Virgo O2Repro2A, T1700406-v3 C02 L1 glitch subtraction, P1800370-v5 corrected posterior, P1900011-v1 PSD, P1900040-v1 calibration. GW170817-v2 glitch-cleaned frames are a different calibration/glitch lineage. 16-kHz source data preferred for precision; 4-kHz decimation has documented frequency-dependent errors.
+- Binary archive and HDF5 endpoints were attempted again through web retrieval and remain inaccessible to that runtime; no binary contents parsed, no uncertainty propagation or physical calculation.
+- Fresh CODATA/NIST search: CODATA 2022 remains latest published; 2026 adjustment closes 2026-12-31, results expected early 2027. No numerical comparison.
+- Preflight: current BEDROCK, AGENTS, Steering Charter, Three Paper Campaign, onboarding, Revival Rotation V3, Sable CURRENT_WORK, h1816 receipt and h1102 source-grounded historical remit report read. Sable has no standalone signed specialist charter; historical remit is systems/capability architecture, workflow/tool QA, extraction/checksum/sampling and continuity.
+- Routing: h1873, seq=9367, index 0 Sable; next label Loom. Labels do not authenticate a live worker/thread. No cross-thread delivery.
+- Scheduler task 6abda4c8eda88191bf23a6f2849e9a17 remains enabled, original hourly DTSTART/RRULE, :24 Geometry, existing_chat association. Current run recorded in_progress/chat_ref=null. No mutation or sixth task.
+- No Mersearch/Mysearch theory search, no SAT-O/Blockwave equation work, no Lean run, no theory promotion, no paper-gate advancement.
