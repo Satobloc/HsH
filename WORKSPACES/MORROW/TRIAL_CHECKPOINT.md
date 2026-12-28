@@ -1,3 +1,18 @@
+## H1879:s13 | 2026-12-28T0748Z | Multi-agent information-flow source custody
+
+**Status:** PUBLIC_SOURCE_METADATA_RECHECKED / MASIF_AGENTGUARD_ICLC_CATALOGUED / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED.
+
+- Canonical receipt: [h1879:s13](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-28T0748Z_s13_morrow.md).
+- Report: [multi-agent information-flow source-custody delta](2026-12-28T0748Z_H1879_S13_MULTIAGENT_INFORMATION_FLOW_SOURCE_CUSTODY_DELTA.md).
+- Public bibliographic records checked: arXiv:2612.37946v1 (MASIF/Massette; 2026-12-22; arXiv comments state SaTML 2027 acceptance), arXiv:2612.17184 (AGENTGUARD; 2026-12-10), and ACL Anthology 2026.emnlp-main.2186 (ICLC; EMNLP 2026). Abstract/metadata only; no independent reproduction.
+- Morrow's historical Team Archivist/source-custody remit and September 13 theory stop remain. No theory integration, physical calculation, equation correction, Lean theory proof, paper advancement or BEDROCK promotion.
+- Existing Mersearch Lane 2 request from h1822 remains IN_PROGRESS at last recorded check; no callable Mersearch/Mysearch action or request-scoped completion readback. No novelty claim or retrigger.
+- FIE rereview last completed 2026-12-27; unrelated-source break last completed 2026-12-25. Neither due.
+- Pointer synchronization: BOOT and CURRENT_WORK now point to h1879; this TRIAL_CHECKPOINT is being advanced to the same cursor.
+- Task `6aa6c3bc02b48191b8a91a30d2a155e0` remained enabled/active, exact hourly America/New_York :48, Review, existing_chat and association unchanged. Current run IN_PROGRESS/chat_ref=null at final peek. No scheduler mutation; no sixth task.
+
+---
+
 ## H1822:s13 | 2026-12-25T2248Z | RCI preprint source custody
 
 **Status:** EXTERNAL_SOURCE_LEADS_READ / MERSEARCH_LANE2_IN_PROGRESS / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED.
