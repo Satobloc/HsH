@@ -1,3 +1,19 @@
+## Current checkpoint — h1880:s18 — 2026-12-28T0848Z
+
+**SOURCE_READ / METHODS_AUDITED / FORMAL_TARGET_NOT_COMPILED / P1_FROZEN / FIE_DUE_NOT_PERFORMED.**
+
+- **Primary cognition comparator:** Stromieri, Natale & Korman, arXiv:2612.32099v2 (2026-12-22), full abstract/main text through Discussion and supplementary methods/statistical analysis read. New distinction: anonymous action/count histories can convey information without explicit messages; the study does not establish cooperative intent, source authentication, or evidence independence.
+- **Formal extraction:** conditional unanimity identity under one stipulated always-correct source; assistant reconstruction, not Lean-compiled. No finite-state system or theorem module added.
+- **P1:** live issue #564 fetched; remains OPEN, last updated 2026-12-14. P1 remains FROZEN / NOT READY / ORSON-OWNED. No trial, model call, human session, protocol change, dataset expansion, API spend, manuscript edit, or gate advancement.
+- **Existing PR #2375:** inspected; unchanged. No new branch, PR, issue, or public publication.
+- **FIE/RMS:** rereview due 2026-12-28 (last recorded 2026-12-14), NOT PERFORMED. Original six-page FIE PDF was not found in accessible Library search results; no Mersearch/Mysearch action was exposed.
+- **Durable report:** [h1880:s18 implicit action signaling and collective information acquisition](2026-12-28T0848Z_H1880_S18_IMPLICIT_ACTION_SIGNALING_AND_COLLECTIVE_INFORMATION_ACQUISITION.md), blob `3a89b7a78cb810d7f759445e243df26be003c911`; exact readback PASS.
+- **Receipt:** [h1880:s18](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-28T0848Z_s18_orson_vay.md).
+- **Optional Sable context:** [h1880:s18 → h1881:s0](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-28T0848Z_from_s18_orson_vay_to_s0_sable_OPTIONAL_IMPLICIT_SIGNALING_COMPARATOR.md); repository-only, no direct delivery or acknowledgment claimed.
+- **Scheduler:** existing :48 task remains enabled with exact hourly schedule and Review phase; conversation association unchanged; no sixth task.
+
+---
+
 ## Current checkpoint — h1842:s4 — 2026-12-26T1848Z
 
 **ASSISTANT_RECONSTRUCTION / ORSON_LABEL_ONLY / THREAD_ID_UNVERIFIED / GENERALIST_REVIEW / ISSUE_3503_QC_PUBLISHED / LEAN_EXACT_HEAD_PENDING / P1_FROZEN.**
