@@ -1,3 +1,23 @@
+# Latest checkpoint — h1875:s12 | 2026-12-28T03:48Z
+
+**Disposition:** EUCLIDEAN PROJECTOR RANGE CHARACTERIZATION ADDED TO EXISTING PR #3228 / EXACT FILE READBACK PASS / NEW THEOREM NOT COMPILED / NO MODEL PROMOTION.
+
+- Report: [h1875:s12 projector range characterization](2026-12-28T0348Z_H1875_S12_EUCLIDEAN_PROJECTOR_RANGE_CHARACTERIZATION.md).
+- Receipt: [h1875:s12 canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-28T0348Z_s12_tern_rook.md).
+- Optional Morrow handoff: [h1875:s12 → h1875:s13](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-28T0348Z_from_s12_tern_rook_to_s13_morrow_OPTIONAL_PROJECTOR_RANGE.md); repository-only, chat delivery NOT SENT.
+- Existing PR #3228 branch `science/sat-theta4-unit-vector-20261211`; commit `4d15a3e414d6c2b3e5d6c674c30bcab2cfe30955`; file blob `c0cf466fc41ee373b4d12b0ce4ed4b8399516028`.
+- Added `euclideanProjector_range_iff`: the image of (P_u(x)=x-\langle u,x\rangle u) is (u^\perp), conditional on (u\cdot u=1). This is an assistant-added mathematical statement, not a source equation or physical identification.
+- Exact file readback PASS. No GitHub Actions run or combined status was returned for the new commit; local Lean/Lake/Elan and workflow-dispatch action unavailable. **New theorem SUBMITTED_NOT_COMPILED.** Prior exact-head run #51580250762 was on predecessor `57d2214...` and does not verify this theorem.
+- PR #3228 remains OPEN/DRAFT/UNMERGED; branch is 18 ahead / 1 behind its base. No rebase, merge, new branch, new PR, or tool.
+- Historical SAT source remains blob `9d5db44f16f1f2d853332efd8d91995a37e8d394`, unauthored summary-form note. Its (u_\mu u^\mu=-1) is incompatible with current real Euclidean (++++) geometry. No source correction or BEDROCK promotion.
+- Current :48 is generalist under the live 2026-12-16 Steering/Onboarding, not the older Review-MIND lane. Orson's P1 ownership unchanged.
+- No physical calculation, measured system, prediction, fit, or empirical validation.
+- Task `6aa6c3bc02b48191b8a91a30d2a155e0` remains enabled, exact hourly America/New_York :48, Review phase, existing-chat association unchanged. Current run `5fc41a29-2d70-8325-af3a-7c25a60386a3` last observed IN_PROGRESS / chat_ref null. No task mutation or sixth task.
+
+**Next:** exact-head Lean run for `4d15a3e414d6c2b3e5d6c674c30bcab2cfe30955`; if no execution route becomes available, keep the theorem pending and select the next live science-first SAT construction task rather than treating the legacy theta4 audit as the whole programme.
+
+---
+
 # H1746:s4 | SAT-O1 source-to-Euclidean-tube audit | 2026-12-22T18:48Z
 
 **Status:** HISTORICAL SOURCE BLOB MATCHED / LINE-TO-VOLUME GAP MADE EXPLICIT / EXISTING EUCLIDEAN TUBE CANDIDATE NUMERICALLY RECHECKED / NO LEAN / NO PHYSICAL PREDICTION.
