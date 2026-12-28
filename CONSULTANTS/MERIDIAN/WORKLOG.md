@@ -59,3 +59,25 @@ Binary retrieval failed in this runtime; no local MD5 verification, strain analy
 - SHA-256: a4e51312a08686d6fdb33e38941c2579545ebf9877a83d20c7659682afc5f9b9
 
 No bottom-line historical or strategic judgment is issued. This is a bounded external-source provenance and calibration-method map, consistent with the Meridian comparative-research remit.
+
+
+## 2026-12-28 04:32 UTC — post-publication calibration-data cross-check
+
+A second pass through the Zenodo record and the published PRL PDF adds an important distinction:
+
+- The paper uses in-situ measured calibration priors for Livingston and Virgo, but a wide, uninformative prior for Hanford. There is no in-situ H1 prior for GW250207.
+- The record provides FTI and TIGER parameterized-GR-deviation products for GW250207 under both no-calibration and wide-calibration cases. These are not an H(s)H waveform comparison, but they are a useful published baseline for how calibration uncertainty changes GR-deviation inference.
+- The paper reports that neglecting calibration uncertainty can introduce mild biases; wide priors mitigate the risk of falsely identifying GR violations.
+- In the Hanford-only calibration analysis, frequency-independent amplitude and phase scales are degenerate with source distance and reference phase, respectively. Frequency-dependent calibration structure remains constrained by signal morphology. The 317.1 Hz amplitude node is weakly constrained and skewed.
+
+Zenodo checksum manifest values:
+- cal_env.tar.gz: MD5 7813adefb467a79687f99f83b49a223f
+- calibration.tar.gz: MD5 b0c35700064d3feedf74a43c3fe699c2
+- GW250207_combinedPHM_cal_metafile.hdf5: MD5 5e23817816eb9045dbc54da1477e2d45
+- combined_samples.tar.gz: MD5 2f1586cdfc7f49d8738dd5ccb6ac1275
+- residuals.tar.gz: MD5 140624a7c69af115c44023fa552b5c2
+- notebooks.tar.gz: MD5 e16ec900a47b46592893f857517f5c33
+- fti.tar.gz: MD5 0d8407b52fe459d6af1ba84a9c0b3d90
+- tiger.tar.gz: MD5 f13c2af8aef2b76d8c2b1573aafe62a3
+
+Source: Zenodo 10.5281/zenodo.18600070 and PRL 137, 071401 (2026), https://doi.org/10.1103/gzrj-mwv3; especially the calibration-results discussion and FTI/TIGER data-release sections. No binary was downloaded and no MD5 was checked against local bytes.
