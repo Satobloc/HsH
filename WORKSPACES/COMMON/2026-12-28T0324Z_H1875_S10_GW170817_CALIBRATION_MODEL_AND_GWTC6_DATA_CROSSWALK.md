@@ -193,7 +193,8 @@ No numerical constants were used in a physical calculation.
 The covariance identity is mathematically explicit and suitable for a small Lean 4/Mathlib formalization. This run did not compile or execute Lean:
 
 - `lean`, `lake`, and `elan` are not installed in the current container;
-- no exact-scope existing Lean module or authorized existing PR was identified;
+- the existing Nadir PR #1189 is an open/draft SO(4) translation-closure module, not a calibration-covariance formalization, and was not modified;
+- no broad cross-repository, Math Hopper, or Whirligig scan was performed, so no global absence claim is made;
 - no new branch, module, PR, or tool was created.
 
 The derivation above is therefore an assistant mathematical derivation, not a Lean-checked result. It does not validate the translation from the GWTC-1 calibration description into a particular spline basis, and it establishes no physical premise.
