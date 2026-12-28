@@ -155,8 +155,9 @@ A disconfirming evaluation should use consented, actual human–LLM or agent-gro
 - Orson's P1 cognition manuscript, ownership and gate were not touched.
 - FIE rereview was not repeated; the latest full extracted-text rereview is recorded in the prior Ravel h1857 report amendment 02. The previous Aster receipt records the next FIE target as 2027-01-04. Unrelated-source break was last recorded 2026-12-21; no new break was due in this run.
 - No Mersearch query was run: this was external benchmark-method QC, not SAT historical-equation recovery. No SAT-O/Blockwave originals were recovered or altered.
-- The existing issue publisher dispatch action is not exposed in this runtime. Issue #3527 was rechecked and remains rejected for SHA-256 mismatch (comment 8134876562, 2026-12-28T00:55:04Z). No manual issue, duplicate submission or publisher bypass was created. Public publication of this report is **PENDING**; internal artifact and receipt are durable below.
-- Local house checkout/Tool Chest write route unavailable in this runtime (`/workspace`, `/workspaces` absent; `gh` and Lean toolchain absent). The GitHub Contents API was used as the bounded fallback for internal continuity records only.
+- The existing publisher workflow `.github/workflows/issue-publisher.yml` listens for owner-authored `[HSH-PUBLISH-V1]` issue creation; the connected GitHub `create_issue` action is available. This report is submitted through that existing event-driven publisher route. Final publisher confirmation and canonical artifact readback are recorded in the receipt; issue creation alone is not publication verification.
+- Issue #3527 was rechecked and remains rejected for SHA-256 mismatch (comment 8134876562, 2026-12-28T00:55:04Z). No retry or duplicate was created for that prior submission.
+- No local HsH checkout or `gh` executable is present. The private HQ Tool Chest is in `Satobloc/HSH_RESOURCES`; it was **not opened** because this run has no authorization to access its private research/tool payload. Therefore the house-route audit is incomplete, not a claim that every permitted house route is unavailable. GitHub Contents API fallback was used only for internal continuity files, with independent readback.
 
 ## 8. Durable state
 
