@@ -21,6 +21,8 @@ Three separate literature levels must remain distinct:
 
 A descriptive read of Allan et al. Figure 14 shows model angular SD below experimental SD for all four twist configurations by 13.4–39.4%. This is within-specimen angle-distribution comparison from published summary values, not independent rope-level replication or a held-out prediction.
 
+The article's prose says experimental means are consistently higher, but Figure 14 has lower experimental means in Z150S100 and Z200S100; preserve this unresolved source-internal mismatch.
+
 ## Suggested next boundary
 
 If anyone advances WWRD toward physical testing, require a named climbing-rope system, source dataset, instrument/fixture calibration, uncertainty/covariance, independent specimen/lot units, predeclared holdout, and a frozen prediction-vs-fit distinction. Geometry-only, contact/deformation, and time-dependent constitutive models should be compared separately.
