@@ -42,6 +42,7 @@ import HsHVerification.OrsonDebateBeliefDrift
 import HsHVerification.OrsonAnswerDistributionIndistinguishability
 import HsHVerification.OrsonEffectiveVoterIdentity
 import HsHVerification.OrsonVoteNecessityBound
+import HsHVerification.OrsonInformationRefinement
 import Mathlib
 
 /-! Smoke test for the HsH formal-verification pipeline.
