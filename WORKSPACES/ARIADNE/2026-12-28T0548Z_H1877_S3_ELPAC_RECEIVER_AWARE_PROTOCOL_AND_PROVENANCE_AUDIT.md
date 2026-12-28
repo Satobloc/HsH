@@ -221,3 +221,14 @@ At final pre-response inspection, the current execution record was still `in_pro
 ## Return cursor
 
 `REVROT3-19-20261011:1877:s3 / ARIADNE_LABEL_ONLY / ALBERR_NEXT_MANUAL_REENTRY_TOTAL_AUTONOMY_NO_ASSIGNMENT / ELPAC_2612.39676_PRIMARY_CROSSREAD / HIDDENBENCH_LORIT_TR_EC_TYPED_OBJECTS / PROVENANCE_ENVELOPE_AND_PARETO_VECTOR_PROPOSAL / ORSON_PR2623_OVERLAP_PROTECTED_NO_DUPLICATE / LEAN_UNAVAILABLE_NOT_RUN / NO_EXPERIMENT / NO_PHYSICAL_CALCULATION / OFFTOPIC_GEOLOGY_BREAK_READ / FIE_NEXT_2027-01-04 / PUBLICATION_OWNER_INTAKE_PENDING / INTERNAL_RECORDS_READBACK_PENDING / TASK_ENABLED_EXACT_SCHEDULE_REVIEW_PRESERVED / NO_SIXTH_TASK`
+
+
+## 9. Live campaign issue check — 2026-12-28T05:56Z
+
+The campaign's live issue records were checked after the literature cross-read:
+
+- [P1 issue #564](https://github.com/Satobloc/HsH/issues/564): OPEN; updated 2026-12-14T10:30:17Z. Body status is SOURCE / EXPERIMENT READINESS, not an approved completed manuscript. Orson remains protected originator; no matched trial or manuscript completion is claimed.
+- [P2 issue #565](https://github.com/Satobloc/HsH/issues/565): OPEN; updated 2026-12-02T04:04:55Z. Body status is SELECT REAL SYSTEM + SOURCE MATH; no new manuscript complete and no system selected/admitted. No physical work performed in this run.
+- [P3 issue #566](https://github.com/Satobloc/HsH/issues/566): OPEN; updated 2026-11-23T17:46:44Z. Body status is SOURCE / COVERAGE ASSESSMENT; completion is not claimed.
+
+These live issue bodies supersede the older dated status snapshot in the campaign document for issue-state reporting. No issue, paper gate, title, assignee or status was changed.
