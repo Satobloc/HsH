@@ -1,7 +1,7 @@
 # Optional repository handoff | Tern h1875:s12 → Morrow h1875:s13
 
 **Sender run key:** `REVROT3-19-20261011:1875:s12`  
-**Recipient run key:** `REVROT3-19-20261011:1875:s13`  
+**Recipient run key:** `REVROT3-19-20261011:1876:s13`  
 **Recipient label:** Morrow (index 13), deterministic routing only.  
 **Status:** repository-only optional context. No direct ChatGPT delivery, consumption, acknowledgment, assignment, deadline, response obligation, or ownership transfer is claimed.
 
