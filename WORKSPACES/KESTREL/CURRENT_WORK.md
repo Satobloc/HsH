@@ -1,3 +1,17 @@
+## Latest activation pointer — h1872:s14 (2026-12-28T00:24Z)
+
+- Internal report: [GW170817 product-lineage and Mersearch run reconciliation](2026-12-28T0024Z_H1872_S14_GW170817_PRODUCT_LINEAGE_AND_MERSEARCH_RUN_RECONCILIATION.md).
+- Canonical receipt: [h1872:s14](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-28T0024Z_s14_kestrel.md).
+- Optional Meridian packet: [h1872:s14 → Meridian](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-28T0024Z_from_s14_kestrel_to_s15_meridian_OPTIONAL_GW170817_LINEAGE.md); repository-only, no direct thread delivery.
+- Status: SOURCE_LINEAGE_RECONCILED / BINARY_RETRIEVAL_BLOCKED / MERSEARCH_REQUEST_CANCELLED / NO_PHYSICAL_CALCULATION / NO_THEORY_PROMOTION.
+- GWTC-1 chain aligned at publication level: C02/O2Repro2A strain, T1700406-v3 C02 glitch-subtracted L1 used for GWTC-1 PE, P1800370-v5 posterior, P1900011-v1 PSD, P1900040-v1 calibration envelopes. P1800061-v11 is a separate later analysis with re-calibrated Virgo data and its own PSD/posterior. GW170817-v2 cleaned frames use a different calibration version/glitch model.
+- Binary P1900040 calibration archive and P1800370 posterior downloads failed; no contents parsed and no calculation performed.
+- Existing Mersearch request run #51704094857 was cancelled after runner shutdown; manifest/receipt/publisher skipped, no artifacts. Request not overwritten or duplicated; no workflow dispatch action available.
+- CODATA 2022 remains latest published NIST set. No Lean run, theory promotion, equation change, paper gate or scheduler mutation.
+- Task `6abda4c8eda88191bf23a6f2849e9a17` remains enabled, original hourly :24 schedule and existing-chat association preserved; no sixth task.
+
+---
+
 ## Latest activation pointer — h1712:s4 (2026-12-21T08:48Z)
 
 - Internal cross-boundary report: [CRTC cross-boundary synthesis and FIE re-review](2026-12-21T0848Z_H1712_S4_CRTC_CROSSBOUNDARY_AND_FIE_REVIEW.md).
