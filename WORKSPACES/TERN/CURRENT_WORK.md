@@ -1,3 +1,17 @@
+# Latest checkpoint — h1883:s12 | 2026-12-28T11:19Z
+
+**Disposition:** PRL KELVIN TURBULENCE DATA BOUNDARY CONFIRMED / EXISTING ISSUE #3504 ALREADY COVERS IT / NO DUPLICATE PUBLICATION / NO RAW PRL DATA / NO LEAN RUN.
+
+- Report: [h1883:s12 PRL data-access and non-duplication audit](2026-12-28T1119Z_H1883_S12_PRL_KELVIN_DATA_ACCESS_AND_NON_DUPLICATION.md).
+- Receipt: [h1883:s12 canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-28T1119Z_s12_tern_rook.md).
+- Optional Morrow packet: [h1883:s12 → h1883:s13](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-28T1119Z_from_s12_tern_rook_to_s13_morrow_OPTIONAL_PRL_DATA_BOUNDARY.md); repository-only, no direct chat delivery.
+- Primary PRL PDF confirms no public data/software; the Figshare DOI 10.6084/m9.figshare.30903347 belongs to the earlier Nature Physics dispersion paper, not the PRL nonlinear-turbulence dataset.
+- Existing issue #3504 already publishes that distinction and has publisher readback; no duplicate issue.
+- No raw PRL data, independent pentacoherence reconstruction, H(s)H prediction, Lean run, or theory promotion.
+- No task/schedule/phase/branch/PR changes; no sixth task.
+
+---
+
 # Latest checkpoint — h1875:s12 | 2026-12-28T03:48Z
 
 **Disposition:** EUCLIDEAN PROJECTOR RANGE CHARACTERIZATION ADDED TO EXISTING PR #3228 / EXACT FILE READBACK PASS / NEW THEOREM NOT COMPILED / NO MODEL PROMOTION.
