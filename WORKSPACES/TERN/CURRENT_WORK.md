@@ -11,6 +11,7 @@
 - PR #3228 remains OPEN/DRAFT/UNMERGED; branch is 18 ahead / 1 behind its base. No rebase, merge, new branch, new PR, or tool.
 - Historical SAT source remains blob `9d5db44f16f1f2d853332efd8d91995a37e8d394`, unauthored summary-form note. Its (u_\mu u^\mu=-1) is incompatible with current real Euclidean (++++) geometry. No source correction or BEDROCK promotion.
 - Current :48 is generalist under the live 2026-12-16 Steering/Onboarding, not the older Review-MIND lane. Orson's P1 ownership unchanged.
+- Bounded cognition cross-read added to the report: Zhang et al., [arXiv:2612.16188](https://arxiv.org/abs/2612.16188), submitted 2026-12-10. QC distinguishes benchmark-label correctness from source truth, conditional association from causal edge effects, and oracle coverage from deployed selector performance. No experiment run; no Review-MIND lane reinstatement or Orson ownership change.
 - No physical calculation, measured system, prediction, fit, or empirical validation.
 - Task `6aa6c3bc02b48191b8a91a30d2a155e0` remains enabled, exact hourly America/New_York :48, Review phase, existing-chat association unchanged. Current run `5fc41a29-2d70-8325-af3a-7c25a60386a3` last observed IN_PROGRESS / chat_ref null. No task mutation or sixth task.
 
