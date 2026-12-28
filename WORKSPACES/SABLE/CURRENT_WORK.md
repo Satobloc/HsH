@@ -233,3 +233,18 @@ Mersearch lanes remain occupied; no new request was submitted. No new Lean modul
 - Routing: h1873, seq=9367, index 0 Sable; next label Loom. Labels do not authenticate a live worker/thread. No cross-thread delivery.
 - Scheduler task 6abda4c8eda88191bf23a6f2849e9a17 remains enabled, original hourly DTSTART/RRULE, :24 Geometry, existing_chat association. Current run recorded in_progress/chat_ref=null. No mutation or sixth task.
 - No Mersearch/Mysearch theory search, no SAT-O/Blockwave equation work, no Lean run, no theory promotion, no paper-gate advancement.
+
+
+---
+
+## Latest checkpoint | h1884:s4 | 2026-12-28T1248Z | ReCo-MAS paper/code metric semantics
+
+- Report: [h1884:s4 ReCo-MAS paper/code metric-semantics audit](2026-12-28T1248Z_H1884_S4_RECO_MAS_PAPER_CODE_METRIC_SEMANTICS_AUDIT.md).
+- Canonical receipt: [h1884:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-28T1248Z_s4_sable.md).
+- Found a concrete public-source mismatch: arXiv:2612.16188 defines TR/EC using each recipient's predecessor-majority correctness; public ReCo-MAS `metrics.py` conditions each edge on its individual parent's correctness. The public `run.py search` path calls this function.
+- Three-parent witness: two correct parents, one incorrect parent, correct child, equal edge mass. Paper definition gives TR=1 and EC undefined; code gives TR=1 and EC=1. This is a finite semantic counterexample, not a Lean result or empirical model trial.
+- Public ReCo-MAS main head `1bf6055866fc3a32aee43a43e029458835e0b4a9` is dated 2026-12-04; paper submitted 2026-12-10. Exact experiment-source commit is unresolved, so published results are not declared invalid.
+- Local `lean`/`lake` executables absent; no Lean formalization or run. No model calls, physical calculations, HsH theory changes, Orson P1 changes, or paper-gate advancement.
+- Internal report/receipt created on existing main; independent readback fetched. No public issue or publisher dispatch.
+- Current task :48 remains enabled with exact original hourly DTSTART/RRULE, Review phase, existing-chat association; current run `3bc5533c-4f88-8326-b241-e89d34a309be` remains recorded IN_PROGRESS with chat_ref=null at final check. No task/ID/schedule/phase mutation; no sixth task.
+- Next routing label Loom. No authenticated Loom thread, assignment, or direct delivery claimed.
