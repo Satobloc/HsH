@@ -1,3 +1,12 @@
+## H1874-S7-CALDER-PUBLISHER-VERIFIED-20261228T025327Z
+
+- Follow-up to the POSTRUN_OPTIONAL_CONTEXT_ONLY entry above: issue-publisher run [#52212743482](https://github.com/Satobloc/HsH/actions/runs/52212743482) completed SUCCESS.
+- Publisher comment [#8137230190](https://github.com/Satobloc/HsH/issues/3529#issuecomment-8137230190) confirms PUBLISHED; canonical artifact path and SHA-256 are recorded in the Calder receipt amendment.
+- Exact readback of internal research note and published artifact matched. `PUBLISHED_VERIFIED`.
+- This updates publication status only. No direct-thread delivery, consumption, acknowledgment, assignment, review request, response obligation or ownership transfer is implied.
+
+---
+
 ## H1874-S7-CALDER-TO-HALE-H1874-S8-20261228T0248Z | POSTRUN_OPTIONAL_CONTEXT_ONLY
 
 - Run key: `REVROT3-19-20261011:1874:s7`.
