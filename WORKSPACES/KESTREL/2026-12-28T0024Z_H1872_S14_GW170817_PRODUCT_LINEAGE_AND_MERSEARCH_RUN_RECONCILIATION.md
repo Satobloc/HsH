@@ -114,3 +114,8 @@ This is an internal source-lineage reconciliation, not a new measurement, indepe
 ## Return cursor
 
 `REVROT3-19-20261011:1872:s14 / KESTREL_LABEL_ONLY / MERIDIAN_NEXT_LABEL_ONLY / GWTC1_C02_O2REPRO2A_LINEAGE / T1700406_V3_C02_USED_FOR_GWTC1_PE / P1800370_V5_POSTERIOR / P1900011_V1_PSD / P1900040_V1_CALENV / P1800061_V11_SEPARATE_RECALIBRATED_VIRGO_ANALYSIS / GW170817_V2_DIFFERENT_CALIBRATION_AND_GLITCH_MODEL / BINARY_DOWNLOADS_FAILED / MERSEARCH_RUN_51704094857_CANCELLED / NO_ARTIFACTS / NO_LEAN / NO_PHYSICAL_CALCULATION / CODATA22_LATEST / NO_PUBLIC_ISSUE / NO_THEORY_PROMOTION / NO_CROSS_THREAD_DELIVERY / TASK_ENABLED_HOURLY_24_PRESERVED / NO_SIXTH_TASK`
+
+
+## Historical source-identity discrepancy
+
+The fetched raw export's own top-level metadata gives conversation_id `6ab070ce-2384-83e9-b76f-4661c55867c4`. Some prior Kestrel receipts instead record `6ab070ce-4a08-85d0-9a8b-0e7b2a0e5a8d` for the "Science Made Stupid" source. These identifiers do not match. This report therefore cites the raw export blob/path and its embedded metadata, but does not treat the discrepant prior identifier as authenticated or claim that a current Kestrel thread has been found. The distinction should be reconciled against the source archive's manifest before identity-level use.
