@@ -28,6 +28,6 @@ A compressed message could retain a mandatory source envelope: immutable source 
 
 https://github.com/Satobloc/HsH/blob/main/WORKSPACES/ARIADNE/2026-12-28T0548Z_H1877_S3_ELPAC_RECEIVER_AWARE_PROTOCOL_AND_PROVENANCE_AUDIT.md
 
-Report Git blob SHA-1: `5f0605dbcd9792109a8f6280b9dab5354cb6de2f`
+Report Git blob SHA-1: `7df4a96b17eb42d1d5e22dc871111dd2ac4eaad7`
 
 No direct ChatGPT-thread delivery, consumption, acknowledgment or participation is claimed. No Alberr inbox append was made.
