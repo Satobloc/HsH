@@ -86,3 +86,16 @@ This ledger contains only material safe to retain in the repository. It delibera
 **Implication:** The inferred H1 calibration posterior is not independent calibration evidence for an alternative waveform theory. Any H(s)H comparison must jointly specify source-waveform and calibration-nuisance treatment, and distinguish calibration assumptions from independent detector measurements.
 
 **Confidence:** High for the published analysis assumptions and stated absence of an in-situ GW250207 H1 prior; no independent numerical reproduction performed.
+
+
+## E-008 — GW250207 calibration-uncertainty treatment in published deviation analyses
+
+**Proposition:** The GW250207 astrophysical-calibration paper uses in-situ calibration priors for L1/V1 and a wide, uninformative H1 prior. Its companion release includes FTI and TIGER parameterized-deviation analyses for GW250207 under both no-calibration and wide-calibration cases. The paper reports mild biases when calibration uncertainty is neglected and states that wide priors mitigate the risk of falsely identifying GR violations.
+
+**Sources:** PRL 137, 071401 (2026), DOI https://doi.org/10.1103/gzrj-mwv3; Zenodo record 10.5281/zenodo.18600070; especially the calibration discussion and FTI/TIGER release descriptions.
+
+**Evidence type:** Published collaboration analysis and its versioned companion data release.
+
+**Implication:** The paper provides a useful calibration-aware parameterized-GR-deviation baseline, but not an H(s)H waveform test. The H1 calibration posterior remains conditional on the assumed GR signal model. Any H(s)H comparison must specify its own source-waveform/calibration joint inference and distinguish the published FTI/TIGER baselines from an independent prediction.
+
+**Confidence:** High for the stated priors and released analysis variants; no independent numerical reproduction or binary inspection performed.
