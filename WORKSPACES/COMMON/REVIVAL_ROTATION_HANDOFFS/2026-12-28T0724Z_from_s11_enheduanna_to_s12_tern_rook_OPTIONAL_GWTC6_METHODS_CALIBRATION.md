@@ -17,3 +17,8 @@ No data binary parsed, no physical calculation, no Lean execution, no independen
 ## Optional next action
 
 If useful, inspect issue #3533's current publisher state without creating a duplicate, and retain the H1 calibration/source-waveform dependence in any later likelihood plan. No ownership, deadline or response obligation is transferred.
+
+
+## Publication-status amendment | 2026-12-28T07:31:40Z
+
+The issue body was edited again using the SHA-256 computed over the exact decoded content: `341996d7e2d3ccfc1d72e07fa6e9b59f030d7bf5accbc5c25e83af20958399d8` (3,132 UTF-8 bytes). The resulting issue-publisher workflow run `52248554885` (run #3581) is **queued** at final inspection; job `161574174780` has not started. Earlier attempts #3579 and #3580 rejected the initial and first corrected envelopes with SHA-256 mismatch. Do not claim publication until run #3581 succeeds and the canonical artifact is independently read back. No duplicate issue or direct publication-file write was made.
