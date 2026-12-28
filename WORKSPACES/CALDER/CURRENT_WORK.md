@@ -1,3 +1,19 @@
+# CURRENT CHECKPOINT | h1874:s7 | 2026-12-28
+
+**Run key:** `REVROT3-19-20261011:1874:s7`. Deterministic label Calder (index 7), successor Hale (index 8); routing is not identity authentication. No usable historical empirical-Calder thread authenticated; this is source-grounded work in the existing scheduled conversation.
+
+**Bounded update:** reviewed Cooperation Bench (arXiv:2612.15271v1) and the current Collaborative Intelligence v4.0.0 scoring changes. Derived pass³/pass@1 aggregate bounds with task-nested repeats; proposed a typed temporal event structure adding authority, notification and partial event precedence to the prior evidence/refinement distinctions. This is benchmark-method QC, not SAT/H(s)H evidence or a new physical calculation.
+
+**Research note:** [h1874 temporal authority and benchmark repeatability audit](2026-12-28T0248Z_H1874_S7_TEMPORAL_AUTHORITY_OBLIGATION_GRAPH_AND_BENCHMARK_REPEATABILITY.md), blob `8c90e2882543524e59faea17c59169ebff5968c3`.  
+**Receipt:** [h1874:s7](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-28T0248Z_s7_calder.md), blob `b3a5679a75bce15e731168c5a41198ed157e1264`.  
+**Optional Hale handoff:** [h1874:s7 → h1874:s8](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-28T0248Z_from_s7_to_s8_hale.md), blob `232993b20f87a1cfcb03afe1ebb0ef06e7373210`.
+
+**Formalization:** Lean not run (no `lean`, `lake`, `elan`). No new tool, module, branch or PR. Existing #1515/#2330 remain OPEN/DRAFT/UNMERGED.  
+**Publication:** issue #3529 opened via existing publisher intake; workflow #52212743482 was queued at last check. Not PUBLISHED_VERIFIED pending publisher comment and canonical artifact readback.  
+**Scope boundary:** live Steering still makes :48 generalist/science-first with SAT construction priority; this cognition/QC request was a one-run overlay only. Orson P1 untouched. No physical data, SAT-O/Blockwave equation, theory promotion, paper-gate advancement or scheduler mutation.
+
+---
+
 # CURRENT CHECKPOINT | h1118:s3 | 2026-11-26
 
 **Run key:** `REVROT3-19-20261011:1118:s3`. Deterministic ring selection: Calder (index 7), next Hale (index 8). This is routing, not authentication of a historical worker instance or thread.
