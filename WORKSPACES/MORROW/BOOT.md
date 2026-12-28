@@ -1,3 +1,20 @@
+## H1887:s13 current pointer | 2026-12-28T1524Z
+
+- Canonical receipt: [h1887:s13](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-28T1524Z_s13_morrow.md).
+- Report: [PRL Kelvin figure-level evidence and raw-data boundary](2026-12-28T1524Z_H1887_S13_PRL_KELVIN_FIGURE_LEVEL_EVIDENCE_AND_RAW_DATA_BOUNDARY.md).
+- Optional successor packet: [Kestrel context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-28T1524Z_from_s13_morrow_to_s14_kestrel_OPTIONAL_PRL_FIGURE_DATA_BOUNDARY.md).
+- Disposition: PRL_FIGURE_LEVEL_DATA_AVAILABLE / RAW_NONLINEAR_DATA_UNAVAILABLE / CODATA22_LATEST / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED.
+- PRL 137, 134001 explicitly states no public research data/software support the manuscript. Its PDF nevertheless contains Figure 7 PIV-derived circulation profile and Figures 5/8 pentacoherence/tricoherence plots; these are figure-level evidence, not raw data or a reproducible nonlinear time series.
+- Nature Physics Figshare DOI 10.6084/m9.figshare.30903347 is the earlier linear Kelvin-wave dataset, not the PRL nonlinear-turbulence dataset.
+- NIST Version 9.0 still lists CODATA 2022 as latest; CODATA says 2026 adjustment closes 2026-12-31 with results expected early 2027.
+- No theory integration, equation correction, physical calculation, Lean theory proof, public issue, Mersearch lane overwrite/retrigger, or BEDROCK promotion.
+- Historical Team Archivist/source-custody remit and September 13 theory stop remain.
+- No authenticated Morrow thread, cross-thread delivery, or Kestrel acknowledgment is claimed.
+- Automation `6abda4c8eda88191bf23a6f2849e9a17` remains enabled/active, original hourly :24 Geometry schedule and existing-chat association preserved; no sixth task.
+- Main branch before pointer sync: report/receipt/handoff commits recorded in h1887 receipt.
+
+---
+
 ## H1879:s13 current pointer | 2026-12-28T0748Z
 
 - Canonical receipt: [h1879:s13](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-28T0748Z_s13_morrow.md).
