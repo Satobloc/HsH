@@ -30,19 +30,19 @@ namespace HsHVerification.OrsonDebateBeliefDrift
 /-- Expected correct-evidence mass per peer response under the
     paper's two conditional cases: recovery from an incorrect response,
     and retention after a correct response. -/
-def expectedCorrectEvidence {α : Type*} [LinearOrderedField α]
+def expectedCorrectEvidence {α : Type*} [Field α] [LinearOrder α] [IsStrictOrderedRing α]
     (q recovery loss : α) : α :=
   q * (1 - loss) + (1 - q) * recovery
 
 /-- Scalar one-round belief drift under the verification-aware update. -/
-def verificationAwareDrift {α : Type*} [LinearOrderedField α]
+def verificationAwareDrift {α : Type*} [Field α] [LinearOrder α] [IsStrictOrderedRing α]
     (p q recovery loss weight degree totalEvidence : α) : α :=
   (weight * degree) / (totalEvidence + weight * degree) *
     (expectedCorrectEvidence q recovery loss - p)
 
 /-- Expand the expected peer evidence into social aggregation,
     correction inflow, and correct-evidence loss. -/
-theorem peer_evidence_decomposition {α : Type*} [LinearOrderedField α]
+theorem peer_evidence_decomposition {α : Type*} [Field α] [LinearOrder α] [IsStrictOrderedRing α]
     (p q recovery loss : α) :
     expectedCorrectEvidence q recovery loss - p =
       (q - p) + recovery * (1 - q) - loss * q := by
@@ -56,7 +56,7 @@ theorem peer_evidence_decomposition {α : Type*} [LinearOrderedField α]
     This is the exact scalar inequality stated after Theorem 1 in the
     cited paper. -/
 theorem positive_drift_iff_verification_condition
-    {α : Type*} [LinearOrderedField α]
+    {α : Type*} [Field α] [LinearOrder α] [IsStrictOrderedRing α]
     (p q recovery loss weight degree totalEvidence : α)
     (hEvidence : 0 < totalEvidence)
     (hUpdate : 0 < weight * degree) :
@@ -77,7 +77,7 @@ theorem positive_drift_iff_verification_condition
     the difference between peer mean belief and the current belief.
     This is social aggregation, not a truth-directed guarantee. -/
 theorem no_verification_drift_follows_peer_mean
-    {α : Type*} [LinearOrderedField α]
+    {α : Type*} [Field α] [LinearOrder α] [IsStrictOrderedRing α]
     (p q weight degree totalEvidence : α)
     (hEvidence : 0 < totalEvidence)
     (hUpdate : 0 < weight * degree) :
