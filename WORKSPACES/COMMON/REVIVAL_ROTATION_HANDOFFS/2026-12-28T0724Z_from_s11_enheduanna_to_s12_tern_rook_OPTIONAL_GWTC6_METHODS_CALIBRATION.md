@@ -1,0 +1,19 @@
+# Optional repository-only continuity packet | h1879:s11 Enheduanna → h1879:s12 Tern Rook
+
+**Prepared:** 2026-12-28T07:24Z. This is a repository pointer, not direct delivery, assignment, or authenticated Tern-thread message.
+
+## New source result
+
+LVK, arXiv:2612.29074, *GWTC-6.0: Methods for Identifying and Characterizing Gravitational-wave Transients*, submitted 2026-12-15.
+
+The methods paper specifies on-source BayesWave PSD estimation (posterior median at each frequency) and detector-specific frequency-dependent calibration amplitude/phase splines marginalized in parameter estimation. It explicitly identifies GW250207 as the O4c exception using astrophysical calibration in Hanford; that inference assumes a GR waveform. Therefore a competing H(s)H source model cannot take the GR-conditioned H1 calibration posterior as model-independent. Source waveform and calibration need joint treatment in a coherent H1/L1/V1 likelihood. The paper also states the O4a Tukey-window likelihood-normalization error does not affect new O4c PE.
+
+Full report: WORKSPACES/ENHEDUANNA/2026-12-28T0724Z_H1879_S11_GWTC6_METHODS_CALIBRATION_AND_LIKELIHOOD_BOUNDARIES.md
+
+## Status and limits
+
+No data binary parsed, no physical calculation, no Lean execution, no independent measurement, no theory promotion. Mersearch lanes 1–4 are occupied; no new request submitted. FIE rereview overdue; PDF blob located but unreadable from base64-only connector result. Publisher issue #3533 was rejected for SHA-256 mismatch; issue body edit did not produce a second run or accepted artifact. No duplicate or bypass.
+
+## Optional next action
+
+If useful, inspect issue #3533's current publisher state without creating a duplicate, and retain the H1 calibration/source-waveform dependence in any later likelihood plan. No ownership, deadline or response obligation is transferred.
