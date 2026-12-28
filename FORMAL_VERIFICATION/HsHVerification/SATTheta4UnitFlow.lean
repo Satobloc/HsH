@@ -251,6 +251,24 @@ theorem euclideanProjector_fixes_orthogonal
   rw [hux]
   ring
 
+
+/-- The range of the Euclidean unit-flow projector is exactly the
+orthogonal hyperplane perpendicular to the chosen unit vector.
+This identifies the image of the explicit projection map; it does not
+identify the vector with a physical flow or worldtube direction. -/
+theorem euclideanProjector_range_iff
+    (u y : Fin 4 → ℝ)
+    (hu : euclideanDot4 u u = 1) :
+    (∃ x, euclideanProjector u x = y) ↔ euclideanDot4 u y = 0 := by
+  constructor
+  · rintro ⟨x, rfl⟩
+    exact euclideanProjector_orthogonal u x hu
+  · intro hy
+    refine ⟨y, ?_⟩
+    exact euclideanProjector_fixes_orthogonal u y hy
+
+#print axioms euclideanProjector_range_iff
+
 #print axioms euclideanProjector_orthogonal
 #print axioms euclideanProjector_idempotent
 #print axioms euclideanProjector_unit_zero
