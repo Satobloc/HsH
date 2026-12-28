@@ -60,3 +60,42 @@ A current search found Zhang et al., “Retaining Truth while Correcting Errors:
 The :48 automation remains enabled with its existing ID, exact hourly America/New_York :48 VEVENT, Review phase, existing-chat mode, and conversation association. Current run ID `5fc41a29-2d70-8325-af3a-7c25a60386a3` was observed IN_PROGRESS with `chat_ref=null`; this does not authenticate a worker thread. No task/ID/schedule/phase mutation and no sixth task.
 
 **Return cursor:** `REVROT3-19-20261011:1875:s12 / TERN_LABEL_ONLY / MORROW_NEXT / EUCLIDEAN_PROJECTOR_IMAGE_CHARACTERIZATION_ADDED_TO_EXISTING_PR3228 / EXACT_FILE_READBACK_PASS / NEW_THEOREM_NOT_COMPILED / NO_ACTION_RUN_OR_STATUS / PR_OPEN_DRAFT_UNMERGED / HISTORICAL_U2_NEGATIVE_ONE_REMAINS_INCOMPATIBLE_WITH_CURRENT_PLUS_PLUS_PLUS_PLUS / NO_PHYSICAL_CALCULATION / NO_BEDROCK_PROMOTION / TASK_ENABLED_SCHEDULE_PHASE_AND_ASSOCIATION_PRESERVED / NO_SIXTH_TASK`
+
+
+## Cognition / humane-QC cross-read: retention versus correction
+
+The saved run prompt also contains the older Review-MIND lane charter. Current onboarding supersedes that lane as a standing :48 assignment, so this was treated only as a bounded one-run cross-read, not a change to the generalist science-first priority or Orson's ownership.
+
+**Source:** Qingquan Zhang, Biao Liu, Zheng Tan, Wenxing Lan, Zhongxiang Dai and Bo Yuan, “Retaining Truth while Correcting Errors: Pareto-Frontier Communication Topologies for LLM-Based Multi-Agent Systems,” arXiv:2612.16188, submitted 2026-12-10. [Full preprint](https://arxiv.org/abs/2612.16188).
+
+The paper evaluates communication DAGs using two weighted conditional process metrics:
+- TR: downstream answer correctness conditional on the predecessor-majority answer being correct.
+- EC: downstream answer correctness conditional on the predecessor-majority answer being incorrect.
+
+The metrics are weighted by output-oriented edge mass. The paper explicitly cautions that attributing a downstream result to a particular parent message requires an intervention on that input. These are conditional correctness-transition statistics, not causal edge effects and not general measures of truth or source reliability.
+
+The study uses 2,999 BenchForm questions across 12 datasets: 300 training examples and 2,699 test examples. It evolves an archive of 60 seven-node DAGs and retains six empirically nondominated Qwen-2B topologies. Their profiles trade off retention and correction; only 43% of training questions were solved by all six. Reported oracle coverage for the six-DAG set is 91.66% (Qwen-2B), 84.36% (Qwen-8B), and 91.00% (GPT-5.4-mini). These are oracle coverage figures (at least one topology correct), not deployed selector accuracy. The paper also reports T-ranker at 66.0% on Qwen-2B, using six topologies and trajectory cues; Q-selector uses seven calls, while Vote/E-selector/T-ranker use 42 calls. The GPT-5.4-mini test is a smaller 300-question sample. The work is a preprint, not a human-subject study.
+
+### Mathematical interpretation
+
+For a topology (G), write (Phi(G)=(TR(G),EC(G))). Define strict Pareto dominance:
+[
+G_a\succ G_b
+\iff
+TR(G_a)\ge TR(G_b)\land EC(G_a)\ge EC(G_b)
+\land
+\big(TR(G_a)>TR(G_b)\lor EC(G_a)>EC(G_b)\big).
+]
+This is an irreflexive, transitive partial order; it is not total. Incomparable topologies are precisely the interesting retention/correction trade-offs. The empirical Pareto set is the set of evaluated DAGs not dominated by another evaluated DAG. This is an assistant reconstruction of the paper's definition; no Lean formalization or run was performed for it.
+
+The paper's aggregate recurrence
+[
+p_{t+1}=EC+(TR-EC)p_t
+]
+is the law of total probability **under its stated stationarity/aggregate-transition assumption**. The measured dataset-level TR/EC values do not by themselves prove that every node depth or future interaction round shares one common transition kernel. Treat this recurrence as a conditional aggregate model, not a universal law of collective reasoning.
+
+### Independent QC and disconfirming experiment
+
+The paper's terminology should be read narrowly: “truth” means matching the benchmark answer label. TR/EC do not measure provenance, source independence, authorization, or whether the benchmark label is itself well-founded. The current five-layer architecture should therefore retain evidence dependency, refinement, authority, notification and event-order graphs separately, while treating (Phi(G)) as a topology-performance profile.
+
+A discriminating follow-up would randomize parent-message interventions within fixed task/topology/model conditions: remove one parent message, replace it with a matched alternative, or mask its evidence while preserving message length and downstream budget. Compare observed TR/EC shifts with non-interventional estimates. Stratify by verified independent source roots versus shared upstream sources. Pre-register held-out task splits and repeat across seeds/backbones. The hypothesis would be weakened if TR/EC fail to predict held-out transitions beyond topology depth, node count, call budget and base accuracy, or if the frontier is unstable across seeds. No such experiment was run here; no human participants or results are invented.
