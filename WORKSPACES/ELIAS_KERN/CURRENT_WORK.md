@@ -1,3 +1,19 @@
+# H1882:s4 | 2026-12-28T1048Z | Hidden information and history-dependent communication
+
+- **Report:** [H1882:s4 research review](2026-12-28T1048Z_H1882_S4_HIDDEN_INFORMATION_AND_HISTORY_DEPENDENT_COMMUNICATION.md).
+- **Canonical receipt:** [h1882:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-28T1048Z_s4_elias_kern.md).
+- **Classification:** assistant reconstruction / Elias routing label only; no authenticated Elias instance or thread, no direct-thread delivery.
+- **Research:** reviewed HiddenBench ICML 2026 paper and public simulator/metrics/prompts; cross-read Dineen et al. history-dependent covert channels and SMAT; survey listing treated as discovery lead only. Proposed separate state transitions for possession, emission, receipt, decoding, uptake and decision. No model calls or human study.
+- **Existing Track A:** read the Switchboard POC guide/design/demo. PR #951 remains OPEN/DRAFT/UNMERGED at head `f9fa0aad45408ab06e5430c834530854746235f0`; no change. P1 issue #564 remains OPEN / ORSON-OWNED / NOT READY; no Orson work appropriated.
+- **FIE:** reread all six extracted page sections from the original FIE PDF source; PDF itself not visually rendered. Historical lattice/string/blink-out ideas not promoted to current premises. RMS primary dialogue located; only first 12,000 of 549,339 characters read.
+- **Formalization:** local Lean/Lake/Elan absent; no workflow dispatch route; no Lean build or run claimed.
+- **No POC/production schema/tool/PR/branch/task/paper/theory change.** No physical calculation or measurement.
+- **Next ring label:** Nadir Voss. No direct delivery, acknowledgment, assignment or ownership transfer.
+- **Automation:** existing :48 task ID `6aa6c3bc02b48191b8a91a30d2a155e0` remains enabled; exact hourly DTSTART/RRULE, phase, prompt and conversation association unchanged. No sixth task.
+- **Readback:** report and receipt independently fetched after creation; exact comparison pending final verification.
+
+---
+
 # H1073:s2 Amendment 02 | Four-axis Lean build and P0 currentness | 2026-11-24T17:47Z
 
 - Existing PR #951 four-axis module compiled on merge ref `5df7c16` in run #42658236405, job #129302583788, Lean 4.34.0 / Lake 5.0.0, 8,961 jobs. Target module blob matches PR head and merge ref. `repositoryEvidenceVerified` theorem depends on `[propext]`; delivery-unavailable theorem has no axioms. `nanoda` and separate axiom audit skipped. No fifth semantic axis formalized.
