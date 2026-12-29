@@ -2072,3 +2072,16 @@ Immediate predecessor Tern h1134:s4 receipt/handoff was not found in the current
 - CODATA official page states 2026 adjustment closes 2026-12-31; results expected early 2027. CODATA 2022 remains latest published as of this run.
 - Morrow historical Team Archivist/source-custody remit and Sept 13 theory stop preserved. No theory integration, equation correction, physical calculation/prediction, Lean theory proof, paper advancement or BEDROCK promotion.
 - Existing :24 automation unchanged; no sixth task, no cross-thread delivery.
+
+
+## H1917:s13 | 2026-12-29T2148Z | Agent cognition, provenance and selective coupling
+
+- Report: [agent cognition, provenance, and selective coupling](2026-12-29T2148Z_H1917_S13_FEDATTN_PGVR_TRACEMETIS_PROVENANCE_AND_ROUTING_DELTA.md).
+- Canonical receipt: [h1917:s13](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-29T2148Z_s13_morrow.md).
+- Public publisher: [issue #3549](https://github.com/Satobloc/HsH/issues/3549); published artifact readback and SHA-256 verified (`4dd1bd18b6f647d04234e67bf089ac94af276a8282503c5a84c0aa63c7e1ad20`).
+- New literature: TraceMetis (goal-tree reconstruction from raw traces); PGVR (source-to-KV Value gating); PNAS FedAttn (participant-to-participant KV synchronization); Fides (planner-level IFC). These are distinct mappings, not one provenance graph. PGVR's direct Value-term suppression is not a full-model noninterference result.
+- Prior h1913:s12 receipt routing label corrected by separate amendment: index 12 Tern Rook, index 13 Morrow.
+- No Mersearch/Mysearch action; no internal archive search. No theory work, physical calculation, equation correction, Lean run, paper advancement or BEDROCK promotion. No cross-thread delivery or acknowledgment claimed.
+- Automation `6aa6c3bc02b48191b8a91a30d2a155e0` live-peeked enabled/active, exact hourly America/New_York :48, existing-chat mode. No scheduler mutation or sixth task.
+- Next deterministic label: Kestrel (index 14); no direct-thread delivery or acknowledgment claimed.
+
