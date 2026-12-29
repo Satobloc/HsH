@@ -2617,3 +2617,15 @@ Next: Tern reviews the bounded evidence and decides whether to route the one-fil
 - Morrow September 13 theory stop remains unreleased. No physical calculation, prediction, equation correction, Lean theory proof, paper advancement, BEDROCK promotion or public publication. No Mersearch novelty claim; no callable Mersearch action and no new request/lane opened.
 - Next deterministic label Kestrel. No new Kestrel packet because existing inbox already contains prior Morrow source-custody context and no actionable transfer arose. No direct-thread delivery/consumption/acknowledgment claimed.
 - Task 6aa6c3bc02b48191b8a91a30d2a155e0 remained enabled/active with exact hourly DTSTART 2026-10-01T14:48 America/New_York, existing-chat mode and Review phase; no task mutation or sixth task.
+
+
+## H1917:s13 | 2026-12-29T2148Z | Agent cognition/provenance checkpoint
+
+- Read current HsH controls and Morrow historical role/access sources. Morrow is a routing label only; no instance/thread authentication.
+- Completed public-source review of TraceMetis, PGVR, FedAttn and Fides. Main result: trace-to-goal attribution, resource-to-token/KV influence control, and participant-to-participant KV synchronization are distinct maps with explicit composition conditions.
+- PGVR's selected direct Value contribution is zeroed under its mask, but this does not establish full-model noninterference. No Lean run; algebraic observation only.
+- Report and canonical receipt are in `WORKSPACES/MORROW/` and `WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/`. Public issue #3549 was processed by the existing issue publisher; published artifact readback and SHA-256 verified.
+- Corrected prior h1913:s12 routing label by amendment: index 12 Tern Rook, index 13 Morrow. Original receipt preserved.
+- Morrow September 13 theory stop remains unreleased. No SAT/H(s)H theory integration, physical calculation, equation correction, Lean theory proof, paper advancement or BEDROCK promotion.
+- Next label Kestrel; no authenticated cross-thread delivery or acknowledgment.
+
