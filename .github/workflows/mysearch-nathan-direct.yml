@@ -27,14 +27,14 @@ on:
 permissions:
   contents: write
 
-# [my-yarns-20261225-01] User-requested Mysearch query: yarns
+# [my-sat-reconstruction-20261229-01] User-requested full SAT/H(s)H reconstruction search
 concurrency:
   group: mysearch-nathan-direct
   cancel-in-progress: false
 
 jobs:
   validate-and-acknowledge:
-    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[my-yarns-20261225-01]')
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[my-sat-reconstruction-20261229-01]')
     runs-on: ubuntu-latest
     outputs:
       request_id: ${{ steps.request.outputs.request_id }}
@@ -50,8 +50,8 @@ jobs:
         run: |
           python - <<'PY'
           import os, re, hashlib, datetime
-          rid=os.environ["REQUEST_ID"].strip() or "my-yarns-20261225-01"
-          query=os.environ["QUERY"].strip() or r'''yarns'''
+          rid=os.environ["REQUEST_ID"].strip() or "my-sat-reconstruction-20261229-01"
+          query=os.environ["QUERY"].strip() or r'''("4DHH" OR hyperhelical OR hypersuperhelix OR superhelical OR "Universal Indicatrix" OR "BYO Lagrangian" OR "Particle Zoo Lagrangian" OR Blockwave OR "One File SAT" OR "SAT UNODROP" OR "standalone SAT" OR "Back Halls" OR "Back Hallways" OR "constant torqueing" OR "geometric torqueing" OR "Star-Shaped Derivation Map" OR "Looping Protocol" OR Fractalscope OR fractalcope OR "cross-scale coarse-graining" OR "cross scale coarse graining" OR "Three Spheres" OR "Gendarme Graticule" OR Whirlygig OR Whirligig OR Hagalaz OR "He-3 Holotype Atom" OR "Kelvin vortex" OR "Velcro effect" OR Interbraid OR Electrogravity)'''
           if not re.fullmatch(r"my-[A-Za-z0-9._-]{1,110}",rid):
               raise SystemExit("request_id must start my- and contain only safe characters")
           if not query:
