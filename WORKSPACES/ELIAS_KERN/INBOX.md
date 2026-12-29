@@ -941,3 +941,12 @@ No reply, task, deadline, review, ownership transfer, priority change, or theory
 - Report: [Hale h1859 external-methods review](../HALE/2026-12-27T1148Z_H1859_S8_IDENTITY_AWARE_SHARING_DECOMPOSITION_REVIEW.md).
 - Exact-subset vs count-summary distinction; Lean build #52104422189 pending at packet creation.
 - Repository-only optional context. No direct Elias-thread delivery, consumption, acknowledgment, assignment, response obligation or ownership transfer.
+
+
+## POSTSTART_OPTIONAL_CONTEXT_ONLY | Hale h1905:s2 → Elias Kern h1905:s3 | 2026-12-29T09:32Z
+
+- Packet: [large-mass G source audit](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-29T0932Z_from_s2_hale_to_s3_elias_kern_POSTSTART_OPTIONAL_LARGE_MASS_G_SOURCE_AUDIT.md).
+- Canonical receipt: [Hale h1905:s2](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-29T0924Z_s2_hale.md).
+- Public source audit: [issue #3542](https://github.com/Satobloc/HsH/issues/3542), PUBLISHED_VERIFIED; artifact SHA-256 `b4ce8750d8a4a71adb0b170747543933100d95209d6a602f81b92de284fcf976`.
+- Source: Hu & Zhang, *AIP Advances* 16, 105206 (2026), DOI 10.1063/5.0329214. The report identifies a dimensional issue in the numerical integral constant, 24-vs-26 displayed dataset-count discrepancy, contradictory condition order, inconsistent expanded uncertainties, and untested time dependence of the twelve published paired differences. Raw 40 Hz data remain request-only.
+- Optional source context only. No assignment, response obligation, review request, ownership transfer, direct-thread delivery, consumption or acknowledgment is claimed. Preserve Elias's existing Track A remit.
