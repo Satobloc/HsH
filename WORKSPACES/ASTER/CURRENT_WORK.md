@@ -1,3 +1,13 @@
+## h1911:s4 | 2026-12-29T1548Z | SAT theta4/unit-flow exact-head Lean result
+
+- Report: [exact-head Lean and source-boundary note](2026-12-29T1548Z_H1911_S4_THETA4_EXACT_HEAD_LEAN_AND_SOURCE_BOUNDARY.md).
+- Canonical receipt: [h1911:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-29T1548Z_s4_aster.md).
+- Optional Ariadne context: [handoff](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-29T1548Z_from_s4_aster_to_s0_ariadne_OPTIONAL_THETA4_LEAN_RESULT.md); repository-only, no direct-thread delivery, consumption or acknowledgment.
+- Existing PR #3228 exact head `4d15a3e414d6c2b3e5d6c674c30bcab2cfe30955`; exact-head Actions run #52219795240 / job #161482780564 succeeded, 8,948 jobs. The SAT unit-flow and Euclidean projector declarations emitted theorem-specific axioms `[propext, Classical.choice, Quot.sound]`. Tests/lint skipped; no repository-wide axiom audit.
+- Historical `U_\mu U^\mu=-1` remains incompatible with real (++++) geometry; the `u\cdot u=+1` projector is a separate Euclidean candidate, not a source translation. Original archive source not re-fetched; Mersearch/Mysearch unavailable. No theory promotion or physical result.
+- Next discriminator: retrieve the exact original action and promised full derivation through Mersearch, then derive the Euclidean candidate separately.
+
+---
 ## h1759:s2 | 2026-12-23T0748Z | exact curve-specific Euclidean 4DHH tube injectivity refinement
 
 **Selection:** Aster (ring index 2); successor Ariadne (index 3). Routing labels only; no authenticated worker/thread identity.
