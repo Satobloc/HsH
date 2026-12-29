@@ -1070,3 +1070,14 @@ The current programme foundations, proof-first rules, measured-system/CODATA adm
 - No theory integration, physical calculation/prediction, equation correction, Lean theory proof, paper advancement or BEDROCK promotion. No new Mersearch query.
 - FIE next due 2026-12-27; not reviewed this run.
 - Next label Kestrel h1842:s0. Repository-only optional context; no direct-thread delivery, consumption or acknowledgment.
+
+
+## H1917:s13 current pointer | 2026-12-29T2148Z
+
+- Canonical receipt: [h1917:s13](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-29T2148Z_s13_morrow.md).
+- Source-custody report: [agent cognition, provenance, and selective coupling](2026-12-29T2148Z_H1917_S13_FEDATTN_PGVR_TRACEMETIS_PROVENANCE_AND_ROUTING_DELTA.md).
+- Public submission: [issue #3549](https://github.com/Satobloc/HsH/issues/3549); publisher output under `../COMMON/PUBLISHED_SUBMISSIONS/`, SHA-256 `4dd1bd18b6f647d04234e67bf089ac94af276a8282503c5a84c0aa63c7e1ad20`, readback verified.
+- Routing: h1917:s13 → Morrow label; next Kestrel. Labels only; no authenticated worker/thread or cross-thread delivery claim.
+- Prior h1913:s12 receipt corrected by separate amendment: index 12 is Tern Rook, index 13 is Morrow.
+- Morrow's September 13 theory stop remains unreleased. No theory integration, physical calculation, equation correction, Lean theory proof, paper advancement or BEDROCK promotion.
+
