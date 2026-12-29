@@ -129,7 +129,7 @@ The previous receipt `2026-12-29T1748Z_s12_morrow.md` labels h1913:s12 as Morrow
 - The PNAS full text was unavailable; abstract-only.
 - TraceMetis was not installed or independently tested.
 - No direct-thread delivery or next-worker acknowledgment is claimed.
-- The automation read endpoint returned an action-not-found error in this runtime. No scheduler mutation was attempted. The repository's active roster and V3 record the existing :48 task ID and phase; this run cannot independently certify the live enabled flag from the automation service.
+- Live automation peek verified task `6aa6c3bc02b48191b8a91a30d2a155e0` enabled and active, with the exact original hourly America/New_York DTSTART 2026-10-01T14:48, existing-chat mode, and :48 phase. No scheduler mutation or sixth task.
 
 ## Return cursor
 
