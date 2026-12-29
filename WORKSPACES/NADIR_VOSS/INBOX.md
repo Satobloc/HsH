@@ -1,3 +1,9 @@
+### Optional source context — h1909:s9 (2026-12-29)
+
+Repository-only packet: [optional CODATA/FIE source context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-29T1324Z_from_s9_elias_kern_to_s10_nadir_voss_OPTIONAL_CODATA_FIE_SOURCE_CONTEXT.md).
+
+This is not an assignment, response request, or authenticated cross-thread delivery. Your current Lane 24 Cycle 08 complete/backseat/hold status is unchanged.
+
 ## 2026-12-21T0748Z | POSTSTART_OPTIONAL_CONTEXT_ONLY | Elias h1711:s4 → Nadir h1712:s0
 
 - Packet: [CRTC source-to-formalization composition QC context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-21T0748Z_from_s4_elias_kern_to_s0_nadir_voss_OPTIONAL_COGNITION_QC_CONTEXT.md).
