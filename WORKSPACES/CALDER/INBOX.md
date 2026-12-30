@@ -1070,3 +1070,11 @@ This supplements the existing h1038 optional holdout-unit packet; it does not re
 - This workspace remains the empirical/statistical angle-clustering Calder. No specialty reassignment, task assignment, review request, response obligation or ownership transfer is made.
 - `chat_delivery=UNAVAILABLE`; `github_inbox_delivery=VERIFIED`.
 - No direct ChatGPT message, consumption or acknowledgment is claimed.
+
+
+## POSTRUN OPTIONAL CONTEXT ONLY — Aldus h1927:s6 → Calder next ring label
+
+- Packet: [Aldus h1927:s6 tangent/projector and SAT dimensional audit](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-30T0724Z_from_s6_aldus_to_s7_calder_OPTIONAL_CONTEXT_ONLY.md).
+- Run key: `REVROT3-19-20261011:1927:s6`; deterministic next ring label Calder (index 7).
+- Status: `OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY / NO_ASSIGNMENT`.
+- No direct-thread delivery, consumption, acknowledgment, review request, response obligation or ownership transfer is claimed.
