@@ -1,0 +1,610 @@
+SAT / H(s)H EQUATION REFERENCE
+Pocket equation register | 30 December 2026 | v1.0
+======================================================================
+
+KEY
+[SRC] source equation       [CAND] candidate action/model
+[DER] derived identity      [STD] standard comparator
+[LEAN] Lean-checked under encoded hypotheses
+[HIST] historical           [RET] retired from current assumptions
+[OPEN] incomplete           [CONFLICT] convention/signature conflict
+
+Conventions used for current geometry: real four-spatial (++++) bulk
+(x,y,z,w). Lorentzian formulas remain in their own historical/comparison
+branches. Definitions and interpretation rules are in the companion
+SAT_HSH_EQUATION_USE_GUIDE.txt.
+
+======================================================================
+PHYSICS
+======================================================================
+
+1. LAGRANGIANS / MASTER ACTIONS
+----------------------------------------------------------------------
+
+1.1 4D FILAMENT / WORLDLINE / WORLDTUBE
+
+A01  Generic 4D filament functional [STD TEMPLATE]
+S[X] = ∫ ds F(X, X', X'', ...)
+X(s) = (x(s), y(s), z(s), w(s))
+Use: line/filament mechanics after F, measure and boundary data are set.
+Note: template only; no dynamics until F is specified.
+Ref: [PZ-LAG]
+
+A02  Particle Zoo: tension + bending [SRC / CAND]
+S[X] = ∫ ds [ (T_f/2)|X'|² + (κ_b/2)|X''|² ]
+T_f: filament-tension coefficient; κ_b: bending coefficient.
+Use: simplest tangent-cost + bending line model.
+Note: if s is arclength, |X'|=1 and the first term is constant.
+Ref: [PZ-LAG]
+
+A03  Particle Zoo: superhelical filament + interactions + timewave
+     [SRC / CAND]
+L_SAT = Σ_i L_fil,i + Σ_(i<j) L_int,ij + Σ_i L_tw,i
+L_fil,i = (m_i/2)|dX_i/dλ|²
+L_int,ij = k_ij f_braid(X_i,X_j) gθ(θ4,i,θ4,j)
+L_baryon = k_123 f_triplet(X_1,X_2,X_3) gθ(θ4,1,θ4,2,θ4,3)
+L_tw,i = α_i[(dX_i/dλ)·T_hat(X_i)]²
+X_i(λ) = (Σ_m R_im cos(n_imλ+φ_im),
+          Σ_m R_im sin(n_imλ+φ_im),
+          Σ_m R_im cos(n~_imλ+φ~_im),
+          cλ + Σ_m R_im sin(n~_imλ+φ~_im))
+θ4,i,m = arccos[(dX_i,4/dλ)/|dX_i/dλ|]
+Use: filament ensemble with pair/triplet interaction and local time-normal coupling.
+Note: f_braid, f_triplet, gθ are constitutive placeholders; λ, metric,
+      measure and dimensions require specification. T_hat is a direction,
+      not the scalar tension T_f.
+Ref: [PZ-PDF]
+
+A04  SAT ontological master Lagrangian [SRC SUMMARY / OPEN]
+L_SAT = Σ_(i,o) [ (μ_i/2)|dλ/dH|² + Σ_j κ F_braid
+                  + α((dλ/dH)·T_hat)² + V_geom(λ)
+                  + (I_p/2)Ω_p² ]
+Variant notation: some sources use dH/dλ or H_dot in place of dλ/dH.
+Use: broad budget for filament kinetics, braid, time-normal coupling,
+     geometry and rotational inertia.
+Note: dλ/dH is not a standard scalar derivative for vector H; preserve
+      variant as source notation, do not silently invert it.
+Ref: [REFINE] [BACKBONE]
+
+A05  H(s)H fourth-order bending + time-flow [CAND]
+L_HsH = (κ/2)||H''(λ)||² + α(H_dot·u)² + V_geom(λ)
+Variant: u may appear as T_hat.
+Use: bending + filament response to local time-flow direction.
+Note: no explicit timesheet metric or mass-induced inward deflection term.
+Ref: [HSH-ROUNDUP] [REFINE]
+
+A06  Operationalized 4DHH path action [SRC / CAND]
+L(H,H',H'') = (κ/2)|H''|²
+             + (λ_s/2)(|H|² - R²(λ))²
+             + (k/2)|H - G(λ)|²
+EL: κ H_i'''' + 2λ_s(|H|² - R²)H_i + k(H_i - G_i) = 0
+κ: bending; λ_s: radial embedding penalty; R: prescribed radius;
+G: reference curve; k: reference-curve coupling.
+Use: fourth-order path equation for a bent curve constrained near a radius
+     and tethered to a reference path.
+Note: EL assumes Euclidean norm, prescribed R,G and stated action measure.
+      “Master Path Lagrangian” is an alias of this expression in one registry.
+Ref: [HSH-ROUNDUP] [BIGBOOK-EL]
+
+A07  Finite-core shell-time tube action [DER / CAND / OPEN]
+S = ∫ dτ ds [ (μ/2)|∂τX|² - (T_l/2)|∂sX|²
+              - (κ/2)|∂s²X|² - U(X, frame, medium) ]
+X(τ,s): tube configuration; τ: shell/evolution parameter;
+s: material coordinate or arclength; μ: inertia density;
+T_l: longitudinal coefficient; κ: bending; U: constitutive potential.
+Use: continuum worldtube dynamics with evolution and internal coordinates.
+Note: T_l is called longitudinal tension here; do not identify it with
+      temporal forward-pressure without a derived coupling.
+Ref: [MATH-LEDGER] [FINITE-CORE]
+
+A08  Historical SAT-O1 Lorentzian filament [HIST / RET / CONFLICT]
+γ^μ(λ) = (λ, A_x sin(k_xλ+φ_x), A_y sin(k_yλ+φ_y),
+              A_z sin(k_zλ+φ_z))
+S = ∫ dλ L,       L = (m/2)v^μv_μ - V_tension(γ)
+Signature: Lorentzian source convention; not native (++++) action.
+Use: historical worldline lineage only.
+Ref: [SAT-O1]
+
+1.2 TIMESHEET / TIME-FLOW / ANGULAR FIELD
+
+A09  Filament timewave coupling [SRC / CAND TERM]
+L_tw = α(X_dot·T_hat(X))²
+Use: couples filament tangent/velocity to local forward-flow direction.
+Note: filament-side coupling only; T_hat is a unit direction field.
+Ref: [PZ-LAG]
+
+A10  Timesheet / time-flow strain action [SRC SUMMARY / CAND]
+S_μν = ∇_μu_ν + ∇_νu_μ                 (symmetric version)
+Alternative source definition: S_μν = ∇_μu_ν
+L_u ~ κ[S_μνS^μν - λ_s(tr S)²]
+Linearized equation (reported):
+κ[□δu_ν - λ_s ∂_ν(∂_μδu^μ)] = 0
+If ∂_μδu^μ = 0: □δu_ν = 0
+Use: quadratic strain/elastic response of a flow or timesheet field.
+Note: Lorentzian/unit-timelike versions in source; strain definition varies.
+      Not yet a native four-spatial timesheet-metric action.
+Ref: [BLOCK-FOUND]
+
+A11  Historical 4DHH-UC flow block [HIST / RET / CONFLICT]
+L_U = (1/2)P^AB P^MN(∇_A U_M)(∇_B U_N)
+    + (1/2)(∇_M U^M)² + (1/ell_f²)(U^M U_M + 1)
+P^A_B = δ^A_B + U^A U_B,       U^M U_M = -1
+S_total = ∫ d⁴X sqrt(-G)[L_UC + L_4DHH]
+Use: historical transverse-gradient, divergence and norm-constraint block.
+Note: Lorentzian constraint and 24-cell/unit-cell construction are retired.
+Ref: [BIGBOOK-UC]
+
+A12  Scalar / constrained-flow action, Candidate A [SRC / CAND / CONFLICT]
+L_A = (1/2)∇θ4·∇θ4 - μ_θ² cos(3θ4) + λ_u(u²+1)
+    + α_u(∇_μu_ν)(∇^μu^ν)
+    + β_θu(∇_μθ4)(∇^μu^ν)u_ν
+Identity: u_ν∇^μu^ν = (1/2)∇^μ(u²)
+Use: angular scalar coupled to a constrained flow field.
+Note: u²=-1 is incompatible with a real vector in positive-definite ++++.
+      Under metric-compatible ∇ and the strong constraint, β-term is a
+      derivative of the norm constraint (multiplier redefinition).
+Ref: [SCALAR-VECTOR] [LEAN-3228]
+
+A13  Blockwave multi-sector action [HIST / CAND / CONFLICT]
+S = ∫ d⁴x sqrt(-g)[L_Gravity + L_θ + L_u + L_J + L_hol + L_mix]
+Gravity variant: L_Gravity = (T_G/16π)R + β_R R²
+Phase: Φ_SAT = sin²θ4;  V(θ4) = -μ²cos(3θ4)
+Winding: ∮∇θ·dℓ = 2πn
+Flow variant:
+L_u = (c1/2)P^αβP^μν(∇_αu_μ)(∇_βu_ν)
+    + (c2/2)(∇_μu^μ)² + λ_u(u^μu_μ+1)
+Use: historical gravity + phase + flow + current + holonomy architecture.
+Note: Lorentzian metric/constraint; J form degree and coefficients vary.
+      Z3, Q≤3 and lattice assumptions are not current defaults.
+Ref: [BLOCK-FULL] [BIGBOOK-MISC]
+
+1.3 CONTINUUM / FIELD-THEORY BRANCHES
+
+A14  Blockwave nonrelativistic fluid action [SRC / CAND]
+L = (1/2)ρ|v|² - ρW(Φ) - (κ/2)|∇Φ|²
+    + λρΦ(∇·v)
+S = ∫ dt d³x {L + χ[∂tρ + ∇·(ρv)]}
+Field equations:
+∂tρ + ∇·(ρv) = 0
+v = ∇χ + (λ/ρ)∇(ρΦ)
+∂tχ + v·∇χ = (1/2)|v|² - W(Φ) + λΦ∇·v
+-ρW'(Φ) + κ∇²Φ + λρ∇·v = 0
+Optional scalar kinetic term: L_kin,Φ = (μ_Φ/2)(∂tΦ)²
+Use: constrained 3D fluid/morphogenic continuum branch.
+Note: without L_kin,Φ the Φ equation is elliptic/constraint-like.
+      Not a native 4DHH timesheet action.
+Ref: [BLOCK-FULL] [BLOCK-DRAFT]
+
+A15  Unified Blockwave covariant field action [HIST / EFT COMPARATOR]
+S = ∫ d⁴x sqrt(-g)[R/(2κ_g)
+    + Σ_G Tr(F^G_μν F_G^μν)/(4g_G²)
+    + Ψ_bar(iγ^μD_μ - m0/Q)Ψ + L_self]
+Metric proposal: g_tilde_μν(x) = <v_μv_ν>_F
+Flow/foliation: u^μ = v^μ/sqrt(-g_tilde_αβv^αv^β),  Σ_t ⟂ u
+Proper-time line element: dτ = sqrt(-g_μν γ_dot^μ γ_dot^ν)dλ
+Use: standard GR + gauge + Dirac comparator assembled in a Blockwave model.
+Note: not derived from native ++++ 4DHH. Positive-weight <vv> is PSD;
+      it cannot by itself supply a Lorentzian negative-norm direction.
+Ref: [BW-COV]
+
+A16  Legacy unit-cell overlap action [HIST / RET]
+L_UC = Σ_(i=1..24)(m_i/2)||V_i||²
+     - Σ_(i<j)V_overlap,ij + Σ_(i<j)R_overlap,ij
+     + Σ_i (1/2)ω_i^T I_i ω_i
+V_overlap,ij = k H(R_i+R_j-|X_i-X_j|)²
+R_overlap,ij = α(V⁽⁴⁾_overlap,ij)^β
+Use: old discrete hypersphere packing/contact model.
+Note: imposed 24-cell/lattice substrate; retired as current foundation.
+Ref: [UNIT-CELL]
+
+======================================================================
+2. HAMILTONIANS / CANONICAL FORMS
+----------------------------------------------------------------------
+
+H01  SAT-X 1+1D rapidity branch [HIST / ASSIST RECONSTRUCTION]
+Signature: (+,-); u^μ=(coshψ,sinhψ), u_μ=(coshψ,-sinhψ), u²=+1.
+L = (1/2)(θ_dot²-θ'²) - μ_θ²cos(3θ)
+    + α_u(-ψ_dot²+ψ'²)
+    + β_θu sin²θ(sinhψ ψ_dot + coshψ ψ')
+π_θ = θ_dot
+π_ψ = -2α_u ψ_dot + β_θu sin²θ sinhψ
+H = (1/2)π_θ² + (1/2)θ'² + μ_θ²cos(3θ)
+    - [π_ψ-β_θu sin²θ sinhψ]²/(4α_u)
+    - α_uψ'² - β_θu sin²θ coshψ ψ'
+Use: canonical form of the separate 1+1D rapidity branch.
+Note: not Candidate A; source sign/normalization needs checking. Typical
+      positive ψ kinetic Hamiltonian in this convention requires α_u<0.
+Ref: [SAT-X-BRANCH]
+
+H02  Legendre transform [STD / LEAN]
+H = p q_dot - L,            p = ∂L/∂q_dot
+Particle example: p=mv, L=(1/2)mv²-V  => H=p²/(2m)+V
+Field example: p=μv, L=(1/2)μv²-(1/2)T_l(∂sX)²-U
+             => H=p²/(2μ)+(1/2)T_l(∂sX)²+U
+Use: convert a specified action to canonical energy variables.
+Note: momentum definition comes from the chosen L; this identity does not
+      establish the model's physical validity.
+Ref: [ARCHIVE-EQ-0004]
+
+======================================================================
+3. MAJOR KINEMATIC / DYNAMIC EQUATIONS
+----------------------------------------------------------------------
+
+K01  Radial propagation / forward push [SRC]
+r(λ) = cλ,             dr/dλ = c
+If λ is time-like parameter: radial propagation speed = c.
+Use: direct kinematic location of the time-driven radial propagation.
+Note: λ must have units of time for r to have units of length.
+Ref: [HSH-ROUNDUP] [TRANSITION]
+
+K02  Universal Indicatrix (UI) [SRC / DER / LEAN CONSEQUENCE]
+y(λ) = r(λ)R(λ)x0,       x0∈S³, R∈SO(4)
+n = Rx0,                 Ω = R'R⁻¹ ∈ so(4)
+y' = r'n + rΩn
+|y'|² = (r')² + r²|Ωn|²
+Use: radial + rotational decomposition in four-dimensional Euclidean space.
+Note: r'=c locates the radial term; UI alone is kinematics, not an action.
+      Lean proves the split under unit-vector/orthogonality hypotheses.
+Ref: [BYO-UI] [LEAN-UI]
+
+K03  xyz / w expansion comparison [DERIVED KINEMATIC MODEL]
+R_w = R_s + D
+R_s_dot = H(t)R_s,       D_dot = c
+R_w_dot = H(t)R_s + c
+H_w = R_w_dot/R_w = [H(t)R_s + c]/[R_s + D]
+If D(0)=0: D(t)=ct.
+Use: dimensional form for a common xyz expansion rate plus an added
+     radial w-direction contribution c.
+Note: source history often labels R_w as R_t or R_τ. This mapping is
+      interpretive; the relation is not a derived timesheet metric.
+Ref: [HSH-H0C]
+
+K04  Dual-shell historical kinematics [HIST / CONFLICT]
+M_bulk ≃ E⁴ ⊕ E⁴
+R_s(λ) = H0λ,        R_τ(λ) = (H0+c)λ
+R_τ_dot - R_s_dot = c
+c_* = c_phys/L_*,     [c_*] = T⁻¹
+Y_s = R_s R x0,       Y_τ = R_τ R x0
+ΔY = Y_τ - Y_s ≃ cλ u_hat
+Use: historical two-shell notation related to the radial-front comparison.
+Note: H0+c is dimensionally invalid in ordinary units; c_* repairs units
+      only if L_* and the normalization are independently defined.
+Ref: [DUAL-SHELL-PACKAGE]
+
+K05  Timesheet metric-shadow proposal [HIST / CONFLICT]
+P_μν = δ_μν - u_μu_ν
+g_eff,μν = P_μν - (R_τ_dot-R_s_dot)²u_μu_ν
+ds_eff² = δ_μν dx^μdx^ν - c²(u_μdx^μ)²
+Use: historical projected Lorentzian shadow ansatz.
+Note: not the native positive-definite timesheet metric; normalization,
+      units, nondegeneracy and observer map are not settled.
+Ref: [DUAL-SHELL-PACKAGE]
+
+K06  Flow-strain wave equation [SRC SUMMARY / LORENTZIAN]
+κ[□δu_ν - λ_s∂_ν(∂_μδu^μ)] = 0
+If ∂_μδu^μ=0: □δu_ν=0
+Wavefront φ=const: g^μν(∂_μφ)(∂_νφ)=0
+Use: linearized propagation in the historical flow-elasticity model.
+Note: Lorentzian source branch; not a derived radial-light equation in ++++.
+Ref: [BLOCK-FOUND]
+
+K07  Linearized elastic/filament dispersion [CAND / LEAN COMPARATOR]
+D(ω,k) = -ω²M + k²K + k⁴B + M0²
+ω²(k) = [Kk² + Bk⁴ + M0²]/M
+Proposed calibration: K/M = c²
+Use: compare long-wave speed, bending correction and mass gap.
+Note: K/M=c² is a proposal, not a derived identity; identify the mode
+      before equating its speed with radial light propagation.
+Ref: [MATH-LEDGER] [ARCHIVE-EQ-0003]
+
+K08  Timesurface-to-matter transfer [HIST SCHEMATIC]
+E_T → E_μ = 0                 (vacuum)
+E_T → E_μ(θ4)                 (nonzero flux / matter)
+Use: historical transfer shorthand only.
+Note: not a conservation law; transfer function and θ4 are undefined.
+Ref: [NESTED-HOLONOMIES-LEAD]
+
+======================================================================
+4. SECTOR-SPECIFIC PHYSICS
+----------------------------------------------------------------------
+
+S01  Particle Zoo pair / triplet interactions [SRC / PLACEHOLDERS]
+V_ij = k_ij f_braid(X_i,X_j)gθ(θ4,i,θ4,j)
+V_123 = k_123 f_triplet(X_1,X_2,X_3)gθ(θ4,1,θ4,2,θ4,3)
+Use: pair and three-filament interaction sectors.
+Note: interaction kernels are not specified; these are constitutive slots.
+Ref: [PZ-PDF]
+
+S02  Compact angular phase / kink sector [HIST / LORENTZIAN BRANCH]
+L_θ = (1/2)∂_μθ∂^μθ - μ_θ²cos(3θ)
+V(θ) = μ_θ²cos(3θ)
+Static equation: θ'' + 3μ_θ²sin(3θ) = 0
+Sine-Gordon-type kink:
+θ_SG(x) = π/3 + (4/3)arctan(exp(3μ_θx))
+E_SG(x) = 4μ_θ² sech²(3μ_θx),  σ_SG = 8μ_θ/3
+Alternative tanh-compatible potential:
+V_4(θ) = V_min + (π²μ_θ²/18)[1 - 9(θ-π/3)²/π²]²
+θ_tanh(x) = (π/3)[1+tanh(μ_θx)]
+σ_tanh = 4π²μ_θ/27
+Use: scalar-sector profile solutions under the stated canonical normalization.
+Note: source tanh profile does not solve source cosine-potential equation;
+      cosine and quartic repairs are separate branches.
+Ref: [SCALAR-VECTOR] [MATH-LEDGER]
+
+S03  Gravity / gauge / Dirac blocks [STD IMPORTED INTO BLOCKWAVE]
+L = R/(2κ_g) + Σ_G Tr(F^G_μνF_G^μν)/(4g_G²)
+    + Ψ_bar(iγ^μD_μ - m0/Q)Ψ + L_self
+Einstein: R_μν - (1/2)Rg_μν = κ_g T_μν
+Yang-Mills: D_μF^{a μν} = g_G² Ψ_barγ^νT^aΨ
+Dirac: (iγ^μD_μ - m0/Q)Ψ = 0
+Use: standard covariant comparator appearing in a Blockwave assembly.
+Note: imported field theory, not derived from native four-spatial 4DHH.
+Ref: [BW-COV]
+
+S04  Time-flow field coupling / scalar-vector constraint [CAND]
+β-term = β_θu ∇_μθ4 (∇^μu^ν)u_ν
+       = (β_θu/2)∇_μθ4 ∇^μ(u²)
+Use: scalar/flow derivative coupling in Candidate A.
+Note: vanishes on a strongly imposed constant-norm constraint up to
+      boundary/multiplier treatment; not an independent bulk coupling then.
+Ref: [SCALAR-VECTOR] [LEAN-3228]
+
+======================================================================
+GEOMETRY AND MATHEMATICAL STRUCTURES (NON-SECTOR-SPECIFIC)
+======================================================================
+
+5. STATIC / GEOMETRIC EQUATIONS
+----------------------------------------------------------------------
+
+G01  Standard circular helix [STD]
+γ(φ) = (Rcosφ, Rsinφ, aφ),       a = p/(2π)
+κ = R/(R²+a²),                  τ = a/(R²+a²)
+Use: 3D helix benchmark; dimensionless measures κR, τR, r_tube/R.
+Ref: [STD-HELIX]
+
+G02  4D sinusoidal centerline [DER]
+γ(s) = (s, A1sinψ1, A2sinψ2, A3sinψ3),  ψ_i=k_is+φ_i
+q² = |γ'|² = 1 + Σ_i(A_ik_i)²cos²ψ_i ≥ 1
+κ_γ = sqrt[(a·a)(v·v)-(v·a)²]/(v·v)^(3/2)
+v=γ', a=γ''
+Use: Euclidean 4D embedding of a sinusoidal 3-transverse-mode path.
+Note: derived re-embedding of historical SAT-O1 shape, not signature conversion.
+Ref: [FINITE-CORE] [MATH-LEDGER]
+
+G03  Finite-core tube map and metric [DER]
+X(ℓ,y) = γ(ℓ) + Σ_(a=1..3)y^aE_a(ℓ),   y∈D_r³
+T' = Σ_aκ_aE_a,       E_a' = -κ_aT
+h = (1-κ_vec·y)²dℓ² + Σ_a(dy^a)²
+sqrt(det h) = |1-κ_vec·y|
+W⁴ = X(I_ℓ×D_r³),      ∂⊥W⁴ = X(I_ℓ×S²_r)
+r κ_max < 1   (sufficient local no-focal condition)
+∫_(D_r³)(1-κ_vec·y)d³y = 4πr³/3   (centered ball, positive factor)
+Use: lift a 1D centerline to a finite-radius Euclidean 4D tube.
+Note: local geometry; no global injectivity or dynamics implied.
+Ref: [FINITE-CORE]
+
+G04  Nested continuous tube layers [DER]
+0 < r0(ℓ) < r1(ℓ) < ... < rN(ℓ)
+W0 ⊂ W1 ⊂ ... ⊂ WN
+Use: nested continuous neighborhoods; no background lattice implied.
+Ref: [MATH-LEDGER]
+
+G05  Three-sphere intersection radius [LEAN / STD GEOMETRY]
+ρ² = R² - d²/3
+ρ²>0  iff  d²<3R²;   d²=3R² => ρ=0
+Use: encoded carrier/intersection radius relation.
+Note: geometric hypotheses must be supplied separately.
+Ref: [ARCHIVE-EQ-0001]
+
+6. FRAME / TRANSFORM / HOLONOMY
+----------------------------------------------------------------------
+
+M01  Four-dimensional frame transport [STD / CAND GENERATOR]
+γ'(s) = T(s),             T(s) = R(s)e1
+R'(s) = Ω(s)R(s),         Ω∈so(4)
+γ(s) = γ(0) + ∫_0^s R(σ)e1 dσ
+Ω = R'R⁻¹ = R'Rᵀ,          Ωᵀ = -Ω
+Use: build a path from a moving orthonormal frame.
+Ref: [STD-FRAME]
+
+M02  Similarity transform / Hagalaz subset [DER / CAND]
+H_21(x) = c2 + λQ_21(x-c1)
+x(s) = c(s) + λ(s)Q(s)ξ
+Ω = Q'Qᵀ,      x' = c' + (λ'/λ)(x-c) + Ω(x-c)
+Use: translation + isotropic scaling + rotation.
+Note: candidate subset only; full Hagalaz includes up to 6 plane rotations,
+      4 translations and 4 axis scalings.
+Ref: [HAGALAZ-LEAD]
+
+M03  Generic gauge holonomy [STD]
+Hol_γ(A) = P exp(∮_γ A)
+Use: parallel transport around a specified closed path.
+Note: requires connection, path, group/representation and basepoint.
+      SAT holonomic cycles are conditional, not assumed at every scale.
+Ref: [NESTED-HOLONOMIES-LEAD]
+
+M04  Conditional nested contour [ILL-TYPED / WEAK]
+∮(∮F)
+Use: none until the two loop families, linking map and form degree exist.
+! SEE: M03; not a defined SAT operation.
+
+======================================================================
+7. RECURSIVE / RESOLVING GEOMETRY (NON-DYNAMICAL GENERATORS)
+----------------------------------------------------------------------
+
+N01  Recursive nested superhelix generator [SRC / OPEN]
+H*(1,s) = f*_1(s)
+H*(k,s) = f*_k(s) Π_(j=1..k-1)H*(j,s)
+f*_k ∈ {sin, cos}
+X(s) = Σ_(k=1..N)R_kH*(k,s)
+Use: nested harmonic-product path generator.
+Note: not established as original Fractalscope equation; no action follows.
+Ref: [MATH-REVAMP]
+
+N02  Explicit third-order nested coordinate example [SOURCE LEAD]
+x(s) = R1cos(n1s+φ1)
+     + R2cos(n2s+φ2)cos(n1s+φ1)
+     + R3cos(n3s+φ3)cos(n2s+φ2)cos(n1s+φ1)
+Use: one coordinate of a reported 4D third-order construction.
+Note: complete y,z,w rules and parameter meanings not included.
+Ref: [AI-DEBATE-COMPENDIUM]
+
+======================================================================
+8. SUPPORTING MATH / FORMAL CHECKS (NOT PHYSICAL LAWS)
+----------------------------------------------------------------------
+
+Q01  Reciprocal principal stretches / zero-trace strain [LEAN]
+λ1=e^(-2ε),   λ2=e^(2ε),   λ1λ2=1
+tr(diag(-ε,+ε))=0
+Use: two-axis reciprocal stretch identity.
+Ref: [ARCHIVE-EQ-0002]
+
+Q02  Uniform-tension wave dispersion [LEAN / STANDARD]
+ω² = (T_l/μ)k²,       μω² = T_l k²
+Use: conditional 1D uniform-tension dispersion relation.
+Note: does not determine T_l/μ for SAT; distinct from timesheet speed.
+Ref: [ARCHIVE-EQ-0003]
+
+Q03  Local wave-energy product rule [LEAN]
+μv_t = T_l s_x,       s_t = v_x
+μvv_t + T_lss_t = T_l(vs_x+sv_x) = T_l∂_x(vs)
+Use: local energy-flux product identity; boundary conditions needed for
+     an integrated conservation statement.
+Ref: [ARCHIVE-EQ-0005]
+
+Q04  Pairwise-link bookkeeping [LEAN / TOPOLOGY WARNING]
+ℓ12=ℓ23=ℓ31=0  =>  ℓ12+ℓ23+ℓ31=0≠3
+Use: rejects pairwise-link sum as a Borromean triple-link invariant.
+Note: does not disprove Borromean linking.
+Ref: [ARCHIVE-EQ-0006]
+
+Q05  Affine line / hyperplane intersection [LEAN]
+line(t)=x+tv,      slice={z:n·z=c}
+t*=(c-n·x)/(n·v),       n·v≠0
+Use: unique line/slice crossing parameter.
+Ref: [NADIR-SLICE]
+
+Q06  Moving-plane slice rates [LEAN]
+z=Z0+vt  =>  x_dot=(dx/dz)v,  y_dot=(dy/dz)v
+Fixed tilted section: x=ru, y=rv/c, u²+v²=1
+                 => x²+(cy)²=r²
+Use: affine slicing and projection geometry.
+Ref: [MOVING-PLANE]
+
+Q07  Euclidean sphere geodesic [LEAN CORRECTION]
+Historical: a + (a·x/R²)x = 0    (wrong sign for nonzero speed)
+Correct:    a + (|v|²/R²)x = 0
+Use: Euclidean sphere geodesic constraint.
+Ref: [NADIR-SLICE]
+
+Q08  Euclidean unit-vector projector [DER / LEAN]
+P_u(x) = x - (u·x)u,       |u|²=1
+P_u²=P_u,  P_u(u)=0,  P_u(x)·u=0
+Use: projection onto u-perpendicular 3-plane in ++++.
+Ref: [LEAN-3228]
+
+Q09  Signature-parametric projector [DER / LEAN]
+g_ε(x,y)=Σ_i ε_i x_i y_i,  g_ε(u,u)=σ, σ²=1
+P_(u,σ)(x)=x-σg_ε(u,x)u
+Use: algebraic comparison across diagonal signatures.
+Ref: [LEAN-3228]
+
+Q10  Three-axis observation / identifiability [LEAN]
+Observation invariance: O(g·x)=O(x) for symmetry-related states.
+A new channel O₂ separates a pair only when O₂(g·x)≠O₂(x).
+Use: assess whether selected observables distinguish structures.
+Ref: [PR-2499]
+
+Q11  Nested radial clamp [LEAN MODULE; ROOT BUILD FAILED IN PR #3235]
+C_R(v)=v                    if ||v||≤R
+C_R(v)=(R/||v||)v           if ||v||>R
+||C_R(v)||=min(||v||,R),  C_a(C_b(v))=C_a(v) for 0<a≤b
+Use: radial projection/retraction on normed fibers.
+Ref: [PR-3235]
+
+Q12  Polynomial factorization [LEAN]
+-3u²+2u³+1 = (u-1)²(2u+1)
+Use: algebraic lower-bound/factorization lemma for u≥0.
+Ref: [ARCHIVE-EQ-0011]
+
+======================================================================
+9. LOW-CONFIDENCE / ILL-TYPED EXPRESSIONS
+----------------------------------------------------------------------
+
+! L01  H0 + c [DIMENSIONALLY INVALID IN ORDINARY UNITS]
+H0: T⁻¹; c: L T⁻¹. Do not add without a defined length normalization.
+
+! L02  Curvature coarse-graining shorthand [NOT TENSORIALLY DEFINED]
+R_μν ~ CoarseGrain(<∇_μu_ν ∇^μu^ν>, Σ_t^(h))
+Missing tensor output, averaging measure, domain and normalization.
+
+! L03  Timesurface energy transfer [SCHEMATIC ONLY]
+E_T → E_μ(θ4)
+No transfer function, dimensions or conservation equation specified.
+
+! L04  Fractalscope → resolving surface [DESCRIPTIVE, NOT AN EQUATION]
+ell_c → Σ_t
+No map or operator defined.
+
+! L05  Scalar square-root Lorentzian flow in PSD covariance [CONFLICT]
+u^μ = v^μ/sqrt(-<v_αv_β>v^αv^β)
+Ordinary positive-weight covariance is positive-semidefinite; the stated
+negative norm cannot follow from that covariance alone.
+
+======================================================================
+SOURCE KEY
+======================================================================
+[PZ-LAG] SAT PARTICLE LAGRANGIAN.txt
+  https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/HsH%20SAT%202026%20ROUNDUP/SAT%20PARTICLE%20LAGRANGIAN.txt
+[PZ-PDF] SAT PARTICLE ZOO LAGRANGIAN (nolattice).pdf
+  Source SHA-256: 863b4f784872ccd184925064d077d27e72e3ff9ba3d299efd24f145ed42ecb76
+[REFINE] SAT 2026 — THEORY REFINEMENT SUMMARY.txt
+  https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/SAT%202026%20ROUNDUP%20DOCS/SAT%202026%20%E2%80%94%20THEORY%20REFINEMENT%20SUMMARY.txt
+[BACKBONE] SAT MATH — BACKBONE.txt
+  https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/HsH-SAT%20Roundup%202/SAT%20MATH%20%E2%80%94%20BACKBONE.txt
+[HSH-ROUNDUP] H(s)H EQUATION ROUNDUP.txt
+  https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/PRE_HSH_ROUNDUP/H%28S%29H%20EQUATION%20ROUNDUP.txt
+[TRANSITION] SAT to H(s)H TRANSITION.txt
+  https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/SAT%20to%20H%28s%29H%20TRANSITION.txt
+[BYO-UI] SAT CORE — BYO LAGRANGIAN.txt
+  Source blob: 47ee684888525d9d71a6dd701041685681f3dc49
+[HSH-H0C] H(s)H Equation Roundup / H0-c discussion
+[SCALAR-VECTOR] SAT Lagrangian and Variational Derivation.txt
+  Source blob: 9d5db44f16f1f2d853332efd8d91995a37e8d394
+[BLOCK-FOUND] SATOBLOCK_FOUNDATIONS.txt
+  https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/SATOBLOC/SATOBLOCK_FOUNDATIONS.txt
+[BLOCK-FULL] SATOBLOCK Full Theory & Predictions.txt
+  https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/SATOBLOC/SATOBLOCK%20Full%20Theory%20%26%20Predictions.txt
+[BIGBOOK-EL] BigBook, 4DHH action derivation, lines 4215-4491
+[BIGBOOK-UC] BigBook, 4DHH-UC Buildout, lines 7954-18905
+[BIGBOOK-MISC] BigBook, 4DHHMISC, lines 18906-19416
+[MATH-LEDGER] SAT / H(s)H Mathematics and Lean Ledger.md
+[FINITE-CORE] Positive Euclidean 4DHH finite-core geometry (11 Dec 2026)
+[UNIT-CELL] HYPERFOAM THEORY/UNIT CELL LAGRANGIANS.txt
+[SAT-O1] SAT-O1 historical filament formulation
+[SAT-X-BRANCH] SAT-X 1+1D rapidity branch; source reconstruction
+[BW-COV] UNIFIED BLOCKWAVE ACTION.txt, blob d6ade1aebb19af5edc0adb048c93c6a801985dc7
+[DUAL-SHELL-PACKAGE] Mathematical Tool Exploration, 5 July 2026
+[NESTED-HOLONOMIES-LEAD] NESTED HOLONOMIES; source lead
+[WHIRLIGIG-LEAD] Mathematical Tool Exploration, July 2026
+[MATH-REVAMP] 2026 MATH REVAMP TAKE 1.txt, blob 399e194475ba55294202ea175b9f5d56f227c3c5
+[AI-DEBATE-COMPENDIUM] Consciousness and AI Debate, June-September 2026; imported compilation
+[HAGALAZ-LEAD] Hagalaz source description; exact native operator not supplied
+[STD-HELIX] Standard circular helix differential geometry
+[STD-FRAME] Standard SO(4) frame transport
+[ARCHIVE-EQ-0001] Three-sphere intersection identity; Lean archive module
+[ARCHIVE-EQ-0002] Reciprocal stretch / Hencky strain identity; Lean archive module
+[ARCHIVE-EQ-0003] Uniform-tension dispersion identity; Lean archive module
+[ARCHIVE-EQ-0004] Legendre-transform identity; Lean archive module
+[ARCHIVE-EQ-0005] Local wave-energy product rule; Lean archive module
+[ARCHIVE-EQ-0006] Pairwise-link bookkeeping identity; Lean archive module
+[ARCHIVE-EQ-0011] Interaction polynomial factorization; Lean archive module
+[LEAN-UI] UIRadialAngularIdentity; imported in successful PR #3228 root build
+[LEAN-3228] PR #3228, exact head ac6207c8110939c573037ae4100cf79907630d51
+  https://github.com/Satobloc/HsH/pull/3228
+[NADIR-SLICE] NadirHelixSliceGeometry; imported in successful #3228 root build
+[MOVING-PLANE] MovingPlaneTraceGeometry; imported in successful #3228 root build
+[PR-2499] Observation-symmetry identifiability; PR #2499, exact-head full build
+  https://github.com/Satobloc/HsH/pull/2499
+[PR-3235] NormalDiskBundleRetraction; module compiled, root build failed in PR #3235
+  https://github.com/Satobloc/HsH/pull/3235
