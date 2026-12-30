@@ -1,0 +1,477 @@
+{
+  "schema": "mysearch-compact-receipt-v2",
+  "derived_from": "SEARCH_RESULTS.json; not an independent search or an exhaustive result listing",
+  "source_results_sha256": "ae9398d0bc691acce1125bfcdc441daa9074ee7291673bfdd0ce2c69c68aebfb",
+  "tool": "Mysearch",
+  "tool_version": "1.0.0-clone",
+  "source_generated_at_utc": "2026-12-30T05:37:27.892213+00:00",
+  "query": "Fractalscope OR fractalcope",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived output only; source files, hashes and matching unchanged"
+  },
+  "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.",
+  "roots": [
+    "archive",
+    "hsh-main",
+    "resources"
+  ],
+  "coverage": {
+    "files_scanned": 26715,
+    "records_scanned": 24896022,
+    "hits": 2224
+  },
+  "counted_hits": 2224,
+  "distinct_sources": 336,
+  "results_by_root": {
+    "archive": 563,
+    "hsh-main": 1595,
+    "resources": 66
+  },
+  "redaction_policy": "No source excerpts from any root; no detailed resources/ paths or matched terms",
+  "most_common_terms": [
+    [
+      "Fractalscope",
+      1196
+    ],
+    [
+      "fractalcope",
+      992
+    ]
+  ],
+  "ranking_note": "Displayed best-score ranking is a deterministic lexical navigation heuristic, NOT source authority or a semantic ranking",
+  "top_sources": [
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/CONVOS_23/26.11.02•26.11.05•Reboot Geometry Project - raw (1).json",
+      "title": "Reboot Geometry Project",
+      "record_count": 55,
+      "best_score": 35,
+      "first_hit_index": 474,
+      "sample_hit_index": 477,
+      "locator": "message:f5c7d457-5dd3-48cb-967c-fa9b0b628926",
+      "matched_terms": [
+        "Fractalscope",
+        "fractalcope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/SAT_THEORY_DOCS/COMPENDIUM_1/ND Reboot Geometry Project - raw (1).json",
+      "title": "Reboot Geometry Project",
+      "record_count": 55,
+      "best_score": 35,
+      "first_hit_index": 476,
+      "sample_hit_index": 478,
+      "locator": "message:f5c7d457-5dd3-48cb-967c-fa9b0b628926",
+      "matched_terms": [
+        "Fractalscope",
+        "fractalcope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/CONVOS_23/Reboot Geometry Project.txt",
+      "title": "Reboot Geometry Project",
+      "record_count": 16,
+      "best_score": 35,
+      "first_hit_index": 1462,
+      "sample_hit_index": 1465,
+      "locator": "line:17677",
+      "matched_terms": [
+        "Fractalscope",
+        "fractalcope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Consciousness and AI Debate — raw.json",
+      "title": "Consciousness and AI Debate",
+      "record_count": 10,
+      "best_score": 35,
+      "first_hit_index": 270,
+      "sample_hit_index": 288,
+      "locator": "message:845fe997-d138-4eee-b203-6b0ebcd154dd",
+      "matched_terms": [
+        "Fractalscope",
+        "fractalcope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/7OCT26_A_GRADE_MINEABLES/26.06.23•26.09.12•[A] 📜Consciousness and AI Debate — raw.json",
+      "title": "[A] 📜Consciousness and AI Debate",
+      "record_count": 10,
+      "best_score": 35,
+      "first_hit_index": 271,
+      "sample_hit_index": 289,
+      "locator": "message:845fe997-d138-4eee-b203-6b0ebcd154dd",
+      "matched_terms": [
+        "Fractalscope",
+        "fractalcope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/LONG_CONVOS/26.06.23•26.08.26•Consciousness and AI Debate — raw.json",
+      "title": "Consciousness and AI Debate",
+      "record_count": 10,
+      "best_score": 35,
+      "first_hit_index": 272,
+      "sample_hit_index": 290,
+      "locator": "message:845fe997-d138-4eee-b203-6b0ebcd154dd",
+      "matched_terms": [
+        "Fractalscope",
+        "fractalcope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_18/26.06.23•26.09.12•📜Consciousness and AI Debate — raw.json",
+      "title": "📜Consciousness and AI Debate",
+      "record_count": 10,
+      "best_score": 35,
+      "first_hit_index": 273,
+      "sample_hit_index": 291,
+      "locator": "message:845fe997-d138-4eee-b203-6b0ebcd154dd",
+      "matched_terms": [
+        "Fractalscope",
+        "fractalcope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_21/26.06.23•26.09.12•📜Consciousness and AI Debate — raw.json",
+      "title": "📜Consciousness and AI Debate",
+      "record_count": 10,
+      "best_score": 35,
+      "first_hit_index": 274,
+      "sample_hit_index": 292,
+      "locator": "message:845fe997-d138-4eee-b203-6b0ebcd154dd",
+      "matched_terms": [
+        "Fractalscope",
+        "fractalcope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_7/26.06.23•26.08.26•Consciousness and AI Debate — raw.json",
+      "title": "Consciousness and AI Debate",
+      "record_count": 10,
+      "best_score": 35,
+      "first_hit_index": 275,
+      "sample_hit_index": 293,
+      "locator": "message:845fe997-d138-4eee-b203-6b0ebcd154dd",
+      "matched_terms": [
+        "Fractalscope",
+        "fractalcope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/26.09.20•26.09.22•Nathan Words Excavator — raw.json",
+      "title": "Nathan Words Excavator",
+      "record_count": 8,
+      "best_score": 35,
+      "first_hit_index": 415,
+      "sample_hit_index": 415,
+      "locator": "message:84f8e3e9-02ca-4846-bccb-990dbee8f291",
+      "matched_terms": [
+        "Fractalscope",
+        "fractalcope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/CONVOS_23/26.09.20•26.10.17•ASTER — raw.json",
+      "title": "ASTER",
+      "record_count": 8,
+      "best_score": 35,
+      "first_hit_index": 416,
+      "sample_hit_index": 416,
+      "locator": "message:84f8e3e9-02ca-4846-bccb-990dbee8f291",
+      "matched_terms": [
+        "Fractalscope",
+        "fractalcope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_19/26.09.20•26.09.22•Nathan Words Excavator — raw.json",
+      "title": "Nathan Words Excavator",
+      "record_count": 8,
+      "best_score": 35,
+      "first_hit_index": 417,
+      "sample_hit_index": 417,
+      "locator": "message:84f8e3e9-02ca-4846-bccb-990dbee8f291",
+      "matched_terms": [
+        "Fractalscope",
+        "fractalcope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/LONG_CONVOS/26.07.05•26.07.18•Mathematical Tool Exploration — raw.json",
+      "title": "Mathematical Tool Exploration",
+      "record_count": 3,
+      "best_score": 35,
+      "first_hit_index": 332,
+      "sample_hit_index": 337,
+      "locator": "message:5f6e7d0e-99d3-4f65-b216-c91c3547fe79",
+      "matched_terms": [
+        "Fractalscope",
+        "fractalcope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/..BRAMWELL_WORKSPACE/PRIORITY_CONTINUITY_2026-12-29_SAT_HSH_RECONSTRUCTION.md",
+      "title": "PRIORITY_CONTINUITY_2026-12-29_SAT_HSH_RECONSTRUCTION",
+      "record_count": 2,
+      "best_score": 35,
+      "first_hit_index": 634,
+      "sample_hit_index": 634,
+      "locator": "line:147",
+      "matched_terms": [
+        "Fractalscope",
+        "fractalcope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/[[[SAT26_BIGBOOK]]].txt",
+      "title": "[[[SAT26_BIGBOOK]]]",
+      "record_count": 97,
+      "best_score": 12,
+      "first_hit_index": 1018,
+      "sample_hit_index": 1021,
+      "locator": "line:1041",
+      "matched_terms": [
+        "Fractalscope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/2026 discussions/SAT HISTORICAL GLOSSARY.txt",
+      "title": "SAT HISTORICAL GLOSSARY",
+      "record_count": 20,
+      "best_score": 12,
+      "first_hit_index": 638,
+      "sample_hit_index": 642,
+      "locator": "line:1796",
+      "matched_terms": [
+        "Fractalscope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/2026/SAT HISTORICAL GLOSSARY.txt",
+      "title": "SAT HISTORICAL GLOSSARY",
+      "record_count": 20,
+      "best_score": 12,
+      "first_hit_index": 668,
+      "sample_hit_index": 672,
+      "locator": "line:1796",
+      "matched_terms": [
+        "Fractalscope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/BIG PAPER 2026 OUTLINE  SAT-4DHH-UC BIG PAPER.txt",
+      "title": "BIG PAPER 2026 OUTLINE SAT-4DHH-UC BIG PAPER",
+      "record_count": 20,
+      "best_score": 12,
+      "first_hit_index": 717,
+      "sample_hit_index": 721,
+      "locator": "line:250",
+      "matched_terms": [
+        "Fractalscope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/HYPERFOAM THEORY/PLAN - 2026 SAT-4DHH-UC BIG PAPER.txt",
+      "title": "PLAN - 2026 SAT-4DHH-UC BIG PAPER",
+      "record_count": 20,
+      "best_score": 12,
+      "first_hit_index": 767,
+      "sample_hit_index": 771,
+      "locator": "line:250",
+      "matched_terms": [
+        "Fractalscope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/HYPERFOAM THEORY/SAT HISTORICAL GLOSSARY.txt",
+      "title": "SAT HISTORICAL GLOSSARY",
+      "record_count": 20,
+      "best_score": 12,
+      "first_hit_index": 787,
+      "sample_hit_index": 791,
+      "locator": "line:1796",
+      "matched_terms": [
+        "Fractalscope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/HsH-SAT Roundup 2/SAT HISTORICAL GLOSSARY.txt",
+      "title": "SAT HISTORICAL GLOSSARY",
+      "record_count": 20,
+      "best_score": 12,
+      "first_hit_index": 820,
+      "sample_hit_index": 824,
+      "locator": "line:1796",
+      "matched_terms": [
+        "Fractalscope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/HsH-SAT Roundup 3/PLAN - 2026 SAT-4DHH-UC BIG PAPER.txt",
+      "title": "PLAN - 2026 SAT-4DHH-UC BIG PAPER",
+      "record_count": 20,
+      "best_score": 12,
+      "first_hit_index": 871,
+      "sample_hit_index": 875,
+      "locator": "line:250",
+      "matched_terms": [
+        "Fractalscope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/MISC/BIG PAPER 2026 OUTLINE  SAT-4DHH-UC BIG PAPER.txt",
+      "title": "BIG PAPER 2026 OUTLINE SAT-4DHH-UC BIG PAPER",
+      "record_count": 20,
+      "best_score": 12,
+      "first_hit_index": 893,
+      "sample_hit_index": 897,
+      "locator": "line:250",
+      "matched_terms": [
+        "Fractalscope"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT 2026 ROUNDUP DOCS/2026 BIG PAPER.txt",
+      "title": "2026 BIG PAPER",
+      "record_count": 20,
+      "best_score": 12,
+      "first_hit_index": 945,
+      "sample_hit_index": 949,
+      "locator": "line:253",
+      "matched_terms": [
+        "Fractalscope"
+      ],
+      "excerpt": ""
+    }
+  ],
+  "first_hits": [
+    {
+      "hit_index": 0,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/7OCT26_A_GRADE_MINEABLES/26.03.01•26.09.12•[A] Scaling Postulates Testing — raw.json",
+      "locator": "message:2f79c25f-1327-4536-997f-11ec8744c7c0",
+      "matched_terms": [
+        "fractalcope"
+      ]
+    },
+    {
+      "hit_index": 1,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_17/26.03.01•26.09.12•Scaling Postulates Testing — raw.json",
+      "locator": "message:2f79c25f-1327-4536-997f-11ec8744c7c0",
+      "matched_terms": [
+        "fractalcope"
+      ]
+    },
+    {
+      "hit_index": 2,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_18/26.03.01•26.09.12•Scaling Postulates Testing — raw (1).json",
+      "locator": "message:2f79c25f-1327-4536-997f-11ec8744c7c0",
+      "matched_terms": [
+        "fractalcope"
+      ]
+    },
+    {
+      "hit_index": 3,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_21/26.03.01•26.09.12•Scaling Postulates Testing — raw (1).json",
+      "locator": "message:2f79c25f-1327-4536-997f-11ec8744c7c0",
+      "matched_terms": [
+        "fractalcope"
+      ]
+    },
+    {
+      "hit_index": 5,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/7OCT26_A_GRADE_MINEABLES/26.03.01•26.09.12•[A] Scaling Postulates Testing — raw.json",
+      "locator": "message:71838585-2224-4a08-8971-0605caeffa17",
+      "matched_terms": [
+        "fractalcope"
+      ]
+    },
+    {
+      "hit_index": 6,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_17/26.03.01•26.09.12•Scaling Postulates Testing — raw.json",
+      "locator": "message:71838585-2224-4a08-8971-0605caeffa17",
+      "matched_terms": [
+        "fractalcope"
+      ]
+    },
+    {
+      "hit_index": 7,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_18/26.03.01•26.09.12•Scaling Postulates Testing — raw (1).json",
+      "locator": "message:71838585-2224-4a08-8971-0605caeffa17",
+      "matched_terms": [
+        "fractalcope"
+      ]
+    },
+    {
+      "hit_index": 8,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_21/26.03.01•26.09.12•Scaling Postulates Testing — raw (1).json",
+      "locator": "message:71838585-2224-4a08-8971-0605caeffa17",
+      "matched_terms": [
+        "fractalcope"
+      ]
+    }
+  ],
+  "caveats": [
+    "Not a substitute for full SEARCH_RESULTS.json or primary sources",
+    "Input search may exclude files by size, extension or quarantine",
+    "Status, authorship and date fields are not independently verified",
+    "Only the full run manifest establishes input Git commit provenance",
+    "A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution"
+  ]
+}

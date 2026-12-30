@@ -1,0 +1,69 @@
+{
+  "request_id": "my-fractalscope-20261230-01",
+  "accepted_at_utc": "2026-12-30T05:24:49.540941+00:00",
+  "search_finished_at_utc": "2026-12-30T05:37:28.214110+00:00",
+  "tool": "Mysearch",
+  "tool_version": "1.0.0-clone",
+  "engine_source": "hsh-main/tools/mysearch/search_archive_content.py",
+  "engine_commit": "b85975375225f1dca364c621a540f1fc584d0e55",
+  "engine_script_sha256": "6e6cb4499f23cd5c26ad6f11ee37c301328ed9a122de52b778143b9c3ae49ffc",
+  "query_sha256": "fea7737ccf4076f63a7b70f3c97f269e0f85f2aa0d2959be38c13076b3dd7bab",
+  "source_repositories": [
+    {
+      "repository": "Satobloc/HsH",
+      "commit": "b85975375225f1dca364c621a540f1fc584d0e55"
+    },
+    {
+      "repository": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+      "commit": "97a4e06194bee0e9a11abbbd7c7fe2f87c8f5740"
+    },
+    {
+      "repository": "Satobloc/HSH_RESOURCES",
+      "commit": "8afa15bd4be6280520d2062ddc6ad2d19d02b840"
+    }
+  ],
+  "exclusions": [
+    ".git",
+    "node_modules",
+    "__pycache__",
+    ".venv",
+    "venv",
+    "QUARANTINE",
+    "PRIOR_ART",
+    "mersearch_requests",
+    "mysearch_requests"
+  ],
+  "clone_observability": {
+    "checkout_evidence": {
+      "schema": "mysearch.checkout-evidence.v1",
+      "observed_at_utc": "2026-12-30T05:27:33.904677+00:00",
+      "request_id": "my-fractalscope-20261230-01",
+      "checkouts": [
+        {
+          "repository": "HsH",
+          "checkout_head_sha": "b85975375225f1dca364c621a540f1fc584d0e55",
+          "checkout_action": "actions/checkout@v4"
+        },
+        {
+          "repository": "SAT_THEORY_ARCHIVE_2023-25",
+          "checkout_head_sha": "97a4e06194bee0e9a11abbbd7c7fe2f87c8f5740",
+          "checkout_action": "actions/checkout@v4"
+        },
+        {
+          "repository": "HSH_RESOURCES",
+          "checkout_head_sha": "8afa15bd4be6280520d2062ddc6ad2d19d02b840",
+          "checkout_action": "actions/checkout@v4"
+        }
+      ],
+      "traffic_attribution": "UNKNOWN (no Traffic observation in this workflow)"
+    },
+    "traffic_clone_count": "UNKNOWN_NOT_QUERIED",
+    "unique_cloner_count": "UNKNOWN_NOT_QUERIED"
+  },
+  "outputs": {
+    "SEARCH_RESULTS.json": "ae9398d0bc691acce1125bfcdc441daa9074ee7291673bfdd0ce2c69c68aebfb",
+    "SEARCH_RESULTS.md": "192ab8d7ba9b95c05214c3e666b41d2c746b4c7e5b404fddf1793345aa7e9e95",
+    "SEARCH_RECEIPT.json": "f416188ab0ee8ad029f3025dea4e363252c1044de9bcbfbd9d551bcd7de408d8",
+    "SEARCH_RECEIPT.md": "18f9e718086921bfe31292dff39f604690d5faf1f57578e66004c6ae29d0e5ee"
+  }
+}
