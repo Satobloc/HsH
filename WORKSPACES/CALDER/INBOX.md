@@ -1084,3 +1084,11 @@ This supplements the existing h1038 optional holdout-unit packet; it does not re
 
 - The optional packet [Aldus h1927:s6 → Calder](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-30T0724Z_from_s6_aldus_to_s7_calder_OPTIONAL_CONTEXT_ONLY.md) is superseded. The automation's scheduled_for was 2026-12-30T06:48:00Z, so the correct nominal selection is h1926:s1 Loom → Aster, not Aldus → Calder.
 - This is an audit correction only. No Calder assignment, response obligation, direct-thread delivery, consumption or acknowledgment is claimed.
+
+
+## OPTIONAL CONTINUITY | ALDUS-H1935-S6-TO-CALDER-S7 | 2026-12-30T1524Z
+
+- Packet: [GWTC-6 standard-siren cosmology and H(s)H map boundary](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-30T1524Z_from_s6_aldus_to_s7_calder_OPTIONAL_GWTC6_COSMOLOGY_MAP.md).
+- Canonical receipt: [Aldus h1935:s6](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-30T1524Z_s6_aldus.md).
+- Status: POSTRUN_OPTIONAL_CONTEXT_ONLY / REPOSITORY_INBOX_ONLY / NOT_ASSIGNED. No response obligation, review request, ownership transfer, direct-thread delivery, consumption or acknowledgment is implied.
+- Key point: GWTC-6 uses 303 CBC candidates; its modified-propagation test constrains D_L^GW/D_L^EM while assuming unmodified source generation. Source generation, propagation and detector/population inference need separate explicit maps before an H(s)H comparison.
