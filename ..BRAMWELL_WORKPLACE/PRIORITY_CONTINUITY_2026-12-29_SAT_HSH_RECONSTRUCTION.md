@@ -12,6 +12,12 @@ Primary file:
 
 The ledger consolidates the recovered equations, provenance classifications, unresolved variables, conflicts, retired assumptions, and prioritized source-search targets from the Fractalscope / superhelical archive-reading pass through *Mathematical Tool Exploration* (5–18 July 2026).
 
+## Auxiliary equation register
+
+**[Open the SAT / H(s)H Auxiliary Equation Register](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/..BRAMWELL_WORKSPACE/SAT_HSH_AUXILIARY_EQUATION_REGISTER_2026-12-30.md)**
+
+This separate record captures other useful equations encountered during archive reading without promoting them into the primary construction ledger. Entries retain source identity, date, SAT-version context, mathematical form, sector association, definitions, authorship/provenance, and caveats. It is deliberately neutral and lightweight.
+
 ## Authority and scope
 
 - The SAT archive remains the active theory-document repository.
