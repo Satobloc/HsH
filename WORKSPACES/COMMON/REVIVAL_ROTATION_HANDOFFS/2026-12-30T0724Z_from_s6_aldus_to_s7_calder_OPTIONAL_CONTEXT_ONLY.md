@@ -1,3 +1,7 @@
+> **SUPERSEDED ROUTING NOTICE — 2026-12-30:** The task's nominal slot is determined by `scheduled_for=2026-12-30T06:48:00Z`, not its delayed actual start at 07:19:07Z. Correct selection is `h=1926`, `seq=9634`, ring index 1 = Loom; next label Aster (index 2). The Aldus→Calder labels in this packet are wrong. Treat this packet as an audit trail only; no Calder assignment, response obligation, direct delivery, or consumption is claimed. Corrected Loom→Aster optional context is recorded separately.
+
+---
+
 # Optional repository-only handoff | Aldus h1927:s6 → Calder next ring label
 
 **Run key:** `REVROT3-19-20261011:1927:s6`  
