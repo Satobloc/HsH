@@ -27,20 +27,20 @@ namespace HsHVerification.OrsonInformationRefinement
 /-- A probability distribution on a finite state space, represented with
     nonnegative extended-real weights summing to one. -/
 structure FiniteDistribution (X : Type*) [Fintype X] where
-  weight : X → ℝ≥0∞
+  weight : X → ENNReal
   total_weight : ∑ x : X, weight x = 1
 
 /-- Expected utility of a deterministic policy using observation `obs`. -/
 def policyPayoff {Ω S A : Type*} [Fintype Ω]
-    (μ : FiniteDistribution Ω) (utility : A → Ω → ℝ≥0∞)
-    (obs : Ω → S) (policy : S → A) : ℝ≥0∞ :=
+    (μ : FiniteDistribution Ω) (utility : A → Ω → ENNReal)
+    (obs : Ω → S) (policy : S → A) : ENNReal :=
   ∑ ω : Ω, μ.weight ω * utility (policy (obs ω)) ω
 
 /-- Best expected utility among deterministic policies measurable with
     respect to the observation map. -/
 noncomputable def policyValue {Ω S A : Type*} [Fintype Ω]
-    (μ : FiniteDistribution Ω) (utility : A → Ω → ℝ≥0∞)
-    (obs : Ω → S) : ℝ≥0∞ :=
+    (μ : FiniteDistribution Ω) (utility : A → Ω → ENNReal)
+    (obs : Ω → S) : ENNReal :=
   ⨆ policy : S → A, policyPayoff μ utility obs policy
 
 /-- If a coarse observation factors through a richer observation, every
@@ -48,7 +48,7 @@ noncomputable def policyValue {Ω S A : Type*} [Fintype Ω]
     ignores the additional signal. Optimal value therefore cannot fall. -/
 theorem policyValue_mono_of_refinement
     {Ω S T A : Type*} [Fintype Ω]
-    (μ : FiniteDistribution Ω) (utility : A → Ω → ℝ≥0∞)
+    (μ : FiniteDistribution Ω) (utility : A → Ω → ENNReal)
     (coarse : Ω → S) (fine : Ω → T) (project : T → S)
     (hproject : ∀ ω, coarse ω = project (fine ω)) :
     policyValue μ utility coarse ≤ policyValue μ utility fine := by
@@ -63,15 +63,15 @@ theorem policyValue_mono_of_refinement
     mixture over deterministic policies. -/
 def randomizedPayoff
     {Ω S A : Type*} [Fintype Ω] [Fintype S] [Fintype A]
-    (μ : FiniteDistribution Ω) (utility : A → Ω → ℝ≥0∞)
-    (obs : Ω → S) (mix : FiniteDistribution (S → A)) : ℝ≥0∞ :=
+    (μ : FiniteDistribution Ω) (utility : A → Ω → ENNReal)
+    (obs : Ω → S) (mix : FiniteDistribution (S → A)) : ENNReal :=
   ∑ policy : S → A, mix.weight policy * policyPayoff μ utility obs policy
 
 /-- Independent randomization over deterministic policies cannot exceed
     the best deterministic policy for the same observation map. -/
 theorem randomizedPayoff_le_policyValue
     {Ω S A : Type*} [Fintype Ω] [Fintype S] [Fintype A]
-    (μ : FiniteDistribution Ω) (utility : A → Ω → ℝ≥0∞)
+    (μ : FiniteDistribution Ω) (utility : A → Ω → ENNReal)
     (obs : Ω → S) (mix : FiniteDistribution (S → A)) :
     randomizedPayoff μ utility obs mix ≤ policyValue μ utility obs := by
   classical
