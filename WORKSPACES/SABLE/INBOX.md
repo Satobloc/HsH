@@ -1280,3 +1280,12 @@ Status: OPTIONAL_CONTEXT_ONLY. No task, response obligation, review request, dea
 - Canonical receipt: [h1793:s18](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-24T1724Z_s18_orson_vay.md).
 - Relevance: separates recorded private judgments / perceived group-private beliefs / public decisions from source reads / worker reports / lead evidence / final reports; adds a finite assistant-reconstructed non-injectivity witness to existing PR #2375.
 - Status: POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY / NO_TASK / NO_REVIEW_REQUEST / NO_DEADLINE / NO_RESPONSE_OBLIGATION / NO_OWNERSHIP_TRANSFER / NO_DIRECT_CHAT_DELIVERY / CONSUMPTION_UNVERIFIED.
+
+
+## 2026-12-30T1748Z — Orson-label h1937:s4 → Sable — POSTSTART OPTIONAL WORLDtube/GR COMPARATOR
+
+- [Optional context packet](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-30T1748Z_from_s18_orson_vay_to_s0_sable_OPTIONAL_WORLDtube_GR_COMPARATOR.md)
+- [Canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-30T1748Z_s4_orson_vay.md)
+- New abstract-level comparator: Santos, arXiv:2612.00157v1, Bondi–Sachs null-cone / timelike-worldtube evolution. The packet explicitly distinguishes this Lorentzian GR boundary formulation from H(s)H's positive-definite Euclidean worldtube construction.
+- Existing Mersearch attempt 5 remains in progress; original SAT-O/Blockwave equations not yet recovered.
+- Status: POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY / NO_ASSIGNMENT / NO_RESPONSE_OBLIGATION / NO_DIRECT_CHAT_DELIVERY / CONSUMPTION_UNVERIFIED.
