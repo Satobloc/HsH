@@ -85,3 +85,38 @@ theorem skew_adjoint_endomorphism_of_real_line_eq_zero
 #print axioms skew_adjoint_endomorphism_of_real_line_eq_zero
 
 end HsHVerification.AldusNormalLineRotation
+
+
+/-!
+# Tangency-to-projector composition
+
+The preceding unit-normal derivative theorem and the orthogonal
+projection onto the normal's orthogonal complement compose directly.
+This records that the projector fixes the actual derivative of a
+unit-normal curve. It remains a conditional kinematic statement:
+it supplies no matter-coupling law, connection, torsion tensor,
+timesheet identification, or physical readout.
+-/
+
+namespace HsHVerification.AldusTimeNormalTangent
+
+/-- Orthogonal projection onto the hyperplane perpendicular to u. -/
+def orthogonalProjector
+    {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+    (u v : E) : E :=
+  v - inner ℝ u v • u
+
+/-- The orthogonal projector fixes the derivative of a differentiable
+unit-normal curve, because that derivative is tangent to the unit sphere. -/
+theorem unit_normal_derivative_is_fixed_by_projector
+    {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+    {n : ℝ → E} {n' : E} {x : ℝ}
+    (hn : ∀ t, ‖n t‖ ^ 2 = 1)
+    (hderiv : HasDerivAt n n' x) :
+    orthogonalProjector (n x) n' = n' := by
+  have htan := unit_normal_derivative_is_tangent hn hderiv
+  simp [orthogonalProjector, htan]
+
+#print axioms unit_normal_derivative_is_fixed_by_projector
+
+end HsHVerification.AldusTimeNormalTangent
