@@ -22,6 +22,8 @@
 > The register groups Lagrangians, Hamiltonians, kinematics, sector equations, geometry and formal checks; the companion guide gives the current geometric reading, symbol distinctions and usage boundaries. BEDROCK remains the authority for premise status.
 >
 > **Reconstructing the original SAT / Fractalscope mathematics? → [Updated Archive Reconstruction Math Ledger](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/..BRAMWELL_WORKSPACE/SAT_HSH_ARCHIVE_RECONSTRUCTION_MATH_LEDGER_2026-12-30.md)**  
+> **Need other equations found along the way? → [Auxiliary Equation Register](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/..BRAMWELL_WORKSPACE/SAT_HSH_AUXILIARY_EQUATION_REGISTER_2026-12-30.md)**  
+> Neutral, provenance-oriented holding record; not a candidate list or theory-status document.  
 > Primary ledger in the SAT archive: recovered equations, provenance, unresolved variables, conflicts, retired assumptions, and prioritized source-search targets. The [HsH continuity pointer](..BRAMWELL_WORKPLACE/PRIORITY_CONTINUITY_2026-12-29_SAT_HSH_RECONSTRUCTION.md) records the relationship and continuation.
 >
 > **LLM research workers: search the three SAT/H(s)H archives now → [MERSEARCH WORKER START HERE](WORKSPACES/COMMON/MERSEARCH_WORKER_START_HERE.md)**  
