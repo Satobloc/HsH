@@ -1,5 +1,7 @@
 # **THE WHOLE PROBLEM: RECONSTRUCT THE UNIVERSE FROM THE PHYSICS WE ALREADY HAVE**
 
+**Equation quick reference:** [SAT / H(s)H Equation Reference](SAT_HSH_EQUATION_REFERENCE.txt) · [Equation Use Guide](SAT_HSH_EQUATION_USE_GUIDE.txt). The register is a compact mathematical lookup; this guide records symbol meanings and interpretation boundaries. BEDROCK remains the controlling premise/status surface.
+
 ### ND-2026-12-02 — SIGNET PROVENANCE AND SEARCH-OUTPUT SUBSTITUTION
 
 **Authority:** Nathan Direct, 2026-12-02, explicit instruction. **Scope:** Mersearch and other archive-search functions, generated search results, excerpts, receipts, and derived displays. This is a provenance and presentation rule, not a change to source records or search semantics.
