@@ -373,3 +373,129 @@ theorem diagonalUnitProjector_range_iff
 #print axioms diagonalUnitProjector_range_iff
 
 end HsHVerification.SignatureParametricUnitProjector
+
+
+/-!
+## Source-level beta-variation audit
+
+The archived action contains
+  beta * (partial_mu theta) * (nabla^mu u^nu) * u_nu.
+For a metric-compatible connection, varying u^mu gives
+  partial L / partial u^mu = beta * (nabla^nu theta) * (nabla_nu u_mu),
+  partial L / partial (nabla_nu u^mu) = beta * (nabla^nu theta) * u_mu.
+After covariant integration by parts, the two first-derivative terms cancel,
+leaving -beta * (box theta) * u_mu, up to the overall Euler-Lagrange sign
+convention. The boundary term and covariant-calculus steps are not formalized
+here; the following checks their finite-dimensional coefficient algebra.
+
+The archived source's printed u-equation instead contains
+  beta * partial^nu theta * (nabla_mu u_nu + nabla_nu u_mu).
+The pointwise witness below satisfies the Lorentzian unit constraint and its
+differentiated constraint in one direction, while the printed term is nonzero
+and the variational coefficient is zero. This is a mathematical source-audit
+counterexample, not a physical fixture or an empirical result.
+-/
+
+namespace HsHVerification.SATTheta4UnitFlow.BetaVariationAudit
+
+/-- The beta term printed in the archived u Euler-Lagrange summary,
+represented in a diagonal metric with signs eps. dU mu nu is nabla_mu u^nu. -/
+def sourceBetaVariationSummary
+    (eps gradTheta : Fin 4 → ℝ)
+    (dU : Fin 4 → Fin 4 → ℝ)
+    (beta : ℝ) (mu : Fin 4) : ℝ :=
+  beta * ∑ nu : Fin 4,
+    gradTheta nu * (dU mu nu + eps nu * eps mu * dU nu mu)
+
+/-- The coefficient obtained from the Euler-Lagrange formula for the
+displayed beta interaction, after the product rule and covariant integration
+by parts. This definition records the cancellation; it does not formalize
+the divergence theorem or boundary conditions. -/
+def betaVariationFromLagrangian
+    (eps gradTheta : Fin 4 → ℝ)
+    (dU : Fin 4 → Fin 4 → ℝ)
+    (u : Fin 4 → ℝ)
+    (beta boxTheta : ℝ) (mu : Fin 4) : ℝ :=
+  beta * ∑ nu : Fin 4,
+    eps nu * gradTheta nu * eps mu * dU nu mu
+    - beta * (boxTheta * eps mu * u mu
+      + ∑ nu : Fin 4,
+        eps nu * gradTheta nu * eps mu * dU nu mu)
+
+/-- The first-derivative terms cancel, leaving the multiplier-direction term. -/
+theorem beta_variation_from_lagrangian_cancels
+    (eps gradTheta : Fin 4 → ℝ)
+    (dU : Fin 4 → Fin 4 → ℝ)
+    (u : Fin 4 → ℝ)
+    (beta boxTheta : ℝ) (mu : Fin 4) :
+    betaVariationFromLagrangian eps gradTheta dU u beta boxTheta mu =
+      -beta * boxTheta * eps mu * u mu := by
+  unfold betaVariationFromLagrangian
+  ring
+
+private def witnessEps : Fin 4 → ℝ :=
+  fun i => if i.val = 0 then -1 else 1
+
+private def witnessU : Fin 4 → ℝ :=
+  fun i =>
+    if i.val = 0 then (5 : ℝ) / 4
+    else if i.val = 1 then (3 : ℝ) / 4
+    else 0
+
+private def witnessDU : Fin 4 → Fin 4 → ℝ :=
+  fun mu nu =>
+    if mu.val = 1 ∧ nu.val = 0 then 1
+    else if mu.val = 1 ∧ nu.val = 1 then (5 : ℝ) / 3
+    else 0
+
+private def witnessGradTheta : Fin 4 → ℝ :=
+  fun nu => if nu.val = 1 then 1 else 0
+
+/-- The witness is a unit timelike vector for diagonal signature (-+++). -/
+theorem witness_unit_constraint :
+    HsHVerification.SignatureParametricUnitProjector.diagonalDot4
+      witnessEps witnessU witnessU = -1 := by
+  norm_num [HsHVerification.SignatureParametricUnitProjector.diagonalDot4,
+    witnessEps, witnessU, Fin.sum_univ_succ]
+
+/-- Its specified first derivative is tangent to the unit hyperboloid. -/
+theorem witness_differentiated_unit_constraint :
+    HsHVerification.SATTheta4UnitFlow.normDerivative
+      witnessEps witnessU witnessDU (⟨1, by decide⟩ : Fin 4) = 0 := by
+  norm_num [HsHVerification.SATTheta4UnitFlow.normDerivative,
+    witnessEps, witnessU, witnessDU, Fin.sum_univ_succ]
+
+/-- The beta term printed in the archived u-equation is nonzero at the witness. -/
+theorem source_summary_witness :
+    sourceBetaVariationSummary witnessEps witnessGradTheta witnessDU
+      1 (⟨0, by decide⟩ : Fin 4) = -1 := by
+  norm_num [sourceBetaVariationSummary, witnessEps,
+    witnessGradTheta, witnessDU, Fin.sum_univ_succ]
+
+/-- For a linear theta profile, box theta is zero, so the variational
+coefficient is zero at the same witness. -/
+theorem correct_variation_witness :
+    betaVariationFromLagrangian witnessEps witnessGradTheta witnessDU
+      witnessU 1 0 (⟨0, by decide⟩ : Fin 4) = 0 := by
+  norm_num [betaVariationFromLagrangian, witnessEps,
+    witnessGradTheta, witnessDU, witnessU, Fin.sum_univ_succ]
+
+/-- The printed beta term is not the Euler-Lagrange coefficient of the
+displayed interaction, even on a jet satisfying the differentiated unit
+constraint. -/
+theorem source_summary_not_general_variational_identity :
+    sourceBetaVariationSummary witnessEps witnessGradTheta witnessDU
+      1 (⟨0, by decide⟩ : Fin 4) ≠
+    betaVariationFromLagrangian witnessEps witnessGradTheta witnessDU
+      witnessU 1 0 (⟨0, by decide⟩ : Fin 4) := by
+  rw [source_summary_witness, correct_variation_witness]
+  norm_num
+
+#print axioms beta_variation_from_lagrangian_cancels
+#print axioms witness_unit_constraint
+#print axioms witness_differentiated_unit_constraint
+#print axioms source_summary_witness
+#print axioms correct_variation_witness
+#print axioms source_summary_not_general_variational_identity
+
+end HsHVerification.SATTheta4UnitFlow.BetaVariationAudit
