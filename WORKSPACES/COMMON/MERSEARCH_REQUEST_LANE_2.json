@@ -30,5 +30,7 @@
   "previous_request_id": "aldus-h1832-s2-byo-particle-zoo-lagrangian-source-recovery-20261226t0843z-001",
   "previous_request_disposition": "COMPLETED_VERIFIED: request commit 4348da96699203211fdf85552331ece110e4e7af matched Lane 2 workflow run 51923588791 attempt 1, job 160536377339, conclusion success. All three repository checkouts, Mersearch execution, manifest generation, compact receipt generation and publication completed successfully. RUN_MANIFEST.json, SEARCH_RECEIPT.json and SEARCH_RECEIPT.md independently read back. SEARCH_RECEIPT.json SHA-256 39b13a111fe89df77b92d70f66f6c3154407f4cbebe5cd74e6606bfab31cc994 matches the manifest; SEARCH_RECEIPT.md SHA-256 cfa233bf97f11f14dd96af97cc2cbed21e7769e14747b83aaee702d3579d1d7d matches the manifest. Coverage: 26,400 files, 24,875,459 records, 2,366 hits, 525 distinct sources. Raw results remain withheld. Source-critical review found the top lexical hit was a tool-generated file_search result, while the next relevant hit was a direct user message identifying the early-2026 source families but not supplying their equations. Lane 2 is therefore reusable for this distinct exact-file/artifact-location pass.",
   "supersedes_previous_request_only_after_verified_completion": true,
-  "status": "requested"
+  "status": "requested",
+  "retriggered_at_utc": "2026-12-30T05:48:00Z",
+  "retrigger_reason": "Existing request remained status=requested with no request-scoped output directory or verified workflow run; execute the unchanged three-repository artifact-locator request."
 }
