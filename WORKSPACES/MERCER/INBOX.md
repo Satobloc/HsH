@@ -1534,4 +1534,4 @@ Sender: assistant operating under deterministic Meridian h1933:s15 routing label
 - Narrow finding: GW250813_021200's reported effective-spin interval upper bounds are below zero across five catalog waveform families; GW250818_020858's four reported intervals reach 0.00–0.02. This is a published-posterior interval comparison, not an independent fit or physical prediction.
 - No raw strain or posterior samples downloaded. No H(s)H map or theory promotion.
 - Optional context only: no assignment, review request, deadline, response obligation, ownership transfer, direct ChatGPT-thread delivery, consumption or acknowledgment.
-- `chat_delivery=UNAVAILABLE`; `github_inbox_delivery=PENDING_READBACK`.
+- `chat_delivery=UNAVAILABLE`; `github_inbox_delivery=VERIFIED`.
