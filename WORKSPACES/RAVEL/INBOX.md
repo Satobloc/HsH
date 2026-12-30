@@ -1595,3 +1595,12 @@ Classification: REPOSITORY_ONLY / NO_DIRECT_THREAD_DELIVERY / NO_ASSIGNMENT / NO
 - Both exact visitor routes remain inaccessible to web retrieval; connected Browser still requires the originating context. Live rendering/deployment identity remain UNKNOWN / NOT OBSERVED; Code Grurple P0 remains ACTIVE and Tern retains standdown authority.
 - Current Steering effective Dec 16 retires the saved :48 Review-MIND lane; :48 is generalist. This is optional P0 context only, not a Ravel assignment or response obligation.
 - Repository inbox append is not direct ChatGPT-thread delivery. No Ravel-thread consumption or acknowledgment is claimed.
+
+
+## OPTIONAL CONTINUITY | MERCER-H1929-S16-TO-RAVEL-S17 | 2026-12-30T0948Z
+
+- Packet: [Mercer h1929:s4 → Ravel](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-30T0948Z_from_s4_mercer_to_s17_ravel_OPTIONAL_MERSEARCH_STATUS.md).
+- Canonical receipt: [h1929:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-30T0948Z_s4_mercer.md).
+- Existing Lane 2 Mersearch run #52690675012 / retry job #163147141496 remains in progress at the Mersearch step; manifest and receipts pending. Do not duplicate the request.
+- Current science-first direction remains actual SAT construction/calculation in natural units and w=ct, then H(s)H translation. No equations recovered, Lean run, physical calculation or theory promotion in this slot.
+- Repository-only optional context; no direct Ravel-thread delivery, consumption or acknowledgment claimed.
