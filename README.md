@@ -18,6 +18,9 @@
 > **Doing SAT/H(s)H theory work? → [BEDROCK.md](BEDROCK.md)**  
 > BEDROCK is the central living premise-state and theory-reference surface. It records what is foundational, working bedrock, tentative, contested, superseded, or Nathan Direct, and routes outward to the primary theory sources. **All substantive theory work begins there and returns there when the premise state changes.**
 >
+> **Reconstructing the original SAT / Fractalscope mathematics? → [Updated Archive Reconstruction Math Ledger](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/..BRAMWELL_WORKSPACE/SAT_HSH_ARCHIVE_RECONSTRUCTION_MATH_LEDGER_2026-12-30.md)**  
+> Primary ledger in the SAT archive: recovered equations, provenance, unresolved variables, conflicts, retired assumptions, and prioritized source-search targets. The [HsH continuity pointer](..BRAMWELL_WORKPLACE/PRIORITY_CONTINUITY_2026-12-29_SAT_HSH_RECONSTRUCTION.md) records the relationship and continuation.
+>
 > **LLM research workers: search the three SAT/H(s)H archives now → [MERSEARCH WORKER START HERE](WORKSPACES/COMMON/MERSEARCH_WORKER_START_HERE.md)**  
 > Use the verified stable engine or three-repository request bridge, inspect source evidence, and report coverage. Do not substitute one-repository GitHub search for full archive coverage.
 >
