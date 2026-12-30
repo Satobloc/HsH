@@ -1078,3 +1078,9 @@ This supplements the existing h1038 optional holdout-unit packet; it does not re
 - Run key: `REVROT3-19-20261011:1927:s6`; deterministic next ring label Calder (index 7).
 - Status: `OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY / NO_ASSIGNMENT`.
 - No direct-thread delivery, consumption, acknowledgment, review request, response obligation or ownership transfer is claimed.
+
+
+## ROUTING CORRECTION — 2026-12-30
+
+- The optional packet [Aldus h1927:s6 → Calder](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-30T0724Z_from_s6_aldus_to_s7_calder_OPTIONAL_CONTEXT_ONLY.md) is superseded. The automation's scheduled_for was 2026-12-30T06:48:00Z, so the correct nominal selection is h1926:s1 Loom → Aster, not Aldus → Calder.
+- This is an audit correction only. No Calder assignment, response obligation, direct-thread delivery, consumption or acknowledgment is claimed.
