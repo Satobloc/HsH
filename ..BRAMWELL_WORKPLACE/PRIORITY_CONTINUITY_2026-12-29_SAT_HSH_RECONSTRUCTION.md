@@ -1,38 +1,54 @@
 # PRIORITY CONTINUITY — SAT/H(s)H RECONSTRUCTION
-**Date:** 2026-12-29  
+**Date:** 2026-12-30  
 **Role:** Bramwell, under Nathan's direction  
-**Status:** Secondary HsH workspace pointer. The primary working record is in the SAT archive.
+**Status:** Secondary HsH workspace pointer. The SAT archive owns the primary reconstruction record and mathematical ledger.
 
-## Primary record
+## Primary mathematical ledger
 
-The active additive reconstruction note is:
+**[Open the updated SAT/H(s)H Archive Reconstruction Mathematical Ledger](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25/blob/main/..BRAMWELL_WORKSPACE/SAT_HSH_ARCHIVE_RECONSTRUCTION_MATH_LEDGER_2026-12-30.md)**
 
-`Satobloc/SAT_THEORY_ARCHIVE_2023-25/..BRAMWELL_WORKSPACE/PRIORITY_CONTINUITY_2026-12-29_SAT_HSH_RECONSTRUCTION.md`
+Primary file:
+`Satobloc/SAT_THEORY_ARCHIVE_2023-25/..BRAMWELL_WORKSPACE/SAT_HSH_ARCHIVE_RECONSTRUCTION_MATH_LEDGER_2026-12-30.md`
 
-The SAT archive remains the active theory-document repository. This HsH folder remains the secondary Bramwell workspace; do not create a competing theory canon here.
+The ledger consolidates the recovered equations, provenance classifications, unresolved variables, conflicts, retired assumptions, and prioritized source-search targets from the Fractalscope / superhelical archive-reading pass through *Mathematical Tool Exploration* (5–18 July 2026).
 
-## Current state
+## Authority and scope
 
-This is an initial source-recovery pass, not a completed theory synthesis. The primary note records:
-- the current 4DHH/UI kinematic constructions recovered so far;
-- the distinction between a trajectory generator and a physical action;
-- the current candidate finite-core/worldtube action and the Lorentzian metric obstruction;
-- solver roles for UI/TX, Whirligig/Donut, Three Spheres, Gendarme, and Hagalaz;
-- the distinction between historical imposed HSUCV/Z3 constructions and Nathan's new emergent-lattice hypothesis;
-- method-document dispositions and the next priority queue;
-- the current three-archive Mysearch request ID and its in-progress status.
+- The SAT archive remains the active theory-document repository.
+- HsH conversations are historical sources for reasoning, corrections, calculations, and provenance; they support SAT → H(s)H translation and do not outrank the SAT archive.
+- This HsH note is a navigation/continuity pointer, not a competing theory canon.
+- The ledger is a working reconstruction record, not a theory-status declaration. It explicitly separates SOURCE, HIST, STD, ASSIST, DERIVED, LEAN, OPEN, RETIRED, and CONFLICT.
+- Historical equation registries, assistant syntheses, and Lean algebra checks are not substitutes for a calculated construction.
 
-## Search and infrastructure
+## Current reconstruction boundary
 
-A dedicated Mysearch 1.0 implementation is now present at `tools/mysearch/search_archive_content.py` (SHA `2e25ada68f1d7659a9ea121fabfbf62e4fcda8a3`). It is a separate standard-library Python engine rather than a Mersearch wrapper. The Dec 29 request `my-sat-reconstruction-20261229-01` (Actions run `52604582085`) successfully checked out HsH, SAT, and HSH_RESOURCES; its search stage was still running at the latest check. Do not record a completed hit count until the run and published manifest/receipt have been read back.
+Recovered historical geometry
+→ explicit mathematical construction
+→ calculated SAT configuration
+→ H(s)H worldtube translation
+→ standard-physics benchmarks
+→ observational comparison.
 
-Prior Mersearch receipts from Dec 19, Dec 23, and Dec 26 provide additional three-archive navigation. Four Mersearch lanes had outstanding requests and must not be overwritten or reused without checking their state.
+The exact original “Fractally-Nested nth-Order Four-Dimensional Superhelical Curve Equation with Nonlinear Scaling” remains unrecovered. Do not substitute the recursive product generator without establishing provenance and equivalence.
+
+## Immediate source-recovery targets
+
+1. Original Fractalscope equation and nonlinear scaling operation.
+2. Original Whirligig construction and quarter-turn holonomy.
+3. Original Hagalaz operator and transformation examples.
+4. Definitions of R_n, k_n, harmonic phases and frequencies.
+5. Original timesheet and truncation/cobordism construction.
+6. Source definitions of theta_4, E_T, E_mu.
+7. Explicit worldtube elasticity action and equations of motion.
+8. Independent derivation of M, K, B, M_0.
+9. Relationship among recursive generator, UI, Whirligig, and Fractalscope.
+10. Dual-shell source derivation and observer map.
 
 ## Operating constraints
 
-- Geometry first. Equations, calculations, and displayed geometry must come from the same exact inputs and implementation.
-- Preserve user/assistant provenance and distinguish exact mathematics, candidate dynamics, calibrations, holdouts, and conjectures.
-- Keep SAT reconstruction separate from HsH software reorganization.
-- Do not move, rename, or overwrite theory archive material during this first-pass reconstruction.
-- Do not promote old lattice/Z3/fixed-B/phase/mass formulae. Do not discard the newly stated possibility of an emergent lattice; test it as a distinct geometric hypothesis.
-- Update this secondary note only as a pointer and continuity summary. The primary record owns the working source map and prioritized tasks.
+- Geometry first; preserve exact source provenance.
+- Distinguish user statements, standard identities, assistant proposals, derivations, calibrations, and conjectures.
+- Keep native Euclidean ++++ geometry distinct from historical Lorentzian formulations.
+- Do not reinstate the imposed 24-cell/HSUCV lattice, Z3 gate, Q≤3 hard lock, fixed B, fixed 0.246-radian threshold, carrier ontology, no-slip condition, or universal holonomy.
+- Preserve the conditional status of holonomy and the distinction between structural morphology and contingent dynamics.
+- Do not turn this continuity pointer into a status-only report or duplicate theory canon.
