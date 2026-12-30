@@ -436,13 +436,13 @@ theorem beta_variation_from_lagrangian_cancels
 private def witnessEps : Fin 4 → ℝ :=
   fun i => if i.val = 0 then -1 else 1
 
-private def witnessU : Fin 4 → ℝ :=
+private noncomputable def witnessU : Fin 4 → ℝ :=
   fun i =>
     if i.val = 0 then (5 : ℝ) / 4
     else if i.val = 1 then (3 : ℝ) / 4
     else 0
 
-private def witnessDU : Fin 4 → Fin 4 → ℝ :=
+private noncomputable def witnessDU : Fin 4 → Fin 4 → ℝ :=
   fun mu nu =>
     if mu.val = 1 ∧ nu.val = 0 then 1
     else if mu.val = 1 ∧ nu.val = 1 then (5 : ℝ) / 3
