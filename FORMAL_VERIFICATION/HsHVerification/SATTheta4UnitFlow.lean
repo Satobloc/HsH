@@ -275,3 +275,101 @@ theorem euclideanProjector_range_iff
 #print axioms euclideanProjector_fixes_orthogonal
 
 end HsHVerification.EuclideanUnitFlowProjector
+
+
+/-!
+## Signature-parametric diagonal orthogonal projector
+
+This separates the common linear-algebraic projection from the choice of
+ambient signature. sigma = 1 gives the Euclidean unit-vector case;
+sigma = -1 gives the unit-timelike Lorentzian control. The diagonal
+weights eps specify the ambient bilinear form. This is a mathematical
+comparison lemma only: it supplies no physical map between the two
+geometries and does not change the native (++++) model.
+-/
+
+namespace HsHVerification.SignatureParametricUnitProjector
+
+/-- Diagonal symmetric bilinear form on four real coordinates. -/
+def diagonalDot4 (eps x y : Fin 4 → ℝ) : ℝ :=
+  ∑ i : Fin 4, eps i * x i * y i
+
+/-- Projection along a normalized non-null vector of squared norm sigma.
+The condition sigma^2 = 1 specializes the coefficient 1/sigma to
+sigma, covering the two unit-normalizations ±1. -/
+def diagonalUnitProjector
+    (eps : Fin 4 → ℝ) (sigma : ℝ) (u x : Fin 4 → ℝ) : Fin 4 → ℝ :=
+  fun i => x i - sigma * diagonalDot4 eps u x * u i
+
+/-- Bilinearity in the second argument for subtraction of a multiple
+of the distinguished vector. -/
+theorem diagonalDot4_sub_multiple
+    (eps u x : Fin 4 → ℝ) (a : ℝ) :
+    diagonalDot4 eps u (fun i => x i - a * u i) =
+      diagonalDot4 eps u x - a * diagonalDot4 eps u u := by
+  unfold diagonalDot4
+  simp_rw [mul_sub]
+  rw [Finset.sum_sub_distrib]
+  congr 1
+  calc
+    (∑ i : Fin 4, eps i * u i * (a * u i)) =
+        ∑ i : Fin 4, a * (eps i * u i * u i) := by
+          apply Finset.sum_congr rfl
+          intro i hi
+          ring
+    _ = a * (∑ i : Fin 4, eps i * u i * u i) := by
+          rw [Finset.mul_sum]
+
+/-- The projected vector is orthogonal to the normalized direction. -/
+theorem diagonalUnitProjector_orthogonal
+    (eps : Fin 4 → ℝ) (sigma : ℝ) (u x : Fin 4 → ℝ)
+    (hsigma : sigma ^ 2 = 1)
+    (hu : diagonalDot4 eps u u = sigma) :
+    diagonalDot4 eps u (diagonalUnitProjector eps sigma u x) = 0 := by
+  unfold diagonalUnitProjector
+  rw [diagonalDot4_sub_multiple]
+  calc
+    diagonalDot4 eps u x -
+        (sigma * diagonalDot4 eps u x) * diagonalDot4 eps u u =
+      diagonalDot4 eps u x -
+        sigma ^ 2 * diagonalDot4 eps u x := by
+          rw [hu]
+          ring
+    _ = 0 := by
+          rw [hsigma]
+          ring
+
+/-- Idempotence: projecting twice is the same as projecting once. -/
+theorem diagonalUnitProjector_idempotent
+    (eps : Fin 4 → ℝ) (sigma : ℝ) (u x : Fin 4 → ℝ)
+    (hsigma : sigma ^ 2 = 1)
+    (hu : diagonalDot4 eps u u = sigma) :
+    diagonalUnitProjector eps sigma u
+      (diagonalUnitProjector eps sigma u x) =
+        diagonalUnitProjector eps sigma u x := by
+  have horth := diagonalUnitProjector_orthogonal
+    eps sigma u x hsigma hu
+  funext i
+  simp [diagonalUnitProjector, horth]
+
+/-- The image of the signature-parametric projector is exactly the
+orthogonal hyperplane to the normalized direction. -/
+theorem diagonalUnitProjector_range_iff
+    (eps : Fin 4 → ℝ) (sigma : ℝ) (u y : Fin 4 → ℝ)
+    (hsigma : sigma ^ 2 = 1)
+    (hu : diagonalDot4 eps u u = sigma) :
+    (∃ x, diagonalUnitProjector eps sigma u x = y) ↔
+      diagonalDot4 eps u y = 0 := by
+  constructor
+  · rintro ⟨x, rfl⟩
+    exact diagonalUnitProjector_orthogonal eps sigma u x hsigma hu
+  · intro hy
+    refine ⟨y, ?_⟩
+    funext i
+    simp [diagonalUnitProjector, hy]
+
+#print axioms diagonalUnitProjector_orthogonal
+#print axioms diagonalUnitProjector_idempotent
+#print axioms diagonalUnitProjector_range_iff
+
+end HsHVerification.SignatureParametricUnitProjector
