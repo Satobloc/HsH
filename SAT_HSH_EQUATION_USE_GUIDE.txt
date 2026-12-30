@@ -1,0 +1,256 @@
+SAT / H(s)H EQUATION USE GUIDE
+Companion to SAT_HSH_EQUATION_REFERENCE.txt | 30 December 2026 | v1.0
+======================================================================
+
+1. CURRENT GEOMETRIC READING
+----------------------------------------------------------------------
+
+Bulk: four spatial dimensions (x,y,z,w), with the same geometric kind
+in all four directions and a small expansion-rate asymmetry.
+
+Timesheet: the metric-bearing geometric surface. Its curvature directly
+represents temporal curvature/pressure; it is not merely a clock label
+or an external time coordinate attached to static tubes.
+
+Time / light: time pushes light radially. c is the speed of time. The
+cleanest equation-level location for this is radial propagation,
+r' = c, and the radial term in the UI velocity split (K01-K02).
+
+Expansion: xyz expand at approximately the same H0-associated rate.
+The w direction expands faster by the radial time-propagation speed c.
+The dimensionally explicit comparison is K03:
+
+    R_w = R_s + D
+    R_s_dot = H R_s
+    D_dot = c
+    R_w_dot = H R_s + c
+
+Here H R_s and c are both velocities. Do not write H0+c in ordinary
+units: H0 has units T^-1, c has units L T^-1. A rate-normalized c_* may
+be defined only with an explicit length scale L_*.
+
+Mass response: when the timesheet wraps around a large mass, the local
+forward push is angled inward toward the mass; the sheet lags in w.
+Mass drag on the timesheet is inward wherever it occurs. In equation
+searches, look for both (a) an inward change in the local radial-flow
+direction and (b) a w-directed lag/displacement. A scalar potential or
+an isotropic bending penalty alone does not encode both effects.
+
+Current equation status: K01-K03 express radial/expansion kinematics;
+A09 couples a filament to a local flow direction; A10 gives a historical
+flow-strain response. The current timesheet metric and its mass-coupled
+field equation are not explicitly written in the present register.
+
+2. OBJECTS — KEEP THESE DISTINCT
+----------------------------------------------------------------------
+
+FILAMENT / WORLDLINE
+    One-dimensional path X(s) or H(λ).
+
+FINITE-CORE WORLDTUBE
+    Four-dimensional neighborhood swept around a centerline; see G03.
+
+TUBE BOUNDARY
+    Three-dimensional lateral boundary of a finite-core 4D tube.
+
+TIMESHEET / RESOLVER
+    Metric-bearing surface through the 4D spatial bulk.
+
+INTERSECTION / READOUT
+    Map or intersection between tube and timesheet; requires its own
+    domain, transversality and projection rules.
+
+OBSERVED 3D STRUCTURE
+    Result of the readout map; not identical to the 4D carrier.
+
+Vacuum hypothesis: vacuum worldtubes are orthogonal to the timesheet.
+This is a geometric hypothesis, not yet a defined field equation. The
+ambient metric, tangent/normal spaces and pointwise relation must be
+specified before using it in calculations.
+
+3. SYMBOLS THAT MUST NOT BE COLLAPSED
+----------------------------------------------------------------------
+
+T_f       Particle Zoo filament-tension coefficient (A02).
+T_l       longitudinal tension coefficient in a tube/1D wave model
+          (A07, H02, Q02-Q03).
+T_hat     local unit direction of the time-normal / forward flow (A03,A09).
+T_μν      stress-energy tensor (A15, S03).
+T_G       coefficient multiplying curvature in one historical action.
+
+c         speed of temporal radial propagation; dimensions L/T.
+H(t)      Hubble-like expansion rate; dimensions T^-1.
+H(s),H(λ) filament/configuration field in actions; not automatically Hubble.
+
+R         often a radius/scale; also used for an SO(4) rotation matrix.
+R_μν      Ricci tensor in imported covariant equations.
+r         radial scale in the UI / propagation equations.
+
+λ         overloaded: curve parameter, evolution parameter, multiplier,
+          or source-specific scaling symbol. Type it before differentiating
+          or assigning units.
+τ         shell/evolution parameter in A07; proper-time parameter in A15;
+          not automatically the fourth spatial coordinate w.
+s         curve/material coordinate; arclength only when |X'|=1.
+
+u         flow/direction vector. Its norm depends on signature convention.
+θ4        angular scalar/projection variable; not automatically x4 or w.
+Σ_t       timesheet/resolving surface in the relevant sources.
+Ω         so(4) angular generator when used in UI/frame transport.
+κ         overloaded: bending, strain, or gravitational coefficient.
+          Use κ_b, κ_strain or κ_g when writing new equations.
+
+4. HOW TO USE THE MAIN EQUATION FAMILIES
+----------------------------------------------------------------------
+
+FILAMENT SHAPE / GENERATION
+    N01 gives a recursive nested harmonic generator.
+    G02 gives a Euclidean 4D sinusoidal centerline example.
+    K02 gives the UI radial-plus-rotational kinematics.
+    None of these alone supplies an action.
+
+FILAMENT DYNAMICS
+    A02 is the compact tangent/bending line action.
+    A03 gives the richer Particle Zoo ensemble structure.
+    A05 adds the H(s)H time-flow coupling.
+    A06 gives a concrete fourth-order path equation.
+    A07 is the finite-core worldtube continuum candidate.
+
+TIME / TIMESHEET
+    K01-K03 locate radial propagation and expansion.
+    A09 couples a filament velocity to a local time-normal.
+    A10 is the historical elastic-flow strain model.
+    A12 is a distinct scalar/flow action, with Lorentzian norm conflict.
+    K05 is a historical Lorentzian metric-shadow ansatz, not native ++++.
+
+INTERACTIONS
+    S01 is the Particle Zoo pair/triplet interaction slot.
+    f_braid, f_triplet and gθ must be supplied before variation.
+    Electrogravity and Interbraid are separate candidate sectors:
+      Electrogravity = long-range filament/timesheet/medium response.
+      Interbraid    = direct filament/braid interaction.
+    Do not merge their terms or observables by name alone.
+
+SCALAR / PHASE SECTOR
+    S02 records the cosine-potential and two separate kink branches.
+    The original cosine potential and tanh profile are not a matched pair.
+    Use either the sine-Gordon-type cosine-potential solution or the
+    quartic potential compatible with the tanh profile; do not combine
+    the profile from one branch with the potential from the other.
+
+STANDARD-FIELD COMPARISON
+    S03 is the GR/Yang-Mills/Dirac assembly imported into Blockwave.
+    It is a comparison EFT, not a derivation from native 4DHH geometry.
+
+5. SIGNATURE AND VARIATIONAL BOUNDARIES
+----------------------------------------------------------------------
+
+NATIVE WORKING GEOMETRY
+    Real Euclidean (++++) in the four-spatial bulk.
+
+LORENTZIAN BRANCHES
+    A08, A11-A13, H01, K05-K06, S02 and S03 carry historical Lorentzian
+    conventions in at least one displayed form. Keep their signature
+    explicit. No implicit Wick rotation or signature conversion is assumed.
+
+UNIT FLOW
+    A12's u²=-1 constraint cannot hold for a real nonzero vector in ++++.
+    A 1+1D (+,-) rapidity parameterization has u²=+1 as written in H01.
+
+VARIATION
+    An action is not operational until fields, measure, parameter types,
+    dimensions, boundary conditions and independent variables are clear.
+    If the parameter is arclength, a tangent-norm term may be constant.
+    If a field is constrained, distinguish strong constraint imposition,
+    multiplier variation and boundary contributions.
+
+T / TEMPORAL PRESSURE
+    Never identify a symbol T with temporal forward-pressure merely
+    because it is named “tension.” Read the source definition:
+      T_f or T_l  -> material/filament tension in the listed actions.
+      T_hat       -> direction of flow, not a scalar tension.
+      c           -> speed associated with temporal radial propagation.
+    A timesheet restoring/pressure term needs its own geometric definition.
+
+6. STATUS LABELS
+----------------------------------------------------------------------
+
+[SRC]       Transcribed from an identified source; correctness not implied.
+[CAND]      Candidate model/action; not necessarily fully specified.
+[DER]       Follows from displayed assumptions/definitions.
+[STD]       Standard mathematical/physical comparator, not SAT-specific.
+[LEAN]     Encoded theorem checked in Lean under its hypotheses.
+[HIST]     Historical formulation.
+[RET]      Explicitly retired from current defaults.
+[OPEN]     Definition, type, map, coefficient or derivation incomplete.
+[CONFLICT] Conflicts with current signature, dimensions or conventions.
+
+A Lean stamp validates the encoded proposition only. It does not validate
+source transcription, physical premises, interpretation or observation.
+
+7. FORMAL MATHEMATICS INDEX
+----------------------------------------------------------------------
+
+PR #3228 — exact head ac6207c8110939c573037ae4100cf79907630d51;
+configured root build reported 8,948/8,948 jobs successful.
+Relevant: Candidate A beta-term identity; Euclidean projector identities;
+signature-parametric projector; real Euclidean norm obstruction to u²=-1;
+UI radial/angular split and supporting algebra. Not a full derivation of
+the physical action or timesheet dynamics.
+https://github.com/Satobloc/HsH/pull/3228
+
+Imported ArchiveEQ modules in that root build:
+EQ-0001 three-sphere intersection radius (G05).
+EQ-0002 reciprocal stretch / zero-trace strain (Q01).
+EQ-0003 uniform-tension dispersion (Q02).
+EQ-0004 Legendre transform (H02).
+EQ-0005 local wave-energy product rule (Q03).
+EQ-0006 pairwise-link bookkeeping limitation (Q04).
+EQ-0007 linearized Ricci component correction (not a field equation).
+EQ-0008 density/coupling dimensional checks.
+EQ-0009 variable-coupling product rule.
+EQ-0010 real scalar cannot square to -1; Clifford generator needs a
+        matrix/operator/noncommutative representation.
+EQ-0011 interaction polynomial factorization (Q12).
+
+PR #2499 — exact-head full build for observation-symmetry identifiability
+(Q10): https://github.com/Satobloc/HsH/pull/2499
+
+PR #3235 — NormalDiskBundleRetraction module compiled, but the historical
+root build failed in another module. Use Q11 as module-level only:
+https://github.com/Satobloc/HsH/pull/3235
+
+Other imported geometry modules in #3228:
+NadirHelixSliceGeometry: affine line/slice crossing, helix and sphere audit.
+MovingPlaneTraceGeometry: slice crossing rates and oblique projection.
+GendarmeMirrorInvolution: passive display mirror involution only.
+NadirFrameTelescoping: exact full-frame group transport telescopes; does
+not establish physical holonomy.
+
+8. GEOMETRY TERMS WITHOUT AN EQUATION IN THIS REGISTER
+----------------------------------------------------------------------
+
+FRACTALSCOPE
+    Original “Fractally-Nested nth-Order Four-Dimensional Superhelical
+    Curve Equation with Nonlinear Scaling”; canonical equation absent.
+    N01/N02 are not substitutions for it.
+
+WHIRLIGIG
+    Specific torus/sphere contact construction with a second perpendicular
+    contact circle; not a generic rotation or torus-flow equation.
+
+HAGALAZ
+    Full simultaneous 4D rotation + displacement + axis scaling operator.
+    M02 is only a similarity-transform subset, not the full operator.
+
+PYTHAGOREAN COMMA
+    Relevant construction is described through teleparallel transport,
+    not generic gauge holonomy. Finite-thickness helix-on-torus, rung
+    spacing 2×wire diameter and closure residual remain distinct claims.
+    No universal quantization equation is admitted here.
+
+9. SOURCE SHORT NAMES
+----------------------------------------------------------------------
+
+Use the [REF] keys in SAT_HSH_EQUATION_REFERENCE.txt for source paths.
+That document contains the compact source URL index.
