@@ -180,8 +180,10 @@ theorem registrationCost_prefers_lower_normal_fraction
     (hLambda : 0 < lambda) (hRho : rho₁ < rho₂) :
     interfaceRegistrationCost overlapShortfall rho₁ lambda <
       interfaceRegistrationCost overlapShortfall rho₂ lambda := by
+  have hProduct : 0 < lambda * (rho₂ - rho₁) :=
+    mul_pos hLambda (sub_pos.mpr hRho)
   unfold interfaceRegistrationCost
-  nlinarith
+  nlinarith [hProduct]
 
 /-- Exact tradeoff: a candidate with a larger overlap shortfall can still
     win if its reduction in normal fraction, multiplied by the weight,
@@ -192,7 +194,7 @@ theorem registrationCost_lt_iff_overlap_tradeoff
       interfaceRegistrationCost overlap₂ rho₂ lambda ↔
       overlap₁ - overlap₂ < lambda * (rho₂ - rho₁) := by
   unfold interfaceRegistrationCost
-  constructor <;> intro h <;> linarith
+  constructor <;> intro h <;> nlinarith
 
 #print axioms registrationCost_prefers_lower_normal_fraction
 #print axioms registrationCost_lt_iff_overlap_tradeoff
