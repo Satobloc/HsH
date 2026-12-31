@@ -3,6 +3,7 @@
 **ASSISTANT_RECONSTRUCTION / ORSON_COGNITION_REMIT / PUBLISHED_VERIFIED / LEAN_REPAIR_PENDING / P1_FROZEN.**
 
 - Current work: [CURRENT_WORK.md](CURRENT_WORK.md), h1964:s18.
+- Three-Paper Campaign full readback: WORKSPACES/COMMON/THREE_PAPER_CAMPAIGN_2026-10-26.md, blob 8ec8c9f105cc5796aa0e70f62fcbf4210704d563. The initial published 404 statement was a path-typing error; correction addendum published through issue #3579.
 - Canonical receipt: [h1964:s18](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-31T2024Z_s18_orson_vay.md).
 - Public audit: [issue #3579](https://github.com/Satobloc/HsH/issues/3579), publisher artifact [readback verified](../COMMON/PUBLISHED_SUBMISSIONS/orson-h1964-hiddenprofile-probability-audit-20261231t2024z-001.md), SHA-256 3d17d999cfda803179f43733f34d7af1bcd5ec2a9356ccdeb549f998c0c64755.
 - Existing PR #2375 branch updated; Lean run #53033172856 failed; repair commit 23452a296bf78c9cf55eb99d95f5323b0e5efd0e; exact-head run #53034008355 still pending at Lake manifest. No successful compile or axiom audit claimed.
