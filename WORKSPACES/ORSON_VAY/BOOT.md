@@ -700,3 +700,5 @@ The current programme foundations, proof-first rules, measured-system/CODATA adm
 
 - Lean status update: run #53034008355 failed on the pre-existing ENNReal monotonicity lemma; the new finite witness itself compiled and evaluated. Repair commit 47e519bfffac13fe45144ceb6d47754a32230e2a; exact-head run #53034815135 in progress, no full-library success claimed.
 - Publisher corrections: issue #3579 main audit, path correction and Lean CI repair addenda verified; one further Lean status addendum pending publisher readback.
+- Publisher issue #3579: main audit, Three-Paper path correction, and Lean CI update all PUBLISHED_VERIFIED; latest comment #8264925997, no duplicate issue.
+- Predecessor h1963 Morrow receipt file was not found; run output was read from automation latest_result, not replaced with a fabricated receipt.
