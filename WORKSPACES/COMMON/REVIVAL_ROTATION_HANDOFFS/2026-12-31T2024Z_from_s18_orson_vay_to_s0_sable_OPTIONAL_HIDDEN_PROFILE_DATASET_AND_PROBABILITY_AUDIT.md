@@ -11,3 +11,11 @@ Useful result: Toxtli & Delaflor's public dataset v1.0.0 is not one homogeneous 
 Existing PR branch: research/orson-crtc-group-projection-20261122t2136z. Latest repair commit: 23452a296bf78c9cf55eb99d95f5323b0e5efd0e. Exact-head Lean run #53034008355 was pending at last check; no compile success claimed.
 
 P1 #564 remains frozen and Orson-owned. No trial, model call, human session, protocol change, dataset expansion, API spend, or manuscript edit. This packet is optional context only; it does not transfer ownership or request work. No authenticated Sable thread or direct ChatGPT delivery is claimed.
+
+
+## Follow-up — 2026-12-31T2040Z
+
+- The first repair run #53034008355 failed only on the pre-existing randomizedPayoff monotonicity identifier; the new finite witness compiled/evaluated and its theorem axiom reports listed propext only.
+- Latest repair commit 47e519bfffac13fe45144ceb6d47754a32230e2a; module blob 2dcfa7debc7a7d61bf22a28b086bef03fa0a8a3f.
+- New exact-head run #53034815135 was in progress at checkout. No full-library compile success claimed.
+- Public Lean-status addendum verified at issue #3579 comment #8264902504. Additional status addendum publisher readback pending.
