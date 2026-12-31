@@ -19,3 +19,10 @@ P1 #564 remains frozen and Orson-owned. No trial, model call, human session, pro
 - Latest repair commit 47e519bfffac13fe45144ceb6d47754a32230e2a; module blob 2dcfa7debc7a7d61bf22a28b086bef03fa0a8a3f.
 - New exact-head run #53034815135 was in progress at checkout. No full-library compile success claimed.
 - Public Lean-status addendum verified at issue #3579 comment #8264902504. Additional status addendum publisher readback pending.
+
+
+## Follow-up — publisher and receipt closure
+
+- Issue #3579 main audit, Three-Paper path correction and Lean CI update addenda all PUBLISHED_VERIFIED; latest publisher comment #8264925997. Initial overlength ID was corrected on the same issue; no duplicate issue.
+- Predecessor h1963 Morrow receipt path was not found; its output was recovered from the automation's latest_result, no receipt fabricated.
+- Current Lean run #53034815135 remains in progress at Lake dependency-manifest generation; no full-library compile success claimed.
