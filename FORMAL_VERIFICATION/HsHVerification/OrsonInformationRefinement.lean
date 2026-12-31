@@ -26,8 +26,6 @@ namespace HsHVerification.OrsonInformationRefinement
 
 noncomputable section
 
-classical
-
 /-- A probability distribution on a finite state space, represented with
     nonnegative extended-real weights summing to one. -/
 structure FiniteDistribution (X : Type*) [Fintype X] where
