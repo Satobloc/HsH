@@ -161,6 +161,42 @@ theorem identityGeometry_then_firstCoordinateReadoutInt_not_injective :
   have hSecond : (0 : ℤ) = 1 := congrArg Prod.snd hPair
   norm_num at hSecond
 
+/-- Registration objective used in the aramid-rope micro-CT alignment.
+    The overlap term and normal-to-parallel slip fraction are separate
+    candidate-offset penalties. This definition records the algebraic
+    objective only; it does not encode the image-registration algorithm or
+    establish the physical validity of its directional prior. -/
+def interfaceRegistrationCost
+    (overlapShortfall normalFraction lambda : ℝ) : ℝ :=
+  overlapShortfall + lambda * normalFraction
+
+/-- At equal overlap shortfall, every positive registration weight strictly
+    favors the candidate with the smaller normal-to-parallel slip fraction.
+    This is the exact selection preference introduced by the paper's
+    registration objective, not an independent validation that true slip
+    should be tangential. -/
+theorem registrationCost_prefers_lower_normal_fraction
+    (overlapShortfall lambda rho₁ rho₂ : ℝ)
+    (hLambda : 0 < lambda) (hRho : rho₁ < rho₂) :
+    interfaceRegistrationCost overlapShortfall rho₁ lambda <
+      interfaceRegistrationCost overlapShortfall rho₂ lambda := by
+  unfold interfaceRegistrationCost
+  nlinarith
+
+/-- Exact tradeoff: a candidate with a larger overlap shortfall can still
+    win if its reduction in normal fraction, multiplied by the weight,
+    exceeds that overlap penalty increase. -/
+theorem registrationCost_lt_iff_overlap_tradeoff
+    (overlap₁ overlap₂ rho₁ rho₂ lambda : ℝ) :
+    interfaceRegistrationCost overlap₁ rho₁ lambda <
+      interfaceRegistrationCost overlap₂ rho₂ lambda ↔
+      overlap₁ - overlap₂ < lambda * (rho₂ - rho₁) := by
+  unfold interfaceRegistrationCost
+  constructor <;> intro h <;> linarith
+
+#print axioms registrationCost_prefers_lower_normal_fraction
+#print axioms registrationCost_lt_iff_overlap_tradeoff
+
 #eval firstCoordinateReadoutInt (0, 1)
 #eval firstCoordinateReadoutInt (0, 7)
 
