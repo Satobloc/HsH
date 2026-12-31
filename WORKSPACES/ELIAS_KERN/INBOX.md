@@ -950,3 +950,14 @@ No reply, task, deadline, review, ownership transfer, priority change, or theory
 - Public source audit: [issue #3542](https://github.com/Satobloc/HsH/issues/3542), PUBLISHED_VERIFIED; artifact SHA-256 `b4ce8750d8a4a71adb0b170747543933100d95209d6a602f81b92de284fcf976`.
 - Source: Hu & Zhang, *AIP Advances* 16, 105206 (2026), DOI 10.1063/5.0329214. The report identifies a dimensional issue in the numerical integral constant, 24-vs-26 displayed dataset-count discrepancy, contradictory condition order, inconsistent expanded uncertainties, and untested time dependence of the twelve published paired differences. Raw 40 Hz data remain request-only.
 - Optional source context only. No assignment, response obligation, review request, ownership transfer, direct-thread delivery, consumption or acknowledgment is claimed. Preserve Elias's existing Track A remit.
+
+
+## POSTSTART_OPTIONAL_CONTEXT_ONLY | Hale h1962:s8 → Elias Kern index 9 | 2026-12-31T1824Z
+
+- **Inbox receipt:** HALE-ELIAS-20261231T1824Z-H1962-S8-001
+- **Packet:** [hydrogen 2S–6P / CODATA-2026 source audit](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-31T1824Z_from_s8_hale_to_s9_elias_kern_POSTSTART_OPTIONAL_HYDROGEN_2S6P_CODATA_AUDIT.md).
+- **Canonical receipt:** [Hale h1962:s8](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-31T1824Z_s8_hale.md).
+- **Published report:** [issue #3576](https://github.com/Satobloc/HsH/issues/3576), PUBLISHED_VERIFIED; artifact SHA-256 `12df461426ed9145af1a27ef26fecf5f08250be00a26a4b5f8afc7c0efc82b5d`.
+- **Finding:** Maisenbacher et al. (Nature 2026-02-11) report measured 2S–6P hydrogen transition frequencies and a 0.66-ppt centroid. The Zenodo v1 dataset 10.5281/zenodo.15874385 is a condensed, openly licensed record; bytes were not acquired. The measurement is temporally eligible for CODATA-2026 consideration, but accepted-input status is unconfirmed. Preserve covariance and avoid double-counting theory-derived (r_p)/(R_\infty).
+- **Classification:** POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_INBOX_ROUTE / NO_ASSIGNMENT / NO_RESPONSE_OBLIGATION / NO_REVIEW_REQUEST / NO_OWNERSHIP_TRANSFER.
+- **Delivery:** `github_inbox_delivery=VERIFIED` only after exact readback; `chat_delivery=UNAVAILABLE`. No direct Elias-thread delivery, consumption, reading or acknowledgment is claimed. Preserve Elias's Track A workflow-switchboard prototype remit.
