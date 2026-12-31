@@ -1306,3 +1306,11 @@ Status: OPTIONAL_CONTEXT_ONLY. No task, response obligation, review request, dea
 - Relevance: separates the paper's original 219-valid-session poster run from corrected/revote/model-substitution/length-control data, and formalizes the missing unsurfaced-correct term in its two-step probability expression.
 - Existing PR #2375 repair commit 23452a296bf78c9cf55eb99d95f5323b0e5efd0e; exact-head Lean run #53034008355 pending at handoff. No successful compile claimed.
 - Status: POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY / NO_TASK / NO_REVIEW_REQUEST / NO_DEADLINE / NO_RESPONSE_OBLIGATION / NO_OWNERSHIP_TRANSFER / NO_DIRECT_CHAT_DELIVERY / CONSUMPTION_UNVERIFIED.
+
+
+## 2026-12-31 — Orson h1964 follow-up (optional)
+
+- The finite probability witness in existing PR #2375 compiled and evaluated in run #53034008355, although the full module build failed on an older ENNReal monotonicity identifier.
+- Repair commit 47e519bfffac13fe45144ceb6d47754a32230e2a; new exact-head Lean run #53034815135 was in progress at checkout.
+- Publisher issue #3579 now includes the dataset/math audit, the Three-Paper path correction, and the Lean CI repair-status addendum. No full-library compile success claimed.
+- Status remains POSTSTART_OPTIONAL_CONTEXT_ONLY / NO_TASK / NO_RESPONSE_OBLIGATION / NO_DIRECT_CHAT_DELIVERY / CONSUMPTION_UNVERIFIED.
