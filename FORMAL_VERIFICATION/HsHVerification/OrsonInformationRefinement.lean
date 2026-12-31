@@ -74,6 +74,7 @@ noncomputable def randomizedPayoff
     the best deterministic policy for the same observation map. -/
 theorem randomizedPayoff_le_policyValue
     {Ω S A : Type*} [Fintype Ω] [Fintype S] [Fintype A]
+    [Fintype (S → A)]
     (μ : FiniteDistribution Ω) (utility : A → Ω → ENNReal)
     (obs : Ω → S) (mix : FiniteDistribution (S → A)) :
     randomizedPayoff μ utility obs mix ≤ policyValue μ utility obs := by
@@ -124,6 +125,9 @@ def surfaced : Finset (Fin 3) := {0, 1}
 /-- Outcomes 0 and 2 are correct decisions. -/
 def correct : Finset (Fin 3) := {0, 2}
 
+/-- The only unsurfaced outcome in this witness. -/
+def notSurfaced : Finset (Fin 3) := {2}
+
 /-- Uniform probability on the three-element sample space. -/
 def eventProb (event : Finset (Fin 3)) : ℚ :=
   (event.card : ℚ) / 3
@@ -141,19 +145,24 @@ theorem product_factorization_counterexample :
 
 /-- The full two-part partition restores the total correct-decision rate in
     this finite witness. -/
+theorem surfaced_complement_probability :
+    eventProb notSurfaced = 1 - eventProb surfaced := by
+  norm_num [eventProb, notSurfaced, surfaced]
+
 theorem total_probability_partition :
     eventProb correct =
       eventProb surfaced * conditionalProb correct surfaced +
-      (1 - eventProb surfaced) *
-        conditionalProb correct (correct \\ surfaced) := by
-  norm_num [eventProb, conditionalProb, correct, surfaced]
+      eventProb notSurfaced * conditionalProb correct notSurfaced := by
+  norm_num [eventProb, conditionalProb, correct, surfaced, notSurfaced]
 
 #eval eventProb correct
 #eval eventProb surfaced
 #eval conditionalProb correct surfaced
-#eval conditionalProb correct (correct \\ surfaced)
+#eval eventProb notSurfaced
+#eval conditionalProb correct notSurfaced
 
 #print axioms product_factorization_counterexample
+#print axioms surfaced_complement_probability
 #print axioms total_probability_partition
 
 end HsHVerification.OrsonTwoStageDecisionAudit
