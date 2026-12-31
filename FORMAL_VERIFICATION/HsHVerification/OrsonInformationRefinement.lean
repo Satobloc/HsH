@@ -86,7 +86,8 @@ theorem randomizedPayoff_le_policyValue
             mix.weight policy * (⨆ q : S → A, policyPayoff μ utility obs q) := by
           apply Finset.sum_le_sum
           intro policy hpolicy
-          exact mul_le_mul_left' (le_iSup_of_le policy le_rfl) _
+          exact gcongr
+          exact le_iSup_of_le policy le_rfl _
     _ = (∑ policy : S → A, mix.weight policy) *
           (⨆ q : S → A, policyPayoff μ utility obs q) := by
           rw [Finset.sum_mul]
