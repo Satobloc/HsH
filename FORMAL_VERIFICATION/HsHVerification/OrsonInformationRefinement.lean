@@ -95,3 +95,65 @@ theorem randomizedPayoff_le_policyValue
 #print axioms randomizedPayoff_le_policyValue
 
 end HsHVerification.OrsonInformationRefinement
+
+/-!
+## Hidden-profile decision decomposition audit (assistant reconstruction)
+
+Comparator: Toxtli & Delaflor, "Hidden Profile Decision Making in Multi-Agent
+LLM Groups" (CSCW Companion '26), §5. Their proposed two-step expression
+P(correct) = P(surface) * P(integrate | surfaced) is not a general probability
+identity for the paper's raw correct-decision outcome when a correct guess can
+occur without sufficient evidence having been surfaced. The general partition
+also contains P(not surfaced) * P(correct | not surfaced).
+
+The following finite three-outcome witness has one correct surfaced outcome,
+one surfaced incorrect outcome, and one correct unsurfaced outcome. It is a
+mathematical counterexample to the unconditional product identity, not
+experimental data and not a claim that the authors' intended conditional
+estimand is invalid.
+-/
+
+namespace HsHVerification.OrsonTwoStageDecisionAudit
+
+/-- In the three-outcome witness, outcomes 0 and 1 have sufficient evidence
+    surfaced; outcome 2 does not. -/
+def surfaced (x : Fin 3) : Prop := x.val ≠ 2
+
+/-- Outcomes 0 and 2 are correct decisions; outcome 1 is incorrect. -/
+def correct (x : Fin 3) : Prop := x.val ≠ 1
+
+/-- Uniform probability of an event on the three-element sample space. -/
+def eventProb (P : Fin 3 → Prop) [DecidablePred P] : ℚ :=
+  ((Finset.univ.filter P).card : ℚ) / 3
+
+/-- Conditional probability on a nonempty conditioning event. -/
+def conditionalProb (P Q : Fin 3 → Prop)
+    [DecidablePred P] [DecidablePred Q] : ℚ :=
+  ((Finset.univ.filter (fun x => P x ∧ Q x)).card : ℚ) /
+    ((Finset.univ.filter Q).card : ℚ)
+
+/-- The paper's product omits a nonzero correct-decision contribution from
+    outcomes where sufficient information was not surfaced. -/
+theorem product_factorization_counterexample :
+    eventProb correct ≠
+      eventProb surfaced * conditionalProb correct surfaced := by
+  norm_num [eventProb, conditionalProb, correct, surfaced]
+
+/-- The full two-part partition restores the total correct-decision rate in
+    this finite witness. -/
+theorem total_probability_partition :
+    eventProb correct =
+      eventProb surfaced * conditionalProb correct surfaced +
+      (1 - eventProb surfaced) *
+        conditionalProb correct (fun x => ¬ surfaced x) := by
+  norm_num [eventProb, conditionalProb, correct, surfaced]
+
+#eval eventProb correct
+#eval eventProb surfaced
+#eval conditionalProb correct surfaced
+#eval conditionalProb correct (fun x => ¬ surfaced x)
+
+#print axioms product_factorization_counterexample
+#print axioms total_probability_partition
+
+end HsHVerification.OrsonTwoStageDecisionAudit
