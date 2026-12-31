@@ -24,6 +24,10 @@ previously hidden criterion.
 
 namespace HsHVerification.OrsonInformationRefinement
 
+noncomputable section
+
+classical
+
 /-- A probability distribution on a finite state space, represented with
     nonnegative extended-real weights summing to one. -/
 structure FiniteDistribution (X : Type*) [Fintype X] where
@@ -61,7 +65,7 @@ theorem policyValue_mono_of_refinement
 
 /-- Expected utility of a randomized policy, represented as a probability
     mixture over deterministic policies. -/
-def randomizedPayoff
+noncomputable def randomizedPayoff
     {Ω S A : Type*} [Fintype Ω] [Fintype S] [Fintype A]
     (μ : FiniteDistribution Ω) (utility : A → Ω → ENNReal)
     (obs : Ω → S) (mix : FiniteDistribution (S → A)) : ENNReal :=
