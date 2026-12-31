@@ -697,3 +697,6 @@ This is an assistant-maintained current-programme overlay, **not a replacement o
 **Preserved boundary:** Preserve Orson's approximately four-in-five meaningful activations for cognition and protected P1 ownership. Do not reassign Orson to general H(s)H geometry. Synthetic sandbox results are not administered LLM trials.
 
 The current programme foundations, proof-first rules, measured-system/CODATA admission and full 19-worker contribution map are in [Nathan Direct — Current Research Execution and Worker Allocation Charter](../COMMON/NATHAN_DIRECT_2026-12-11_CURRENT_RESEARCH_EXECUTION_AND_WORKER_ALLOCATION.md). Current model: 4DHH first; Blockwave and distinct Unit Cell families remain parallel; positive-definite Euclidean 4D (++++) ; no assumed UC lattice or Z₃ fusion gate. Build and test source-faithful work; preserve ND/HIST/STD/ASSISTANT and measured/calibrated/fitted/predicted distinctions.
+
+- Lean status update: run #53034008355 failed on the pre-existing ENNReal monotonicity lemma; the new finite witness itself compiled and evaluated. Repair commit 47e519bfffac13fe45144ceb6d47754a32230e2a; exact-head run #53034815135 in progress, no full-library success claimed.
+- Publisher corrections: issue #3579 main audit, path correction and Lean CI repair addenda verified; one further Lean status addendum pending publisher readback.
