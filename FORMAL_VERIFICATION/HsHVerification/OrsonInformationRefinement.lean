@@ -65,6 +65,7 @@ theorem policyValue_mono_of_refinement
     mixture over deterministic policies. -/
 noncomputable def randomizedPayoff
     {Ω S A : Type*} [Fintype Ω] [Fintype S] [Fintype A]
+    [Fintype (S → A)]
     (μ : FiniteDistribution Ω) (utility : A → Ω → ENNReal)
     (obs : Ω → S) (mix : FiniteDistribution (S → A)) : ENNReal :=
   ∑ policy : S → A, mix.weight policy * policyPayoff μ utility obs policy
@@ -94,6 +95,8 @@ theorem randomizedPayoff_le_policyValue
 #print axioms policyValue_mono_of_refinement
 #print axioms randomizedPayoff_le_policyValue
 
+end
+
 end HsHVerification.OrsonInformationRefinement
 
 /-!
@@ -115,25 +118,22 @@ estimand is invalid.
 
 namespace HsHVerification.OrsonTwoStageDecisionAudit
 
-/-- In the three-outcome witness, outcomes 0 and 1 have sufficient evidence
-    surfaced; outcome 2 does not. -/
-def surfaced (x : Fin 3) : Prop := x.val ≠ 2
+/-- Outcomes 0 and 1 have sufficient evidence surfaced. -/
+def surfaced : Finset (Fin 3) := {0, 1}
 
-/-- Outcomes 0 and 2 are correct decisions; outcome 1 is incorrect. -/
-def correct (x : Fin 3) : Prop := x.val ≠ 1
+/-- Outcomes 0 and 2 are correct decisions. -/
+def correct : Finset (Fin 3) := {0, 2}
 
-/-- Uniform probability of an event on the three-element sample space. -/
-def eventProb (P : Fin 3 → Prop) [DecidablePred P] : ℚ :=
-  ((Finset.univ.filter P).card : ℚ) / 3
+/-- Uniform probability on the three-element sample space. -/
+def eventProb (event : Finset (Fin 3)) : ℚ :=
+  (event.card : ℚ) / 3
 
 /-- Conditional probability on a nonempty conditioning event. -/
-def conditionalProb (P Q : Fin 3 → Prop)
-    [DecidablePred P] [DecidablePred Q] : ℚ :=
-  ((Finset.univ.filter (fun x => P x ∧ Q x)).card : ℚ) /
-    ((Finset.univ.filter Q).card : ℚ)
+def conditionalProb (event condition : Finset (Fin 3)) : ℚ :=
+  ((event ∩ condition).card : ℚ) / (condition.card : ℚ)
 
-/-- The paper's product omits a nonzero correct-decision contribution from
-    outcomes where sufficient information was not surfaced. -/
+/-- The product omits a nonzero correct-decision contribution from outcomes
+    where sufficient information was not surfaced. -/
 theorem product_factorization_counterexample :
     eventProb correct ≠
       eventProb surfaced * conditionalProb correct surfaced := by
@@ -145,13 +145,13 @@ theorem total_probability_partition :
     eventProb correct =
       eventProb surfaced * conditionalProb correct surfaced +
       (1 - eventProb surfaced) *
-        conditionalProb correct (fun x => ¬ surfaced x) := by
+        conditionalProb correct (correct \\ surfaced) := by
   norm_num [eventProb, conditionalProb, correct, surfaced]
 
 #eval eventProb correct
 #eval eventProb surfaced
 #eval conditionalProb correct surfaced
-#eval conditionalProb correct (fun x => ¬ surfaced x)
+#eval conditionalProb correct (correct \\ surfaced)
 
 #print axioms product_factorization_counterexample
 #print axioms total_probability_partition
