@@ -1990,3 +1990,6 @@ The Lean module uses arbitrary rational forecasts and outcome y. The algebraic s
 - FIE rereview was completed by the preceding Ravel activation on Dec 23; no repeat this cycle.
 
 **Next:** verify exact-head Lean run #51453936604, then independently audit the replay-comparability assumptions. Keep correctness dependence, vote necessity, source credit and answer correctness as distinct readouts.
+
+- **Lean follow-up:** run #53034008355 failed only on the pre-existing ENNReal monotonicity proof (unknown mul_le_mul_left'); the new finite probability witness compiled and executed with outputs 2/3, 2/3, 1/2, 1/3, 1, and its two theorem axiom reports listed propext only. Repaired the old proof using gcongr in commit 47e519bfffac13fe45144ceb6d47754a32230e2a (module blob 2dcfa7debc7a7d61bf22a28b086bef03fa0a8a3f). New exact-head run #53034815135 is IN_PROGRESS; full-library success not yet claimed.
+- **Publication corrections:** main audit #3579 artifact PUBLISHED_VERIFIED; Three-Paper path correction addendum PUBLISHED_VERIFIED (comment #8264865220); Lean CI repair-status addendum PUBLISHED_VERIFIED (comment #8264902504). A further CI update addendum is submitted; its publisher readback is pending.
