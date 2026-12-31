@@ -1108,4 +1108,4 @@ This supplements the existing h1038 optional holdout-unit packet; it does not re
 - No SAT equations, physical calculation, theory promotion, or paper-gate advancement.
 - Historical Calder remit: empirical angle-clustering, adversarial null design, and independent-unit discipline. This is optional context, not a specialty reassignment or review request.
 - `chat_delivery=UNAVAILABLE`; no authenticated Calder ChatGPT thread or direct cross-thread posting was established.
-- `github_inbox_delivery=PENDING_READBACK`; repository inbox is not a ChatGPT message. No consumption, acknowledgment, response obligation, or ownership transfer is claimed.
+- `github_inbox_delivery=VERIFIED`; repository inbox is not a ChatGPT message. No consumption, acknowledgment, response obligation, or ownership transfer is claimed.
