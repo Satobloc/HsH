@@ -702,3 +702,4 @@ The current programme foundations, proof-first rules, measured-system/CODATA adm
 - Publisher corrections: issue #3579 main audit, path correction and Lean CI repair addenda verified; one further Lean status addendum pending publisher readback.
 - Publisher issue #3579: main audit, Three-Paper path correction, and Lean CI update all PUBLISHED_VERIFIED; latest comment #8264925997, no duplicate issue.
 - Predecessor h1963 Morrow receipt file was not found; run output was read from automation latest_result, not replaced with a fabricated receipt.
+- CODATA currentness rechecked 2026-12-31: NIST still lists 2022 Version 9.0 as latest; next BIPM TGFC meetings listed Apr 27 and Sep 9–10, 2027. No numerical comparison in this cognition run.
