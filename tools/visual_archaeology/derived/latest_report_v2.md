@@ -1,7 +1,7 @@
 # Visual hypothesis-cycle v2 report
 
-**Run:** 338  
-**UTC:** 2026-12-31T21:34:35.970631+00:00  
+**Run:** 339  
+**UTC:** 2027-01-01T02:10:23.475228+00:00  
 **Status:** experimental; source labels and machine guesses are separate
 
 ## Recon
