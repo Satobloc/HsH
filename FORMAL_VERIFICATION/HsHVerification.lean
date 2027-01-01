@@ -23,6 +23,7 @@ import HsHVerification.UIRadialAngularIdentity
 import HsHVerification.SATFormalismGates
 import HsHVerification.SATO1PhaseLocking
 import HsHVerification.NormalDiskBundleRetraction
+import HsHVerification.A06ParameterScaling
 import Mathlib
 
 /-! Smoke test for the HsH formal-verification pipeline.
