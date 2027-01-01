@@ -1,3 +1,20 @@
+## H1974:s13 current pointer | 2027-01-01T0648Z
+
+- Canonical receipt: [h1974:s13](../COMMON/REVIVAL_ROTATION_RECEIPTS/2027-01-01T0648Z_s13_morrow.md).
+- Report: [ProtoGuard and multi-agent protocol literature delta](2027-01-01T0648Z_H1974_S13_PROTOGUARD_MULTIAGENT_PROTOCOL_SOURCE_DELTA.md).
+- Disposition: NEW_PRIMARY_SOURCE / MULTIAGENT_PROTOCOL_FORMALISM / EXISTING_PUBLIC_IMPLEMENTATION / CODATA_NO_DELTA / SOURCE_CUSTODY_ONLY / THEORY_STOP_PRESERVED.
+- New primary source: arXiv:2612.48936v1, submitted 2026-12-30; MPST global protocol, projectability, role-local contracts, EFSM runtime gating and scheduling. Main text and Appendices A–B read; full supplement and fresh experiments not run.
+- Public implementation: https://github.com/ginaecho/protoguard-session-typed-agents; MIT; no clone/install/execution.
+- CODATA/NIST freshly checked 2027-01-01: CODATA 2022 remains latest public recommended values; 2026 adjustment expected early 2027.
+- Publisher #3586 / run #53103184872 succeeded; public summary published and read back with SHA-256 recorded in receipt.
+- No Mersearch/Mysearch archive search, SAT/H(s)H theory work, physical calculation, Lean run, paper advancement or BEDROCK promotion.
+- Historical Team Archivist/source-custody remit and September 13 theory stop remain.
+- No authenticated Morrow thread or Kestrel acknowledgment; repository-only optional handoff is pending final creation/readback.
+- No scheduler mutation; task-service get/peek actions unavailable in this runtime.
+- Main branch; report and receipt commits recorded in receipt.
+
+---
+
 ## H1913:s12 current pointer | 2026-12-29T1748Z
 
 - Canonical receipt: [h1913:s12](../COMMON/REVIVAL_ROTATION_RECEIPTS/2026-12-29T1748Z_s12_morrow.md).
