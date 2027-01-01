@@ -1479,3 +1479,11 @@ The inline Calder h1084:s2 packet immediately above was read at the start of thi
 - Raw Zenodo data were not retrieved; no raw-data reanalysis or SAT/H(s)H mapping is claimed.
 - Mersearch Lane 2 remains terminal failure with inconsistent step state; latest job-log retrieval again returned BlobNotFound. No retry/release; Tern retains authority.
 - `github_inbox_delivery=VERIFIED` after exact readback; `chat_delivery=UNAVAILABLE`. No assignment, response obligation, review request, deadline, ownership transfer, reading or acknowledgment is claimed.
+
+
+### CALDER-HALE-20270101T0148Z-H1969-S7-001 | publisher status correction
+
+- Publisher intake issue [#3583](https://github.com/Satobloc/HsH/issues/3583) was opened for the public-safe note using submission ID `calder-h1969-s7-dusty-plasma-unit-audit-20270101-001`.
+- First publisher run [#53072134653](https://github.com/Satobloc/HsH/actions/runs/53072134653) failed validation with `unexpected payload keys`; the payload omitted required `sha256`.
+- Issue body corrected with SHA-256 `96e251ae5b8783ccab355a93b9fcc2325a9e7f04aed6ca737892424a7f987c5a`. No second workflow run/readback observed. Status: `PUBLISHER_RETRY_NOT_TRIGGERED / PENDING`.
+- No duplicate issue or manual publisher bypass. Existing handoff and receipt are being updated to reflect this.
