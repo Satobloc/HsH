@@ -37,6 +37,7 @@ theorem potential_to_bending_ratio_scale
 
 end HsHVerification.A06ParameterScaling
 
+namespace HsHVerification.A06ParameterScaling
 
 /-- At a point of a smooth reparameterization λ = φ(u), write
 p = φ'(u) ≠ 0 and q = φ''(u). The encoded chain-rule relations are
@@ -51,12 +52,12 @@ theorem second_derivative_reparameterization
     (h2 : huu = q * hl + p ^ 2 * hll) :
     hll = (huu - (q / p) * hu) / p ^ 2 := by
   rw [h1, h2]
-  field_simp [hp]
-  ring
+  field_simp [hp] <;> ring
 
 /-- The scalar bending-density identity induced by the same local
-reparameterization. With dλ/du = p, the bending contribution transforms
-to κ/(2 p³) times the square of H_uu - (q/p) H_u.
+reparameterization. For an orientation-preserving change (p > 0),
+dλ = p du and the action density becomes κ/(2 p³) times the square of
+H_uu - (q/p) H_u. The algebraic identity below only requires p ≠ 0.
 
 The scalar component is used here; a vector-valued norm identity follows
 componentwise but is not formalized by this declaration. -/
@@ -68,11 +69,11 @@ theorem bending_density_reparameterization
       (κ / (2 * p ^ 3)) * (huu - (q / p) * hu) ^ 2 := by
   have hcurv : huu - (q / p) * hu = p ^ 2 * hll := by
     rw [h1, h2]
-    field_simp [hp]
-    ring
+    field_simp [hp] <;> ring
   rw [hcurv]
-  field_simp [hp]
-  ring
+  field_simp [hp] <;> ring
 
 #print axioms second_derivative_reparameterization
 #print axioms bending_density_reparameterization
+
+end HsHVerification.A06ParameterScaling
