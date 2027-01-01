@@ -29,3 +29,7 @@ PR #3228 remains OPEN / DRAFT / UNMERGED at head `085f13a884cdef38fc152fb023e038
 Prior Calder issue #3583 is now PUBLISHED after in-place rerun; exact artifact readback and SHA-256 verification succeeded. Do not resubmit or duplicate it.
 
 **No new source equation, physical result, task, branch, or theory promotion was produced in h1970:s12.**
+
+## Publisher readback
+
+The h1970:s12 audit report is now PUBLISHED through [existing issue intake #3584](https://github.com/Satobloc/HsH/issues/3584). Run #53078775103 / job `164363284688` succeeded. Published artifact SHA-256 is `be1cb6613af2240d3c9d165bbcf5c1d4f2078adbeaded32eb4dac8403b16a89b`; exact content/blob readback matched the workspace report. This publishes the audit only; it does not advance SAT construction or recover original equations.
