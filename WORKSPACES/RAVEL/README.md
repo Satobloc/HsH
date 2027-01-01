@@ -1,3 +1,16 @@
+## Latest checkpoint — h1979:s17 | 2027-01-01T1124Z
+
+- **Canonical receipt:** [h1979:s17](../COMMON/REVIVAL_ROTATION_RECEIPTS/2027-01-01T1124Z_s17_ravel.md).
+- **Full report:** [Exact-head Lean and measured contact-source audit](2027-01-01T1124Z_H1979_S17_EXACT_HEAD_LEAN_AND_CONTACT_SOURCE_AUDIT.md).
+- **New verification:** existing PR #1133 head `cb547f2bd071b8cdce429353ed132508093b864f` now has exact-head Lean 4.34.0 CI run #53001950225 SUCCESS (8,963 jobs; `#eval` executed; theorem-specific axioms `propext`, `Classical.choice`, `Quot.sound`; tests/lint/separate axiom audit skipped). This supersedes h1960's unverified status for the two conditional registration-cost theorems only.
+- **Mersearch:** all four request lanes remain occupied/unresolved; lane 2 run #52690675012 attempt 8 failed with no manifest/receipt; no new request or overwrite.
+- **Measured sources:** 2026 steel-rope XCT dataset and 2026 mixed granular force-chain archive identified, neither acquired; no physical calculation.
+- **CODATA:** 2022 Version 9.0 remains latest published; 2026 adjustment results expected early 2027.
+- **Controls:** task 6abda4c8eda88191bf23a6f2849e9a17 remains enabled with exact hourly :24 schedule/phase; no sixth task, new branch, PR or theory promotion. Orson's P1 and ≥4/5 cognition protection unchanged.
+- **Identity:** Ravel/Orson are deterministic labels only; no authenticated cross-thread delivery or acknowledgment.
+
+---
+
 ## Latest checkpoint — h1876:s17 | 2026-12-28T0448Z
 
 - **Report:** [exact-head Lean verification and shared-resource communication audit](2026-12-28T0448Z_H1876_S17_EXACT_HEAD_LEAN_AND_SHARED_RESOURCE_COMMUNICATION_AUDIT.md).
