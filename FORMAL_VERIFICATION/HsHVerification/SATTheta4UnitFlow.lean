@@ -499,3 +499,55 @@ theorem source_summary_not_general_variational_identity :
 #print axioms source_summary_not_general_variational_identity
 
 end HsHVerification.SATTheta4UnitFlow.BetaVariationAudit
+
+
+/-!
+## Static energy of the assistant-proposed arctan kink
+
+For q = exp(3 * mu * (x - x0)), the candidate profile
+theta = (4/3) * arctan(q) has theta' = 4 * mu * q / (1 + q^2).
+The standard rational identities are
+sech^2 = 4*q^2/(1+q^2)^2 and
+cos(4*arctan(q)) = (1 - 6*q^2 + q^4)/(1+q^2)^2.
+
+The archived source prints T00 = (1/2)*(theta')^2 + mu^2*cos(3*theta)
+for a static scalar. The following theorems formalize only the algebraic
+consequence of the supplied rational identities. They do not formalize
+the differentiation or trigonometric identities, and do not assert a
+physical energy or a full SAT solution.
+-/
+namespace HsHVerification.SATTheta4UnitFlow.ScalarProfileEnergyAudit
+
+def rationalSechSq (q : ℝ) : ℝ :=
+  4 * q ^ 2 / (1 + q ^ 2) ^ 2
+
+def rationalCosFourArctan (q : ℝ) : ℝ :=
+  (1 - 6 * q ^ 2 + q ^ 4) / (1 + q ^ 2) ^ 2
+
+/-- Source-form static T00 after substituting the candidate profile's
+    rational derivative and cosine expressions. -/
+def sourceStaticT00 (mu q : ℝ) : ℝ :=
+  2 * mu ^ 2 * rationalSechSq q +
+    mu ^ 2 * rationalCosFourArctan q
+
+/-- Under the supplied rational profile identities, source-form T00 is
+    exactly the asymptotic vacuum value mu^2, not a localized bump. -/
+theorem sourceStaticT00_eq_vacuum (mu q : ℝ) :
+    sourceStaticT00 mu q = mu ^ 2 := by
+  unfold sourceStaticT00 rationalSechSq rationalCosFourArctan
+  have hden : 1 + q ^ 2 ≠ 0 := by positivity
+  field_simp [hden]
+  ring
+
+/-- The vacuum-subtracted density is identically zero under the same
+    substitutions. This is an algebraic result, not an energy claim
+    about a physical SAT configuration. -/
+theorem sourceStaticT00_vacuum_subtracted_zero (mu q : ℝ) :
+    sourceStaticT00 mu q - mu ^ 2 = 0 := by
+  rw [sourceStaticT00_eq_vacuum]
+  ring
+
+#print axioms sourceStaticT00_eq_vacuum
+#print axioms sourceStaticT00_vacuum_subtracted_zero
+
+end HsHVerification.SATTheta4UnitFlow.ScalarProfileEnergyAudit
