@@ -1,5 +1,27 @@
 {
-  "source_commit": "0f25772fd213f315c041b202c1b4858baa95aded",
-  "observed_utc": "2026-12-31T17:57:03.882267+00:00",
-  "changes": []
+  "source_commit": "4fc31acf10ab9f05dadc7005491bf66face2a1dc",
+  "observed_utc": "2027-01-01T18:17:24.170439+00:00",
+  "changes": [
+    {
+      "change": "CHANGED",
+      "path": "..[🎛️_NATHAN_DASH]/🗄️_ARCHIVE_INDEX.txt",
+      "old_blob_sha": "bf01229ed49d052927d3766ebb03487ae74c8d2f",
+      "new_blob_sha": "999d2794526830483a65662030f71e4eb3c619b1",
+      "bytes": 11098271
+    },
+    {
+      "change": "CHANGED",
+      "path": "..findex.txt",
+      "old_blob_sha": "94db95ffc3a8ce393356ae2b2d6480c89f2bbcde",
+      "new_blob_sha": "4c9f639b0bd3be7d71f1b6874db66fd22c858570",
+      "bytes": 226554
+    },
+    {
+      "change": "ADDED",
+      "path": ".[⚙️_AI_FILES]/LOGS/folder_indexer/folder_indexer_20270101_173635.txt",
+      "old_blob_sha": "",
+      "new_blob_sha": "a70e6b967245162e29cf4c70165e9c66dc621e38",
+      "bytes": 301
+    }
+  ]
 }
