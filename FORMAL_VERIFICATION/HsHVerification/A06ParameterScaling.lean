@@ -36,3 +36,43 @@ theorem potential_to_bending_ratio_scale
 #print axioms potential_to_bending_ratio_scale
 
 end HsHVerification.A06ParameterScaling
+
+
+/-- At a point of a smooth reparameterization λ = φ(u), write
+p = φ'(u) ≠ 0 and q = φ''(u). The encoded chain-rule relations are
+H_u = p H_λ and H_uu = q H_λ + p² H_λλ. Eliminating H_λ gives
+H_λλ = (H_uu - (q/p) H_u) / p².
+
+This theorem checks the algebraic elimination only; it does not prove
+the analytic chain rule or regularity assumptions. -/
+theorem second_derivative_reparameterization
+    (p q hu huu hl hll : ℝ) (hp : p ≠ 0)
+    (h1 : hu = p * hl)
+    (h2 : huu = q * hl + p ^ 2 * hll) :
+    hll = (huu - (q / p) * hu) / p ^ 2 := by
+  rw [h1, h2]
+  field_simp [hp]
+  ring
+
+/-- The scalar bending-density identity induced by the same local
+reparameterization. With dλ/du = p, the bending contribution transforms
+to κ/(2 p³) times the square of H_uu - (q/p) H_u.
+
+The scalar component is used here; a vector-valued norm identity follows
+componentwise but is not formalized by this declaration. -/
+theorem bending_density_reparameterization
+    (κ p q hu huu hl hll : ℝ) (hp : p ≠ 0)
+    (h1 : hu = p * hl)
+    (h2 : huu = q * hl + p ^ 2 * hll) :
+    p * (κ / 2) * hll ^ 2 =
+      (κ / (2 * p ^ 3)) * (huu - (q / p) * hu) ^ 2 := by
+  have hcurv : huu - (q / p) * hu = p ^ 2 * hll := by
+    rw [h1, h2]
+    field_simp [hp]
+    ring
+  rw [hcurv]
+  field_simp [hp]
+  ring
+
+#print axioms second_derivative_reparameterization
+#print axioms bending_density_reparameterization
