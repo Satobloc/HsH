@@ -1,0 +1,37 @@
+import Mathlib
+
+/-!
+# A06 constant-affine parameter scaling
+
+Conditional algebraic consequence of the displayed A06 path action in
+SAT_HSH_EQUATION_REFERENCE.txt.
+
+Assume an orientation-preserving constant reparameterization λ = a u with
+a > 0, so dλ = a du and H_{λλ} = a⁻² H_{uu}. The squared bending norm
+therefore scales by a⁻⁴, while the measure contributes a. The potential
+terms, if composed with λ = a u, acquire the measure factor a.
+
+These lemmas check only the resulting coefficient algebra. They do not
+formalize the chain rule, boundary conditions, source transcription,
+geometric fidelity, or physical interpretation of A06.
+-/
+
+namespace HsHVerification.A06ParameterScaling
+
+/-- The bending contribution acquires a⁻³ under λ = a u,
+assuming the second derivative scales as a⁻². -/
+theorem bending_action_coefficient_scale
+    (κ a q : ℝ) (ha : 0 < a) :
+    a * (κ / 2) * (q / a ^ 4) = (κ / 2) * q / a ^ 3 := by
+  field_simp [ne_of_gt ha]
+  <;> ring
+
+/-- A measure-weighted potential coefficient scales as a, so its ratio
+to the bending coefficient scales as a⁴. -/
+theorem potential_to_bending_ratio_scale
+    (p κ a : ℝ) (ha : 0 < a) (hκ : κ ≠ 0) :
+    (a * p) / (κ / a ^ 3) = a ^ 4 * (p / κ) := by
+  field_simp [ne_of_gt ha, hκ]
+  <;> ring
+
+end HsHVerification.A06ParameterScaling
