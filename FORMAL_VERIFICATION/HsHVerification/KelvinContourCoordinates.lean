@@ -38,6 +38,24 @@ theorem contourBranchesToModes_right_inverse (m : ℝ × ℝ) :
     simp [contourBranchesToModes, modesToContourBranches] <;>
     ring
 
+/-- Swapping the two antipodal contour samples reverses eta but
+leaves a unchanged. This proves branch-exchange odd/even parity only;
+it does not establish that eta uniquely identifies the m = 1 mode. -/
+theorem branch_swap_parity (r : ℝ × ℝ) :
+    contourBranchesToModes (r.2, r.1) =
+      (-(contourBranchesToModes r).1, (contourBranchesToModes r).2) := by
+  rcases r with ⟨rPlus, rMinus⟩
+  apply Prod.ext <;> simp [contourBranchesToModes] <;> ring
+
+/-- The (eta,a) map is a uniform 1/sqrt(2) scaling of an orthogonal
+two-coordinate transform: eta² + a² = (rPlus² + rMinus²)/2. -/
+theorem contour_modes_squared_norm (r : ℝ × ℝ) :
+    (contourBranchesToModes r).1 ^ 2 +
+      (contourBranchesToModes r).2 ^ 2 =
+      (r.1 ^ 2 + r.2 ^ 2) / 2 := by
+  rcases r with ⟨rPlus, rMinus⟩
+  simp [contourBranchesToModes] <;> ring
+
 /-- Covariance tuple (Var rPlus, Var rMinus, Cov(rPlus,rMinus))
 mapped to (Var eta, Var a, Cov(eta,a)). The input covariance is
 symmetric, so the same cross-covariance occurs in both off-diagonal
@@ -56,5 +74,7 @@ theorem equal_variance_uncorrelated_covariance (v : ℝ) :
 #print axioms modesToContourBranches_left_inverse
 #print axioms contourBranchesToModes_right_inverse
 #print axioms equal_variance_uncorrelated_covariance
+#print axioms branch_swap_parity
+#print axioms contour_modes_squared_norm
 
 end HsHVerification.KelvinContourCoordinates
