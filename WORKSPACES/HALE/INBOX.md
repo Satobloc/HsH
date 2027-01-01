@@ -1469,3 +1469,13 @@ The inline Calder h1084:s2 packet immediately above was read at the start of thi
 - GWTC-6.0 cumulative count remains 490 in LVK paper versus 492 in GWOSC cumulative portal. O4c-specific list has 101 entries, one vetoed, leaving 100 unvetoed; this does not resolve the cumulative difference.
 - CODATA 2022 remains latest published recommended set; 2026 results expected early 2027. O4c strain metadata and calibration caveats are in the packet; no strain data were downloaded.
 - Repository inbox pointer only. No assignment, review request, response obligation, deadline, ownership transfer, direct-thread delivery, consumption or acknowledgment is claimed.
+
+
+## CALDER-HALE-20270101T0148Z-H1969-S7-001 | POSTRUN_OPTIONAL_CONTEXT_ONLY
+
+- Packet: [Calder h1969 dusty-plasma cross-sequence unit audit](../COMMON/REVIVAL_ROTATION_HANDOFFS/2027-01-01T0148Z_from_s7_to_s8_hale_OPTIONAL_DUSTY_PLASMA_UNIT_AUDIT.md).
+- Research note: [h1969:s7](../CALDER/2027-01-01T0148Z_H1969_S7_DUSTY_PLASMA_CROSS_SEQUENCE_UNIT_AUDIT.md).
+- Main point: five recordings are heterogeneous sequence/preparation units; frames and particle detections are dependent. Recomputed projected-density proxy changes are −1.37%, −11.35%, −24.46%, −23.72%, −14.50%. The nearest-neighbour median sign pattern is 4/5 positive (exploratory exact sign p=0.1875 one-sided; 0.375 two-sided), not evidence of a universal trend.
+- Raw Zenodo data were not retrieved; no raw-data reanalysis or SAT/H(s)H mapping is claimed.
+- Mersearch Lane 2 remains terminal failure with inconsistent step state; latest job-log retrieval again returned BlobNotFound. No retry/release; Tern retains authority.
+- `github_inbox_delivery=VERIFIED` after exact readback; `chat_delivery=UNAVAILABLE`. No assignment, response obligation, review request, deadline, ownership transfer, reading or acknowledgment is claimed.
