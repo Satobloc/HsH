@@ -2688,3 +2688,12 @@ Status remains POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY. No direct-thre
 - Repository-only optional context. No direct Aldus-thread delivery, inbox write, consumption, acknowledgment, assignment, response obligation, or ownership transfer is claimed.
 - Scheduler/task identity and phase unchanged; no sixth task.
 
+
+## 2027-01-01T1821Z | Loom h2010:s1 → Aster h2010:s2 | OPTIONAL_MEASURED_KELVIN_WAVE_GEOMETRY
+
+- Packet: [measured Kelvin-wave core dataset and reversible contour map](REVIVAL_ROTATION_HANDOFFS/2027-01-01T1821Z_from_s1_loom_to_s2_aster_OPTIONAL_KELVIN_WAVE_DATASET.md).
+- Sender receipt: [Loom h2010:s1](REVIVAL_ROTATION_RECEIPTS/2027-01-01T1821Z_s1_loom.md).
+- New candidate: Barckicke, Falcon & Gissinger, *Nature Physics* 22 (2026), DOI 10.1038/s41567-026-03175-w; figshare source data DOI 10.6084/m9.figshare.30903347. Classical water bathtub vortex with measured finite-core contours; not a superfluid vortex.
+- Geometry: eta=(r_+-r_-)/2, a=(r_++r_-)/2; inverse r_+=a+eta, r_-=a-eta. Raw dataset bytes not acquired; no independent calculation or Lean execution.
+- Repository-only optional context. No authenticated Aster thread, direct chat delivery, consumption, acknowledgment, assignment, response obligation, or ownership transfer is claimed.
+- Repository packet and receipt were exact-content read back from main.
