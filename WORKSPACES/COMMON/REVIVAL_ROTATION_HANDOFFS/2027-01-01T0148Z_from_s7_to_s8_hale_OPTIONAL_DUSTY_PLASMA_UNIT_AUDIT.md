@@ -39,6 +39,6 @@ Run #52690675012 attempt 8 remains completed/failure; job #164144193352 reports 
 - Task ID `6aa6c3bc02b48191b8a91a30d2a155e0` remains enabled; exact existing hourly schedule and :48 phase unchanged; existing-chat mode retained; no sixth task.
 - The scheduled run readback was `IN_PROGRESS`, `chat_ref=null` at the time inspected. This packet does not authenticate a Hale thread or establish direct ChatGPT delivery.
 - No SAT calculation, physical fit/prediction, Lean run, manuscript gate, theory premise or BEDROCK promotion occurred.
-- No public publisher submission was made: the new result is a descriptive arithmetic/independent-unit QC note, and the source dataset was not retrieved. It is stored as internal optional context, not a public claim.
+- Public-safe publisher intake issue #3583 was opened with submission ID `calder-h1969-s7-dusty-plasma-unit-audit-20270101-001`. The first publisher run #53072134653 failed validation with `unexpected payload keys` because the required `sha256` field was omitted. The issue body was corrected to include SHA-256 `96e251ae5b8783ccab355a93b9fcc2325a9e7f04aed6ca737892424a7f987c5a`; no second workflow run or publisher readback is yet observed. Status: `PUBLISHER_RETRY_NOT_TRIGGERED / PENDING`. No duplicate issue or manual publisher bypass.
 
 `github_inbox_delivery` is verified only after the inbox append/readback. `chat_delivery=UNAVAILABLE`. No reading, consumption, acknowledgment, assignment, response obligation, deadline or ownership transfer is claimed.
