@@ -18,7 +18,7 @@ namespace HsHVerification.KelvinContourCoordinates
 
 /-- Two measured contour radii (rPlus, rMinus) mapped to
 axis displacement eta and mean core radius a. -/
-def contourBranchesToModes (r : ℝ × ℝ) : ℝ × ℝ :=
+noncomputable def contourBranchesToModes (r : ℝ × ℝ) : ℝ × ℝ :=
   ((r.1 - r.2) / 2, (r.1 + r.2) / 2)
 
 /-- Inverse map: recover the two contour radii from (eta, a). -/
@@ -29,8 +29,7 @@ theorem modesToContourBranches_left_inverse (r : ℝ × ℝ) :
     modesToContourBranches (contourBranchesToModes r) = r := by
   rcases r with ⟨rPlus, rMinus⟩
   apply Prod.ext <;>
-    simp [contourBranchesToModes, modesToContourBranches] <;>
-    ring
+    simp [contourBranchesToModes, modesToContourBranches]
 
 theorem contourBranchesToModes_right_inverse (m : ℝ × ℝ) :
     contourBranchesToModes (modesToContourBranches m) = m := by
@@ -43,7 +42,7 @@ theorem contourBranchesToModes_right_inverse (m : ℝ × ℝ) :
 mapped to (Var eta, Var a, Cov(eta,a)). The input covariance is
 symmetric, so the same cross-covariance occurs in both off-diagonal
 positions of the raw 2x2 covariance matrix. -/
-def contourCovarianceToModes (vPlus vMinus cov : ℝ) : ℝ × (ℝ × ℝ) :=
+noncomputable def contourCovarianceToModes (vPlus vMinus cov : ℝ) : ℝ × (ℝ × ℝ) :=
   ((vPlus + vMinus - 2 * cov) / 4,
    ((vPlus + vMinus + 2 * cov) / 4, (vPlus - vMinus) / 4))
 
