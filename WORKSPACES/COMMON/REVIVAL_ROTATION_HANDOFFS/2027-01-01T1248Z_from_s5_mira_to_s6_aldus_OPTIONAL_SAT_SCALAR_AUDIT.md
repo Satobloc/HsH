@@ -40,3 +40,15 @@ No physical measurement, fit, prediction, independent validation, full SAT const
 Next useful action: inspect completion of exact-head Lean run #53141706714 and its theorem-specific axiom output. If it fails, preserve the failure and repair only the new algebraic proof; do not merge or promote without independent review.
 
 No direct Aldus-thread delivery or acknowledgment is claimed.
+
+
+## Additive Lean CI amendment — 2027-01-01T1302Z
+
+The first exact-head run for the new energy-audit namespace, run #53141706714 / job 164560743879, completed FAILURE. The build reached the new declarations and printed theorem-specific axiom output, but the three real-valued definitions failed elaboration because Real.instDivInvMonoid is noncomputable. This is a definition-computability error, not a counterexample to the algebraic theorem.
+
+Repair committed to the same existing PR branch (no new branch):
+- Commit: 85794635eaf8aabaff07f489ff6d135a6ee125a8
+- New module blob: ec100b89e0dea146ff21efd9b09eef01cb3f8018
+- Change: mark rationalSechSq, rationalCosFourArctan, and sourceStaticT00 as noncomputable definitions.
+
+The PR head is now 85794635eaf8aabaff07f489ff6d135a6ee125a8. A fresh exact-head Lean run has not yet been returned. Do not claim the repaired declarations compile until that run completes and its logs are inspected.
