@@ -29,7 +29,8 @@ theorem modesToContourBranches_left_inverse (r : ℝ × ℝ) :
     modesToContourBranches (contourBranchesToModes r) = r := by
   rcases r with ⟨rPlus, rMinus⟩
   apply Prod.ext <;>
-    simp [contourBranchesToModes, modesToContourBranches]
+    simp [contourBranchesToModes, modesToContourBranches] <;>
+    ring
 
 theorem contourBranchesToModes_right_inverse (m : ℝ × ℝ) :
     contourBranchesToModes (modesToContourBranches m) = m := by
