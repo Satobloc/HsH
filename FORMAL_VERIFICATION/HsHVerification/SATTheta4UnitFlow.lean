@@ -518,15 +518,15 @@ physical energy or a full SAT solution.
 -/
 namespace HsHVerification.SATTheta4UnitFlow.ScalarProfileEnergyAudit
 
-def rationalSechSq (q : ℝ) : ℝ :=
+noncomputable def rationalSechSq (q : ℝ) : ℝ :=
   4 * q ^ 2 / (1 + q ^ 2) ^ 2
 
-def rationalCosFourArctan (q : ℝ) : ℝ :=
+noncomputable def rationalCosFourArctan (q : ℝ) : ℝ :=
   (1 - 6 * q ^ 2 + q ^ 4) / (1 + q ^ 2) ^ 2
 
 /-- Source-form static T00 after substituting the candidate profile's
     rational derivative and cosine expressions. -/
-def sourceStaticT00 (mu q : ℝ) : ℝ :=
+noncomputable def sourceStaticT00 (mu q : ℝ) : ℝ :=
   2 * mu ^ 2 * rationalSechSq q +
     mu ^ 2 * rationalCosFourArctan q
 
