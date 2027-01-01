@@ -43,7 +43,7 @@ Direct user-role source messages recovered:
 
 No standalone signed Ravel charter exists. The direct messages are the historical authority; workspace regeneration prompts and role matrices are assistant-maintained syntheses.
 
-Ravel README/STATE/CONTINUITY/INBOX were read (current blobs `32b2350ab580b4b9dccea9d8ffdcb604786f6ab6`, `c53a3ea0f21de3a5475aaf588fea5e4bd5e6894f`, `666d0c97bbcc71cf9edb5feb54c2ef5833ee67f8`, `b4e367fc95d79844e23862698e2662ce6c999156`). README's latest pointer is older than the h1960 receipt; this report/receipt is the new canonical checkpoint. State/continuity files were not rewritten.
+Ravel README/STATE/CONTINUITY/INBOX were read (current pre-update blobs `32b2350ab580b4b9dccea9d8ffdcb604786f6ab6`, `c53a3ea0f21de3a5475aaf588fea5e4bd5e6894f`, `666d0c97bbcc71cf9edb5feb54c2ef5833ee67f8`, `b4e367fc95d79844e23862698e2662ce6c999156`). The README latest-checkpoint pointer was advanced to h1979 and exact-readback verified (update commit `32677ab0957553c793d5e9caaa7a4676bac8f7ee`, blob `6ea517b832cb6ede9f04d9aa2baafe8a583546cd`). STATE and CONTINUITY remain older and were not rewritten.
 
 ## 2. New exact-head Lean result on existing Ravel PR #1133
 
