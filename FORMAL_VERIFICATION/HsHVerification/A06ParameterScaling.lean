@@ -52,7 +52,7 @@ theorem second_derivative_reparameterization
     (h2 : huu = q * hl + p ^ 2 * hll) :
     hll = (huu - (q / p) * hu) / p ^ 2 := by
   rw [h1, h2]
-  field_simp [hp] <;> ring
+  field_simp [hp]
 
 /-- The scalar bending-density identity induced by the same local
 reparameterization. For an orientation-preserving change (p > 0),
