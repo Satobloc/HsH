@@ -24,7 +24,6 @@ theorem bending_action_coefficient_scale
     (κ a q : ℝ) (ha : 0 < a) :
     a * (κ / 2) * (q / a ^ 4) = (κ / 2) * q / a ^ 3 := by
   field_simp [ne_of_gt ha]
-  <;> ring
 
 /-- A measure-weighted potential coefficient scales as a, so its ratio
 to the bending coefficient scales as a⁴. -/
@@ -32,6 +31,8 @@ theorem potential_to_bending_ratio_scale
     (p κ a : ℝ) (ha : 0 < a) (hκ : κ ≠ 0) :
     (a * p) / (κ / a ^ 3) = a ^ 4 * (p / κ) := by
   field_simp [ne_of_gt ha, hκ]
-  <;> ring
+
+#print axioms bending_action_coefficient_scale
+#print axioms potential_to_bending_ratio_scale
 
 end HsHVerification.A06ParameterScaling
