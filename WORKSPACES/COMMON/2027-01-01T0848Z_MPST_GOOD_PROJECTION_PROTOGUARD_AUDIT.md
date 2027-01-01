@@ -77,3 +77,37 @@ Accordingly this report is assistant-level generalist literature work only. It i
 ## Return cursor
 
 h1976:s4 / Alberr label only → Mira label next. No handoff to Mira's thread; no direct cross-thread delivery or acknowledgment is claimed.
+
+
+
+## Amendment 01 — source-level νScr projection classification (actual invocation 2027-01-01T08:51:30Z)
+
+A fresh source read materially narrows the earlier open question. The public nuscr/nuscr repository's develop branch currently points to commit 1d0803b19e64b39d13c187ed12b6489e063b9717 (committer timestamp 2026-12-23T15:14:55Z; unsigned). In that tree, lib/mpst/ltype.ml has blob da5f0a4582622a30067d2f0efb20fd538f99cecb.
+
+### Observed source structure
+
+- project' (approximately lines 547–621) retains a global choice as an explicit local choice when the projected role is the chooser or selected receiver. For an uninvolved role it emits Pending.MergeL over the projected branch types.
+- finish_projection (approximately lines 655–673) recursively finishes the branches and reduces Pending.MergeL using the local merge function.
+- merge (approximately lines 266–377) handles receive prefixes from the same sender by collecting the union of distinct labels. Where labels coincide, payloads must agree and their continuations are recursively merged. Send prefixes merge only when recipient and message agree, then recursively merge continuations. Incompatible structures fail.
+
+This is structurally consistent with **full inductive merge** on the standard external-receive / internal-send fragment of Masters–Yoshida Definition 4.3: union of receive labels, recursive merge of continuations for common labels, and matching internal-choice structure. It is not the disjoint merge pattern (overlapping labels can be merged when compatible) and not the 1-level pattern (continuations are recursively merged rather than merely compared at one level). Masters–Yoshida Theorem 4.6 classifies full inductive merge as good in their stated MPST system and semantics.
+
+This is a **source-to-definition correspondence assessment**, not a formal equivalence theorem. νScr has additional payload/refinement, silent-prefix, invitation/acceptance and recursion constructs outside the paper's basic grammar. Its Recursive_merge fallback (approximately lines 674–845) uses a graph solver for a restricted parameterless-recursion case; it explicitly returns Unsupported for parameterised recursion and several extension constructs, leaving the existing behavior in place. The full implementation therefore cannot be certified by matching only the core merge clauses.
+
+### Consequence for ProtoGuard
+
+1. **Current public νScr develop source:** the core merge routine has a strong structural correspondence to full inductive merge, which is classified good by Masters–Yoshida under their formal assumptions.
+2. **ProtoGuard experiment's actual dependency:** still unresolved. The ProtoGuard paper says it uses νScr, but no exact νScr commit, release, dependency lock or source snapshot was recovered from the paper. The current public develop commit must not be silently attributed to the experiment.
+3. **Runtime EFSM correspondence:** still unverified. lib/mpst/efsm.ml constructs a state graph, uses epsilon transitions during construction, merges states, and checks that epsilon transitions do not remain in generated EFSM states. No execution or simulation theorem was performed.
+
+νScr's current Readme.md says it is a researcher-oriented toolkit based on classical MPST and explicitly says it is not ready for production, recommending Scribble for production use. The nuscr.opam description likewise identifies global protocols, local projection and CFSM conversion. This is a tool-maturity statement from its maintainers, not a finding that its algorithms are incorrect.
+
+### Current public-paper status check
+
+- ProtoGuard remains arXiv:2612.48936v1, submitted 2026-12-30, with the arXiv record reporting ICLR 2027 acceptance. The record shows only v1 in its submission history; no revised source version was found on this check.
+- Masters–Yoshida is now the January 2027 PACMPL/POPL Article 58 publication (DOI 10.1145/3871760); the official POPL 2027 programme lists it in the Session Types and Choreographies session. The full paper, including Definitions 4.3 and Theorem 4.6, was read for the source comparison.
+- CODATA's current page still says the 2026 adjustment results are expected early 2027; NIST still serves the 2022 recommended values, Version 9.0 (last updated 2024-05-09). No new constants were used.
+
+### Formal and execution limits
+
+No Lean 4/Mathlib or Rocq execution occurred. The runtime still has no Lean/Lake/Rocq/Coq executable. No clone, install, test run or benchmark reproduction occurred. The correspondence above is based on source inspection and paper definitions, not compilation or an independently executed counterexample. No claim is made that ProtoGuard's evaluated binary used this public develop commit.
