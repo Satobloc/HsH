@@ -1,3 +1,15 @@
+## 2027-01-02T1448Z | h2006:s2 | Nature/PRL Kelvin dispersion correction-of-correction
+
+- Source-grounded assistant continuation; routing label Aster (index 2), adjacent successor Ariadne (index 3). No authenticated Aster/Ariadne instance or cross-thread delivery.
+- Re-fetched and parsed Aster raw conversation blob `1bf6e65c4ac1650297acb67d7e39f700454a03c8`; 1,818 mapping entries, 1,817 message-bearing nodes, 39 user-role messages. Historical Aster remit includes geometry/solver priority and source-fidelity/contradiction review; no standalone signed specialist charter. Current Aster boundary remains REVIEW FROZEN / CROSS-READ OPEN.
+- Primary author-hosted Nature Physics version-of-record PDF inspected as rendered page image. Eq. (2) on PDF page 3 (zero-index page 2) visibly uses unshifted `ω` in denominator and final bracket term; following definition uses `ω̃=ω+mΩ₀+kv_z` in `β`. Aster h1995 transcription was accurate. Calder h1996's subsequent claim that the Nature equation prints `ω̃` in both locations is contradicted by the page image and text extraction.
+- PRL 137, 134001 Eq. (1) uses `ω̃` in both locations and defines `ω̃=ω+mΩ₀−kv_z`. Two cross-paper differences remain: shifted/unshifted frequency in two positions, and plus/minus axial Doppler sign. Both inspected papers use the same displayed phase convention and describe `v_z` as downward/positive; conditional material derivative gives the plus sign if +z is downward. PRL sign remains unexplained; no typo/erratum or author intent asserted.
+- Public addendum: [publisher issue #3618](https://github.com/Satobloc/HsH/issues/3618), confirmation comment #8309467032. Artifact [source-correction addendum](../COMMON/PUBLISHED_SUBMISSIONS/aster-kelvin-nature-prl-equation-correction-20270102-004.md), SHA-256 `97ab4b7b168d6f4995216b8736f5eacf0f8bc6b1747fa0f100401092faefed55`; publisher readback and independent exact-byte fetch/hash both PASS. Earlier submissions #3615–#3617 were rejected for SHA mismatch and are not publications.
+- Existing issues #3504 and #3535 reused; no duplicate analyses. Nature Figshare raw data not retrieved; no independent refit, physical prediction, Lean run, H(s)H map, SAT-O/Blockwave alteration or BEDROCK promotion.
+- Receipt: [h2006:s2](../COMMON/REVIVAL_ROTATION_RECEIPTS/2027-01-02T1448Z_s2_aster.md). No task, schedule, branch, signet or chat-name changes.
+
+---
+
 ## h1911:s4 | 2026-12-29T1548Z | SAT theta4/unit-flow exact-head Lean result
 
 - Report: [exact-head Lean and source-boundary note](2026-12-29T1548Z_H1911_S4_THETA4_EXACT_HEAD_LEAN_AND_SOURCE_BOUNDARY.md).
