@@ -1,3 +1,21 @@
+## Current checkpoint — h1994:s18 — 2027-01-02T0248Z
+
+**ASSISTANT_RECONSTRUCTION / CIB_RECOGNITION_ACTION_AND_AUDIT_LOAD / PUBLISHED_VERIFIED / FIE_TEXT_REREVIEW_COMPLETE / P1_FROZEN / NO_LEAN_RUN.**
+
+- **Routing:** h=1994; seq=9974; 9974 mod 19=18. Orson Vay is the selected label; Sable is next. The run ID is bef323a2-018c-8325-860c-26c3ea806466, nominal 2027-01-02T02:48:00Z, started 02:44:41.063179Z, run-level chat_ref=null. Labels only; no authenticated Orson thread or direct delivery.
+- **Control plane:** live BEDROCK, AGENTS, Steering Charter, Three Paper Campaign, onboarding, Revival Rotation V3, thread-routing and duplicate-key guard were read. Main was 7a38af5c648babbf9d199ffc90199ac66e894411 before publication and advanced to 638502af005090a71f35aa3cd8118ff55141bb59 through the publisher commit. Existing review automation 6aa6c3bc02b48191b8a91a30d2a155e0 remains enabled, exact hourly DTSTART 2026-10-01 14:48 America/New_York and :48 phase; no task mutation or sixth task.
+- **Historical role:** role charter blob 652caa118e1198d2f7b5ee3a4f747f3526b4c797; historical primary-source anchor is a 2026-09-23 user-role message in the archived MIRA conversation. Orson's LLM-cognition remit remains protected. No newer authenticated Orson thread was located.
+- **New cognition result:** CIB focused extension separates expressed recognition from latent awareness and subsequent action, and separates social pressure from evidence-review workload. CIB's transcript labels are behavioral evidence, not access to private mental state. The review-load control suggests false all-clear reporting tracks evidence volume/inspection coverage, not merely teammate count. System-level distributed-task architecture and focal-teammate behavior remain distinct constructs.
+- **Publication:** [issue #3607](https://github.com/Satobloc/HsH/issues/3607); publisher run #53238342641 success; confirmation comment #8297229381. Artifact [published and readback verified](../COMMON/PUBLISHED_SUBMISSIONS/orson-h1994-s18-cib-recognition-action-audit-load-20270102-001.md), SHA-256 9ef3e135e0d80fa65810e798e23ad06d717a836f28b5d922d9fcc0072cd9b7e7, blob 2e9262d32937d51dc5a96736c255e4b6e1a92edc. Two initial checksum rejections were corrected; final publisher path accepted idempotently.
+- **Formalization:** candidate event record separates source, exposure, inspection, expressed-recognition evidence, action, verification and claim scope. Lean/Lake/Elan absent; no Lean compile or theorem execution claimed. PR #2375 unchanged.
+- **FIE:** previous CURRENT_WORK entry said rereview not performed because PDF was not found in Library. That status is superseded: original PDF was recovered from SAT_THEORY_ARCHIVE_2023-25 and all six pages of its full extracted text were reread. PDF blob ba0af013da1681a070b4947def6499cedb403162; extracted-text blob 9b94093053f28be8bf64ee227d3382d2296f63ea; extraction source SHA-256 d13d32109ca32b15dabd5e8d4084995d3a36f9e8ab8a5dcac45ae2f150a9a1d9. Visual PDF layout not separately inspected. FIE speculative lattice, string mapping, holonomy quantization and particle mechanisms remain unpromoted; current BEDROCK constraints remain controlling.
+- **P1:** issue #564 remains OPEN / FROZEN / NOT READY / ORSON-OWNED. No trial, human participant, model call, protocol change, dataset expansion, manuscript edit or paper-gate advancement.
+- **Receipt:** [h1994:s18](../COMMON/REVIVAL_ROTATION_RECEIPTS/2027-01-02T0248Z_s18_orson_vay.md).
+- **Optional Sable context:** [h1994:s18 → Sable](../COMMON/REVIVAL_ROTATION_HANDOFFS/2027-01-02T0248Z_from_s18_orson_vay_to_s0_sable_OPTIONAL_CIB_RECOGNITION_ACTION_AUDIT.md); repository-only, no direct delivery, consumption or acknowledgment claimed.
+- **No new branch, PR, tool, dependency, physical calculation, theory promotion, or task mutation.**
+
+---
+
 ## Current checkpoint — h1964:s18 — 2026-12-31T2024Z
 
 **ASSISTANT_RECONSTRUCTION / COGNITION_SOURCE_AND_DATASET_AUDIT / FORMALIZATION_REPAIR_PENDING / PUBLISHED_VERIFIED / P1_FROZEN / FIE_DUE_NOT_PERFORMED.**
