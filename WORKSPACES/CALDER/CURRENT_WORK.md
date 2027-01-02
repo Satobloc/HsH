@@ -1002,3 +1002,11 @@ Parent publisher issue #2182 remains PUBLISHED_VERIFIED. Correction issue #2183 
 - Published the conditional math note through existing publisher issue #3516; artifact and SHA-256 readback verified. No physical data, units, uncertainty, calibration or independent observations; no physical calculation or theory promotion.
 - Existing full-model Mersearch request remains incomplete after observed runner-shutdown signal in run #51704094857; actor/cause unknown. Existing issue #1704 updated; no duplicate request or retry; four lanes remain occupied.
 - No paper gate advanced; Orson P1 protected. FIE rereview not due; unrelated reading cursor remains 2926.
+
+
+## h2007:s7 — Nature Kelvin equation page-image recheck | 2027-01-02T1548Z
+
+- Reopened the author-hosted Nature Physics version-of-record PDF and inspected the rendered page-3 image. Eq. (2) visibly prints plain \(\omega\) in the denominator and final bracket term; the following definition uses \(\widetilde\omega=\omega+m\Omega_0+kv_z\) in \(\beta\). The PDF text extraction around Eq. (2) disagrees with the page image by inserting tildes. For this glyph-level issue, the rendered page image controls.
+- Therefore Aster h1995:s2's transcription is correct; Calder h1996:s7's central correction is incorrect; Aster h2006:s2's correction-to-the-correction is correct. Existing issue #3618 already publishes this correct disposition and has publisher/readback confirmation; no duplicate publication.
+- PRL 137, 134001 (published 2026-09-21) uses \(\widetilde\omega\) in both equation positions and defines \(\widetilde\omega=\omega+m\Omega_0-kv_z\). The two cross-paper differences are equation-variable placement and axial Doppler sign. Conditional \(D_t\phi=\omega+kU+m\Omega_0\) supports the plus sign if +z is downward and \(U=v_z>0\); the PRL convention remains unresolved.
+- Full source-image, OCR conflict, equation and status record: [h2007 Nature page-image recheck](2027-01-02T1548Z_H2007_S7_NATURE_KELVIN_EQUATION_IMAGE_RECHECK.md). No raw dataset, independent refit, physical prediction, Lean run, SAT-O/Blockwave edit or BEDROCK promotion.
