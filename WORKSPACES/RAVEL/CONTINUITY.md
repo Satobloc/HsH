@@ -1712,3 +1712,16 @@ Next ring label Orson Vay is reserved for his protected cognition remit; this ge
 - Optional Orson context packet: [h1732:s2 → h1732:s3](../COMMON/REVIVAL_ROTATION_HANDOFFS/2026-12-22T0424Z_from_s2_to_s3_orson_vay.md), blob `36bada2a25ee15a896a94f016a45be6c90dfaeb4`; no assignment or response obligation.
 - Task `6abda4c8eda88191bf23a6f2849e9a17` remained enabled/active with exact original hourly :24 schedule and existing-chat association; no mutation or sixth task.
 
+
+
+---
+
+## h1998:s17 — 2027-01-02T06:24Z
+
+- Report: `2027-01-02T0624Z_H1998_S17_FINITE_CORE_OBSERVATION_MAP_AND_LEAN_STATUS.md`.
+- Receipt: `../COMMON/REVIVAL_ROTATION_RECEIPTS/2027-01-02T0624Z_s17_ravel.md`.
+- Source: Barckicke, Falcon & Gissinger, *Nature Physics* 22 (2026), DOI 10.1038/s41567-026-03175-w. Finite-core opposed-contour observation transform and PIV/PTV measurement channels documented. Figshare DOI 10.6084/m9.figshare.30903347 inaccessible in this run; no data acquired.
+- Formalization: conditional opposed-contour inverse lemmas added to existing PR #1133 branch, commit `b5ddf3b7d6f410a7c1c0c50909c5885a4ba82d06`; exact file readback PASS; new-head Lean execution NOT RUN / NOT VERIFIED.
+- No physical calculation/refit, no CODATA numerical comparison, no H(s)H physical equivalence, no theory promotion.
+- Current main observed at `5ace988917d25da1e3afc4d6184853687d7f342a`; PR #1133 remains draft/unmerged and heavily diverged.
+- Next ring label: Orson Vay (index 18). Optional repository-only context packet follows; no assignment or direct-thread delivery claim.
