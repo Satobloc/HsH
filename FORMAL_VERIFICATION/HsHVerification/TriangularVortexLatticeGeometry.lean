@@ -52,7 +52,6 @@ theorem densityLength_ratio_eq_mul_sqrt (x n : ℝ) (hn : 0 < n) :
   unfold densityLength
   have hroot : Real.sqrt n ≠ 0 := ne_of_gt (Real.sqrt_pos.2 hn)
   field_simp [hroot]
-  ring
 
 /-- Under the triangular-cell density assumption, nearest-neighbor spacing
     divided by the density length has squared ratio 2 / sqrt 3. -/
@@ -89,15 +88,25 @@ theorem rowPitch_densityLength_ratio_sq
     (a n : ℝ) (hn : 0 < n)
     (hcell : n * triangularCellArea a = 1) :
     (triangularRowPitch a / densityLength n) ^ 2 = Real.sqrt 3 / 2 := by
-  have hcell' := density_cell_relation a n hcell
-  have hsqrt_n : (Real.sqrt n) ^ 2 = n := Real.sq_sqrt hn.le
-  have hsqrt_three_sq : (Real.sqrt 3) ^ 2 = 3 :=
+  have hnearest := nearestNeighbor_densityLength_ratio_sq a n hn hcell
+  have hsqrt_three : (Real.sqrt 3) ^ 2 = 3 :=
     Real.sq_sqrt (by norm_num)
-  rw [densityLength_ratio_eq_mul_sqrt (triangularRowPitch a) n hn]
-  rw [mul_pow, hsqrt_n]
-  unfold triangularRowPitch
-  rw [mul_pow]
-  nlinarith [hcell', hsqrt_three_sq]
+  have hsqrt_three_ne : Real.sqrt 3 ≠ 0 :=
+    ne_of_gt (Real.sqrt_pos.2 (by norm_num))
+  have hscale_sq : (Real.sqrt 3 / 2) ^ 2 = 3 / 4 := by
+    rw [div_pow, hsqrt_three]
+    norm_num
+  calc
+    (triangularRowPitch a / densityLength n) ^ 2
+        = ((Real.sqrt 3 / 2) * (a / densityLength n)) ^ 2 := by
+            unfold triangularRowPitch
+            ring
+    _ = (Real.sqrt 3 / 2) ^ 2 * (a / densityLength n) ^ 2 := by ring
+    _ = (Real.sqrt 3 / 2) ^ 2 * (2 / Real.sqrt 3) := by rw [hnearest]
+    _ = Real.sqrt 3 / 2 := by
+      rw [hscale_sq]
+      field_simp [hsqrt_three_ne]
+      nlinarith [hsqrt_three]
 
 /-- The positive ideal row pitch is sqrt(sqrt 3 / 2) times the density length. -/
 theorem rowPitch_densityLength_ratio
