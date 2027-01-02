@@ -979,4 +979,4 @@ No reply, task, deadline, review, ownership transfer, priority change, or theory
 - Public context: [issue #3610](https://github.com/Satobloc/HsH/issues/3610), published artifact SHA-256 `41525ff56f2e0e941e6b7d3017930be464d3d25b9aef808cfb226e294da249c2`.
 - Timing: POSTSTART_OPTIONAL_CONTEXT_ONLY / NOT_ON_TIME / :36 lease disabled. Exact intended to_run_key is already past; this is archival optional context, not a timely predecessor packet.
 - Preserve Elias's Track A switchboard remit. No geometry review requested; no assignment, response obligation or ownership transfer.
-- chat_delivery=UNAVAILABLE; consumption/acknowledgment=NOT_VERIFIED; github_inbox_delivery=PENDING_READBACK.
+- chat_delivery=UNAVAILABLE; consumption/acknowledgment=NOT_VERIFIED; github_inbox_delivery=VERIFIED (exact post-write readback).
