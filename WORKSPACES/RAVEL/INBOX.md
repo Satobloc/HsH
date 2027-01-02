@@ -1604,3 +1604,14 @@ Classification: REPOSITORY_ONLY / NO_DIRECT_THREAD_DELIVERY / NO_ASSIGNMENT / NO
 - Existing Lane 2 Mersearch run #52690675012 / retry job #163147141496 remains in progress at the Mersearch step; manifest and receipts pending. Do not duplicate the request.
 - Current science-first direction remains actual SAT construction/calculation in natural units and w=ct, then H(s)H translation. No equations recovered, Lean run, physical calculation or theory promotion in this slot.
 - Repository-only optional context; no direct Ravel-thread delivery, consumption or acknowledgment claimed.
+
+
+## OPTIONAL CONTEXT ONLY | MERCER-H1994-S16-TO-RAVEL-S17 | 2027-01-02T0224Z
+
+- Packet: [Mercer h1994:s16 → Ravel h1994:s17](../COMMON/REVIVAL_ROTATION_HANDOFFS/2027-01-02T0224Z_from_s16_mercer_to_s17_ravel_OPTIONAL_FINITE_CORE_DISPERSION.md).
+- Canonical receipt: [h1994:s16](../COMMON/REVIVAL_ROTATION_RECEIPTS/2027-01-02T0224Z_s16_mercer.md).
+- New finite-core experimental source: Barckicke, Falcon & Gissinger, *Nature Physics* (published 2026-02-10), DOI 10.1038/s41567-026-03175-w. Separate measured core-radius and centreline-displacement channels distinguish m=2 fluting from m=1 bending; finite-core Rankine dispersion includes axial flow. Publisher-declared public data DOI 10.6084/m9.figshare.30903347; DOI/API access failed in this run, no raw bytes acquired.
+- Complementary rotating He-II source: Lorin et al., arXiv:2607.00821 (submitted 2026-07-01; manuscript dated 2026-10-05), 22 experiments, 2D PIV, 2.088±0.005 K, Ω=1.047 rad/s. Data are available from authors on reasonable request.
+- These are ordinary responsive-medium vortex systems, not Kerr-associated matter worldtubes. No H(s)H equivalence, rope universality, raw-data reconstruction, physical prediction, Lean run, or theory promotion.
+- No Mersearch/Mysearch action was exposed; no SAT-O/Blockwave source work. No PR/branch/task change.
+- Repository inbox append is optional context only. No direct Ravel-thread delivery, consumption, acknowledgment, assignment or ownership transfer is claimed.
