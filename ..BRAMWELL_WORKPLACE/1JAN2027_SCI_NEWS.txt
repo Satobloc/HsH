@@ -1,0 +1,506 @@
+Skip to content
+
+Skip to footer
+
+Galloway
+Cloudy
+‎40‎
+‎°F‎
+
+headphone stoped
+share
+more
+
+Sponsored
+
+The Brighterside of News
+21.9K Followers
+New wave theory links light, relativity and the direction of time
+Story by Joshua Shavit • 12h • 6 min read
+
+Key Takeaways
+A recent paper developed an accelerating wave equation for waves whose speed changes with time, extending the standard wave equation.
+The framework assigns accelerating waves a forward arrow of time and treats light’s momentum as conserved across material interfaces, with apparent changes explained by relativistic effects.
+The model could help analyze time-varying optical materials, but it does not reverse time or demonstrate a new violation of energy conservation in ordinary materials.
+Light does not really slow down in the same way a car slows when it reaches rough terrain. When light enters glass, water or another material, its interaction with matter changes the wave’s effective speed and wavelength. Standard wave mechanics handles most of these situations extremely well.
+
+No Restrictions AI - Totally unfiltered AI gen - Freemode
+No Restrictions AI - Totally unfiltered AI gen - Freemode
+freemode.ai
+·
+Sponsored
+call to action icon
+
+The difficult part comes at the boundary. A wave moving through one material must adjust to the properties of the next, which means its speed changes over a short interval. Researchers have usually treated the two sides as separate solutions joined by electromagnetic boundary conditions. A new framework instead asks what happens while the wave is accelerating between them.
+
+The work was developed by Matias Koivurova and colleagues at the University of Eastern Finland. Their study, “Time-varying media, relativity, and the arrow of time,” was published in Optica.
+
+The result does not overturn ordinary optics. It extends the wave equation to cases in which the wave speed varies with time, then uses a constant reference speed, the vacuum speed of light, to make the resulting solutions physically interpretable. The authors argue that this extension reveals relativistic effects hidden inside familiar wave behavior. The research also involved Tampere University’s Theoretical Optics and Photonics group.
+
+
+The Abraham–Minkowski controversy originated in the early 20th century when physicists proposed conflicting equations for the momentum of light traveling through a transparent dielectric medium. (CREDIT: arXiv)
+The Abraham–Minkowski controversy originated in the early 20th century when physicists proposed conflicting equations for the momentum of light traveling through a transparent dielectric medium. (CREDIT: arXiv)
+A wave equation that allows acceleration
+The standard wave equation assumes a constant propagation speed. That assumption is often reasonable, but it becomes incomplete when a material changes suddenly or when a wave crosses an interface whose optical properties differ.
+
+Koivurova’s approach modifies the equation so the wave speed can vary with time. The change is mathematically simple to write, but the first solutions were difficult to interpret. The researchers found that the equations began to make sense when they were expressed relative to an unchanging reference speed.
+
+Related video: Gravitational waves could unlock creation (Arvin Ash)
+View on Watch
+View on Watch
+
+Arvin Ash
+Gravitational waves could unlock creation
+Our universe is full of secrets that we're chasing and
+Current Time 
+0:01
+/
+Duration 
+12:04
+0
+That reference is the speed of light in vacuum. The choice connects the accelerating wave to relativistic wave behavior, where measurements of time and distance can depend on the state of motion and the geometry through which something travels.
+
+The framework is designed to remain continuous across interfaces rather than treating the wave as two unrelated pieces. This gives researchers a way to describe the transition itself, not only the conditions before and after it.
+
+Why the framework has an arrow of time
+One of the paper’s most striking results is that the accelerating wave equation permits solutions that move forward in time, but not backward. In this framework, the direction of time is built into the allowed wave solutions rather than being imposed only through thermodynamics.
+
+
+The illustration shows a collection of mutually repelling particles confined within a box. Starting from an ordered configuration, disorder and entropy increase regardless of whether microscopic time evolves forward or backward. (CREDIT: Optica)
+The illustration shows a collection of mutually repelling particles confined within a box. Starting from an ordered configuration, disorder and entropy increase regardless of whether microscopic time evolves forward or backward. (CREDIT: Optica)
+That distinction matters because the usual macroscopic arrow of time is associated with entropy. Broken objects do not spontaneously reassemble, and heat spreads through a room rather than gathering into one place. At the scale of individual particles, however, the underlying equations often allow processes to run in either time direction.
+
+Download Azure VM Cheatsheet
+Download Azure VM Cheatsheet
+Datadog
+·
+Sponsored
+call to action icon
+
+The new formalism suggests that accelerating waves can have a built-in forward direction even before a large collection of particles produces an obvious entropy increase. The result adds a new perspective to research on the nature of time, although it does not replace thermodynamics or explain every source of time asymmetry.
+
+The authors derive the equation from geometric considerations, which is why they describe the result as general to wave behavior rather than limited to one optical device. That broad claim will require testing across different wave systems and material conditions.
+
+Light’s momentum and the Abraham–Minkowski debate
+The framework also addresses a long-running problem in optics. When light enters a material, should its momentum increase, as proposed by Hermann Minkowski, or decrease, as proposed by Max Abraham? Experiments and theoretical treatments have produced evidence associated with both descriptions.
+
+Koivurova and Marco Ornigotti argue that the wave’s momentum itself remains conserved. The apparent change comes from relativistic effects that alter how the wave’s length and time are measured inside the material.
+
+
+The illustration shows plane-wave solutions to the accelerating wave equation from two perspectives: (a) the temporal reference frame of the wave and (b) the spatial reference frame of a stationary observer. Blue represents incident waves, while red represents reflected waves. (CREDIT: Optica)
+The illustration shows plane-wave solutions to the accelerating wave equation from two perspectives: (a) the temporal reference frame of the wave and (b) the spatial reference frame of a stationary observer. Blue represents incident waves, while red represents reflected waves. (CREDIT: Optica)
+In their description, a wave can be assigned a form of proper time, analogous to the proper time used in Einstein’s theory of relativity. The wave also experiences time dilation and length contraction. The contraction changes the wavelength measured in the laboratory, making the momentum appear to change even though the wave’s own conserved quantity does not.
+
+Applied Mathematics - Submit - Mathematical Chemistry Journal - Mathematical Biology Journal
+Applied Mathematics - Submit - Mathematical Chemistry Journal - Mathematical Biology Journal
+scirp.org
+·
+Sponsored
+call to action icon
+
+This is a theoretical resolution, not the end of the Abraham–Minkowski discussion. The competing expressions can refer to different momentum definitions, including the momentum associated with the field and the material together. Work on quantum networks and gravity shows why separating an object’s properties from the response of its surroundings is a recurring problem in modern physics.
+
+What time-varying materials make possible
+The framework becomes most useful when the material itself changes with time. In a time-varying medium, properties such as refractive index can shift suddenly and uniformly, so the wave is no longer described fully by the standard constant-speed equation.
+
+The accelerating wave equation can provide analytical solutions for situations that previously required numerical simulations. That could help researchers study new optical devices, pulsed systems and materials whose properties are deliberately changed while a wave is traveling through them.
+
+One example is a proposed disordered photonic time crystal. Theoretical work suggests that waves in such a material could slow exponentially while their energy grows exponentially. The new formalism interprets the energy change through an effective curved spacetime experienced by the pulse.
+
+
+The illustration shows a pulse solution to the accelerating wave equation from the perspective of an external observer, with the wave’s speed decreasing exponentially over time. The dashed line traces changes in the pulse amplitude, while the dotted lines indicate the pulse’s peak position at regular time intervals. (CREDIT: Optica)
+The illustration shows a pulse solution to the accelerating wave equation from the perspective of an external observer, with the wave’s speed decreasing exponentially over time. The dashed line traces changes in the pulse amplitude, while the dotted lines indicate the pulse’s peak position at regular time intervals. (CREDIT: Optica)
+This does not mean the material creates a time machine or produces free energy. The phrase “locally violated” refers to how energy is accounted for within the effective wave description. A complete analysis still has to include the external system that changes the material’s properties, along with the energy supplied to make that change.
+
+The idea connects to broader research on time-varying photonics, where changing a medium can shift frequencies, amplify waves or redirect energy. The accelerating-wave equation may give those effects a more unified mathematical language.
+
+What the study does and does not show
+The paper presents a new formalism, not a new kind of light that violates relativity. In ordinary, unchanging materials, its predictions are equivalent to the standard wave equation. Its added value appears when the wave speed changes in time or when a calculation must follow the transition through an interface.
+
+The arrow-of-time result is similarly theoretical. It shows that the model’s solutions have a preferred direction, but it does not prove that time has a universal microscopic arrow under every physical condition. Experiments will be needed to determine whether the framework predicts measurable effects that distinguish it from existing descriptions.
+
+For now, the main contribution is conceptual and practical. The researchers have built a bridge between accelerating waves, relativistic geometry and time-varying materials. That bridge may help optical physicists solve problems that are difficult to describe with standard equations, while giving fundamental physicists another way to study how time enters the behavior of waves.
+
+Dig deeper into waves, time and relativity
+These studies examine how light, quantum systems and curved spacetime reshape ideas about time, momentum and causality.
+
+The Abraham–Minkowski controversy: This foundational paper examines the competing expressions for electromagnetic momentum in matter and why the debate has persisted. (Physical Review A, 1970)
+
+Time-varying photonic crystals: This study shows how changing a material in time can alter wave frequencies and create effects that have no direct counterpart in static media. (Physical Review Letters, 2013)
+
+Relativistic wave equations: This work develops a covariant approach to wave propagation and illustrates why reference frames matter when comparing time and distance. (Physical Review D, 1976)
+
+Quantum time and entanglement: This theoretical analysis explores how time can emerge from correlations between quantum systems, connecting microscopic dynamics to the experience of temporal order. (Physical Review A, 2018)
+
+Experimental tests of light momentum in matter: This experiment measures the mechanical response associated with light entering a medium, providing evidence relevant to the Abraham–Minkowski debate. (Physical Review Letters, 2000)
+
+
+Research findings are available online in the journal Optica.
+
+The original story “New Wave Theory Links Light, Relativity and the Direction of Time” is published in The Brighter Side of News.
+
+
+Related Stories
+Wormholes may enable time travel, astrophysicists find
+New tachyon theory could unlock the secrets of time travel and causality
+The unexpected consequence of time travel: complete memory loss
+Like these kind of feel good stories? Get The Brighter Side of News’ newsletter.
+
+
+Sponsored
+The Brighterside of News
+Visit The Brighterside of News
+New reactor process converts methane into lower-emission hydrogen and valuable graphite
+Ancient archaea microbes may hold the key to more precise RNA therapies
+Atomic clocks could soon measure more than time
+
+Sponsored
+Sponsored Content
+Mathematics Journal - Applied Mathematics
+scirp.org
+Mathematics Journal - Applied Mathematics
+Sponsored
+
+Quantum Information Processing - Journal of Quantum Information - Welcome to Submit
+scirp.org
+Quantum Information Processing - Journal of Quantum Information - Welcome to Submit
+Sponsored
+
+Dreamina Pricing - Try Dreamina AI Generator - Lowest Cost Seedance 2.5
+dreamina.capcut.com
+Dreamina Pricing - Try Dreamina AI Generator - Lowest Cost Seedance 2.5
+Sponsored
+
+Generate videos without limits - Totally unfiltered AI gen - No Restrictions AI
+freemode.ai
+Generate videos without limits - Totally unfiltered AI gen - No Restrictions AI
+Sponsored
+
+More for You
+
+
+The secret to dark energy may have been hiding under our noses all along
+ScienceAlert
+ScienceAlert
+·
+3w
+The secret to dark energy may have been hiding under our noses all along
+
+
+Scientists scanned Hiroshima with X-ray beams 74 years later. They didn't expect what happened next
+Sciencing
+Sciencing
+·
+1d
+Scientists scanned Hiroshima with X-ray beams 74 years later. They didn't expect what happened next
+
+
+UFO doctor claims the US has live aliens underground
+Clownfish TV
+Clownfish TV
+·
+1d
+UFO doctor claims the US has live aliens underground
+
+
+Did Warren Buffett say, 'Until you can manage your emotions, don't expect to manage money?'
+Snopes
+Snopes
+·
+3w
+Did Warren Buffett say, 'Until you can manage your emotions, don't expect to manage money?'
+
+
+Play video preview
+Newsthink
+Newsthink
+·
+8h
+A mathematician spent 12 years trying to solve a famous problem – AI helped a rival finish in six weeks
+
+
+Breakthrough lets physicists 'see' an atom's quantum state without shining light on it
+ScienceAlert
+ScienceAlert
+·
+1d
+Breakthrough lets physicists 'see' an atom's quantum state without shining light on it
+
+
+Scientists spent nearly 30 years chasing dark energy. It may have been hiding in an unlikely place all along.
+Popular Mechanics
+Popular Mechanics
+·
+2d
+Scientists spent nearly 30 years chasing dark energy. It may have been hiding in an unlikely place all along.
+
+
+12 Weeks Online Course - GenAI Online Course - GenAI Certificate Program
+onlineexeced.mccombs.utexas.edu
+12 Weeks Online Course - GenAI Online Course - GenAI Certificate Program
+Sponsored
+
+Mathematics Journal - Applied Mathematics
+scirp.org
+Mathematics Journal - Applied Mathematics
+Sponsored
+
+share
+more
+
+Gravity Lab
+Paolo Martinoglio spearfishes bonita off Catalina Island
+4d
+View on Watch
+View on Watch
+
+Gravity Lab
+Paolo Martinoglio spearfishes bonita off Catalina Island
+Current Time 
+0:00
+/
+Duration 
+6:00
+0
+Paolo Martinoglio and friends join an Orange County boating trip aboard the Carver SuperSport 38. The video shows spearfishing for Bonita by day and diving for lobster at night off Catalina Island.
+
+TOP STORIES
+ US and Israel launched fresh strikes, in Tehran
+ReutersReuters
+Trump says US struck Iran in missile, aerial and drone attack
+ Iran live updates: US hits Iran with missile, aerial and drone strikes, Trump says
+ABC NewsABC News
+Iran live updates: US hits Iran with missile, aerial and drone strikes, Trump says
+ LOS ANGELES, CALIFORNIA - DECEMBER 31: People look out at heavy clouds over downtown during a storm on December 31, 2026, in Los Angeles, California. The atmospheric river storm and heavy rainfall across Southern California has caused waterways to overflow, inundated roads and prompted evacuation warnings in several communities, as another round of rain threatens the region heading into the New Year.
+CBS NewsCBS News
+Massive storm ramps up in Southern California
+Sponsored Content
+More for You
+© 2027 Microsoft
+Your Privacy Choices 
+Consumer Health Privacy
+Privacy and Cookies
+Terms of Use
+Advertise
+threeDotsSVG
+
+Feedback
+
+Profile Picture
+
+Brighter Side of News
+
+New Wave Theory Links Light, Relativity and the Direction of Time
+A new wave equation models light as it accelerates through changing materials, offering a fresh explanation for momentum, time dilation and the arrow of time.
+Writer: Joshua Shavit/Editor: Joseph Shavit
+Updated Jan 1, 2027 3:09 PM PST
+Add as a preferred source in Google
+
+A new framework models accelerating waves, explains light’s momentum in materials and gives wave solutions a forward arrow of time.
+A new framework models accelerating waves, explains light’s momentum in materials and gives wave solutions a forward arrow of time. (CREDIT: Matias Koivurova, University of Eastern Finland)
+
+Key Takeaways
+A recent paper developed an accelerating wave equation for waves whose speed changes with time, extending the standard wave equation.
+The framework assigns accelerating waves a forward arrow of time and treats light’s momentum as conserved across material interfaces, with apparent changes explained by relativistic effects.
+The model could help analyze time-varying optical materials, but it does not reverse time or demonstrate a new violation of energy conservation in ordinary materials.
+00:00
+
+00:00
+Read More
+
+Light does not really slow down in the same way a car slows when it reaches rough terrain. When light enters glass, water or another material, its interaction with matter changes the wave’s effective speed and wavelength. Standard wave mechanics handles most of these situations extremely well.
+
+The difficult part comes at the boundary. A wave moving through one material must adjust to the properties of the next, which means its speed changes over a short interval. Researchers have usually treated the two sides as separate solutions joined by electromagnetic boundary conditions. A new framework instead asks what happens while the wave is accelerating between them.
+
+The work was developed by Matias Koivurova and colleagues at the University of Eastern Finland. Their study, “Time-varying media, relativity, and the arrow of time,” was published in Optica.
+
+The result does not overturn ordinary optics. It extends the wave equation to cases in which the wave speed varies with time, then uses a constant reference speed, the vacuum speed of light, to make the resulting solutions physically interpretable. The authors argue that this extension reveals relativistic effects hidden inside familiar wave behavior. The research also involved Tampere University’s Theoretical Optics and Photonics group.
+
+The Abraham–Minkowski controversy originated in the early 20th century when physicists proposed conflicting equations for the momentum of light traveling through a transparent dielectric medium.
+The Abraham–Minkowski controversy originated in the early 20th century when physicists proposed conflicting equations for the momentum of light traveling through a transparent dielectric medium. (CREDIT: arXiv)
+
+A wave equation that allows acceleration
+The standard wave equation assumes a constant propagation speed. That assumption is often reasonable, but it becomes incomplete when a material changes suddenly or when a wave crosses an interface whose optical properties differ.
+
+Koivurova’s approach modifies the equation so the wave speed can vary with time. The change is mathematically simple to write, but the first solutions were difficult to interpret. The researchers found that the equations began to make sense when they were expressed relative to an unchanging reference speed.
+
+That reference is the speed of light in vacuum. The choice connects the accelerating wave to relativistic wave behavior, where measurements of time and distance can depend on the state of motion and the geometry through which something travels.
+
+The framework is designed to remain continuous across interfaces rather than treating the wave as two unrelated pieces. This gives researchers a way to describe the transition itself, not only the conditions before and after it.
+
+
+Why the framework has an arrow of time
+One of the paper’s most striking results is that the accelerating wave equation permits solutions that move forward in time, but not backward. In this framework, the direction of time is built into the allowed wave solutions rather than being imposed only through thermodynamics.
+
+The illustration shows a collection of mutually repelling particles confined within a box. Starting from an ordered configuration, disorder and entropy increase regardless of whether microscopic time evolves forward or backward. 
+The illustration shows a collection of mutually repelling particles confined within a box. Starting from an ordered configuration, disorder and entropy increase regardless of whether microscopic time evolves forward or backward. (CREDIT: Optica)
+That distinction matters because the usual macroscopic arrow of time is associated with entropy. Broken objects do not spontaneously reassemble, and heat spreads through a room rather than gathering into one place. At the scale of individual particles, however, the underlying equations often allow processes to run in either time direction.
+
+The new formalism suggests that accelerating waves can have a built-in forward direction even before a large collection of particles produces an obvious entropy increase. The result adds a new perspective to research on the nature of time, although it does not replace thermodynamics or explain every source of time asymmetry.
+
+The authors derive the equation from geometric considerations, which is why they describe the result as general to wave behavior rather than limited to one optical device. That broad claim will require testing across different wave systems and material conditions.
+
+
+Light’s momentum and the Abraham–Minkowski debate
+The framework also addresses a long-running problem in optics. When light enters a material, should its momentum increase, as proposed by Hermann Minkowski, or decrease, as proposed by Max Abraham? Experiments and theoretical treatments have produced evidence associated with both descriptions.
+
+Koivurova and Marco Ornigotti argue that the wave’s momentum itself remains conserved. The apparent change comes from relativistic effects that alter how the wave’s length and time are measured inside the material.
+
+The illustration shows plane-wave solutions to the accelerating wave equation from two perspectives: (a) the temporal reference frame of the wave and (b) the spatial reference frame of a stationary observer. Blue represents incident waves, while red represents reflected waves.
+The illustration shows plane-wave solutions to the accelerating wave equation from two perspectives: (a) the temporal reference frame of the wave and (b) the spatial reference frame of a stationary observer. Blue represents incident waves, while red represents reflected waves. (CREDIT: Optica)
+In their description, a wave can be assigned a form of proper time, analogous to the proper time used in Einstein’s theory of relativity. The wave also experiences time dilation and length contraction. The contraction changes the wavelength measured in the laboratory, making the momentum appear to change even though the wave’s own conserved quantity does not.
+
+This is a theoretical resolution, not the end of the Abraham–Minkowski discussion. The competing expressions can refer to different momentum definitions, including the momentum associated with the field and the material together. Work on quantum networks and gravity shows why separating an object’s properties from the response of its surroundings is a recurring problem in modern physics.
+
+What time-varying materials make possible
+The framework becomes most useful when the material itself changes with time. In a time-varying medium, properties such as refractive index can shift suddenly and uniformly, so the wave is no longer described fully by the standard constant-speed equation.
+
+The accelerating wave equation can provide analytical solutions for situations that previously required numerical simulations. That could help researchers study new optical devices, pulsed systems and materials whose properties are deliberately changed while a wave is traveling through them.
+
+One example is a proposed disordered photonic time crystal. Theoretical work suggests that waves in such a material could slow exponentially while their energy grows exponentially. The new formalism interprets the energy change through an effective curved spacetime experienced by the pulse.
+
+The illustration shows a pulse solution to the accelerating wave equation from the perspective of an external observer, with the wave’s speed decreasing exponentially over time. The dashed line traces changes in the pulse amplitude, while the dotted lines indicate the pulse’s peak position at regular time intervals. (CREDIT: Optica)
+This does not mean the material creates a time machine or produces free energy. The phrase “locally violated” refers to how energy is accounted for within the effective wave description. A complete analysis still has to include the external system that changes the material’s properties, along with the energy supplied to make that change.
+
+The idea connects to broader research on time-varying photonics, where changing a medium can shift frequencies, amplify waves or redirect energy. The accelerating-wave equation may give those effects a more unified mathematical language.
+
+What the study does and does not show
+The paper presents a new formalism, not a new kind of light that violates relativity. In ordinary, unchanging materials, its predictions are equivalent to the standard wave equation. Its added value appears when the wave speed changes in time or when a calculation must follow the transition through an interface.
+
+The arrow-of-time result is similarly theoretical. It shows that the model’s solutions have a preferred direction, but it does not prove that time has a universal microscopic arrow under every physical condition. Experiments will be needed to determine whether the framework predicts measurable effects that distinguish it from existing descriptions.
+
+For now, the main contribution is conceptual and practical. The researchers have built a bridge between accelerating waves, relativistic geometry and time-varying materials. That bridge may help optical physicists solve problems that are difficult to describe with standard equations, while giving fundamental physicists another way to study how time enters the behavior of waves.
+
+Dig deeper into waves, time and relativity
+These studies examine how light, quantum systems and curved spacetime reshape ideas about time, momentum and causality.
+
+The Abraham–Minkowski controversy: This foundational paper examines the competing expressions for electromagnetic momentum in matter and why the debate has persisted. (Physical Review A, 1970)
+
+Time-varying photonic crystals: This study shows how changing a material in time can alter wave frequencies and create effects that have no direct counterpart in static media. (Physical Review Letters, 2013)
+
+Relativistic wave equations: This work develops a covariant approach to wave propagation and illustrates why reference frames matter when comparing time and distance. (Physical Review D, 1976)
+
+Quantum time and entanglement: This theoretical analysis explores how time can emerge from correlations between quantum systems, connecting microscopic dynamics to the experience of temporal order. (Physical Review A, 2018)
+
+Experimental tests of light momentum in matter: This experiment measures the mechanical response associated with light entering a medium, providing evidence relevant to the Abraham–Minkowski debate. (Physical Review Letters, 2000)
+
+Research findings are available online in the journal Optica.
+
+The original story "New Wave Theory Links Light, Relativity and the Direction of Time" is published in The Brighter Side of News.
+
+Related Stories
+Wormholes may enable time travel, astrophysicists find
+New tachyon theory could unlock the secrets of time travel and causality
+The unexpected consequence of time travel: complete memory loss
+Like these kind of feel good stories? Get The Brighter Side of News' newsletter.
+
+Joshua Shavit
+Science & Technology Writer and Editor
+Joshua Shavit
+Writer and Editor
+
+Joshua Shavit is a NorCal-based science and technology writer with a passion for exploring the breakthroughs shaping the future. As a co-founder of The Brighter Side of News, he focuses on positive and transformative advancements in technology, physics, engineering, robotics, and astronomy. Having published articles on AOL.com, MSN, Yahoo News, and Ground News, Joshua's work highlights the innovators behind the ideas, bringing readers closer to the people driving progress.
+
+
+Latest Stories
+New reactor process converts methane into lower-emission hydrogen and valuable graphite
+Joseph Shavit
+Ancient archaea microbes may hold the key to more precise RNA therapies
+Rebecca Shavit
+Atomic Clocks Could Soon Measure More Than Time
+Shy Cohen
+
+Latest Stories
+Laboratory tests and modeling suggest internal hydrogen combustion could address methane pyrolysis heat delivery, while graphite purity and commercial operation remain unresolved.
+Green Impact
+New reactor process converts methane into lower-emission hydrogen and valuable graphite
+Joseph Shavit
+An illustrative visualization of heat-loving archaea living in a volcanic spring alongside an RNA molecule carrying sulfur modifications in its backbone, a natural strategy that may inspire more precise RNA therapies.
+Discoveries
+Ancient archaea microbes may hold the key to more precise RNA therapies
+Rebecca Shavit
+An illustrative laboratory scene showing two multi-ion optical clocks comparing the ticking rates of trapped calcium and strontium ions with extraordinary precision.
+Innovations
+Atomic Clocks Could Soon Measure More Than Time
+Shy Cohen
+Explore
+About Us
+News Feed
+Sitemap
+Editorial Guidelines
+Legal
+Privacy
+Terms
+Read More
+Newsletter Sign-up
+Flipboard
+×
+
+Skip to content
+To main site
+Theoretical Optics and Photonics (TOP) Group
+Search…
+Search
+Home
+Research
+Team
+Publications
+News and events
+Teaching
+Join Us
+Contact
+Research
+
+The main goal of the Theoretical Optics and Photonics group is to deepen our understanding of the fundamental mechanisms of generation, manipulation, and shaping of light and its interaction with matter, both at the classical and quantum domain, as well as investigating the hidden connections between Optics and other fields of Theoretical and Mathematical Physics. We do so by investigating the topological and geometrical structures of light beams, and using concepts and methods from Theoretical Physics to investigate both classical and quantum properties of light and matter.
+Currently, the group is pursuing research in the following areas:
+
+Topology and Geometry of Structured Light
+Topological Light-Matter Interaction
+Quantum Optics of Epsilon-Near-Zero-Media
+First-Principle Approaches to Material Properties
+Topology and Geometry of Structured Light
+Structured light, i.e., electromagnetic waves with on-demand spatial and temporal structure and properties, has been a topic of intense research in the past decades, leading to many fascinating and groundbreaking applications, ranging from optical communications, microscopy, imaging, particle manipulation, and quantum information. Being able to predict how to control new and different degrees of freedom of light waves will then give a unique advantage in finding new forms of structured light, or new platforms for it, which will contribute in discovering new features of light, and novel exciting applications. For various of these studies, we collaborate with the group of Prof. Mark Dennis at the university of Birmingham, for complementary theoretical support, and the our colleagues from the Experimental Quantum Optics and Advanced Coherent Sources groups for experimental validation of our theories and models.
+
+Geometry of Vector Beams
+
+One important aspect of modern theoretical optics, especially when it comes to structured light, is to develop a common language capable of unifying the description of different kinds of light beams in a single framework. Having a single, coherent framework, in fact, allows for better design and control of the properties of light beams. In this context, fibre bundle theory offers a powerful geometric language to describe the properties of vector beams, linking local polarisation properties to global topological features. With it, we recently shown how this framework can be used to classify the various kinds of vector vortex beams in the paraxial regime. See Fig. 1 (and here for more details).
+Currently, we are investigating, in collaboration with Prof. Mark Dennis, how this framework can be used to gain insight on the onset of non-Abelian geometric phases carried by vector beams, possibly leading to new guiding principles to create holonomiw classical and quantum gates for structured light.
+
+
+F
+igure 1. Classification of paraxial vector beams using fibre bundle theory
+In the future, we would like to generalise this approach to embrace vector beams with arbitrary mode functions, and extend the formalism to also include non-paraxial light and spatiotemporal optical pulses, to create a comprehensive atlas of light fields based on their topological properties.
+
+Optical Phase Singularities and Topological Field Theories
+
+A light field may contain phase singularities, i.e., points in its phase front, where the phase is undefined. A prime example of that is an OAM beam, carrying a phase singularity at the centre of its phase front, which endows it with orbital angular momentum. These phase singularities are topological defects of the field and, as such, are resilient against perturbations and can be used as a skeleton to describe the topological properties of the field. In this project, we use topological field theory, a framework describing physical phenomena through their global geometric and topological structure, to study the dynamics of phase singularities during propagation. We are particularly interested in how these vortex lines (i.e., the trajectories described by phase singularities during propagation) intertwine with each other while the beam propagates, creating knotted and braided configurations (see Fig. 2). This could help us achieving a deeper understanding of their classical and quantum properties, and provide a comprehensive framework to control and engineer vortex lines in optical fields, a feature that could have promising applications in quantum information, sensing, and communications. Recently, we have studied, in collaboration with the Experimental Quantum Optics group, how constellations of phase singularities in OAM beams are changed upon reflection from a surface [click], and we are currently investigating the propagation properties of such constellations. Another interesting direction we are pursuing sees connecting the dynamics of phase singularities in optical beams with that of charged particles subject to a genuine 2D electromagnetic field, which could open the way for optical anyons.
+
+
+Figure 2. Pictorial representation of two phase singularities encoded in the phase of a light beam. While evolving along the propagation direction (z-axis) their vortex line intertwine, becoming braided or knotted.
+Structured Light in Twisted, Ring-Code Optical Fibres
+
+OAM beams, i.e., light fields carrying orbital angular momentum, have proven to be very important in various applications, ranging from microscopy and sensing, to optical communication and biophysics. Most commonly, these beams are generated in free space with the help of computer generated holograms. Being able to generate such light fields in optical fibres in a controllable manner, however, could open the way for application of OAM beams in high-power physics, since optical fibres are a well-established framework for high-power applications. Amongst the plethora of available geometries, twisted fibres, i.e., optical fibres whose core rotates around the optical axis in a helical fashion, are a very interesting platform for OAM beams, since twisting introduces a new set of selection rules on the allowed optical modes supported by the fibre, which favours, by symmetry, OAM modes over others. The aim of this research topic is then to model the propagation of OAM beams in twisted, ring-core fibres, understand their properties and provide a comprehensive platform to design and engineer OAM modes in optical fibres for high-power applications.
+
+
+Figure 3. Ideal representation of a twisted optical fibre (left), and example of an OAM mode supported by it (right). The two figures on the right represent the intensity and phase of the mode, respectively.
+Topological Light-Matter Interaction
+
+Another interesting research direction is to look at the interplay between topological properties of light and matter, by combining vector beams with topological insulators. In this way, it is possible to control and engineer the topological properties of matter by patterning topological insulators with suitably designed vector beams, so that the inhomogeneous polarisation pattern possessed by the vector beams can induce a similar pattern in the spin texture of electrons in the material, thus unlocking new dynamics and properties of matter. Currently, in collaboration with the Theory of Quantum Matter and Information group, we are working on coupling optical skyrmion beams to simple, two band topological insulators to establish the basic model for topological light-matter interaction. In the future, we would like to use this framework to find new ways to control the flow of light and electron-photon interactions in all-topological systems.
+
+
+Figure 4. Pictorial representation of a skyrmion beam impinging onto a topological insulator, patterning its electron spin populations.
+Quantum Optics of Epsilon-Near-Zero-Media
+Epsilon-Near-Zero (ENZ) media are exotic materials, whose permittivity has a real part that formally goes to zero at a specific frequency (the ENZ frequency). When this condition is met, electromagnetic waves propagating in such media experience unusual properties, due to the fact that the refractive index is smaller than one, i.e., than the refractive index in vacuum. However, these materials typically experience non-negligible losses around the ENZ frequency, making them intrinsically lossy and dispersive media. To study the quantum properties of such materials, therefore, the traditional approach of Quantum Optics is not viable anymore, since usually the lossless medium assumptions is made. To properly describe quantum effects in ENZ media, therefore, we use the rigorous dyadic Green’s tensor quantisation scheme, where polaritons (i.e., dressed light-matter excitations), rather than photons, are the primary quantum objects of the theory. With this at hand, we try to describe quantum nonlinear effects, in ENZ nanostructure excited by quantum states of light. Our current research, done in collaboration with the Nanomaterials & Nanostructure Optics group led by Prof. Luca Dal Negro (Boston University), is focused on quantum nonlinear optics effects, such as Kerr effect, third-harmonic generation, and cross-phase modulation. Our aim is to investigate the feasibility of ENZ-based single-photon devices for quantum sensing and establish a robust benchmark for quantum nonlinear optics in nanophotonic structures.
+
+First-Principle Approaches to Material Properties
+Understanding the origin of the various physical properties of matter is very important, as it enables a better level of design and engineering of optical technologies based on such materials. Our research focuses on the use of quantum field theory inspired methods, such as path integrals and macroscopic quantum electrodynamics (QED), to investigate the interaction of light with matter at the microscopic level and connect these microscopic dynamics with the macroscopic effective models of linear and nonlinear classical and quantum optics. In doing so, we construct a unique bridge between the microscopic and macroscopic world, which allows us to obtain a better understanding of many-body effects in light-matter interaction phenomena.
+
+Currently, we have two parallel, but complementary, research directions on this topic: one, in collaboration with the Electronic Structure Theory group of Emeritus Prof. Tapio Rantala, aims at using Path Integral Monte Carlo (PIMC) methods to study the linear and nonlinear response of quantum plasma to have a better understanding of the optical response of ENZ materials from a first principle perspective. The other approach, in collaboration with the Quantum Optics of Macroscopic Systems group led by Prof. Stefan Scheel (University of Rostock), aims at investigating the quantum nonlinear properties of ENZ materials starting from the microscopic Huttner-Barnett model of lossy, dispersive materials, and constructing, using path integrals, a macroscopic theory of quantum nonlinear optics in such media. Recently, for example, we have extended the Huttner-Barnett model to encompass third-order nonlinear optical response and derived an analytical expression for the third-order optical susceptibility of dispersive, lossy media [click]. In the future, we intend to generalise our model, encompassing thermal and magnetic effects, as well as electron-electron interactions.
+
+ 
+
+twitter 
+Subscribe to the RSS feed
+Back to top 
+To main site
+Contact → Data protection → Accessibility evaluation report → Cookie policy →
