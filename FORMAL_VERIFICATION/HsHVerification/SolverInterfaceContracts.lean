@@ -120,7 +120,7 @@ structure SharedPrimitive4 where
 /-- The Three-Spheres input projection discards frames by contract. It is
 available as an equal-radius carrier input only when equality is supplied. -/
 def threeSpheresInput (p : SharedPrimitive4)
-    (hEqual : ∀ i, p.radii i = p.radii 0) : CarrierInput :=
+    (_hEqual : ∀ i, p.radii i = p.radii 0) : CarrierInput :=
   ⟨p.centers, p.radii 0⟩
 
 /-- Replace supplied frames without changing the primitive center/radius
@@ -194,5 +194,11 @@ structure CommonRecord where
   primitive : SharedPrimitive4
   threeSpheres : ThreeSpheresChannel
   transport : TransportChannel
+
+#print axioms hagalazFrameMap_compose
+#print axioms endpointFrameComparison_three_cycle
+#print axioms endpointFrameComparison_first_edge_after_middle_rotation
+#print axioms endpointFrameComparison_second_edge_after_middle_rotation
+#print axioms threeSpheresInput_frame_independent
 
 end HsHVerification.SolverInterfaceContracts
