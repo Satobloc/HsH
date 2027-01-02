@@ -13,6 +13,9 @@ RUN 097-099:
 * exact endpoint-frame comparisons telescope around a closed three-state loop.
 
 Sources:
+* Nathan McKnight and collaborators, `HSH_RESOURCES/REDISCOVERED/rotoexpando_geometry_definition.tex`,
+  2026-09-11, blob `5c21c6152482249e4432ded423b0040e70fc8b4f`: source-defined
+  framed sphere and Hagalaz map, with Qᵢⱼ = Fⱼ Fᵢ⁻¹.
 * `WORKSPACES/COMMON/MERIDIAN_HANDOFFS/RUN_097_THREE_SPHERES_COMMON_INTERFACE_INCORPORATION.md`
   blob `43c69c39274489fd7a4c446c8d6da2b07a834396`
 * `RUN_098_SHARED_4D_PRIMITIVE_FIXTURE.md`
@@ -20,12 +23,15 @@ Sources:
 * `COMPTROLLER_RUN_099_FRAME_ROTATION_INTERFACE_INVARIANCE.md`
   blob `a6fe17ce06733441027d2aa9e9929a10209737ca`
 
-These are static interface/control results. They do not establish a physical
-H(s)H equivalence, a connection, path-dependent holonomy, a moving-frame
-dynamics, or the source-canonical meaning of Hagalaz. In particular, the
-closed endpoint-frame product below is not a substitute for path-ordered
-transport. Missing `rho`, connection, and holonomy values remain explicit
-options rather than being synthesized from unrelated outputs.
+The canonical finite Hagalaz frame map Qᵢⱼ = Fⱼ Fᵢ⁻¹ is kept distinct from
+the RUN 098/099 static endpoint comparison Fᵢᵀ Fⱼ. Neither is the
+RUN 092 local generator/integration law. These results formalize only
+static interface/control and finite similarity-map algebra. They do not
+establish a physical H(s)H equivalence, a connection, path-dependent
+holonomy, a moving-frame dynamics, or a nested-helix-to-framed-sphere map.
+The closed endpoint-comparison product below is not a substitute for
+path-ordered transport. Missing `rho`, connection, and holonomy values
+remain explicit options rather than being synthesized from unrelated outputs.
 -/
 
 namespace HsHVerification.SolverInterfaceContracts
@@ -127,8 +133,8 @@ theorem threeSpheresInput_frame_independent
       threeSpheresInput p hEqual := by
   rfl
 
-/-- A typed Hagalaz relative edge keeps translation, scale, and frame
-comparison in separate fields; no one channel is inferred from another. -/
+/-- A typed Hagalaz relative edge keeps translation, scale, and the
+source-defined frame map in separate fields; no one channel is inferred from another. -/
 structure HagalazRelativeEdge where
   centerDelta : Vec4
   scaleRatio : ℝ
