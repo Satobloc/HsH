@@ -60,7 +60,13 @@ theorem hagalazFrameMap_compose
     hagalazFrameMap Fⱼ Fₖ * hagalazFrameMap Fᵢ Fⱼ =
       hagalazFrameMap Fᵢ Fₖ := by
   rcases hⱼ with ⟨hⱼL, hⱼR, hⱼdet⟩
-  simp [hagalazFrameMap, Matrix.mul_assoc, hⱼL]
+  unfold hagalazFrameMap
+  calc
+    (Fₖ * Fⱼ.transpose) * (Fⱼ * Fᵢ.transpose)
+        = Fₖ * (Fⱼ.transpose * Fⱼ) * Fᵢ.transpose := by
+            simp only [Matrix.mul_assoc]
+    _ = Fₖ * 1 * Fᵢ.transpose := by rw [hⱼL]
+    _ = Fₖ * Fᵢ.transpose := by simp
 
 /-- The ordered relative-frame loop for three supplied SO(4) endpoint frames
 is the identity. This is exact endpoint comparison/telescoping only. -/
@@ -141,7 +147,7 @@ structure HagalazRelativeEdge where
   frameMap : Mat4
 
 /-- Derive a source-defined Hagalaz relative edge from the shared primitive. -/
-def hagalazRelativeEdge (p : SharedPrimitive4) (i j : Fin 3) :
+noncomputable def hagalazRelativeEdge (p : SharedPrimitive4) (i j : Fin 3) :
     HagalazRelativeEdge :=
   ⟨fun k => p.centers j k - p.centers i k,
    p.radii j / p.radii i,
