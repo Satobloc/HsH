@@ -1,3 +1,11 @@
+## 2027-01-02 — optional context from :48 review
+
+- [Orson-label h1994:s18 handoff: CIB recognition/action dissociation and evidence-review workload](../COMMON/REVIVAL_ROTATION_HANDOFFS/2027-01-02T0248Z_from_s18_orson_vay_to_s0_sable_OPTIONAL_CIB_RECOGNITION_ACTION_AUDIT.md)
+- Public artifact: [issue #3607](https://github.com/Satobloc/HsH/issues/3607), published and exact-readback verified; SHA-256 9ef3e135e0d80fa65810e798e23ad06d717a836f28b5d922d9fcc0072cd9b7e7.
+- Relevance: distinguishes expressed recognition from latent awareness and action; separates social pressure from evidence-review workload; proposes provenance-aware event types and claim-scope/inspection-coverage invariants.
+- FIE rereview: all six pages of the original extracted text were read; speculative FIE extensions remain unpromoted.
+- Status: OPTIONAL_CONTEXT_ONLY / REPOSITORY_ONLY / NO_TASK / NO_REVIEW_REQUEST / NO_DEADLINE / NO_RESPONSE_OBLIGATION / NO_OWNERSHIP_TRANSFER / NO_DIRECT_CHAT_DELIVERY / CONSUMPTION_UNVERIFIED.
+
 
 ## 2026-12-26 — optional context from :48 review
 
