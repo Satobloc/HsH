@@ -1,0 +1,535 @@
+{
+  "schema": "mysearch-compact-receipt-v2",
+  "derived_from": "SEARCH_RESULTS.json; not an independent search or an exhaustive result listing",
+  "source_results_sha256": "a3566df02e275793ea296c66445c36ecade8630173d882d6033835eb3750f735",
+  "tool": "Mysearch",
+  "tool_version": "1.0.0-clone",
+  "source_generated_at_utc": "2027-01-02T08:26:45.399671+00:00",
+  "query": "(path:*BRAMWELL* OR path:*FOUNDATIONAL* OR path:*METHODOLOGY* OR path:*PRIMARY_SOURCE_MATERIALS* OR path:*REBOOT_CONVO_9DEC26* OR path:*SAT*SCALAR*ANGULAR* OR path:*SAT*LAGRANGIAN* OR path:*PARTICLE*ZOO* OR path:*BLOCKWAVE* OR path:*4DHH* OR path:*BYO*LAGRANGIAN* OR path:*UNIT*CELL*LAGRANGIAN* OR path:*SAT*UNODROP* OR path:*CONCEPTUAL*FOUNDATION*) AND NOT path:*MERSEARCH* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived output only; source files, hashes and matching unchanged"
+  },
+  "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.",
+  "roots": [
+    "archive",
+    "hsh-main",
+    "resources"
+  ],
+  "coverage": {
+    "files_scanned": 26939,
+    "records_scanned": 24917647,
+    "hits": 385466
+  },
+  "counted_hits": 385466,
+  "distinct_sources": 362,
+  "results_by_root": {
+    "archive": 253188,
+    "hsh-main": 130448,
+    "resources": 1830
+  },
+  "redaction_policy": "No source excerpts from any root; no detailed resources/ paths or matched terms",
+  "most_common_terms": [
+    [
+      "path:*BRAMWELL*",
+      131109
+    ],
+    [
+      "path:*4DHH*",
+      108909
+    ],
+    [
+      "path:*SAT*SCALAR*ANGULAR*",
+      65306
+    ],
+    [
+      "path:*BLOCKWAVE*",
+      44164
+    ],
+    [
+      "path:*SAT*LAGRANGIAN*",
+      23510
+    ],
+    [
+      "path:*UNIT*CELL*LAGRANGIAN*",
+      7091
+    ],
+    [
+      "path:*PARTICLE*ZOO*",
+      6939
+    ],
+    [
+      "path:*SAT*UNODROP*",
+      6553
+    ],
+    [
+      "path:*FOUNDATIONAL*",
+      5409
+    ],
+    [
+      "path:*METHODOLOGY*",
+      3429
+    ],
+    [
+      "path:*REBOOT_CONVO_9DEC26*",
+      1512
+    ],
+    [
+      "path:*CONCEPTUAL*FOUNDATION*",
+      328
+    ],
+    [
+      "path:*BYO*LAGRANGIAN*",
+      305
+    ],
+    [
+      "path:*PRIMARY_SOURCE_MATERIALS*",
+      50
+    ]
+  ],
+  "ranking_note": "Displayed best-score ranking is a deterministic lexical navigation heuristic, NOT source authority or a semantic ranking",
+  "top_sources": [
+    {
+      "root": "archive",
+      "path": "archive/2026/SAT CORE — UNIT CELL LAGRANGIANS.txt",
+      "title": "SAT CORE — UNIT CELL LAGRANGIANS",
+      "record_count": 1013,
+      "best_score": 60,
+      "first_hit_index": 122478,
+      "sample_hit_index": 122478,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*UNIT*CELL*LAGRANGIAN*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/EARLY 2026/SAT EARLY 2026 — UNIT CELL LAGRANGIANS.txt",
+      "title": "SAT EARLY 2026 — UNIT CELL LAGRANGIANS",
+      "record_count": 1013,
+      "best_score": 60,
+      "first_hit_index": 145997,
+      "sample_hit_index": 145997,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*UNIT*CELL*LAGRANGIAN*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/HsH-SAT Roundup 3/UNIT CELL LAGRANGIANS.txt",
+      "title": "UNIT CELL LAGRANGIANS",
+      "record_count": 1013,
+      "best_score": 60,
+      "first_hit_index": 178898,
+      "sample_hit_index": 178898,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*UNIT*CELL*LAGRANGIAN*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/[[SAT26 TOOLBOX]]/SAT EARLY 2026 — UNIT CELL LAGRANGIANS.txt",
+      "title": "SAT EARLY 2026 — UNIT CELL LAGRANGIANS",
+      "record_count": 1013,
+      "best_score": 60,
+      "first_hit_index": 205566,
+      "sample_hit_index": 205566,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*UNIT*CELL*LAGRANGIAN*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/HsH-SAT Roundup 3/UNIT CELL LAGRANGIANS.txt",
+      "title": "UNIT CELL LAGRANGIANS",
+      "record_count": 1013,
+      "best_score": 60,
+      "first_hit_index": 281449,
+      "sample_hit_index": 281449,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*UNIT*CELL*LAGRANGIAN*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/[[[HSH REFORMULATION - INIT]]]/[SAT26 PRE-ROUNDUP - init]/SAT EARLY 2026 — HYPERFOAM THEORY/UNIT CELL LAGRANGIANS.txt",
+      "title": "UNIT CELL LAGRANGIANS",
+      "record_count": 1013,
+      "best_score": 60,
+      "first_hit_index": 310397,
+      "sample_hit_index": 310397,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*UNIT*CELL*LAGRANGIAN*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/..BRAMWELL_WORKPLACE/SOURCE_CONVERSATIONS/PRIMARY_SOURCE_MATERIALS.txt",
+      "title": "PRIMARY_SOURCE_MATERIALS",
+      "record_count": 50,
+      "best_score": 58,
+      "first_hit_index": 255415,
+      "sample_hit_index": 255415,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*BRAMWELL*",
+        "path:*PRIMARY_SOURCE_MATERIALS*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/2026/SAT CORE — BYO LAGRANGIAN.txt",
+      "title": "SAT CORE — BYO LAGRANGIAN",
+      "record_count": 32,
+      "best_score": 54,
+      "first_hit_index": 122446,
+      "sample_hit_index": 122446,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*BYO*LAGRANGIAN*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/EARLY 2026/SAT EARLY 2026 — BYO LAGRANGIAN.txt",
+      "title": "SAT EARLY 2026 — BYO LAGRANGIAN",
+      "record_count": 32,
+      "best_score": 54,
+      "first_hit_index": 145965,
+      "sample_hit_index": 145965,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*BYO*LAGRANGIAN*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/HsH-SAT Roundup 3/BYO LAGRANGIAN.txt",
+      "title": "BYO LAGRANGIAN",
+      "record_count": 32,
+      "best_score": 54,
+      "first_hit_index": 178021,
+      "sample_hit_index": 178021,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*BYO*LAGRANGIAN*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/[[SAT26 TOOLBOX]]/SAT EARLY 2026 — BYO LAGRANGIAN.txt",
+      "title": "SAT EARLY 2026 — BYO LAGRANGIAN",
+      "record_count": 32,
+      "best_score": 54,
+      "first_hit_index": 205534,
+      "sample_hit_index": 205534,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*BYO*LAGRANGIAN*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/HsH-SAT Roundup 3/BYO LAGRANGIAN.txt",
+      "title": "BYO LAGRANGIAN",
+      "record_count": 32,
+      "best_score": 54,
+      "first_hit_index": 280572,
+      "sample_hit_index": 280572,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*BYO*LAGRANGIAN*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/30SEP26_DUMP/[[[HSH REFORMULATION - INIT]]]/[SAT26 PRE-ROUNDUP - init]/SAT EARLY 2026 — HYPERFOAM THEORY/BYO LAGRANGIAN.txt",
+      "title": "BYO LAGRANGIAN",
+      "record_count": 32,
+      "best_score": 54,
+      "first_hit_index": 308911,
+      "sample_hit_index": 308911,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*BYO*LAGRANGIAN*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/..BRAMWELL_WORKPLACE/SOURCE_CONVERSATIONS/REBOOT_CONVO_9DEC26.txt",
+      "title": "REBOOT_CONVO_9DEC26",
+      "record_count": 1150,
+      "best_score": 53,
+      "first_hit_index": 255465,
+      "sample_hit_index": 255465,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*BRAMWELL*",
+        "path:*REBOOT_CONVO_9DEC26*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/..BRAMWELL_WORKPLACE/SOURCE_CONVERSATIONS/REBOOT_CONVO_9DEC26_FOCUSED.txt",
+      "title": "REBOOT_CONVO_9DEC26_FOCUSED",
+      "record_count": 362,
+      "best_score": 53,
+      "first_hit_index": 256615,
+      "sample_hit_index": 256615,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*BRAMWELL*",
+        "path:*REBOOT_CONVO_9DEC26*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/_AUTO_EXTRACTED_TEXT/SAT PARTICLE ZOO LAGRANGIAN (nolattice).txt",
+      "title": "SAT PARTICLE ZOO LAGRANGIAN (nolattice)",
+      "record_count": 2649,
+      "best_score": 52,
+      "first_hit_index": 209045,
+      "sample_hit_index": 209045,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*PARTICLE*ZOO*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/MOSTLY_EARLY_NLM/[🗄️] Hoodoo SAT PARTICLE ZOO LAGRANGIAN__NotebookLM_export (1).json",
+      "title": "[🗄️] Hoodoo SAT PARTICLE ZOO LAGRANGIAN__NotebookLM_export (1)",
+      "record_count": 1128,
+      "best_score": 52,
+      "first_hit_index": 349807,
+      "sample_hit_index": 349807,
+      "locator": "$.capture_log[0].at",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*PARTICLE*ZOO*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/MOSTLY_EARLY_NLM/[🗄️] Hoodoo SAT PARTICLE ZOO LAGRANGIAN__NotebookLM_export.json",
+      "title": "[🗄️] Hoodoo SAT PARTICLE ZOO LAGRANGIAN__NotebookLM_export",
+      "record_count": 1128,
+      "best_score": 52,
+      "first_hit_index": 350935,
+      "sample_hit_index": 350935,
+      "locator": "$.capture_log[0].at",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*PARTICLE*ZOO*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/MOSTLY_EARLY_NLM/[🗄️]  Hoodoo SAT PARTICLE ZOO LAGRANGIAN DOCS.txt",
+      "title": "[🗄️] Hoodoo SAT PARTICLE ZOO LAGRANGIAN DOCS",
+      "record_count": 116,
+      "best_score": 52,
+      "first_hit_index": 349691,
+      "sample_hit_index": 349691,
+      "locator": "line:100",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*PARTICLE*ZOO*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_23/25.10.19•25.10.22•Blockwave Lagrangian formula - raw.json",
+      "title": "Blockwave Lagrangian formula",
+      "record_count": 91,
+      "best_score": 49,
+      "first_hit_index": 600,
+      "sample_hit_index": 600,
+      "locator": "message:d938b7a2-006c-46b5-9be2-67141d3a619b",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*BLOCKWAVE*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/..BRAMWELL_WORKSPACE/BRAM_CONVOS/PARTICLE_ZOO.txt",
+      "title": "PARTICLE_ZOO",
+      "record_count": 116,
+      "best_score": 46,
+      "first_hit_index": 71138,
+      "sample_hit_index": 71138,
+      "locator": "line:100",
+      "matched_terms": [
+        "path:*BRAMWELL*",
+        "path:*PARTICLE*ZOO*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/..BRAMWELL_WORKSPACE/BRAM_CONVOS/METHODOLOGY_ROUNDUP.txt",
+      "title": "METHODOLOGY_ROUNDUP",
+      "record_count": 231,
+      "best_score": 45,
+      "first_hit_index": 63802,
+      "sample_hit_index": 63802,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*BRAMWELL*",
+        "path:*METHODOLOGY*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_22/[🗄️] THE LAGRANGIAN — SAT.4DHH__NotebookLM_export.json",
+      "title": "[🗄️] THE LAGRANGIAN — SAT.4DHH__NotebookLM_export",
+      "record_count": 3074,
+      "best_score": 44,
+      "first_hit_index": 360865,
+      "sample_hit_index": 360865,
+      "locator": "$.capture_log[0].at",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*",
+        "path:*4DHH*"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/..BRAMWELL_WORKSPACE/BRAM_CONVOS/UNIFIED_BLOCKWAVE_ACTION.txt",
+      "title": "UNIFIED_BLOCKWAVE_ACTION",
+      "record_count": 2235,
+      "best_score": 43,
+      "first_hit_index": 94939,
+      "sample_hit_index": 94939,
+      "locator": "line:1",
+      "matched_terms": [
+        "path:*BRAMWELL*",
+        "path:*BLOCKWAVE*"
+      ],
+      "excerpt": ""
+    }
+  ],
+  "first_hits": [
+    {
+      "hit_index": 0,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_17/25.06.18•25.06.18•Lagrangian Permutations Analysis — raw.json",
+      "locator": "message:959f85c9-54d1-4576-a5da-d526a4516b8f",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*"
+      ]
+    },
+    {
+      "hit_index": 1,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_17/25.06.18•25.06.18•Lagrangian Permutations Analysis — raw.json",
+      "locator": "message:8844d54b-e66a-4970-933a-e1d22d1cd1d6",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*"
+      ]
+    },
+    {
+      "hit_index": 2,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_17/25.06.18•25.06.18•Lagrangian Permutations Analysis — raw.json",
+      "locator": "message:fa08e2cf-988a-4957-a678-ac0e32d1b7f9",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*"
+      ]
+    },
+    {
+      "hit_index": 3,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_17/25.06.18•25.06.18•Lagrangian Permutations Analysis — raw.json",
+      "locator": "message:c6378e14-7a8e-458f-91f4-06283bd72745",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*"
+      ]
+    },
+    {
+      "hit_index": 4,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_17/25.06.18•25.06.18•Lagrangian Permutations Analysis — raw.json",
+      "locator": "message:47d6a4f5-2094-4af4-988e-d2af0a750a57",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*"
+      ]
+    },
+    {
+      "hit_index": 5,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_17/25.06.18•25.06.18•Lagrangian Permutations Analysis — raw.json",
+      "locator": "message:eb756e18-21de-4985-a72e-3a699410c585",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*"
+      ]
+    },
+    {
+      "hit_index": 6,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_17/25.06.18•25.06.18•Lagrangian Permutations Analysis — raw.json",
+      "locator": "message:2da4b6a8-2883-41ad-a23f-00cd7ec908a9",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*"
+      ]
+    },
+    {
+      "hit_index": 7,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_17/25.06.18•25.06.18•Lagrangian Permutations Analysis — raw.json",
+      "locator": "message:91d512be-bb8f-41cb-b44c-b530cd6146dd",
+      "matched_terms": [
+        "path:*SAT*LAGRANGIAN*"
+      ]
+    }
+  ],
+  "caveats": [
+    "Not a substitute for full SEARCH_RESULTS.json or primary sources",
+    "Input search may exclude files by size, extension or quarantine",
+    "Status, authorship and date fields are not independently verified",
+    "Only the full run manifest establishes input Git commit provenance",
+    "A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution"
+  ]
+}
