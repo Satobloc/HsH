@@ -1,3 +1,4 @@
+import HsHVerification.TangLoomProjectionBridge
 import HsHVerification.KelvinContourCoordinates
 import HsHVerification.ArchiveEQ0001
 import HsHVerification.ArchiveEQ0002
