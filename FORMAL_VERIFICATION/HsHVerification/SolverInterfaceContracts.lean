@@ -134,12 +134,12 @@ structure HagalazRelativeEdge where
   scaleRatio : ℝ
   frameMap : Mat4
 
-/-- Derive an endpoint-relative edge from the shared primitive. -/
+/-- Derive a source-defined Hagalaz relative edge from the shared primitive. -/
 def hagalazRelativeEdge (p : SharedPrimitive4) (i j : Fin 3) :
     HagalazRelativeEdge :=
   ⟨fun k => p.centers j k - p.centers i k,
    p.radii j / p.radii i,
-   endpointFrameComparison (p.frames i) (p.frames j)⟩
+   hagalazFrameMap (p.frames i) (p.frames j)⟩
 
 /-- Geometric/numerical statuses are separate channels. -/
 inductive CarrierGeometryStatus
