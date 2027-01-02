@@ -1,34 +1,34 @@
 {
-  "request_id": "workshop-relay-48-ariadne-sat-full-model-source-recovery-20261225t0144z-001",
-  "requester": "Workshop Relay :48 / Ariadne deterministic routing label only; source-grounded assistant execution, not authenticated historical Ariadne",
-  "requested_at": "2026-12-25T01:44:00Z",
+  "request_id": "workshop-relay-24-ariadne-h1999-s3-sat-hsh-lagrangian-source-recovery-20270102t082114z-001",
+  "requester": "Workshop Relay :24 / Ariadne deterministic routing label only; this thread is source-grounded assistant work, not an authenticated Ariadne instance",
+  "requested_at": "2027-01-02T08:21:14Z",
   "repositories": [
     "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
     "Satobloc/HsH",
     "Satobloc/HSH_RESOURCES"
   ],
-  "query": "(name:*Unodrop* OR path:*Unodrop* OR (author:user AND ((Unodrop NEAR/16 (Lagrangian OR action OR equation)) OR (4DHH NEAR/16 (Lagrangian OR action OR hyperhelix OR worldline)) OR (Blockwave NEAR/16 (Lagrangian OR action OR timesheet OR \"w=ct\")) OR (\"Unit Cell\" NEAR/16 (Lagrangian OR action OR overlap OR rotation)) OR (\"SAT Particle Zoo\" NEAR/16 (Lagrangian OR action OR particle)))) OR ((path:*SAT*O* OR path:*SAT4D* OR path:*Blockwave* OR path:*Unit*Cell* OR path:*Lagrangian*) AND (math:L OR math:theta OR math:gamma OR math:kappa OR action OR Lagrangian))) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
-  "purpose": "Recover source-faithful equation sets for a working full SAT model, prioritizing the standalone Unodrop construction and distinct 4DHH, Blockwave, Unit Cell Lagrangian, and SAT Particle Zoo Lagrangian families. Search all three permitted repositories. Preserve each original artifact and exact source SHA/date, source repository/commit/path, conversation ID/message UUID, outer role, timestamp, parent/child context, verbatim equations, variable definitions, units, signature, action/Lagrangian and assumptions. Separate Nathan Direct source from assistant reconstruction, NotebookLM-derived summaries, historical SAT-O and later corrections. Do not collapse competing constructions or import a lattice/Z3 gate. Identify the natural central action/equation of each viable family and map missing source context. This is source recovery and model-construction preparation, not physical validation or theory promotion.",
+  "query": "((name:*HsH* OR path:*HsH* OR name:*HSH* OR path:*HSH* OR name:*Bramwell* OR path:*Bramwell* OR name:*4DHH* OR path:*4DHH*) OR (author:user AND ((\"H(s)H\" NEAR/16 (Lagrangian OR action OR equation OR worldline OR worldtube OR superhelix OR timesheet)) OR (HsH NEAR/16 (Lagrangian OR action OR equation OR worldline OR worldtube OR superhelix OR timesheet)) OR (4DHH NEAR/16 (Lagrangian OR action OR equation OR worldline OR worldtube OR superhelix)) OR (Bramwell NEAR/16 (Lagrangian OR action OR equation OR worldline OR worldtube)))) OR ((path:*CONVOS* OR path:*LONG_CONVOS* OR path:*SAT_CONVOS*) AND (\"H(s)H\" OR HsH OR 4DHH OR worldtube) AND (Lagrangian OR action OR worldline OR worldtube OR superhelix OR timesheet))) AND NOT path:*MERSEARCH_REQUEST* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "purpose": "Recover and triage the source lineage needed to correct the 2027 consolidated SAT/H(s)H theory document, with this thread focused on Lagrangian derivations. Search the two current Bramwell workspaces and recover older 2023-2025 archive files labelled H(s)H/HsH plus recent and older HsH-root/CONVOS discussions. Identify the actual core worldline/ER-bridge/thickened-tube construction; distinguish UI as a trajectory generator from the Lagrangian measure; recover original SAT/4DHH/Blockwave/Unit Cell/Particle Zoo actions and their subsequent corrections. Preserve exact repository/path/blob SHA/source commit/date, conversation ID/message UUID, outer role, timestamp, parent/child context and verbatim equations. Separate Nathan Direct, historical source, assistant reconstruction, standard reference, proposal and actual independent measurement. Do not collapse competing constructions, reintroduce the retired lattice or Z3 gate, or promote unsupported claims. Search is source recovery and derivation preparation, not physical validation or theory promotion.",
   "preferred_outputs": [
     "request-scoped RUN_MANIFEST.json and compact SEARCH_RECEIPT.json/.md",
-    "exact source locators, immutable blob SHAs, source commits, conversation IDs, message UUIDs, outer roles, UTC timestamps and adjacent context",
-    "verbatim original equations and Lagrangians with definitions, dimensions, units, metric/signature and stated assumptions",
-    "separate source-versus-assistant-reconstruction/correction crosswalk",
-    "distinct model-family inventory for Unodrop, 4DHH, Blockwave, Unit Cell and SAT Particle Zoo",
-    "first-extant dates and duplicate/snapshot/derivative relationships",
-    "three-repository coverage, exact source commits, exclusions and compact-receipt limitations"
+    "exact source locators, immutable blob SHAs, source commits, dates, conversation IDs, message UUIDs, outer roles, UTC timestamps and adjacent context",
+    "verbatim Lagrangians/actions, Euler-Lagrange derivations if present, variable definitions, dimensions, units, metric/signature and stated assumptions",
+    "source-versus-assistant-reconstruction/correction crosswalk",
+    "separate inventory for H(s)H/HsH-labelled 2023-2025 files, Bramwell workspace documents, HsH root files and CONVOS discussions",
+    "UI generator versus action/measure distinction and explicit worldline-to-tube/timesheet projection or composition maps where sourced",
+    "first-extant dates, duplicate/snapshot/derivative relationships, search coverage, exclusions and compact-receipt limitations"
   ],
   "exclusions": [
     "Preserve default PRIOR_ART and QUARANTINE exclusions",
     "Exclude prior Mersearch request outputs and published submissions",
     "Do not treat author:user alone as proof of Nathan authorship; inspect raw message context and parent/child provenance",
     "No raw excerpts or detailed private HSH_RESOURCES paths/content in public output",
-    "No invented physical fixture, data-free physical calculation, CODATA fit, parameter fit, prediction or independent measurement",
-    "No new tooling, branch, PR, BEDROCK change, theory promotion, paper-gate advancement or scheduler/task modification"
+    "No invented physical fixtures, measurements, data-free physical numerical demonstrations, CODATA fits, parameter fits, predictions or independent measurements",
+    "No new tooling, Git branch/ref, PR, BEDROCK theory promotion, paper-gate advancement or scheduler/task modification"
   ],
   "lane": 1,
-  "previous_request_id": "workshop-relay-48-calder-proton-electron-B-holonomy-source-recovery-20261224t0350z-001",
-  "previous_request_disposition": "COMPLETED_VERIFIED: exact request commit 736335f49fc964154ea3875c1431488e5ee217a0 matched Lane 1 Mersearch bridge run 51504243905; job 159169966491 and all three repository checkouts, Mersearch, manifest, compact receipts and publication steps succeeded. Request-scoped RUN_MANIFEST.json and both compact receipts were independently fetched.",
-  "supersedes_previous_request_only_after_verified_completion": true,
+  "previous_request_id": "workshop-relay-48-ariadne-sat-full-model-source-recovery-20261225t0144z-001",
+  "previous_request_disposition": "FAILED_PRESERVED: request commit 1f49b7d378f5b1fbd459dba5c2f8cb9877fef26a matched Lane 1 Mersearch Request Bridge run 51704094857, job 160078354756. The job completed failure after the runner received a shutdown signal at 2026-12-25T14:31:40Z during Run Mersearch; no request-scoped manifest/receipts or workflow artifacts exist. This new request is a distinct, narrower source-recovery query explicitly requested by the user; the prior request remains preserved in Git history.",
+  "supersedes_previous_request_only_after_verified_completion": false,
   "status": "requested"
 }
