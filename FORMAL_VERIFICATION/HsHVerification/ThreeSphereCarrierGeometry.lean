@@ -37,7 +37,6 @@ structure Vec4 where
   x₂ : ℝ
   x₃ : ℝ
   x₄ : ℝ
-  deriving DecidableEq, Repr
 
 def add4 (x y : Vec4) : Vec4 :=
   ⟨x.x₁ + y.x₁, x.x₂ + y.x₂, x.x₃ + y.x₃, x.x₄ + y.x₄⟩
@@ -130,16 +129,14 @@ lemma sub4_decompose (x o c : Vec4) :
   cases x
   cases o
   cases c
-  simp [sub4, add4]
-  ring
+  simp [sub4, add4] <;> ring
 
 lemma sub4_sub4 (x y z : Vec4) :
     sub4 x z = sub4 (sub4 x y) (sub4 z y) := by
   cases x
   cases y
   cases z
-  simp [sub4]
-  ring
+  simp [sub4] <;> ring
 
 /-- A circumcenter witness in the affine plane of the three shell centers.
 The coefficients explicitly certify that the center lies in that plane. -/
@@ -201,15 +198,16 @@ theorem commonSphereLocus_iff_normal_offset
       exact h₃.trans h₁.symm
     have h₂center : normSq4 (sub4 a u) = normSq4 a := by
       rw [← ho₂]
-      exact o.equidistant₂
+      exact o.equidistant₂.symm
     have h₃center : normSq4 (sub4 a v) = normSq4 a := by
       rw [← ho₃]
-      exact o.equidistant₃
+      exact o.equidistant₃.symm
     rw [normSq4_sub] at h₂dist h₃dist h₂center h₃center
     rw [hx₁, dot4_add_left] at h₂dist h₃dist
     have hu : dot4 w u = 0 := by nlinarith [h₂dist, h₂center]
     have hv : dot4 w v = 0 := by nlinarith [h₃dist, h₃center]
     have hwa : dot4 w a = 0 := by
+      change dot4 w (sub4 o.center c₁) = 0
       rw [o.center_in_plane]
       simp [dot4_add_right, dot4_smul_right, hu, hv]
     have h₁' : normSq4 (add4 w a) = R ^ 2 := by
@@ -264,7 +262,7 @@ inductive ExactMarginClass
   | negative
   deriving DecidableEq, Repr
 
-def classifyExactMargin (m : ℝ) : ExactMarginClass :=
+noncomputable def classifyExactMargin (m : ℝ) : ExactMarginClass :=
   if 0 < m then .positive else if m = 0 then .zero else .negative
 
 theorem classifyExactMargin_positive (m : ℝ) (h : 0 < m) :
@@ -284,20 +282,58 @@ theorem classifyExactMargin_negative (m : ℝ) (h : m < 0) :
 theorem carrierMargin_pos_iff (R r_c : ℝ)
     (hR : 0 < R) (hrc : 0 ≤ r_c) :
     0 < carrierMarginSquared R r_c ↔ r_c < R := by
-  unfold carrierMarginSquared
-  constructor <;> nlinarith
+  have hsum : 0 < R + r_c := add_pos_of_pos_of_nonneg hR hrc
+  have hfactor : carrierMarginSquared R r_c = (R - r_c) * (R + r_c) := by
+    unfold carrierMarginSquared
+    ring
+  constructor
+  · intro hm
+    by_contra hnot
+    have hle : R ≤ r_c := le_of_not_gt hnot
+    have hnonpos : (R - r_c) * (R + r_c) ≤ 0 :=
+      mul_nonpos_of_nonpos_of_nonneg (sub_nonpos.mpr hle) (le_of_lt hsum)
+    rw [← hfactor] at hnonpos
+    linarith
+  · intro hlt
+    rw [hfactor]
+    exact mul_pos (sub_pos.mpr hlt) hsum
 
 theorem carrierMargin_zero_iff (R r_c : ℝ)
     (hR : 0 < R) (hrc : 0 ≤ r_c) :
     carrierMarginSquared R r_c = 0 ↔ r_c = R := by
-  unfold carrierMarginSquared
-  constructor <;> nlinarith
+  have hsum : 0 < R + r_c := add_pos_of_pos_of_nonneg hR hrc
+  have hfactor : carrierMarginSquared R r_c = (R - r_c) * (R + r_c) := by
+    unfold carrierMarginSquared
+    ring
+  constructor
+  · intro hm
+    rw [hfactor] at hm
+    rcases mul_eq_zero.mp hm with hdiff | hsumZero
+    · linarith
+    · exact False.elim (ne_of_gt hsum hsumZero)
+  · intro h
+    rw [h]
+    unfold carrierMarginSquared
+    ring
 
 theorem carrierMargin_neg_iff (R r_c : ℝ)
     (hR : 0 < R) (hrc : 0 ≤ r_c) :
     carrierMarginSquared R r_c < 0 ↔ R < r_c := by
-  unfold carrierMarginSquared
-  constructor <;> nlinarith
+  have hsum : 0 < R + r_c := add_pos_of_pos_of_nonneg hR hrc
+  have hfactor : carrierMarginSquared R r_c = (R - r_c) * (R + r_c) := by
+    unfold carrierMarginSquared
+    ring
+  constructor
+  · intro hm
+    by_contra hnot
+    have hle : r_c ≤ R := le_of_not_gt hnot
+    have hnonneg : 0 ≤ (R - r_c) * (R + r_c) :=
+      mul_nonneg (sub_nonneg.mpr hle) (le_of_lt hsum)
+    rw [← hfactor] at hnonneg
+    linarith
+  · intro hlt
+    rw [hfactor]
+    exact mul_neg_of_neg_of_pos (sub_neg.mpr hlt) hsum
 
 #print axioms commonSphereLocus_iff_normal_offset
 #print axioms carrierRadius_sq
