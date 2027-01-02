@@ -585,3 +585,48 @@ theorem oblique_semiaxis_forms_agree_of_complement
 #print axioms oblique_semiaxis_forms_agree_of_complement
 
 end HsHVerification.RavelObliqueSliceAngleConvention
+
+
+/-!
+## Opposed-contour measurement transform
+
+The Nature Physics finite-core experiment defines the centerline displacement
+and core-radius channels from two opposed contour readouts at the same
+(axial-position, time) sample:
+  eta = (r0 - rPi) / 2
+  a   = (r0 + rPi) / 2
+
+The inverse formulas below are exact algebraic consequences of those
+definitions. They do not establish circular cross-sections, reconstruct an
+arbitrary non-axisymmetric contour, validate camera calibration, or identify
+a fluid-vortex core with an H(s)H matter worldtube.
+-/
+
+namespace HsHVerification.RavelOpposedContourReadout
+
+/-- Map two opposed contour coordinates to (radius, centerline displacement). -/
+def readout (r0 rPi : ℝ) : ℝ × ℝ :=
+  ((r0 + rPi) / 2, (r0 - rPi) / 2)
+
+/-- Reconstruct the opposed contour coordinates from (radius, displacement). -/
+def reconstruct (a eta : ℝ) : ℝ × ℝ :=
+  (a + eta, a - eta)
+
+/-- The reconstructed contour pair returns the original two readout channels. -/
+theorem readout_reconstruct (a eta : ℝ) :
+    readout (reconstruct a eta).1 (reconstruct a eta).2 = (a, eta) := by
+  simp [readout, reconstruct]
+  <;> ring
+
+/-- The two-channel readout exactly recovers its opposed contour coordinates. -/
+theorem reconstruct_readout (r0 rPi : ℝ) :
+    reconstruct (readout r0 rPi).1 (readout r0 rPi).2 = (r0, rPi) := by
+  ext <;> simp [readout, reconstruct]
+  <;> ring
+
+#eval readout (reconstruct (3 : ℝ) (2 : ℝ))
+
+#print axioms readout_reconstruct
+#print axioms reconstruct_readout
+
+end HsHVerification.RavelOpposedContourReadout
