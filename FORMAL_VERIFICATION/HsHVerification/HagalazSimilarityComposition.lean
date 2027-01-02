@@ -3,57 +3,21 @@ import Mathlib
 /-!
 # Hagalaz framed-sphere similarity composition
 
-Selective port of the verified algebraic core from
-`FORMAL_VERIFICATION/HsHVerification/NadirAffineTranslationQuotient.lean`
-on PR #1189:
-- source branch `research/nadir-affine-translation-quotient-20261101t0324z`
+Selective port of the verified algebraic core from PR #1189:
 - source commit `9edbe0044f571b37174dd0b1d7e703e3fd45d7ad`
 - source blob `4f1517108c27f5abf93e1a0d62ec40e26f10784b`
-- exact-head Lean run `#46918299090`, success, full build 8,964 jobs.
+- exact-head Lean run `#46918299090`: SUCCESS, 8,964 full-build jobs.
 
-The original source is
-`HSH_RESOURCES/REDISCOVERED/rotoexpando_geometry_definition.tex`,
+Primary source: `HSH_RESOURCES/REDISCOVERED/rotoexpando_geometry_definition.tex`,
 blob `5c21c6152482249e4432ded423b0040e70fc8b4f`, dated 2026-09-11.
-It defines framed spheres and the relative map
+It defines framed spheres and
 `x ↦ c_j + (r_j/r_i) F_j F_i^{-1}(x-c_i)`.
 
-Scope limits are retained: this is conditional algebra over invertible
-linear frames and nonzero (or explicitly positive) radii. It does not prove
-the missing nested-helix-to-framed-sphere map, SO(4) frame realization,
-path-ordered transport, or a physical H(s)H identification. The Run 141
-Frobenius residual and other later sandbox additions are deliberately not
-included in this selective port.
--/
-
-import Mathlib
-
-/-!
-# Hagalaz framed-sphere similarity composition and affine translation quotient
-
-Primary historical source:
-* `HSH_RESOURCES/REDISCOVERED/rotoexpando_geometry_definition.tex`,
-  blob `5c21c6152482249e4432ded423b0040e70fc8b4f`, dated 2026-09-11,
-  byline Nathan McKnight and collaborators. It defines framed spheres,
-  relative scale/frame data, the Hagalaz tuple, and the map
-  `x ↦ c_j + σ Q (x - c_i)`. The manuscript explicitly says it is not
-  assumed to be a physical theory, Hagalaz is optional shorthand with no
-  independent ontology, and the nested-helix-to-framed-sphere map remains
-  undefined.
-
-Sandbox sources:
-* `RUN_141_GAUGE_SAFE_HAGALAZ_TRIANGLE_RESIDUAL.md`, blob
-  `8b5b8768527dfff5b198e324b2f823257889f385`, document date 2026-09-26,
-  status SANDBOXED; author/outer role is not authenticated.
-* `PLAYGROUND_004_30SEP_RECOVERY_COLLISION.md`, blob
-  `e56b9cfffc4aa7a76b7302d6f1a66ad2ac2d4e4f`, assistant-generated
-  reconstruction.
-* `RUN_077_LITERAL_HAGALAZ_COMPOSITION.md`, blob
-  `a106e8328345534d74460b17196d4ab35a4b06bf`, assistant sandbox.
-
-This module proves only conditional algebraic statements. It does not
-establish the missing nested-helix-to-framed-sphere map, SO(4) orthogonality
-conditions, a physical worldtube, a responsive-medium law, a measured
-observable, or the truth/authorship of the sandbox premises.
+The port keeps the source's epistemic limits. It proves conditional algebra
+for invertible linear frames and nonzero/positive radii. It does not establish
+the missing nested-helix-to-framed-sphere map, SO(4) realization of a given
+frame history, path-ordered transport, or any physical H(s)H identification.
+The Run 141 Frobenius residual and other later sandbox results are not included.
 -/
 
 namespace HsHVerification.HagalazSimilarityComposition
