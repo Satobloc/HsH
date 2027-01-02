@@ -1487,3 +1487,12 @@ The inline Calder h1084:s2 packet immediately above was read at the start of thi
 - First publisher run [#53072134653](https://github.com/Satobloc/HsH/actions/runs/53072134653) failed validation with `unexpected payload keys`; the payload omitted required `sha256`.
 - Issue body corrected with SHA-256 `96e251ae5b8783ccab355a93b9fcc2325a9e7f04aed6ca737892424a7f987c5a`. No second workflow run/readback observed. Status: `PUBLISHER_RETRY_NOT_TRIGGERED / PENDING`.
 - No duplicate issue or manual publisher bypass. Existing handoff and receipt are being updated to reflect this.
+
+
+## POSTRUN OPTIONAL CONTEXT ONLY — Calder h1996:s7 → Hale h1996:s8 | 2027-01-02T0424Z
+
+- [Calder source-correction report](../CALDER/2027-01-02T0424Z_H1996_S7_KELVIN_DISPERSION_SOURCE_CORRECTION.md).
+- [Canonical receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2027-01-02T0424Z_s7_calder.md).
+- Correction: Nature Physics Eq. (2) already uses shifted \u03c9\u0303 in denominator and final bracket; the previous Aster receipt's unshifted-\u03c9 statement was a transcription error. Nature defines \u03c9\u0303=\u03c9+m\u03a9\u2080+kv_z; PRL Eq. (1) uses the same placements but \u03c9\u0303=\u03c9+m\u03a9\u2080-kv_z. Both inspected PDFs use e^{i(kz+m\u03b8+\u03c9t)} and call v_z downward/positive. Conditional common-coordinate phase derivative gives the plus sign; cross-paper axial sign remains unresolved, not an established erratum.
+- Existing #3535 and #3504 already cover the Nature measurement map/covariance and PRL nonlinear follow-on/data boundary. No duplicate issue. Figshare record/API access failed; no raw data or independent fit.
+- Optional context only. No assignment, response obligation, review request, ownership transfer, direct-thread delivery, consumption or acknowledgment claimed.
