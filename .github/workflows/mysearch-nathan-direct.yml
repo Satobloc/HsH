@@ -27,14 +27,14 @@ on:
 permissions:
   contents: write
 
-# [my-sat-hsh-foundations-20270102-01] SAT/H(s)H foundational source retrieval across three archives
+# [my-sat-hsh-hsh-geometry-20270102-02] SAT/H(s)H foundational source retrieval across three archives
 concurrency:
   group: mysearch-nathan-direct
   cancel-in-progress: false
 
 jobs:
   validate-and-acknowledge:
-    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[my-sat-hsh-foundations-20270102-01]')
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[my-sat-hsh-hsh-geometry-20270102-02]')
     runs-on: ubuntu-latest
     outputs:
       request_id: ${{ steps.request.outputs.request_id }}
@@ -50,8 +50,8 @@ jobs:
         run: |
           python - <<'PY'
           import os, re, hashlib, datetime
-          rid=os.environ["REQUEST_ID"].strip() or "my-sat-hsh-foundations-20270102-01"
-          query=os.environ["QUERY"].strip() or r'''(path:*BRAMWELL* OR path:*FOUNDATIONAL* OR path:*METHODOLOGY* OR path:*PRIMARY_SOURCE_MATERIALS* OR path:*REBOOT_CONVO_9DEC26* OR path:*SAT*SCALAR*ANGULAR* OR path:*SAT*LAGRANGIAN* OR path:*PARTICLE*ZOO* OR path:*BLOCKWAVE* OR path:*4DHH* OR path:*BYO*LAGRANGIAN* OR path:*UNIT*CELL*LAGRANGIAN* OR path:*SAT*UNODROP* OR path:*CONCEPTUAL*FOUNDATION*) AND NOT path:*MERSEARCH* AND NOT path:*PUBLISHED_SUBMISSIONS*'''
+          rid=os.environ["REQUEST_ID"].strip() or "my-sat-hsh-hsh-geometry-20270102-02"
+          query=os.environ["QUERY"].strip() or r'''((author:user AND ("one drop" OR Unodrop OR "single-file" OR standalone OR "full synthesis" OR "full theory" OR "from scratch" OR fromscratch OR "back halls" OR "star-shaped derivation" OR "loop derivation" OR "constant torqueing" OR (backbone NEAR/12 SAT) OR (closure NEAR/12 Lagrangian))) OR ("Pauli event horizon" OR "Fermi exclusion" OR (asymptotic NEAR/12 infall) OR (ER NEAR/12 Kerr) OR ("closed string" NEAR/12 worldtube) OR ("black hole" NEAR/12 conjecture) OR (Kerr NEAR/12 worldtube) OR ("event horizon" NEAR/12 worldtube))) AND NOT path:*MERSEARCH* AND NOT path:*PUBLISHED_SUBMISSIONS*'''
           if not re.fullmatch(r"my-[A-Za-z0-9._-]{1,110}",rid):
               raise SystemExit("request_id must start my- and contain only safe characters")
           if not query:
