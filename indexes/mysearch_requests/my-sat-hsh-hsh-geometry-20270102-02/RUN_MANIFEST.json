@@ -1,0 +1,69 @@
+{
+  "request_id": "my-sat-hsh-hsh-geometry-20270102-02",
+  "accepted_at_utc": "2027-01-02T09:09:20.695939+00:00",
+  "search_finished_at_utc": "2027-01-02T12:00:54.809812+00:00",
+  "tool": "Mysearch",
+  "tool_version": "1.0.0-clone",
+  "engine_source": "hsh-main/tools/mysearch/search_archive_content.py",
+  "engine_commit": "a188d73ac646efc239ba3c7d1aeaba58579f9060",
+  "engine_script_sha256": "6e6cb4499f23cd5c26ad6f11ee37c301328ed9a122de52b778143b9c3ae49ffc",
+  "query_sha256": "27b9f59ff798b2b4e888c32fd1502d0786181449e783b1a1d5dd08247cb4aad6",
+  "source_repositories": [
+    {
+      "repository": "Satobloc/HsH",
+      "commit": "a188d73ac646efc239ba3c7d1aeaba58579f9060"
+    },
+    {
+      "repository": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+      "commit": "91ea7f75da65ae6c5e9af24c105fd7ea0065d999"
+    },
+    {
+      "repository": "Satobloc/HSH_RESOURCES",
+      "commit": "ae2478bd3027bcdf6ccfa6bdaa2dd83696a7d29a"
+    }
+  ],
+  "exclusions": [
+    ".git",
+    "node_modules",
+    "__pycache__",
+    ".venv",
+    "venv",
+    "QUARANTINE",
+    "PRIOR_ART",
+    "mersearch_requests",
+    "mysearch_requests"
+  ],
+  "clone_observability": {
+    "checkout_evidence": {
+      "schema": "mysearch.checkout-evidence.v1",
+      "observed_at_utc": "2027-01-02T09:12:41.012295+00:00",
+      "request_id": "my-sat-hsh-hsh-geometry-20270102-02",
+      "checkouts": [
+        {
+          "repository": "HsH",
+          "checkout_head_sha": "a188d73ac646efc239ba3c7d1aeaba58579f9060",
+          "checkout_action": "actions/checkout@v4"
+        },
+        {
+          "repository": "SAT_THEORY_ARCHIVE_2023-25",
+          "checkout_head_sha": "91ea7f75da65ae6c5e9af24c105fd7ea0065d999",
+          "checkout_action": "actions/checkout@v4"
+        },
+        {
+          "repository": "HSH_RESOURCES",
+          "checkout_head_sha": "ae2478bd3027bcdf6ccfa6bdaa2dd83696a7d29a",
+          "checkout_action": "actions/checkout@v4"
+        }
+      ],
+      "traffic_attribution": "UNKNOWN (no Traffic observation in this workflow)"
+    },
+    "traffic_clone_count": "UNKNOWN_NOT_QUERIED",
+    "unique_cloner_count": "UNKNOWN_NOT_QUERIED"
+  },
+  "outputs": {
+    "SEARCH_RESULTS.json": "0fee7ee7abf26960d0f3206fb767372cc9793ea9afd0fd5fb60f2b5d8b6f4014",
+    "SEARCH_RESULTS.md": "d3465c5d5ca9af387fe5d0ecd85847c9e9f5785a6a2b92c03452a87c8bef33d4",
+    "SEARCH_RECEIPT.json": "520842ad6dc75c3139d243981f5c4a07c8926037b8f8761dd9fb21e9ec971837",
+    "SEARCH_RECEIPT.md": "d4b4fb1a018a7ed9f9a22b95bcd270c2039f44e0653a6069b7f28eb1068df57b"
+  }
+}

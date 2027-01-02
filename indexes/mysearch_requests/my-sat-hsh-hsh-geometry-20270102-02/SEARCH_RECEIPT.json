@@ -1,0 +1,824 @@
+{
+  "schema": "mysearch-compact-receipt-v2",
+  "derived_from": "SEARCH_RESULTS.json; not an independent search or an exhaustive result listing",
+  "source_results_sha256": "0fee7ee7abf26960d0f3206fb767372cc9793ea9afd0fd5fb60f2b5d8b6f4014",
+  "tool": "Mysearch",
+  "tool_version": "1.0.0-clone",
+  "source_generated_at_utc": "2027-01-02T12:00:52.353968+00:00",
+  "query": "((author:user AND (\"one drop\" OR Unodrop OR \"single-file\" OR standalone OR \"full synthesis\" OR \"full theory\" OR \"from scratch\" OR fromscratch OR \"back halls\" OR \"star-shaped derivation\" OR \"loop derivation\" OR \"constant torqueing\" OR (backbone NEAR/12 SAT) OR (closure NEAR/12 Lagrangian))) OR (\"Pauli event horizon\" OR \"Fermi exclusion\" OR (asymptotic NEAR/12 infall) OR (ER NEAR/12 Kerr) OR (\"closed string\" NEAR/12 worldtube) OR (\"black hole\" NEAR/12 conjecture) OR (Kerr NEAR/12 worldtube) OR (\"event horizon\" NEAR/12 worldtube))) AND NOT path:*MERSEARCH* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived output only; source files, hashes and matching unchanged"
+  },
+  "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.",
+  "roots": [
+    "archive",
+    "hsh-main",
+    "resources"
+  ],
+  "coverage": {
+    "files_scanned": 26953,
+    "records_scanned": 24947693,
+    "hits": 5925
+  },
+  "counted_hits": 5925,
+  "distinct_sources": 1133,
+  "results_by_root": {
+    "archive": 650,
+    "hsh-main": 4970,
+    "resources": 305
+  },
+  "redaction_policy": "No source excerpts from any root; no detailed resources/ paths or matched terms",
+  "most_common_terms": [
+    [
+      "Kerr",
+      3904
+    ],
+    [
+      "worldtube",
+      3454
+    ],
+    [
+      "ER",
+      3261
+    ],
+    [
+      "SAT",
+      3136
+    ],
+    [
+      "event horizon",
+      1235
+    ],
+    [
+      "black hole",
+      1081
+    ],
+    [
+      "asymptotic",
+      1069
+    ],
+    [
+      "closure",
+      1046
+    ],
+    [
+      "conjecture",
+      849
+    ],
+    [
+      "Lagrangian",
+      632
+    ],
+    [
+      "infall",
+      612
+    ],
+    [
+      "author:user",
+      526
+    ],
+    [
+      "backbone",
+      410
+    ],
+    [
+      "closed string",
+      326
+    ],
+    [
+      "Pauli event horizon",
+      298
+    ],
+    [
+      "standalone",
+      245
+    ],
+    [
+      "from scratch",
+      214
+    ],
+    [
+      "star-shaped derivation",
+      204
+    ],
+    [
+      "full theory",
+      110
+    ],
+    [
+      "one drop",
+      76
+    ],
+    [
+      "Fermi exclusion",
+      63
+    ],
+    [
+      "full synthesis",
+      24
+    ],
+    [
+      "back halls",
+      8
+    ],
+    [
+      "Unodrop",
+      8
+    ]
+  ],
+  "ranking_note": "Displayed best-score ranking is a deterministic lexical navigation heuristic, NOT source authority or a semantic ranking",
+  "top_sources": [
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/.github/workflows/mysearch-nathan-direct.yml",
+      "title": "mysearch-nathan-direct",
+      "record_count": 1,
+      "best_score": 495,
+      "first_hit_index": 3687,
+      "sample_hit_index": 3687,
+      "locator": "line:54",
+      "matched_terms": [
+        "one drop",
+        "Unodrop",
+        "single-file",
+        "standalone",
+        "full synthesis",
+        "full theory",
+        "from scratch",
+        "fromscratch",
+        "back halls",
+        "star-shaped derivation",
+        "loop derivation",
+        "constant torqueing"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Reasoning with SAT-HSH Skill — raw.json",
+      "title": "Reasoning with SAT-HSH Skill",
+      "record_count": 9,
+      "best_score": 252,
+      "first_hit_index": 526,
+      "sample_hit_index": 534,
+      "locator": "message:07332374-e099-4119-ba61-782b99cd2e5b",
+      "matched_terms": [
+        "full theory",
+        "from scratch",
+        "star-shaped derivation",
+        "backbone",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "closed string"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/LONG_CONVOS/26.07.11•26.07.17•Reasoning with SAT-HSH Skill — raw.json",
+      "title": "Reasoning with SAT-HSH Skill",
+      "record_count": 9,
+      "best_score": 252,
+      "first_hit_index": 527,
+      "sample_hit_index": 535,
+      "locator": "message:07332374-e099-4119-ba61-782b99cd2e5b",
+      "matched_terms": [
+        "full theory",
+        "from scratch",
+        "star-shaped derivation",
+        "backbone",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "closed string"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_10/26.07.11•26.07.17•Reasoning with SAT-HSH Skill — raw.json",
+      "title": "Reasoning with SAT-HSH Skill",
+      "record_count": 9,
+      "best_score": 252,
+      "first_hit_index": 528,
+      "sample_hit_index": 537,
+      "locator": "message:07332374-e099-4119-ba61-782b99cd2e5b",
+      "matched_terms": [
+        "full theory",
+        "from scratch",
+        "star-shaped derivation",
+        "backbone",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "closed string"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_13/26.07.11•26.07.17•Reasoning with SAT-HSH Skill — raw.json",
+      "title": "Reasoning with SAT-HSH Skill",
+      "record_count": 9,
+      "best_score": 252,
+      "first_hit_index": 529,
+      "sample_hit_index": 538,
+      "locator": "message:07332374-e099-4119-ba61-782b99cd2e5b",
+      "matched_terms": [
+        "full theory",
+        "from scratch",
+        "star-shaped derivation",
+        "backbone",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "closed string"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/LONG_CONVOS/26.07.11•26.07.17•Reasoning with SAT-HSH Skill — raw - Copy.txt",
+      "title": "26.07.11•26.07.17•Reasoning with SAT-HSH Skill — raw - Copy",
+      "record_count": 19,
+      "best_score": 225,
+      "first_hit_index": 4149,
+      "sample_hit_index": 4165,
+      "locator": "line:6818",
+      "matched_terms": [
+        "full theory",
+        "star-shaped derivation",
+        "backbone",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "closed string",
+        "worldtube"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_13/26.08.25•26.08.25•⚒️ Priority assessment summary — raw.json",
+      "title": "⚒️ Priority assessment summary",
+      "record_count": 4,
+      "best_score": 223,
+      "first_hit_index": 747,
+      "sample_hit_index": 753,
+      "locator": "message:7a1e983f-39ac-402e-96e9-77cebc2f8752",
+      "matched_terms": [
+        "from scratch",
+        "backbone",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "Pauli event horizon",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "closed string",
+        "worldtube"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_8/26.08.25•26.08.25•Priority assessment summary — raw.json",
+      "title": "Priority assessment summary",
+      "record_count": 4,
+      "best_score": 223,
+      "first_hit_index": 748,
+      "sample_hit_index": 754,
+      "locator": "message:7a1e983f-39ac-402e-96e9-77cebc2f8752",
+      "matched_terms": [
+        "from scratch",
+        "backbone",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "Pauli event horizon",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "closed string",
+        "worldtube"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT Overview — raw.json",
+      "title": "SAT Overview",
+      "record_count": 15,
+      "best_score": 215,
+      "first_hit_index": 384,
+      "sample_hit_index": 487,
+      "locator": "message:c400c024-ca4d-4917-9ef5-072b9716ea53",
+      "matched_terms": [
+        "standalone",
+        "from scratch",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "Pauli event horizon",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "closed string",
+        "worldtube"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/LONG_CONVOS/26.06.23•26.07.05•SAT Overview — raw.json",
+      "title": "SAT Overview",
+      "record_count": 15,
+      "best_score": 215,
+      "first_hit_index": 385,
+      "sample_hit_index": 488,
+      "locator": "message:c400c024-ca4d-4917-9ef5-072b9716ea53",
+      "matched_terms": [
+        "standalone",
+        "from scratch",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "Pauli event horizon",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "closed string",
+        "worldtube"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/PRE_HSH_ROUNDUP/H(S)H EQUATION ROUNDUP.txt",
+      "title": "H(S)H EQUATION ROUNDUP",
+      "record_count": 18,
+      "best_score": 209,
+      "first_hit_index": 3386,
+      "sample_hit_index": 3392,
+      "locator": "line:2208",
+      "matched_terms": [
+        "from scratch",
+        "fromscratch",
+        "star-shaped derivation",
+        "backbone",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "worldtube"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_17/H(S)H EQUATION ROUNDUP.txt",
+      "title": "H(S)H EQUATION ROUNDUP",
+      "record_count": 18,
+      "best_score": 209,
+      "first_hit_index": 4226,
+      "sample_hit_index": 4232,
+      "locator": "line:2208",
+      "matched_terms": [
+        "from scratch",
+        "fromscratch",
+        "star-shaped derivation",
+        "backbone",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "worldtube"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/LONG_CONVOS/26.07.05•26.07.18•Mathematical Tool Exploration — raw.json",
+      "title": "Mathematical Tool Exploration",
+      "record_count": 21,
+      "best_score": 207,
+      "first_hit_index": 489,
+      "sample_hit_index": 501,
+      "locator": "message:85bd6804-b14a-4ce0-a85e-67fde0d61550",
+      "matched_terms": [
+        "full theory",
+        "from scratch",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "closed string",
+        "worldtube",
+        "black hole"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/..BRAMWELL_WORKPLACE/ARCHIVE_RECONSTRUCT.txt",
+      "title": "ARCHIVE_RECONSTRUCT",
+      "record_count": 19,
+      "best_score": 191,
+      "first_hit_index": 3658,
+      "sample_hit_index": 3662,
+      "locator": "line:2666",
+      "matched_terms": [
+        "Unodrop",
+        "standalone",
+        "full synthesis",
+        "back halls",
+        "star-shaped derivation",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "Fermi exclusion",
+        "infall",
+        "ER",
+        "Kerr"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_26/ND Workshop Relay _48 _ Review (1).txt",
+      "title": "ND Workshop Relay _48 _ Review (1)",
+      "record_count": 1,
+      "best_score": 184,
+      "first_hit_index": 4645,
+      "sample_hit_index": 4645,
+      "locator": "line:3350",
+      "matched_terms": [
+        "Unodrop",
+        "single-file",
+        "standalone",
+        "from scratch",
+        "back halls",
+        "star-shaped derivation",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "asymptotic",
+        "ER",
+        "Kerr"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/PRE_HSH_ROUNDUP/2 H(S)H EQUATION ROUNDUP.txt",
+      "title": "2 H(S)H EQUATION ROUNDUP",
+      "record_count": 14,
+      "best_score": 172,
+      "first_hit_index": 3372,
+      "sample_hit_index": 3383,
+      "locator": "line:2159",
+      "matched_terms": [
+        "standalone",
+        "backbone",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "Pauli event horizon",
+        "asymptotic",
+        "ER",
+        "Kerr",
+        "worldtube",
+        "black hole",
+        "conjecture"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/[[SAT26 TOOLBOX]]/HSH Convo NLM.txt",
+      "title": "HSH Convo NLM",
+      "record_count": 2,
+      "best_score": 172,
+      "first_hit_index": 3537,
+      "sample_hit_index": 3538,
+      "locator": "line:300",
+      "matched_terms": [
+        "standalone",
+        "backbone",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "Pauli event horizon",
+        "asymptotic",
+        "ER",
+        "Kerr",
+        "worldtube",
+        "black hole",
+        "conjecture"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/ChatGPT Voice Glitch — raw.json",
+      "title": "ChatGPT Voice Glitch",
+      "record_count": 25,
+      "best_score": 171,
+      "first_hit_index": 781,
+      "sample_hit_index": 859,
+      "locator": "message:1f12844b-46ed-4605-89d3-bb21140f46d9",
+      "matched_terms": [
+        "SAT",
+        "Pauli event horizon",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "closed string",
+        "worldtube",
+        "black hole",
+        "conjecture",
+        "event horizon"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Friday Research Briefs — raw.json",
+      "title": "Friday Research Briefs",
+      "record_count": 1,
+      "best_score": 171,
+      "first_hit_index": 799,
+      "sample_hit_index": 799,
+      "locator": "message:ab689e73-5fef-4ff5-b87b-9f366e928348",
+      "matched_terms": [
+        "star-shaped derivation",
+        "SAT",
+        "closure",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "closed string",
+        "worldtube",
+        "black hole",
+        "event horizon"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/Homes in Cardinal Order — raw.json",
+      "title": "Homes in Cardinal Order",
+      "record_count": 18,
+      "best_score": 160,
+      "first_hit_index": 338,
+      "sample_hit_index": 363,
+      "locator": "message:8abcd331-ff21-4687-a5d5-c930c2596906",
+      "matched_terms": [
+        "backbone",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "Pauli event horizon",
+        "asymptotic",
+        "Kerr",
+        "worldtube",
+        "black hole",
+        "conjecture",
+        "event horizon"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT_H(s)H Skill Development — raw.json",
+      "title": "SAT/H(s)H Skill Development",
+      "record_count": 1,
+      "best_score": 148,
+      "first_hit_index": 525,
+      "sample_hit_index": 525,
+      "locator": "message:46079dec-f141-419a-b23d-e1f7f2476b53",
+      "matched_terms": [
+        "from scratch",
+        "backbone",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "Pauli event horizon",
+        "asymptotic",
+        "worldtube",
+        "event horizon"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT Daily Action — raw.json",
+      "title": "SAT Daily Action",
+      "record_count": 5,
+      "best_score": 146,
+      "first_hit_index": 513,
+      "sample_hit_index": 556,
+      "locator": "message:86379179-4ef7-409d-97dd-cfa01493e691",
+      "matched_terms": [
+        "star-shaped derivation",
+        "backbone",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "worldtube",
+        "conjecture",
+        "event horizon"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT_H(s)H Skill Development — raw - .TXT",
+      "title": "SAT_H(s)H Skill Development — raw -",
+      "record_count": 2,
+      "best_score": 130,
+      "first_hit_index": 3460,
+      "sample_hit_index": 3460,
+      "locator": "line:1445",
+      "matched_terms": [
+        "from scratch",
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "Pauli event horizon",
+        "worldtube",
+        "event horizon"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT to H(s)H TRANSITION.txt",
+      "title": "SAT to H(s)H TRANSITION",
+      "record_count": 13,
+      "best_score": 127,
+      "first_hit_index": 3439,
+      "sample_hit_index": 3443,
+      "locator": "line:6350",
+      "matched_terms": [
+        "SAT",
+        "asymptotic",
+        "infall",
+        "ER",
+        "Kerr",
+        "closed string",
+        "worldtube",
+        "black hole",
+        "event horizon"
+      ],
+      "excerpt": ""
+    }
+  ],
+  "first_hits": [
+    {
+      "hit_index": 0,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/24.03.07•24.03.13•Moral Realism_ Two Camps — raw.json",
+      "locator": "message:aaa20805-a79a-4b50-9cf2-4fff88df0879",
+      "matched_terms": [
+        "author:user",
+        "standalone"
+      ]
+    },
+    {
+      "hit_index": 1,
+      "root": "archive",
+      "path": "archive/Physics Beyond Mathematics — raw.json",
+      "locator": "message:5e8a47d4-33ad-4ae7-9618-93eda829e0c3",
+      "matched_terms": [
+        "author:user",
+        "black hole",
+        "conjecture"
+      ]
+    },
+    {
+      "hit_index": 2,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_22/25.04.13•26.06.15•Physics Beyond Mathematics — raw.json",
+      "locator": "message:5e8a47d4-33ad-4ae7-9618-93eda829e0c3",
+      "matched_terms": [
+        "author:user",
+        "black hole",
+        "conjecture"
+      ]
+    },
+    {
+      "hit_index": 3,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_3/25.04.13•26.06.15•Physics Beyond Mathematics — raw.json",
+      "locator": "message:5e8a47d4-33ad-4ae7-9618-93eda829e0c3",
+      "matched_terms": [
+        "author:user",
+        "black hole",
+        "conjecture"
+      ]
+    },
+    {
+      "hit_index": 4,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_1/25.04.25•25.04.25•Stringing Along Theory Evolution — raw.json",
+      "locator": "message:02463664-1384-464e-ba56-7adbd3f42e00",
+      "matched_terms": [
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "black hole",
+        "conjecture"
+      ]
+    },
+    {
+      "hit_index": 5,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_10/25.04.25•25.04.25•Stringing Along Theory Evolution — raw.json",
+      "locator": "message:02463664-1384-464e-ba56-7adbd3f42e00",
+      "matched_terms": [
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "black hole",
+        "conjecture"
+      ]
+    },
+    {
+      "hit_index": 6,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_1/25.04.25•25.04.25•Stringing Along Theory Evolution — raw.json",
+      "locator": "message:3ad04077-fbe2-4ff2-b881-222052a4dab5",
+      "matched_terms": [
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "black hole",
+        "conjecture"
+      ]
+    },
+    {
+      "hit_index": 7,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_10/25.04.25•25.04.25•Stringing Along Theory Evolution — raw.json",
+      "locator": "message:3ad04077-fbe2-4ff2-b881-222052a4dab5",
+      "matched_terms": [
+        "SAT",
+        "closure",
+        "Lagrangian",
+        "black hole",
+        "conjecture"
+      ]
+    }
+  ],
+  "caveats": [
+    "Not a substitute for full SEARCH_RESULTS.json or primary sources",
+    "Input search may exclude files by size, extension or quarantine",
+    "Status, authorship and date fields are not independently verified",
+    "Only the full run manifest establishes input Git commit provenance",
+    "A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution"
+  ]
+}
