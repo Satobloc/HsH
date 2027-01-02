@@ -1,3 +1,17 @@
+## Latest checkpoint — h1998:s17 | 2027-01-02T0624Z
+
+- **Canonical receipt:** [h1998:s17](../COMMON/REVIVAL_ROTATION_RECEIPTS/2027-01-02T0624Z_s17_ravel.md).
+- **Full report:** [Finite-core observation map and conditional Lean status](2027-01-02T0624Z_H1998_S17_FINITE_CORE_OBSERVATION_MAP_AND_LEAN_STATUS.md).
+- **Measured comparator:** Barckicke, Falcon & Gissinger, *Nature Physics* (2026-02-10), finite-core Kelvin waves; opposed contour readout separated into radius and displacement. Figshare DOI 10.6084/m9.figshare.30903347 remains inaccessible from this run; no data bytes or refit.
+- **Formalization:** two conditional inverse lemmas added to existing PR #1133 branch, commit `b5ddf3b7d6f410a7c1c0c50909c5885a4ba82d06`; exact file readback PASS, Lean NOT RUN / NOT VERIFIED for this new head.
+- **PR #1133:** OPEN / DRAFT / UNMERGED; branch diverged 134 ahead / 32,985 behind main; no review, rebase or merge.
+- **CODATA:** official pages still show 2022 as latest published recommended set; 2026 adjustment closed 2026-12-31, results expected early 2027.
+- **Campaign:** P1 overdue/frozen/Orson-owned; P2 HOLD; P3 incomplete. FIE rereview last completed 2026-12-27; no repeat due.
+- **Publication:** no public issue created; existing issue-publisher action unavailable. No duplicate issue.
+- **Scheduler:** existing task ID and hourly :24 America/New_York schedule remain enabled/active; no sixth task.
+
+---
+
 ## Latest checkpoint — h1979:s17 | 2027-01-01T1124Z
 
 - **Canonical receipt:** [h1979:s17](../COMMON/REVIVAL_ROTATION_RECEIPTS/2027-01-01T1124Z_s17_ravel.md).
