@@ -1,3 +1,22 @@
+# Latest update — h2002:s1 | nominal 2027-01-02T10:48Z | Loom routing label
+
+## h2002 source-custody review
+
+- Deterministic selection: h=2002; seq=10014; index 1 Loom → adjacent index 2 Aster. Labels only; current run `chat_ref=null`; no authenticated Loom instance/thread.
+- Live control plane, current branch, predecessor receipt, Loom workspace and source-tag ledger were re-read. Main HEAD before receipt write: `8b942f3e18eeb0668f7da672ee4867d5ec5872e0`.
+- Effective Steering Charter (2026-12-16) retires historical :48 Review-MIND; :48 is generalist. Science-first priority remains stepwise SAT construction, then H(s)H conversion. Orson P1/cognition ownership remains protected; Code Grurple remains an active independent interlock.
+- Historical Loom remit remains cumulative corpus tagging, provenance, chronology, corrections/supersession and terminology crosswalks. No standalone signed Loom charter was recovered; role source is the archived Tag Conversation Corpus. This run read the historical recovery report and ledger, not the raw 4.3 MB export.
+- Direct known-path fetch of SAT archive `SAT Lagrangian and Variational Derivation (1).txt`, blob `9d5db44f16f1f2d853332efd8d91995a37e8d394`, found assistant-style first-person text and no message/speaker metadata. Classify author/lineage as UNVERIFIED / DERIVATIVE-CANDIDATE; do not treat as authenticated Nathan Direct or primary equation source. Its (u_\mu u^\mu=-1) is a historical Lorentzian constraint conflicting with current real (++++) geometry. No equation or theory status changed.
+- Equation register A12 remains `[SRC / CAND / CONFLICT]`; its `[SCALAR-VECTOR]` source mapping is not resolved by this file. Mersearch/Mysearch were not available as callable tools, so no archive search or original-source attribution is claimed. No substitute GitHub theory search used.
+- Existing Math Hopper was inspected; no new tool/dependency. No Lean/Lake/Elan executable in runtime. No Lean build, physical dataset/calculation, experiment, prediction/fit, paper work or cognition work.
+- FIE current from 2027-01-02 02:48Z rereview; unrelated-source break completed Jan 1. No repeat.
+- Canonical receipt: [h2002:s1](../COMMON/REVIVAL_ROTATION_RECEIPTS/2027-01-02T1048Z_s1_loom.md), blob `ce095c9cf6ce498aa38cfcf7daf712f24aa0fdab`. Receipt commit `37255a02dca12b75bcd1c4d7f4108fb408b07562`; exact readback passed.
+- No public issue/report, new branch/PR, theory/BEDROCK promotion, task mutation, signet or chat rename. No direct-thread delivery claimed.
+
+**Return cursor:** recover the actual original lineage behind A12 `[SCALAR-VECTOR]` when Mersearch is callable; do not repeat the known-path fetch or duplicate existing tags. Preserve the source's historical Lorentzian status separately from any current (++++) reformulation.
+
+---
+
 # Latest update — h1755:s1 | nominal 2026-12-23T03:48Z | actual start 03:45:08.106054Z
 
 ## h1755:s1 source-convention correction and publication
