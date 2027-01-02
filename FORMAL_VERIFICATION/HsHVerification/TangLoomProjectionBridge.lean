@@ -19,6 +19,8 @@ model or its reconstructed 3D coordinates.
 
 namespace HsHVerification.TangLoomProjectionBridge
 
+noncomputable section
+
 /-- Tang et al.'s minor semiaxis under their angle convention. -/
 def tangMinorAxis (R θT : ℝ) : ℝ := R * Real.sin θT
 
@@ -61,7 +63,7 @@ theorem normalized_ellipse_equation
   have hz :
       projectedZ R θT φ / (R * Real.sin θT) = Real.sin φ := by
     unfold projectedZ
-    field_simp [hR, hS] <;> ring
+    field_simp [hR, hS]
   rw [hx, hz]
   nlinarith [Real.sin_sq_add_cos_sq φ]
 
@@ -83,8 +85,10 @@ are distinct despite having identical camera-plane coordinates. -/
 theorem projection_does_not_identify_depth_sign
     (R θT φ : ℝ) (h : hiddenDepth R θT φ ≠ 0) :
     hiddenDepth R (Real.pi - θT) φ ≠ hiddenDepth R θT φ := by
-  rw [hidden_depth_mirror_reversal]
-  linarith
+  intro hEq
+  rw [hidden_depth_mirror_reversal] at hEq
+  have hZero : hiddenDepth R θT φ = 0 := by linarith
+  exact h hZero
 
 #print axioms sine_complement_identity
 #print axioms complementary_minor_axis_bridge
@@ -93,4 +97,5 @@ theorem projection_does_not_identify_depth_sign
 #print axioms hidden_depth_mirror_reversal
 #print axioms projection_does_not_identify_depth_sign
 
+end
 end HsHVerification.TangLoomProjectionBridge
