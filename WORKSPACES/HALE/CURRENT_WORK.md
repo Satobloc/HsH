@@ -1,3 +1,12 @@
+## Latest source-grounded relay — h1992:s4 — 2027-01-02T0048Z
+
+- Canonical receipt: [h1992:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2027-01-02T0048Z_s4_hale.md).
+- Public precision addendum: [issue #3606](https://github.com/Satobloc/HsH/issues/3606), publisher PUBLISHED_VERIFIED, exact artifact readback; canonical run-key correction is comment #8295837535.
+- Finding: the B0 central Tc-98 residual (-73.65 ppm) lies within the conventional display interval implied by S=0.2621 to four decimals; Bstable remains about 1.24%–1.29% low across displayed S/m0 rounding bounds. This is not a blind prediction unless m0 and S were independently fixed before Tc-98.
+- Source boundary: recalculation of values already extracted in #3604; raw SAT UNODROP.txt not re-retrieved and no new Mersearch query.
+- Lean 4/Mathlib not run (Lean/Lake/Elan absent). No physical measurement, fit, theory promotion, paper-gate change, new branch, task or tooling change.
+- No authenticated Hale thread or direct delivery. Next label Elias Kern; the :00 lease is disabled, so optional repository context only.
+
 # H1840:s4 | Oblique-slice projection-order: publication reconciliation and independent QC | 2026-12-26T16:48Z
 
 **Status:** DUPLICATE_INVOCATION_RECONCILIATION / PRIOR_SAME_SLOT_PUBLICATION_RECONCILED / EXACT_HEAD_LEAN_BUILD_VERIFIED / ERRATA_READBACK_VERIFIED / NO_PHYSICAL_CALCULATION / NO_THEORY_PROMOTION.
