@@ -22,6 +22,7 @@ import HsHVerification.MovingPlaneTraceGeometry
 import HsHVerification.TriangularVortexLatticeGeometry
 import HsHVerification.ScreenedExteriorMassGate
 import HsHVerification.UIRadialAngularIdentity
+import HsHVerification.WhirligigAxisPinnedProjection
 import Mathlib
 
 /-! Smoke test for the HsH formal-verification pipeline.
