@@ -38,19 +38,34 @@ def IsSO4 (F : Mat4) : Prop :=
   F.transpose * F = 1 ∧ F * F.transpose = 1 ∧ F.det = 1
 
 /-- Relative endpoint-frame comparison, with the convention used in RUN 098-099. -/
-def relativeFrame (F G : Mat4) : Mat4 :=
+def endpointFrameComparison (F G : Mat4) : Mat4 :=
   F.transpose * G
+
+/-- Source-defined Hagalaz relative frame map: Qᵢⱼ = Fⱼ Fᵢ⁻¹.
+For SO(4) frames, Fᵢ⁻¹ = Fᵢᵀ. This is deliberately distinct from
+the static endpoint comparison Fᵢᵀ Fⱼ used in RUN 098/099. -/
+def hagalazFrameMap (Fᵢ Fⱼ : Mat4) : Mat4 :=
+  Fⱼ * Fᵢ.transpose
+
+/-- Source-defined Hagalaz frame maps compose in the order
+Qⱼₖ Qᵢⱼ = Qᵢₖ. -/
+theorem hagalazFrameMap_compose
+    (Fᵢ Fⱼ Fₖ : Mat4) (hⱼ : IsSO4 Fⱼ) :
+    hagalazFrameMap Fⱼ Fₖ * hagalazFrameMap Fᵢ Fⱼ =
+      hagalazFrameMap Fᵢ Fₖ := by
+  rcases hⱼ with ⟨hⱼL, hⱼR, hⱼdet⟩
+  simp [hagalazFrameMap, Matrix.mul_assoc, hⱼL]
 
 /-- The ordered relative-frame loop for three supplied SO(4) endpoint frames
 is the identity. This is exact endpoint comparison/telescoping only. -/
-theorem relativeFrame_three_cycle (F₁ F₂ F₃ : Mat4)
+theorem endpointFrameComparison_three_cycle (F₁ F₂ F₃ : Mat4)
     (h₁ : IsSO4 F₁) (h₂ : IsSO4 F₂) (h₃ : IsSO4 F₃) :
-    relativeFrame F₁ F₂ * relativeFrame F₂ F₃ *
-      relativeFrame F₃ F₁ = 1 := by
+    endpointFrameComparison F₁ F₂ * endpointFrameComparison F₂ F₃ *
+      endpointFrameComparison F₃ F₁ = 1 := by
   rcases h₁ with ⟨h₁L, h₁R, h₁det⟩
   rcases h₂ with ⟨h₂L, h₂R, h₂det⟩
   rcases h₃ with ⟨h₃L, h₃R, h₃det⟩
-  unfold relativeFrame
+  unfold endpointFrameComparison
   calc
     (F₁.transpose * F₂) * (F₂.transpose * F₃) *
         (F₃.transpose * F₁)
@@ -62,19 +77,19 @@ theorem relativeFrame_three_cycle (F₁ F₂ F₃ : Mat4)
 
 /-- If only the second supplied frame is right-composed with U, the
 first relative-frame edge changes on its right by U. -/
-theorem relativeFrame_first_edge_after_middle_rotation
+theorem endpointFrameComparison_first_edge_after_middle_rotation
     (F₁ F₂ U : Mat4) :
-    relativeFrame F₁ (F₂ * U) =
-      relativeFrame F₁ F₂ * U := by
-  simp [relativeFrame, Matrix.mul_assoc]
+    endpointFrameComparison F₁ (F₂ * U) =
+      endpointFrameComparison F₁ F₂ * U := by
+  simp [endpointFrameComparison, Matrix.mul_assoc]
 
 /-- The next edge changes on its left by Uᵀ under the same middle-frame
 right-composition. -/
-theorem relativeFrame_second_edge_after_middle_rotation
+theorem endpointFrameComparison_second_edge_after_middle_rotation
     (F₂ F₃ U : Mat4) :
-    relativeFrame (F₂ * U) F₃ =
-      U.transpose * relativeFrame F₂ F₃ := by
-  simp [relativeFrame, Matrix.transpose_mul, Matrix.mul_assoc]
+    endpointFrameComparison (F₂ * U) F₃ =
+      U.transpose * endpointFrameComparison F₂ F₃ := by
+  simp [endpointFrameComparison, Matrix.transpose_mul, Matrix.mul_assoc]
 
 /-- Solver-side geometry and frame-side data are intentionally distinct. -/
 structure CarrierInput where
@@ -124,7 +139,7 @@ def hagalazRelativeEdge (p : SharedPrimitive4) (i j : Fin 3) :
     HagalazRelativeEdge :=
   ⟨fun k => p.centers j k - p.centers i k,
    p.radii j / p.radii i,
-   relativeFrame (p.frames i) (p.frames j)⟩
+   endpointFrameComparison (p.frames i) (p.frames j)⟩
 
 /-- Geometric/numerical statuses are separate channels. -/
 inductive CarrierGeometryStatus
