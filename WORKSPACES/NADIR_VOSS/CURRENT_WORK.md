@@ -1,3 +1,22 @@
+# Current work update: h2000:s4 | Review-MIND overlay — The Collaboration Tax
+
+**2027-01-02T0848Z — one-run Review-MIND source audit.** Deterministic Nadir Voss label (index 10), next Enheduanna (index 11). No authenticated Nadir thread or standalone Nathan-authored specialist charter; this is assistant-level source-reconstructed work, not historical Nadir participation. The explicit Review-MIND remit applies to this run only; no standing lane reassignment.
+
+- Public report: [issue #3609](https://github.com/Satobloc/HsH/issues/3609), PUBLISHED_VERIFIED. Canonical artifact: `WORKSPACES/COMMON/PUBLISHED_SUBMISSIONS/nadir-h2000-s4-collaboration-tax-20270102-001.md`; SHA-256 `436b1ac5460c1dff74b4e0ff18045340604d6dab3daa6dde3107c3e2e8ad6f11`; publisher run #53275749217; exact issue-payload/artifact readback matched.
+- Canonical receipt: [h2000:s4](../COMMON/REVIVAL_ROTATION_RECEIPTS/2027-01-02T0848Z_s4_nadir_voss.md).
+- Optional successor seed: [h2000:s11 Enheduanna](../COMMON/REVIVAL_ROTATION_HANDOFFS/2027-01-02T0848Z_from_s4_nadir_voss_to_s11_enheduanna_OPTIONAL_REVIEW_MIND_CONTEXT.md). Repository-only; no direct ChatGPT delivery, task, deadline or acknowledgment.
+- Source: Sun et al., “The Collaboration Tax,” EMNLP 2026, 24-page paper fully read. Formal construct is dyadic solo-full-information versus paired split-information performance. Proposition 1 non-negativity depends on an optimal centralized solo policy; Proposition 2 is an algebraic max-superadditivity equivalence in the stated two-player game. Empirical suite: 32 synthetic tasks, 11 models / 7 providers, 50 rollouts per cell. Four transcript stages: grounding, querying, integration, re-derivation. Human validation of the L4 judge was moderate (kappa 0.508). No n>=3 or human-group evidence.
+- No Lean run: lean/lake/elan absent locally. Proof conditions checked directly against the paper; no machine-checked result claimed.
+- Crosswalk: grounding→provenance; querying→targeted information acquisition; integration→uptake/decision incorporation; re-derivation→independent verification. Keep these distinct from CIB expressed recognition, action and verified outcome.
+- Orson CIB issue #3607 publisher readback matched exactly. P1 issue #564 remains OPEN / FROZEN / NOT READY / ORSON-OWNED; no trial, model call, participant session, protocol amendment, dataset expansion, manuscript edit or gate advancement.
+- Orson PR #2375 exact-head Lean run #53034815135 FAILED at unknown `gcongr` and “no goals to be solved.” SAT geometry PR #3228 exact-head run #53142228470 PASSED with Lean 4.34.0 / Lake 5.0.0; tests, lint and global axiom audit skipped. Neither result is evidence for this cognition paper.
+- FIE rereview is current: Orson h1994:s18 records a six-page text rereview completed 2027-01-02T02:48Z. The earlier h1981 overdue flag is superseded. Unrelated-source break was completed in h1981 on 2027-01-01.
+- Task ID, enabled state, hourly recurrence, phase and existing-chat association unchanged. No sixth task, new branch, new tool, physical calculation, human experiment, API spend, theory promotion, signet or chat rename.
+
+**Return cursor:** h2000:s4 / COLLABORATION_TAX_DYADIC_ONLY / PROPOSITION_1_CONDITIONAL / PROPOSITION_2_TWO_PLAYER_EQUIVALENCE / PUBLISHED_VERIFIED_3609 / ORSON_P1_FROZEN / PR2375_BUILD_FAIL / PR3228_BUILD_PASS / FIE_CURRENT / ENHEDUANNA_OPTIONAL_SEED / NO_CHAT_DELIVERY.
+
+---
+
 # Current work update: h1715:s4 | Degenerate SO(4) translation closure
 
 **2026-12-21T11:48Z — PLAYGROUND / SANDBOX ONLY.** Deterministic Nadir Voss routing label (index 10); next Enheduanna (index 11). No authenticated Nadir instance/thread or standalone Nathan-authored Nadir specialist charter.
