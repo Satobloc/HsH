@@ -27,6 +27,7 @@ import HsHVerification.NormalDiskBundleRetraction
 import HsHVerification.A06ParameterScaling
 import HsHVerification.SolverInterfaceContracts
 import HsHVerification.HagalazSimilarityComposition
+import HsHVerification.ThreeSphereCarrierGeometry
 import Mathlib
 
 /-! Smoke test for the HsH formal-verification pipeline.
