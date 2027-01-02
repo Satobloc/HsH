@@ -1,0 +1,526 @@
+{
+  "schema": "mysearch-compact-receipt-v2",
+  "derived_from": "SEARCH_RESULTS.json; not an independent search or an exhaustive result listing",
+  "source_results_sha256": "b58438a876c2e08f9120f3e46d5b8d720fd8843b4e0f17c01f701860cf824763",
+  "tool": "Mysearch",
+  "tool_version": "1.0.0-clone",
+  "source_generated_at_utc": "2027-01-02T15:14:43.913417+00:00",
+  "query": "((\"2027\" NEAR/12 consolidation) OR (\"2027\" NEAR/12 synthesis) OR (\"2027\" NEAR/12 workplace) OR (\"January\" NEAR/12 workplace) OR (path:*WORKPLACE* AND (consolidation OR \"work allocation\" OR \"complementary office\" OR \"complementary bureau\" OR collaboration OR workstreams OR \"worker organization\")) OR (path:*FACTORY* AND (\"factory floor\" OR fabrication OR production OR workflow OR build OR Fabrikboden OR \"Fabrik Boden\")) OR (\"complementary office\" OR \"complementary bureau\" OR \"complementary workplace\" OR \"Komplementärbüro\" OR (complementary NEAR/12 office) OR (complementary NEAR/12 roles) OR (complementarity NEAR/12 organization))) AND NOT path:*MERSEARCH* AND NOT path:*PUBLISHED_SUBMISSIONS*",
+  "signet_display_policy": {
+    "source_codepoint": "U+1F989",
+    "display_form": "[OWL]",
+    "scope": "derived output only; source files, hashes and matching unchanged"
+  },
+  "provenance_notice": "Search excerpts are contextual references, not necessarily complete statements or independently attributable quotations. [OWL] marks a source occurrence of Nathan's signet that has been substituted for display; consult the original file and surrounding context before treating the excerpt as complete or attributing all surrounding words to Nathan Direct.",
+  "roots": [
+    "archive",
+    "hsh-main",
+    "resources"
+  ],
+  "coverage": {
+    "files_scanned": 26962,
+    "records_scanned": 24948348,
+    "hits": 395
+  },
+  "counted_hits": 395,
+  "distinct_sources": 96,
+  "results_by_root": {
+    "archive": 9,
+    "hsh-main": 376,
+    "resources": 10
+  },
+  "redaction_policy": "No source excerpts from any root; no detailed resources/ paths or matched terms",
+  "most_common_terms": [
+    [
+      "path:*FACTORY*",
+      328
+    ],
+    [
+      "build",
+      171
+    ],
+    [
+      "factory floor",
+      113
+    ],
+    [
+      "workflow",
+      60
+    ],
+    [
+      "complementary",
+      49
+    ],
+    [
+      "roles",
+      48
+    ],
+    [
+      "collaboration",
+      23
+    ],
+    [
+      "production",
+      19
+    ],
+    [
+      "organization",
+      15
+    ],
+    [
+      "path:*WORKPLACE*",
+      9
+    ],
+    [
+      "complementarity",
+      4
+    ],
+    [
+      "synthesis",
+      4
+    ],
+    [
+      "office",
+      2
+    ],
+    [
+      "consolidation",
+      2
+    ],
+    [
+      "2027",
+      2
+    ],
+    [
+      "complementary office",
+      2
+    ],
+    [
+      "fabrication",
+      1
+    ],
+    [
+      "workstreams",
+      1
+    ],
+    [
+      "complementary workplace",
+      1
+    ],
+    [
+      "Fabrik Boden",
+      1
+    ],
+    [
+      "Komplementärbüro",
+      1
+    ],
+    [
+      "workplace",
+      1
+    ],
+    [
+      "worker organization",
+      1
+    ],
+    [
+      "January",
+      1
+    ]
+  ],
+  "ranking_note": "Displayed best-score ranking is a deterministic lexical navigation heuristic, NOT source authority or a semantic ranking",
+  "top_sources": [
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/.github/workflows/mysearch-nathan-direct.yml",
+      "title": "mysearch-nathan-direct",
+      "record_count": 2,
+      "best_score": 417,
+      "first_hit_index": 30,
+      "sample_hit_index": 31,
+      "locator": "line:54",
+      "matched_terms": [
+        "2027",
+        "consolidation",
+        "synthesis",
+        "workplace",
+        "January",
+        "work allocation",
+        "complementary office",
+        "complementary bureau",
+        "collaboration",
+        "workstreams",
+        "worker organization",
+        "factory floor"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/FACTORY_FLOOR_GEOMETRY_FIRST_GATE_2026-11-03.md",
+      "title": "FACTORY_FLOOR_GEOMETRY_FIRST_GATE_2026-11-03",
+      "record_count": 17,
+      "best_score": 64,
+      "first_hit_index": 260,
+      "sample_hit_index": 268,
+      "locator": "line:145",
+      "matched_terms": [
+        "path:*FACTORY*",
+        "factory floor",
+        "production"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/ELIAS_KERN/2026-11-03T1600Z_FACTORY_FLOOR_GEOMETRY_GATE_M87.md",
+      "title": "2026-11-03T1600Z_FACTORY_FLOOR_GEOMETRY_GATE_M87",
+      "record_count": 16,
+      "best_score": 64,
+      "first_hit_index": 334,
+      "sample_hit_index": 343,
+      "locator": "line:196",
+      "matched_terms": [
+        "path:*FACTORY*",
+        "factory floor",
+        "production"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_26/ND [🗄️] Resume Historical Recovery.txt",
+      "title": "ND [🗄️] Resume Historical Recovery",
+      "record_count": 2,
+      "best_score": 64,
+      "first_hit_index": 70,
+      "sample_hit_index": 70,
+      "locator": "line:9062",
+      "matched_terms": [
+        "synthesis",
+        "workflow",
+        "build",
+        "complementary",
+        "roles",
+        "organization"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/ROOT_ARCHIVE/SAUSAGE_FACTORY.txt",
+      "title": "SAUSAGE_FACTORY",
+      "record_count": 160,
+      "best_score": 62,
+      "first_hit_index": 76,
+      "sample_hit_index": 225,
+      "locator": "line:8742",
+      "matched_terms": [
+        "path:*FACTORY*",
+        "factory floor",
+        "workflow"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/NADIR_VOSS/2026-11-20T1836Z_H978_S3_AMENDMENT_01_LEAN_VERIFIED_AND_FACTORY_PENDING.md",
+      "title": "2026-11-20T1836Z_H978_S3_AMENDMENT_01_LEAN_VERIFIED_AND_FACTORY_PENDING",
+      "record_count": 11,
+      "best_score": 62,
+      "first_hit_index": 360,
+      "sample_hit_index": 370,
+      "locator": "line:60",
+      "matched_terms": [
+        "path:*FACTORY*",
+        "factory floor",
+        "workflow"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/FACTORY_HANDOFF_PENDING/loom-h999-s3-cross-contract-dependency-witness-20261121t1612z-001.json",
+      "title": "loom-h999-s3-cross-contract-dependency-witness-20261121t1612z-001",
+      "record_count": 8,
+      "best_score": 62,
+      "first_hit_index": 287,
+      "sample_hit_index": 294,
+      "locator": "$.status_history[4]",
+      "matched_terms": [
+        "path:*FACTORY*",
+        "factory floor",
+        "workflow"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/NADIR_VOSS/2026-11-20T1836Z_H978_S3_AMENDMENT_02_CURRENT_HEAD_AXIOMS_AND_FACTORY_GATE.md",
+      "title": "2026-11-20T1836Z_H978_S3_AMENDMENT_02_CURRENT_HEAD_AXIOMS_AND_FACTORY_GATE",
+      "record_count": 7,
+      "best_score": 62,
+      "first_hit_index": 371,
+      "sample_hit_index": 376,
+      "locator": "line:60",
+      "matched_terms": [
+        "path:*FACTORY*",
+        "factory floor",
+        "workflow"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/WORKSPACES/COMMON/REVIVAL_ROTATION_RECEIPTS/2026-11-20T1836Z_s3_nadir_voss_AMENDMENT_01_LEAN_VERIFIED_AND_FACTORY_PENDING.md",
+      "title": "2026-11-20T1836Z_s3_nadir_voss_AMENDMENT_01_LEAN_VERIFIED_AND_FACTORY_PENDING",
+      "record_count": 4,
+      "best_score": 62,
+      "first_hit_index": 326,
+      "sample_hit_index": 329,
+      "locator": "line:40",
+      "matched_terms": [
+        "path:*FACTORY*",
+        "factory floor",
+        "workflow"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/CONVO_HAUL_2NOV2026/26.10.15•26.11.01•Predict the Song Style - raw (2).json",
+      "title": "Predict the Song Style",
+      "record_count": 2,
+      "best_score": 62,
+      "first_hit_index": 1,
+      "sample_hit_index": 4,
+      "locator": "message:8f79c009-c02f-4271-b814-ba5c35f8d600",
+      "matched_terms": [
+        "build",
+        "complementary",
+        "roles",
+        "complementarity",
+        "organization"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_23/26.10.15•26.11.01•Predict the Song Style - raw.json",
+      "title": "Predict the Song Style",
+      "record_count": 2,
+      "best_score": 62,
+      "first_hit_index": 2,
+      "sample_hit_index": 5,
+      "locator": "message:8f79c009-c02f-4271-b814-ba5c35f8d600",
+      "matched_terms": [
+        "build",
+        "complementary",
+        "roles",
+        "complementarity",
+        "organization"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "hsh-main",
+      "path": "hsh-main/ROOT_ARCHIVE/Predict the Song Style - raw.json",
+      "title": "Predict the Song Style",
+      "record_count": 2,
+      "best_score": 62,
+      "first_hit_index": 3,
+      "sample_hit_index": 6,
+      "locator": "message:8f79c009-c02f-4271-b814-ba5c35f8d600",
+      "matched_terms": [
+        "build",
+        "complementary",
+        "roles",
+        "complementarity",
+        "organization"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SAT & String Theory/SAT & STRING THEORY/MAKING FRIENDS WITH NOTEBOOKLM.txt",
+      "title": "MAKING FRIENDS WITH NOTEBOOKLM",
+      "record_count": 3,
+      "best_score": 43,
+      "first_hit_index": 13,
+      "sample_hit_index": 13,
+      "locator": "line:1336",
+      "matched_terms": [
+        "collaboration",
+        "complementary",
+        "roles"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SATOBLOC/MAKING FRIENDS WITH NOTEBOOKLM.txt",
+      "title": "MAKING FRIENDS WITH NOTEBOOKLM",
+      "record_count": 3,
+      "best_score": 43,
+      "first_hit_index": 16,
+      "sample_hit_index": 16,
+      "locator": "line:1336",
+      "matched_terms": [
+        "collaboration",
+        "complementary",
+        "roles"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SATOBLOC/SATOBLOCK_lumped/SATOBLOCK DEBUT.txt",
+      "title": "SATOBLOCK DEBUT",
+      "record_count": 1,
+      "best_score": 43,
+      "first_hit_index": 19,
+      "sample_hit_index": 19,
+      "locator": "line:434",
+      "matched_terms": [
+        "collaboration",
+        "complementary",
+        "roles"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/SATOBLOCK_lumped/SATOBLOCK DEBUT.txt",
+      "title": "SATOBLOCK DEBUT",
+      "record_count": 1,
+      "best_score": 43,
+      "first_hit_index": 20,
+      "sample_hit_index": 20,
+      "locator": "line:434",
+      "matched_terms": [
+        "collaboration",
+        "complementary",
+        "roles"
+      ],
+      "excerpt": ""
+    },
+    {
+      "root": "archive",
+      "path": "archive/FREEFORM DISCUSSION/CHAT 1.5.3 DATE.txt",
+      "title": "CHAT 1.5.3 DATE",
+      "record_count": 1,
+      "best_score": 30,
+      "first_hit_index": 12,
+      "sample_hit_index": 12,
+      "locator": "line:20445",
+      "matched_terms": [
+        "complementary",
+        "roles"
+      ],
+      "excerpt": ""
+    }
+  ],
+  "first_hits": [
+    {
+      "hit_index": 0,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_15/26.08.10•26.08.10•Token Prediction and Compression — raw.json",
+      "locator": "message:021f68ab-713f-4829-9974-a1a31d71446e",
+      "matched_terms": [
+        "complementary",
+        "roles"
+      ]
+    },
+    {
+      "hit_index": 1,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/CONVO_HAUL_2NOV2026/26.10.15•26.11.01•Predict the Song Style - raw (2).json",
+      "locator": "message:a0cbd33d-2867-4d01-bdc7-2ec5ac3e0506",
+      "matched_terms": [
+        "complementary",
+        "roles",
+        "organization"
+      ]
+    },
+    {
+      "hit_index": 2,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_23/26.10.15•26.11.01•Predict the Song Style - raw.json",
+      "locator": "message:a0cbd33d-2867-4d01-bdc7-2ec5ac3e0506",
+      "matched_terms": [
+        "complementary",
+        "roles",
+        "organization"
+      ]
+    },
+    {
+      "hit_index": 3,
+      "root": "hsh-main",
+      "path": "hsh-main/ROOT_ARCHIVE/Predict the Song Style - raw.json",
+      "locator": "message:a0cbd33d-2867-4d01-bdc7-2ec5ac3e0506",
+      "matched_terms": [
+        "complementary",
+        "roles",
+        "organization"
+      ]
+    },
+    {
+      "hit_index": 4,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/CONVO_HAUL_2NOV2026/26.10.15•26.11.01•Predict the Song Style - raw (2).json",
+      "locator": "message:8f79c009-c02f-4271-b814-ba5c35f8d600",
+      "matched_terms": [
+        "build",
+        "complementary",
+        "roles",
+        "complementarity",
+        "organization"
+      ]
+    },
+    {
+      "hit_index": 5,
+      "root": "hsh-main",
+      "path": "hsh-main/DEVELOPMENT_FULL_CONVOS/SAT_CONVOS_23/26.10.15•26.11.01•Predict the Song Style - raw.json",
+      "locator": "message:8f79c009-c02f-4271-b814-ba5c35f8d600",
+      "matched_terms": [
+        "build",
+        "complementary",
+        "roles",
+        "complementarity",
+        "organization"
+      ]
+    },
+    {
+      "hit_index": 6,
+      "root": "hsh-main",
+      "path": "hsh-main/ROOT_ARCHIVE/Predict the Song Style - raw.json",
+      "locator": "message:8f79c009-c02f-4271-b814-ba5c35f8d600",
+      "matched_terms": [
+        "build",
+        "complementary",
+        "roles",
+        "complementarity",
+        "organization"
+      ]
+    },
+    {
+      "hit_index": 7,
+      "root": "hsh-main",
+      "path": "hsh-main/SAT_THEORY_DOCS/COMPENDIUM_1/ND Calculation Relay _48 _ House Tools - raw (1).json",
+      "locator": "message:db48477c-c6e6-4688-a41a-d8824b3efe06",
+      "matched_terms": [
+        "build",
+        "complementary",
+        "roles",
+        "organization"
+      ]
+    }
+  ],
+  "caveats": [
+    "Not a substitute for full SEARCH_RESULTS.json or primary sources",
+    "Input search may exclude files by size, extension or quarantine",
+    "Status, authorship and date fields are not independently verified",
+    "Only the full run manifest establishes input Git commit provenance",
+    "A displayed [OWL] substitutes for the literal source signet; inspect original context before attribution"
+  ]
+}
