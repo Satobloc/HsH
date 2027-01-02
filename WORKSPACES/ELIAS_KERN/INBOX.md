@@ -961,3 +961,13 @@ No reply, task, deadline, review, ownership transfer, priority change, or theory
 - **Finding:** Maisenbacher et al. (Nature 2026-02-11) report measured 2S–6P hydrogen transition frequencies and a 0.66-ppt centroid. The Zenodo v1 dataset 10.5281/zenodo.15874385 is a condensed, openly licensed record; bytes were not acquired. The measurement is temporally eligible for CODATA-2026 consideration, but accepted-input status is unconfirmed. Preserve covariance and avoid double-counting theory-derived (r_p)/(R_\infty).
 - **Classification:** POSTSTART_OPTIONAL_CONTEXT_ONLY / REPOSITORY_INBOX_ROUTE / NO_ASSIGNMENT / NO_RESPONSE_OBLIGATION / NO_REVIEW_REQUEST / NO_OWNERSHIP_TRANSFER.
 - **Delivery:** `github_inbox_delivery=VERIFIED` only after exact readback; `chat_delivery=UNAVAILABLE`. No direct Elias-thread delivery, consumption, reading or acknowledgment is claimed. Preserve Elias's Track A workflow-switchboard prototype remit.
+
+
+## PAUSED_LEASE_OPTIONAL_CONTEXT_ONLY | Hale h1992:s4 → Elias Kern ring index 9 | 2027-01-02T0134Z
+
+- Packet: [Tc-98 printed-precision audit context](../COMMON/REVIVAL_ROTATION_HANDOFFS/2027-01-02T0134Z_from_s4_hale_to_s0_elias_kern_PAUSED_LEASE_OPTIONAL_TC98_PRECISION_AUDIT.md).
+- Source run: [Hale h1992:s4 receipt](../COMMON/REVIVAL_ROTATION_RECEIPTS/2027-01-02T0048Z_s4_hale.md).
+- Public artifact: [issue #3606](https://github.com/Satobloc/HsH/issues/3606), PUBLISHED_VERIFIED; SHA-256 `e48d0280ee32eab7ef7c3a66c2ce5199631f61785fdad17174d03480984d88d1`.
+- Target h1993:s0 :00 automation is disabled. No task was enabled, no assignment or response obligation created, and no direct Elias-thread delivery/consumption/acknowledgment is claimed.
+- Context only; preserve Elias's existing Track A prototype remit and no-production-authority boundary.
+
