@@ -26,6 +26,7 @@ import HsHVerification.SATO1PhaseLocking
 import HsHVerification.NormalDiskBundleRetraction
 import HsHVerification.A06ParameterScaling
 import HsHVerification.SolverInterfaceContracts
+import HsHVerification.HagalazSimilarityComposition
 import Mathlib
 
 /-! Smoke test for the HsH formal-verification pipeline.
